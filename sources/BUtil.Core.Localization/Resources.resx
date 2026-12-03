@@ -1188,6 +1188,10 @@ See detailed description in the following link.</value>
   <data name="TimeoutTask_Title" xml:space="preserve">
     <value>Waiting for timeout...</value>
   </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Received certificate from FTPS server violates policy {0}. Connection will not be accepted. You're facing Man-in-the-middle attack.
+If you trust this certificate, open this task in Edit mode and click Save. Application will record this certificate as trusted.</value>
+  </data>
   <data name="TrustDetected_CertificateParseWarning" xml:space="preserve">
     <value>Certificate parse warning: {0}</value>
   </data>

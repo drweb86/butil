@@ -119,8 +119,9 @@ class FtpsStorage : StorageBase<FtpsStorageSettingsV2>
             Log.WriteLine(LoggingEvent.Error, "Certificate has been filled in the UI. Verify it out-of-band and click Save if trusted.");
         }
 
-        Log.WriteLine(LoggingEvent.Error, $"Received certificate from FTPS server violates policy {e.PolicyErrors}. Connection will not be accepted. You're facing Man-in-the-middle attack.");
-        Log.WriteLine(LoggingEvent.Error, $"If you trust this certificate, open in BUtil this task in Edit mode and click Save. Application will record this certificate as trusted.");
+        var message = string.Format(BUtil.Core.Localization.Resources.Ftps_CertificateRejected, e.PolicyErrors);
+        Log.WriteLine(LoggingEvent.Error, message);
+        throw new InvalidOperationException(message);
     }
 
     private FtpEncryptionMode GetFtpEncryptionMode()

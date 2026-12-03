@@ -1,3 +1,12 @@
+# 2026.12.03
+(unpublished)
+
+## Bug Fixes
+- Desktop: a rejected FTPS certificate shows the trust message instead of the raw certificate callback error.
+
+## Changes
+- Desktop uses Avalonia 12.2.1 and the Fluent2 theme. The AWS S3 SDK is 4.1.3.1.
+
 # 2026.11.22
 
 ## Bug Fixes

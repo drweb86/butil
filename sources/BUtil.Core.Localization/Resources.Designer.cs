@@ -878,6 +878,16 @@ namespace BUtil.Core.Localization {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Received certificate from FTPS server violates policy {0}. Connection will not be accepted. You&apos;re facing Man-in-the-middle attack.
+        ///If you trust this certificate, open this task in Edit mode and click Save. Application will record this certificate as trusted..
+        /// </summary>
+        public static string Ftps_CertificateRejected {
+            get {
+                return ResourceManager.GetString("Ftps_CertificateRejected", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Explicit.
         /// </summary>
         public static string Ftps_Encryption_Option_Explicit {
