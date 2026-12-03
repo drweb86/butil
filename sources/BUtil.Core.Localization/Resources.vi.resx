@@ -250,6 +250,9 @@ Kịch bản sử dụng: Bạn sao chép dữ liệu đến máy chủ từ xa.
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Thư mục "{0}" không tồn tại.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Ngôn ngữ</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Thời lượng:</value>
   </data>
@@ -330,6 +333,10 @@ Kịch bản sử dụng: Bạn sao chép dữ liệu đến máy chủ từ xa.
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Đọc và ghi</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Chứng chỉ nhận được từ máy chủ FTPS vi phạm chính sách {0}. Kết nối sẽ không được chấp nhận. Bạn đang đối mặt với tấn công kẻ trung gian.
+Nếu bạn tin tưởng chứng chỉ này, hãy mở tác vụ này ở chế độ Chỉnh sửa và bấm Lưu. Ứng dụng sẽ ghi nhận chứng chỉ này là đáng tin cậy.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Công khai</value>
@@ -528,6 +535,9 @@ Vui lòng:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Tại đây bạn có thể thêm các vị trí nơi bạn muốn các tệp của mình được sao chép.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>Mã của chính BUtil thuộc phạm vi công cộng. Thành phần bên thứ ba giữ giấy phép của họ và được liệt kê trong Thông báo bên thứ ba.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Nhận trạng thái địa phương</value>
   </data>
@@ -551,6 +561,18 @@ Vui lòng:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Tìm kiếm</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Giới thiệu</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Ghi công</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Giấy phép</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Thông báo bên thứ ba</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Lỗi</value>
@@ -1333,23 +1355,5 @@ Xem mô tả chi tiết trong liên kết sau.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Tại đây bạn có thể chỉ định các thư mục muốn sao lưu.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Ngôn ngữ</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Giấy phép</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Ghi công</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Thông báo bên thứ ba</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Giới thiệu</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>Mã của chính BUtil thuộc phạm vi công cộng. Thành phần bên thứ ba giữ giấy phép của họ và được liệt kê trong Thông báo bên thứ ba.</value>
   </data>
 </root>

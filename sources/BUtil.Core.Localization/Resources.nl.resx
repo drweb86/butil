@@ -253,6 +253,9 @@ Gebruiksscenario: U kopieert gegevens naar een externe server. Er is een problee
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Map "{0}" bestaat niet.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Taal</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Duur:</value>
   </data>
@@ -333,6 +336,10 @@ Gebruiksscenario: U kopieert gegevens naar een externe server. Er is een problee
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Lezen en schrijven</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Het certificaat dat van de FTPS-server is ontvangen, schendt beleid {0}. De verbinding wordt niet geaccepteerd. U hebt te maken met een man-in-the-middle-aanval.
+Als u dit certificaat vertrouwt, opent u deze taak in de bewerkingsmodus en klikt u op Opslaan. De toepassing legt dit certificaat vast als vertrouwd.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Expliciet</value>
@@ -531,6 +538,9 @@ Kies een van de volgende opties:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Hier kunt u locaties toevoegen waarheen u uw bestanden wilt kopiëren.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>BUtils eigen code is in het publieke domein. Onderdelen van derden houden hun licenties en staan bij Kennisgevingen van derden.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Lokale status ophalen</value>
   </data>
@@ -554,6 +564,18 @@ Kies een van de volgende opties:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Zoeken</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Over</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Vermeldingen</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Licentie</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Kennisgevingen van derden</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Fout</value>
@@ -1336,23 +1358,5 @@ Zie gedetailleerde beschrijving via de volgende link.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Hier kunt u de mappen opgeven waarvan u een back-up wilt maken.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Taal</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Licentie</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Vermeldingen</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Kennisgevingen van derden</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Over</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>BUtils eigen code is in het publieke domein. Onderdelen van derden houden hun licenties en staan bij Kennisgevingen van derden.</value>
   </data>
 </root>

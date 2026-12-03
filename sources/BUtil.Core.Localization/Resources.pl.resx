@@ -253,6 +253,9 @@ Scenariusz użycia: Kopiujesz dane na zdalny serwer. Jest problem: dostawca inte
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Katalog "{0}" nie istnieje.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Język</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Czas trwania:</value>
   </data>
@@ -333,6 +336,10 @@ Scenariusz użycia: Kopiujesz dane na zdalny serwer. Jest problem: dostawca inte
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Odczyt i zapis</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Certyfikat odebrany z serwera FTPS narusza zasady {0}. Połączenie nie zostanie zaakceptowane. Masz do czynienia z atakiem typu man-in-the-middle.
+Jeśli ufasz temu certyfikatowi, otwórz to zadanie w trybie edycji i kliknij Zapisz. Aplikacja zapisze ten certyfikat jako zaufany.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Jawne</value>
@@ -531,6 +538,9 @@ Proszę:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Tutaj możesz dodać lokalizacje, do których chcesz skopiować swoje pliki.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>Własny kod BUtil jest dobrem publicznym. Składniki stron trzecich zachowują swoje licencje i są wymienione w Informacjach o stronach trzecich.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Pobierz stan lokalny</value>
   </data>
@@ -554,6 +564,18 @@ Proszę:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Szukaj</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>O programie</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Autorzy</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Licencja</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Informacje o stronach trzecich</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Błąd</value>
@@ -1336,23 +1358,5 @@ Szczegółowy opis znajdziesz pod poniższym linkiem.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Tutaj możesz wskazać foldery, które chcesz uwzględnić w kopii zapasowej.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Język</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Licencja</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Autorzy</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Informacje o stronach trzecich</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>O programie</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>Własny kod BUtil jest dobrem publicznym. Składniki stron trzecich zachowują swoje licencje i są wymienione w Informacjach o stronach trzecich.</value>
   </data>
 </root>

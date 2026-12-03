@@ -253,6 +253,9 @@ Gebruik scenario: Jy kopieer data na afgeleë bediener. Daar is 'n probleem: ISP
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Gids "{0}" bestaan ​​nie.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Taal</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Tydsduur:</value>
   </data>
@@ -333,6 +336,10 @@ Gebruik scenario: Jy kopieer data na afgeleë bediener. Daar is 'n probleem: ISP
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Lees en skryf</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Die sertifikaat wat van die FTPS-bediener ontvang is, oortree beleid {0}. Die verbinding sal nie aanvaar word nie. U staar 'n man-in-die-middel-aanval in die gesig.
+As u hierdie sertifikaat vertrou, open hierdie taak in Redigeermodus en klik Stoor. Die toepassing sal hierdie sertifikaat as vertroud aanteken.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Eksplisiet</value>
@@ -531,6 +538,9 @@ Asseblief óf:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Op hierdie plek kan jy liggings byvoeg waar jy wil hê jou lêers moet gekopieer word.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>BUtil se eie kode is in die publieke domein. Derdeparty-komponente hou hul eie lisensies en word onder Derdeparty-kennisgewings gelys.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Kry plaaslike staat</value>
   </data>
@@ -554,6 +564,18 @@ Asseblief óf:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Soek</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Om</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Krediete</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Lisensie</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Derdeparty-kennisgewings</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Fout</value>
@@ -1336,23 +1358,5 @@ See detailed description in the following link.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Hier kan jy vouers spesifiseer wat jy wil rugsteun.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Taal</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Lisensie</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Krediete</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Derdeparty-kennisgewings</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Om</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>BUtil se eie kode is in die publieke domein. Derdeparty-komponente hou hul eie lisensies en word onder Derdeparty-kennisgewings gelys.</value>
   </data>
 </root>

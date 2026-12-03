@@ -253,6 +253,9 @@ Cenário de uso: você copia dados para um servidor remoto. Há um problema: o I
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>O diretório "{0}" não existe.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Idioma</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Duração:</value>
   </data>
@@ -333,6 +336,10 @@ Cenário de uso: você copia dados para um servidor remoto. Há um problema: o I
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Leitura e gravação</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>O certificado recebido do servidor FTPS viola a política {0}. A ligação não será aceite. Está perante um ataque de intermediário.
+Se confiar neste certificado, abra esta tarefa no modo de edição e clique em Guardar. A aplicação irá registar este certificado como fidedigno.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Explícito</value>
@@ -531,6 +538,9 @@ Por favor:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Neste local você pode adicionar locais onde gostaria que seus arquivos fossem copiados.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>O código próprio do BUtil é de domínio público. Os componentes de terceiros mantêm as suas licenças e estão em Avisos de terceiros.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Obtenha o estado local</value>
   </data>
@@ -554,6 +564,18 @@ Por favor:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Procurar</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Acerca de</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Créditos</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Licença</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Avisos de terceiros</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Erro</value>
@@ -1336,23 +1358,5 @@ See detailed description in the following link.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Aqui pode especificar as pastas das quais pretende fazer uma cópia de segurança.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Idioma</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Licença</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Créditos</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Avisos de terceiros</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Acerca de</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>O código próprio do BUtil é de domínio público. Os componentes de terceiros mantêm as suas licenças e estão em Avisos de terceiros.</value>
   </data>
 </root>

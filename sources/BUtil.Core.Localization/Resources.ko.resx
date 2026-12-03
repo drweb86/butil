@@ -253,6 +253,9 @@
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>디렉터리 "{0}"이(가) 존재하지 않습니다.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>언어</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>기간:</value>
   </data>
@@ -333,6 +336,10 @@
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>읽기 및 쓰기</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>FTPS 서버에서 받은 인증서가 정책 {0}을(를) 위반합니다. 연결이 허용되지 않습니다. 중간자 공격에 노출되어 있습니다.
+이 인증서를 신뢰하면 이 작업을 편집 모드에서 열고 저장을 클릭하세요. 응용 프로그램이 이 인증서를 신뢰할 수 있는 인증서로 기록합니다.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>명시적</value>
@@ -532,6 +539,9 @@ FTP 서버 앱을 사용한 WI-FI 파일 전송 설정 방법은 앱 웹사이�
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>여기에서 파일을 복사할 위치를 추가할 수 있습니다.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>BUtil 자체의 코드는 퍼블릭 도메인입니다. 제3자 구성 요소는 자체 라이선스를 유지하며 제3자 고지에 나와 있습니다.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>로컬 상태 가져오기</value>
   </data>
@@ -555,6 +565,18 @@ FTP 서버 앱을 사용한 WI-FI 파일 전송 설정 방법은 앱 웹사이�
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>검색</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>정보</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>만든 사람</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>라이선스</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>제3자 고지</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>오류</value>
@@ -1337,23 +1359,5 @@ bin.
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>여기에서 백업하려는 폴더를 지정할 수 있습니다.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>언어</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>라이선스</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>만든 사람</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>제3자 고지</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>정보</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>BUtil 자체의 코드는 퍼블릭 도메인입니다. 제3자 구성 요소는 자체 라이선스를 유지하며 제3자 고지에 나와 있습니다.</value>
   </data>
 </root>

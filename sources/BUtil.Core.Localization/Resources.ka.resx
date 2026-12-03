@@ -253,6 +253,9 @@
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>დირექტორია „{0}" არ არსებობს.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>ენა</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>ხანგრძლივობა:</value>
   </data>
@@ -333,6 +336,10 @@
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>წაკითხვა და ჩაწერა</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>FTPS სერვერიდან მიღებული სერტიფიკატი არღვევს პოლიტიკას {0}. კავშირი არ მიიღება. თქვენ შუამავლის შეტევის წინაშე ხართ.
+თუ ამ სერტიფიკატს ენდობით, გახსენით ეს დავალება რედაქტირების რეჟიმში და დააწკაპუნეთ შენახვაზე. პროგრამა ჩაიწერს ამ სერტიფიკატს სანდოდ.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>აშკარა</value>
@@ -531,6 +538,9 @@
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>ამ ადგილას შეგიძლიათ დაამატოთ მდებარეობები, სადაც გსურთ თქვენი ფაილების კოპირება.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>BUtil-ის საკუთარი კოდი საჯარო საკუთრებაა. მესამე მხარის კომპონენტები ინარჩუნებენ ლიცენზიებს და ჩამოთვლილია მესამე მხარის შენიშვნებში.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>ლოკალური მდგომარეობის მიღება</value>
   </data>
@@ -554,6 +564,18 @@
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>ძიება</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>შესახებ</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>მადლობა</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>ლიცენზია</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>მესამე მხარის შენიშვნები</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>შეცდომა</value>
@@ -1336,23 +1358,5 @@ bin.
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>აქ შეგიძლიათ მიუთითოთ საქაღალდეები, რომელთა სარეზერვო ასლის შექმნაც გსურთ.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>ენა</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>ლიცენზია</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>მადლობა</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>მესამე მხარის შენიშვნები</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>შესახებ</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>BUtil-ის საკუთარი კოდი საჯარო საკუთრებაა. მესამე მხარის კომპონენტები ინარჩუნებენ ლიცენზიებს და ჩამოთვლილია მესამე მხარის შენიშვნებში.</value>
   </data>
 </root>

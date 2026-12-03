@@ -253,6 +253,9 @@
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Директоријум „{0}" не постоји.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Језик</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Трајање:</value>
   </data>
@@ -333,6 +336,10 @@
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Читање и писање</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Сертификат примљен са FTPS сервера крши политику {0}. Веза неће бити прихваћена. Суочени сте са нападом посредника.
+Ако верујете овом сертификату, отворите овај задатак у режиму измене и кликните Сачувај. Апликација ће забележити овај сертификат као поуздан.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Експлицитно</value>
@@ -531,6 +538,9 @@
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Овде можете додати локације на које желите да се ваше датотеке копирају.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>Сопствени код BUtil-а је у јавном власништву. Компоненте трећих страна задржавају лиценце и наведене су у Обавештењима трећих страна.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Добијање локалног стања</value>
   </data>
@@ -554,6 +564,18 @@
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Претрага</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>О програму</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Заслуге</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Лиценца</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Обавештења трећих страна</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Грешка</value>
@@ -1336,23 +1358,5 @@ bin.
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Овде можете да наведете фасцикле које желите да направите резервну копију.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Језик</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Лиценца</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Заслуге</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Обавештења трећих страна</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>О програму</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>Сопствени код BUtil-а је у јавном власништву. Компоненте трећих страна задржавају лиценце и наведене су у Обавештењима трећих страна.</value>
   </data>
 </root>

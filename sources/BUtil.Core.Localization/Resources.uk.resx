@@ -253,6 +253,9 @@
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Папку "{0}" не знайдено.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Мова</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Тривалість:</value>
   </data>
@@ -333,6 +336,10 @@
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Читання та запис</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Отриманий сертифікат сервера FTPS порушує політику {0}. Підключення не буде прийнято. Ви зіткнулися з атакою «людина посередині».
+Якщо ви довіряєте цьому сертифікату, відкрийте це завдання в режимі редагування та натисніть «Зберегти». Програма запише цей сертифікат як довірений.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Явне</value>
@@ -532,6 +539,9 @@
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Тут можна вказати місця, куди помістити дані.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>Власний код BUtil є суспільним надбанням. Компоненти третіх сторін зберігають свої ліцензії та перелічені в Повідомленнях третіх сторін.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Отримання локального стану</value>
   </data>
@@ -555,6 +565,18 @@
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Пошук</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Про програму</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Подяки</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Ліцензія</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Повідомлення третіх сторін</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Помилка</value>
@@ -1337,23 +1359,5 @@ bin.
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Тут можна вказати папки, які потрібно резервно копіювати.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Мова</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Ліцензія</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Подяки</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Повідомлення третіх сторін</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Про програму</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>Власний код BUtil є суспільним надбанням. Компоненти третіх сторін зберігають свої ліцензії та перелічені в Повідомленнях третіх сторін.</value>
   </data>
 </root>

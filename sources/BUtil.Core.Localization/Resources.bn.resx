@@ -247,6 +247,9 @@
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>ডিরেক্টরি "{0}" অস্তিত্ব নেই।</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>ভাষা</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>সময়:</value>
   </data>
@@ -327,6 +330,10 @@
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>পঠন ও লেখন</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>FTPS সার্ভার থেকে পাওয়া সার্টিফিকেট নীতি {0} লঙ্ঘন করে। সংযোগ গ্রহণ করা হবে না। আপনি একটি ম্যান-ইন-দ্য-মিডল আক্রমণের সম্মুখীন হচ্ছেন।
+আপনি যদি এই সার্টিফিকেটকে বিশ্বাস করেন, এই কাজটি সম্পাদনা মোডে খুলুন এবং সংরক্ষণ ক্লিক করুন। অ্যাপ্লিকেশন এই সার্টিফিকেটকে বিশ্বস্ত হিসেবে রেকর্ড করবে।</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>স্পষ্ট</value>
@@ -525,6 +532,9 @@
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>এই স্থানে আপনি আপনার ফাইলগুলি কপি করতে চান এমন অবস্থানগুলি যুক্ত করতে পারেন।</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>BUtil-এর নিজের কোড পাবলিক ডোমেইনে। তৃতীয় পক্ষের উপাদান তাদের নিজস্ব লাইসেন্স রাখে এবং তৃতীয় পক্ষের নোটিশে তালিকাভুক্ত।</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>স্থানীয় অবস্থা পান</value>
   </data>
@@ -548,6 +558,18 @@
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>খুঁজুন</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>সম্বন্ধে</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>কৃতিত্ব</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>লাইসেন্স</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>তৃতীয় পক্ষের নোটিশ</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>ত্রুটি</value>
@@ -1330,23 +1352,5 @@
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>এখানে আপনি যে ফোল্ডারগুলোর ব্যাকআপ নিতে চান সেগুলো নির্দিষ্ট করতে পারেন।</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>ভাষা</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>লাইসেন্স</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>কৃতিত্ব</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>তৃতীয় পক্ষের নোটিশ</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>সম্বন্ধে</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>BUtil-এর নিজের কোড পাবলিক ডোমেইনে। তৃতীয় পক্ষের উপাদান তাদের নিজস্ব লাইসেন্স রাখে এবং তৃতীয় পক্ষের নোটিশে তালিকাভুক্ত।</value>
   </data>
 </root>

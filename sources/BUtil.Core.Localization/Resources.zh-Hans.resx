@@ -252,6 +252,9 @@
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>目录“{0}”不存在。</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>语言</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>持续时间：</value>
   </data>
@@ -332,6 +335,10 @@
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>读写</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>从 FTPS 服务器收到的证书违反策略 {0}。连接不会被接受。你正面临中间人攻击。
+如果信任此证书，请在编辑模式下打开此任务并单击保存。应用程序会将此证书记录为受信任。</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>显式</value>
@@ -530,6 +537,9 @@
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>在这个地方您可以添加您希望复制文件的位置。</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>BUtil 自己的代码属于公有领域。第三方组件保留各自的许可证，并列在第三方声明中。</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>获取本地状态</value>
   </data>
@@ -553,6 +563,18 @@
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>搜索</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>致谢</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>许可证</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>第三方声明</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>错误</value>
@@ -1335,23 +1357,5 @@ bin。
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>在这里可以指定要备份的文件夹。</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>语言</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>许可证</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>致谢</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>第三方声明</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>关于</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>BUtil 自己的代码属于公有领域。第三方组件保留各自的许可证，并列在第三方声明中。</value>
   </data>
 </root>

@@ -253,6 +253,9 @@ Scenár použitia: Kopírujete dáta na vzdialený server. Problém: ISP znižuj
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Adresár „{0}" neexistuje.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Jazyk</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Trvanie:</value>
   </data>
@@ -333,6 +336,10 @@ Scenár použitia: Kopírujete dáta na vzdialený server. Problém: ISP znižuj
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Čítanie a zápis</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Prijatý certifikát zo servera FTPS porušuje politiku {0}. Pripojenie nebude prijaté. Čelíte útoku typu man-in-the-middle.
+Ak tomuto certifikátu dôverujete, otvorte túto úlohu v režime úprav a kliknite na Uložiť. Aplikácia zaznamená tento certifikát ako dôveryhodný.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Explicitné</value>
@@ -531,6 +538,9 @@ Prosím vyberte jednu z možností:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Tu môžete pridať umiestnenia, kam chcete skopírovať vaše súbory.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>Vlastný kód BUtil je voľným dielom. Komponenty tretích strán si ponechávajú licencie a sú uvedené v Oznámeniach tretích strán.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Získavanie lokálneho stavu</value>
   </data>
@@ -554,6 +564,18 @@ Prosím vyberte jednu z možností:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Hľadať</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>O programe</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Zásluhy</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Licencia</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Oznámenia tretích strán</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Chyba</value>
@@ -1336,23 +1358,5 @@ Pozrite si podrobný popis na nasledujúcom odkaze.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Tu môžete zadať priečinky, ktoré chcete zálohovať.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Jazyk</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Licencia</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Zásluhy</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Oznámenia tretích strán</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>O programe</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>Vlastný kód BUtil je voľným dielom. Komponenty tretích strán si ponechávajú licencie a sú uvedené v Oznámeniach tretích strán.</value>
   </data>
 </root>

@@ -248,6 +248,9 @@
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>ディレクトリ「{0}」は存在しません。</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>言語</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>期間:</value>
   </data>
@@ -328,6 +331,10 @@
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>読み取りと書き込み</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>FTPS サーバーから受信した証明書はポリシー {0} に違反しています。接続は受け入れられません。中間者攻撃に直面しています。
+この証明書を信頼する場合は、このタスクを編集モードで開き、保存をクリックしてください。アプリケーションはこの証明書を信頼済みとして記録します。</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>エクスプリシット</value>
@@ -519,6 +526,9 @@
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>ここでファイルをコピーしたい場所を追加できます。</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>BUtil 自身のコードはパブリックドメインです。サードパーティの部品は各自のライセンスのままで、サードパーティ表記に記載しています。</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>ローカル状態を取得</value>
   </data>
@@ -542,6 +552,18 @@
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>検索</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>バージョン情報</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>クレジット</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>ライセンス</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>サードパーティ表記</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>エラー</value>
@@ -1320,23 +1342,5 @@ bin.
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>ここでバックアップしたいフォルダーを指定できます。</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>言語</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>ライセンス</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>クレジット</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>サードパーティ表記</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>バージョン情報</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>BUtil 自身のコードはパブリックドメインです。サードパーティの部品は各自のライセンスのままで、サードパーティ表記に記載しています。</value>
   </data>
 </root>

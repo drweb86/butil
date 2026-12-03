@@ -253,6 +253,9 @@ Scenaro de uzado: Vi kopias datumojn al fora servilo. Estas problemo: ISP malpli
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Dosierujo "{0}" ne ekzistas.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Lingvo</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Daŭro:</value>
   </data>
@@ -333,6 +336,10 @@ Scenaro de uzado: Vi kopias datumojn al fora servilo. Estas problemo: ISP malpli
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Legado kaj skribo</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>La atestilo ricevita de la FTPS-servilo malobservas la politikon {0}. La konekto ne estos akceptita. Vi alfrontas atakon de peranto.
+Se vi fidas ĉi tiun atestilon, malfermu ĉi tiun taskon en redakta reĝimo kaj alklaku Konservi. La aplikaĵo registros ĉi tiun atestilon kiel fidindan.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Eksplicita</value>
@@ -531,6 +538,9 @@ Bonvolu ĉu:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>En ĉi tiu loko vi povas aldoni lokojn, kie vi ŝatus, ke viaj dosieroj estu kopiitaj.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>La propra kodo de BUtil estas publika havaĵo. Komponantoj de triaj partioj konservas siajn permesilojn kaj estas listigitaj en Avertoj pri triaj partioj.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Akiru lokan ŝtaton</value>
   </data>
@@ -554,6 +564,18 @@ Bonvolu ĉu:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Serĉu</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Pri</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Kontribuoj</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Permesilo</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Avertoj pri triaj partioj</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Eraro</value>
@@ -1336,23 +1358,5 @@ See detailed description in the following link.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Ĉi tie vi povas specifi dosierujojn, kiujn vi ŝatus sekurkopii.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Lingvo</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Permesilo</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Kontribuoj</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Avertoj pri triaj partioj</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Pri</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>La propra kodo de BUtil estas publika havaĵo. Komponantoj de triaj partioj konservas siajn permesilojn kaj estas listigitaj en Avertoj pri triaj partioj.</value>
   </data>
 </root>

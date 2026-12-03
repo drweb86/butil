@@ -253,6 +253,9 @@ Naudojimo scenarijus: Kopijuojate duomenis į nuotolinį serverį. Problema: int
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Katalogas „{0}" neegzistuoja.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Kalba</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Trukmė:</value>
   </data>
@@ -333,6 +336,10 @@ Naudojimo scenarijus: Kopijuojate duomenis į nuotolinį serverį. Problema: int
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Skaityti ir rašyti</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Iš FTPS serverio gautas sertifikatas pažeidžia politiką {0}. Ryšys nebus priimtas. Susiduriate su tarpininko ataka.
+Jei pasitikite šiuo sertifikatu, atidarykite šią užduotį redagavimo režimu ir spustelėkite Įrašyti. Programa įrašys šį sertifikatą kaip patikimą.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Aiškus</value>
@@ -531,6 +538,9 @@ Prašome pasirinkti vieną iš variantų:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Čia galite pridėti vietas, kur norite, kad jūsų failai būtų nukopijuoti.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>Paties BUtil kodas yra viešo naudojimo. Trečiųjų šalių komponentai išlaiko savo licencijas ir išvardyti skiltyje Trečiųjų šalių pranešimai.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Vietinės būsenos gavimas</value>
   </data>
@@ -554,6 +564,18 @@ Prašome pasirinkti vieną iš variantų:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Ieškoti</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Apie</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Padėkos</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Licencija</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Trečiųjų šalių pranešimai</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Klaida</value>
@@ -1336,23 +1358,5 @@ bin.
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Čia galite nurodyti aplankus, kurių atsargines kopijas norite kurti.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Kalba</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Licencija</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Padėkos</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Trečiųjų šalių pranešimai</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Apie</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>Paties BUtil kodas yra viešo naudojimo. Trečiųjų šalių komponentai išlaiko savo licencijas ir išvardyti skiltyje Trečiųjų šalių pranešimai.</value>
   </data>
 </root>

@@ -250,6 +250,9 @@
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Directory "{0}" no dey exist.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Language</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>How long:</value>
   </data>
@@ -330,6 +333,10 @@
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Read and write</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>The certificate wey come from the FTPS server break policy {0}. The connection no go accept. You dey face man-in-the-middle attack.
+If you trust this certificate, open this task for Edit mode and click Save. The application go record this certificate as trusted.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Explicit</value>
@@ -528,6 +535,9 @@ Abeg do one of dese:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>For this place, you fit add locations where you wan make your files dey copied.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>BUtil own code dey for public domain. Third-party components keep their own licenses and dem dey under Third-party notices.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Get local state</value>
   </data>
@@ -551,6 +561,18 @@ Abeg do one of dese:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Search</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>About di program</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Credits</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>License</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Third-party notices</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Error</value>
@@ -1333,23 +1355,5 @@ Abeg do one of dese:
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>For here, you fit choose di folders wey you wan backup.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Language</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>License</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Credits</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Third-party notices</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>About di program</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>BUtil own code dey for public domain. Third-party components keep their own licenses and dem dey under Third-party notices.</value>
   </data>
 </root>

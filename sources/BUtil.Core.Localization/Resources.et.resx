@@ -253,6 +253,9 @@ Kasutusjuht: kopeerite andmeid kaugserverisse. Probleem on selles, et ISP vähen
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Kataloogi "{0}" ei ole olemas.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Keel</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Kestus:</value>
   </data>
@@ -333,6 +336,10 @@ Kasutusjuht: kopeerite andmeid kaugserverisse. Probleem on selles, et ISP vähen
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Lugemine ja kirjutamine</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>FTPS-serverilt saadud sertifikaat rikub poliitikat {0}. Ühendust ei aktsepteerita. Teil on tegemist vahendajaründega.
+Kui usaldate seda sertifikaati, avage see ülesanne redigeerimisrežiimis ja klõpsake nuppu Salvesta. Rakendus salvestab selle sertifikaadi usaldusväärsena.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Eksplitsiitne</value>
@@ -531,6 +538,9 @@ Palun tehke üks järgmistest:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Siin saate lisada asukohti, kuhu soovite oma faile kopeerida.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>BUtili enda kood on üldkasutatav. Kolmandate osapoolte komponendid säilitavad oma litsentsid ja on loetletud jaotises Kolmandate osapoolte teatised.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Kohaliku oleku pärimine</value>
   </data>
@@ -554,6 +564,18 @@ Palun tehke üks järgmistest:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Otsi</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Teave</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Tänud</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Litsents</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Kolmandate osapoolte teatised</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Viga</value>
@@ -1336,23 +1358,5 @@ Vaadake üksikasjalikku kirjeldust järgmisel lingil.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Siin saate määrata kaustad, mida soovite varundada.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Keel</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Litsents</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Tänud</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Kolmandate osapoolte teatised</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Teave</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>BUtili enda kood on üldkasutatav. Kolmandate osapoolte komponendid säilitavad oma litsentsid ja on loetletud jaotises Kolmandate osapoolte teatised.</value>
   </data>
 </root>

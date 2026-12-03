@@ -246,6 +246,9 @@
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>ڈائریکٹری "{0}" موجود نہیں۔</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>زبان</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>مدت:</value>
   </data>
@@ -326,6 +329,10 @@
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>پڑھنا اور لکھنا</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>FTPS سرور سے موصولہ سرٹیفکیٹ پالیسی {0} کی خلاف ورزی کرتا ہے۔ کنکشن قبول نہیں کیا جائے گا۔ آپ درمیانی شخص کے حملے کا سامنا کر رہے ہیں۔
+اگر آپ اس سرٹیفکیٹ پر بھروسہ کرتے ہیں تو اس کام کو ترمیم کے موڈ میں کھولیں اور محفوظ کریں پر کلک کریں۔ ایپلیکیشن اس سرٹیفکیٹ کو قابلِ اعتماد کے طور پر ریکارڈ کرے گی۔</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>صریح</value>
@@ -519,6 +526,9 @@
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>اس جگہ آپ ان مقامات کو شامل کرسکتے ہیں جہاں آپ چاہتے ہیں کہ آپ کی فائلوں کو کاپی کیا جائے۔</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>BUtil کا اپنا کوڈ عوامی ملکیت ہے۔ فریق ثالث کے اجزا اپنے لائسنس رکھتے ہیں اور فریق ثالث کے نوٹس میں درج ہیں۔</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>مقامی حالت حاصل کریں</value>
   </data>
@@ -542,6 +552,18 @@
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>تلاش</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>متعلق</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>کریڈٹس</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>لائسنس</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>فریق ثالث کے نوٹس</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>غلطی</value>
@@ -1323,23 +1345,5 @@
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>یہاں آپ ان فولڈرز کی وضاحت کر سکتے ہیں جن کا آپ بیک اپ لینا چاہتے ہیں۔</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>زبان</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>لائسنس</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>کریڈٹس</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>فریق ثالث کے نوٹس</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>متعلق</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>BUtil کا اپنا کوڈ عوامی ملکیت ہے۔ فریق ثالث کے اجزا اپنے لائسنس رکھتے ہیں اور فریق ثالث کے نوٹس میں درج ہیں۔</value>
   </data>
 </root>

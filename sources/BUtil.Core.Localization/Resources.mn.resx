@@ -253,6 +253,9 @@
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>"{0}" лавлах олдсонгүй.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Хэл</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Хугацаа:</value>
   </data>
@@ -333,6 +336,10 @@
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Унших ба бичих</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>FTPS серверээс хүлээн авсан гэрчилгээ {0} бодлогыг зөрчиж байна. Холболтыг хүлээн авахгүй. Та завсрын халдлагатай тулгарч байна.
+Хэрэв та энэ гэрчилгээнд итгэж байвал энэ даалгаврыг засах горимоор нээж Хадгалах дээр дарна уу. Програм энэ гэрчилгээг итгэмжлэгдсэн гэж бүртгэнэ.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Тодорхой</value>
@@ -532,6 +539,9 @@
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Энд та файлуудаа хуулахыг хүссэн байршлуудыг нэмж болно.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>BUtil-ийн өөрийн код нь нийтийн өмч. Гуравдагч этгээдийн бүрэлдэхүүн хэсэг нь лицензээ хадгалж, Гуравдагч этгээдийн мэдэгдэлд бичигдсэн.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Локал төлөвийг авах</value>
   </data>
@@ -555,6 +565,18 @@
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Хайх</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Тухай</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Талархал</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Лиценз</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Гуравдагч этгээдийн мэдэгдэл</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Алдаа</value>
@@ -1337,23 +1359,5 @@ bin.
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Энд та нөөцлөхийг хүссэн хавтаснуудаа зааж өгч болно.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Хэл</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Лиценз</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Талархал</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Гуравдагч этгээдийн мэдэгдэл</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Тухай</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>BUtil-ийн өөрийн код нь нийтийн өмч. Гуравдагч этгээдийн бүрэлдэхүүн хэсэг нь лицензээ хадгалж, Гуравдагч этгээдийн мэдэгдэлд бичигдсэн.</value>
   </data>
 </root>

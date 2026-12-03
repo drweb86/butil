@@ -253,6 +253,9 @@
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>الدليل "{0}" غير موجود.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>اللغة</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>المدة:</value>
   </data>
@@ -333,6 +336,10 @@
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>قراءة وكتابة</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>الشهادة المستلمة من خادم FTPS تنتهك السياسة {0}. لن يتم قبول الاتصال. أنت تواجه هجوم الوسيط.
+إذا كنت تثق بهذه الشهادة، فافتح هذه المهمة في وضع التحرير وانقر حفظ. سيسجل التطبيق هذه الشهادة كموثوقة.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>صريح</value>
@@ -531,6 +538,9 @@
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>في هذا المكان يمكنك إضافة المواقع التي ترغب في نسخ ملفاتك إليها.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>كود BUtil نفسه في الملك العام. تحتفظ مكونات الجهات الخارجية بتراخيصها وهي مذكورة في إشعارات الجهات الخارجية.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>الحصول على الحالة المحلية</value>
   </data>
@@ -554,6 +564,18 @@
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>بحث</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>حول</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>الإسهامات</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>الترخيص</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>إشعارات الجهات الخارجية</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>خطأ</value>
@@ -1336,23 +1358,5 @@ bin.
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>هنا يمكنك تحديد المجلدات التي تريد نسخها احتياطيًا.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>اللغة</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>الترخيص</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>الإسهامات</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>إشعارات الجهات الخارجية</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>حول</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>كود BUtil نفسه في الملك العام. تحتفظ مكونات الجهات الخارجية بتراخيصها وهي مذكورة في إشعارات الجهات الخارجية.</value>
   </data>
 </root>

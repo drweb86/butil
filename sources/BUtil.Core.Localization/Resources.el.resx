@@ -253,6 +253,9 @@
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Ο κατάλογος "{0}" δεν υπάρχει.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Γλώσσα</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Διάρκεια:</value>
   </data>
@@ -333,6 +336,10 @@
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Ανάγνωση και εγγραφή</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Το πιστοποιητικό που ελήφθη από τον διακομιστή FTPS παραβιάζει την πολιτική {0}. Η σύνδεση δεν θα γίνει αποδεκτή. Αντιμετωπίζετε επίθεση ενδιάμεσου.
+Αν εμπιστεύεστε αυτό το πιστοποιητικό, ανοίξτε αυτή την εργασία σε λειτουργία επεξεργασίας και κάντε κλικ στην Αποθήκευση. Η εφαρμογή θα καταγράψει αυτό το πιστοποιητικό ως αξιόπιστο.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Ρητή</value>
@@ -531,6 +538,9 @@
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Σε αυτό το σημείο μπορείτε να προσθέσετε τοποθεσίες όπου θέλετε να αντιγραφούν τα αρχεία σας.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>Ο δικός κώδικας του BUtil είναι κοινό κτήμα. Τα στοιχεία τρίτων κρατούν τις άδειές τους και αναφέρονται στις Σημειώσεις τρίτων.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Λήψη τοπικής κατάστασης</value>
   </data>
@@ -554,6 +564,18 @@
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Αναζήτηση</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Σχετικά</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Συντελεστές</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Άδεια</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Σημειώσεις τρίτων</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Σφάλμα</value>
@@ -1336,23 +1358,5 @@ bin.
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Εδώ μπορείτε να καθορίσετε τους φακέλους που θέλετε να δημιουργήσετε αντίγραφο ασφαλείας.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Γλώσσα</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Άδεια</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Συντελεστές</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Σημειώσεις τρίτων</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Σχετικά</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>Ο δικός κώδικας του BUtil είναι κοινό κτήμα. Τα στοιχεία τρίτων κρατούν τις άδειές τους και αναφέρονται στις Σημειώσεις τρίτων.</value>
   </data>
 </root>

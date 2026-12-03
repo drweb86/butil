@@ -271,6 +271,9 @@
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>目錄「{0}」不存在。</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>語言</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>持續時間：</value>
   </data>
@@ -351,6 +354,10 @@
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>讀寫</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>由 FTPS 伺服器收到嘅憑證違反政策 {0}。連線唔會被接受。你正面對中間人攻擊。
+如果你信任呢張憑證，請用編輯模式打開呢個任務，然後撳儲存。應用程式會將呢張憑證記錄為受信任。</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>顯式</value>
@@ -548,6 +555,9 @@
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>在此處您可以添加希望將文件複製到的位址。</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>BUtil 自己嘅程式碼屬公有領域。第三方組件保留自己嘅授權，並列喺第三方聲明。</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>獲取本地狀態</value>
   </data>
@@ -571,6 +581,18 @@
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>搜尋</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>關於</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>鳴謝</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>授權</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>第三方聲明</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>錯誤</value>
@@ -1353,23 +1375,5 @@ bin。
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>你可以喺呢度指定想備份嘅資料夾。</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>語言</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>授權</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>鳴謝</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>第三方聲明</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>關於</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>BUtil 自己嘅程式碼屬公有領域。第三方組件保留自己嘅授權，並列喺第三方聲明。</value>
   </data>
 </root>

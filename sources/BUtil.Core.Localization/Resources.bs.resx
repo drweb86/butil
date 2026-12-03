@@ -253,6 +253,9 @@ Scenarij korištenja: Kopirate podatke na udaljeni server. Postoji problem: ISP 
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Direktorij "{0}" ne postoji.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Jezik</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Trajanje:</value>
   </data>
@@ -333,6 +336,10 @@ Scenarij korištenja: Kopirate podatke na udaljeni server. Postoji problem: ISP 
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Čitanje i pisanje</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Certifikat primljen s FTPS servera krši pravilo {0}. Veza neće biti prihvaćena. Suočeni ste s napadom posrednika.
+Ako vjerujete ovom certifikatu, otvorite ovaj zadatak u načinu uređivanja i kliknite Sačuvaj. Aplikacija će zabilježiti ovaj certifikat kao pouzdan.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Eksplicitno</value>
@@ -531,6 +538,9 @@ Molimo uradite jedno od sljedećeg:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Ovdje možete dodati lokacije na koje želite da se vaše datoteke kopiraju.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>Vlastiti kod BUtila je u javnom vlasništvu. Komponente trećih strana zadržavaju svoje licence i navedene su u Obavijestima trećih strana.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Dobijanje lokalnog stanja</value>
   </data>
@@ -554,6 +564,18 @@ Molimo uradite jedno od sljedećeg:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Pretraži</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>O programu</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Zasluge</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Licenca</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Obavijesti trećih strana</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Greška</value>
@@ -1336,23 +1358,5 @@ Pogledajte detaljan opis na sljedećem linku.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Ovdje možete navesti foldere koje želite sigurnosno kopirati.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Jezik</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Licenca</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Zasluge</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Obavijesti trećih strana</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>O programu</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>Vlastiti kod BUtila je u javnom vlasništvu. Komponente trećih strana zadržavaju svoje licence i navedene su u Obavijestima trećih strana.</value>
   </data>
 </root>

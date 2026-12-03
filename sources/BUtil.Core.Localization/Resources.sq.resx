@@ -253,6 +253,9 @@ Skenari i përdorimit: Ju kopjoni të dhëna në një server të largët. Ka nj�
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Drejtoria "{0}" nuk ekziston.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Gjuha</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Kohëzgjatja:</value>
   </data>
@@ -333,6 +336,10 @@ Skenari i përdorimit: Ju kopjoni të dhëna në një server të largët. Ka nj�
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Lexim dhe shkrim</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Certifikata e marrë nga serveri FTPS shkel politikën {0}. Lidhja nuk do të pranohet. Po përballeni me një sulm ndërmjetës.
+Nëse i besoni kësaj certifikate, hapni këtë detyrë në modalitetin e redaktimit dhe klikoni Ruaj. Aplikacioni do ta regjistrojë këtë certifikatë si të besuar.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Eksplicite</value>
@@ -531,6 +538,9 @@ Ju lutem bëni njërën nga këto:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Këtu mund të shtoni vendndodhje ku dëshironi të kopjohen skedarët tuaj.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>Kodi i vetë BUtil është në domenin publik. Komponentët e palëve të treta ruajnë licencat e tyre dhe janë te Njoftime të palëve të treta.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Marrja e gjendjes lokale</value>
   </data>
@@ -554,6 +564,18 @@ Ju lutem bëni njërën nga këto:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Kërko</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Rreth</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Kredite</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Licenca</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Njoftime të palëve të treta</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Gabim</value>
@@ -1336,23 +1358,5 @@ Shihni përshkrimin e detajuar në lidhjen vijuese.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Këtu mund të specifikoni dosjet që dëshironi të rezervoni.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Gjuha</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Licenca</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Kredite</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Njoftime të palëve të treta</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Rreth</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>Kodi i vetë BUtil është në domenin publik. Komponentët e palëve të treta ruajnë licencat e tyre dhe janë te Njoftime të palëve të treta.</value>
   </data>
 </root>

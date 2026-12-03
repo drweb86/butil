@@ -255,6 +255,9 @@ Le modifiche alla versione eliminata diventeranno parte della versione "{1}".</v
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>La cartella "{0}" non esiste.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Lingua</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Durata:</value>
   </data>
@@ -335,6 +338,10 @@ Le modifiche alla versione eliminata diventeranno parte della versione "{1}".</v
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Lettura e scrittura</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Il certificato ricevuto dal server FTPS viola il criterio {0}. La connessione non verrà accettata. Si è di fronte a un attacco man-in-the-middle.
+Se si considera attendibile questo certificato, aprire questa attività in modalità di modifica e fare clic su Salva. L'applicazione registrerà questo certificato come attendibile.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Esplicita</value>
@@ -537,6 +544,9 @@ Sceglie una delle seguenti opzioni:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Qui puoi aggiungere i percorsi in cui vuoi copiare i file.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>Il codice di BUtil è di pubblico dominio. I componenti di terze parti restano sotto le proprie licenze e sono elencati in 'Note terze parti'.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Verifica stato locale</value>
   </data>
@@ -560,6 +570,21 @@ Sceglie una delle seguenti opzioni:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Cerca</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Info programma</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Ringraziamenti</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Licenza</value>
+  </data>
+  <data name="Menu_Privacy" xml:space="preserve">
+    <value>Privacy</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Note terze parti</value>
   </data>
   <data name="Messages_Header_Question" xml:space="preserve">
     <value>Domanda</value>
@@ -593,9 +618,6 @@ Sceglie una delle seguenti opzioni:
   </data>
   <data name="OptionalField_Hint" xml:space="preserve">
     <value>(opzionale)</value>
-  </data>
-  <data name="Menu_Privacy" xml:space="preserve">
-    <value>Privacy</value>
   </data>
   <data name="Other_Menu_Title" xml:space="preserve">
     <value>Altro</value>
@@ -1341,23 +1363,5 @@ Sceglie una delle seguenti opzioni:
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Qui puoi specificare le cartelle di cui desideri eseguire il backup.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Lingua</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Licenza</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Ringraziamenti</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Note terze parti</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Info programma</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>Il codice di BUtil è di pubblico dominio. I componenti di terze parti restano sotto le proprie licenze e sono elencati in 'Note terze parti'.</value>
   </data>
 </root>

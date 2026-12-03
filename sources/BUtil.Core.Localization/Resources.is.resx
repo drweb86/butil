@@ -253,6 +253,9 @@ Notkunardæmi: Þú afritar gögn á fjarlægan þjón. Vandamál er: Netþjónu
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Mappa "{0}" er ekki til.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Tungumál</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Tímalengd:</value>
   </data>
@@ -333,6 +336,10 @@ Notkunardæmi: Þú afritar gögn á fjarlægan þjón. Vandamál er: Netþjónu
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Lestur og skrif</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Skilríkið sem barst frá FTPS-þjóninum brýtur gegn stefnu {0}. Tengingin verður ekki samþykkt. Þú stendur frammi fyrir milliliðsárás.
+Ef þú treystir þessu skilríki skaltu opna þetta verk í breytingaham og smella á Vista. Forritið skráir þetta skilríki sem traust.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Beinlínis</value>
@@ -531,6 +538,9 @@ Vinsamlegast annaðhvort:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Hér getur þú bætt við staðsetningum þar sem þú vilt að skrárnar þínar verði afritaðar.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>Eigin kóði BUtil er í almenningseigu. Íhlutir þriðju aðila halda leyfum sínum og eru taldir upp í Tilkynningum þriðju aðila.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Sækja staðbundna stöðu</value>
   </data>
@@ -554,6 +564,18 @@ Vinsamlegast annaðhvort:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Leita</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Um</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Þakkir</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Leyfi</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Tilkynningar þriðju aðila</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Villa</value>
@@ -1336,23 +1358,5 @@ Sjá nákvæma lýsingu á eftirfarandi tengli.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Hér geturðu tilgreint möppur sem þú vilt taka öryggisafrit af.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Tungumál</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Leyfi</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Þakkir</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Tilkynningar þriðju aðila</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Um</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>Eigin kóði BUtil er í almenningseigu. Íhlutir þriðju aðila halda leyfum sínum og eru taldir upp í Tilkynningum þriðju aðila.</value>
   </data>
 </root>

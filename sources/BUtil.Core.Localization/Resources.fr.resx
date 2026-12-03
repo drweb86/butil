@@ -254,6 +254,9 @@ Il y a un problème : le fournisseur d'accès réduit la vitesse d'upload après
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Le répertoire "{0}" n'existe pas.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Langue</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Durée :</value>
   </data>
@@ -334,6 +337,10 @@ Il y a un problème : le fournisseur d'accès réduit la vitesse d'upload après
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Lecture et écriture</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Le certificat reçu du serveur FTPS enfreint la stratégie {0}. La connexion ne sera pas acceptée. Vous êtes confronté à une attaque de l'homme du milieu.
+Si vous faites confiance à ce certificat, ouvrez cette tâche en mode édition et cliquez sur Enregistrer. L'application enregistrera ce certificat comme approuvé.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Explicite</value>
@@ -528,6 +535,9 @@ Veuillez :
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>À cet endroit, vous pouvez ajouter des emplacements où vous souhaiteriez que vos fichiers soient copiés.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>Le code propre de BUtil est dans le domaine public. Les composants tiers conservent leurs licences et sont listés dans Mentions de tiers.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Obtenir l'état local</value>
   </data>
@@ -551,6 +561,18 @@ Veuillez :
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Rechercher</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>À propos</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Crédits</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Licence</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Mentions de tiers</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Erreur</value>
@@ -1334,23 +1356,5 @@ Consultez la description détaillée dans le lien suivant.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Ici, vous pouvez indiquer les dossiers que vous souhaitez sauvegarder.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Langue</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Licence</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Crédits</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Mentions de tiers</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>À propos</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>Le code propre de BUtil est dans le domaine public. Les composants tiers conservent leurs licences et sont listés dans Mentions de tiers.</value>
   </data>
 </root>

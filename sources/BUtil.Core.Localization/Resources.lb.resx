@@ -253,6 +253,9 @@ Benotzungsszenario: Dir kopéiert Daten op Remote Server. Et gëtt e Problem: IS
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Verzeechnes "{0}" gëtt et net.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Sprooch</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Dauer:</value>
   </data>
@@ -333,6 +336,10 @@ Benotzungsszenario: Dir kopéiert Daten op Remote Server. Et gëtt e Problem: IS
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Liesen a schreiwen</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Den Zertifikat, deen vum FTPS-Server empfaange gouf, verletzt d'Richtlinn {0}. D'Verbindung gëtt net akzeptéiert. Dir sidd engem Man-in-the-Middle-Ugrëff ausgesat.
+Wann Dir dësem Zertifikat vertraut, maacht dës Aufgab am Beabechtungsmodus op a klickt op Späicheren. D'Applikatioun zeechent dësen Zertifikat als vertrauenswierdeg op.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Explizit</value>
@@ -531,6 +538,9 @@ Weg entweder:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Op dëser Plaz kënnt Dir Plazen addéieren wou Dir wëllt datt Är Dateien kopéiert ginn.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>Den eegene Code vu BUtil ass fräi. Komponente vun Drëtten behalen hir Lizenzen a stinn ënner Hiweiser vun Drëtten.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Kréien lokal Staat</value>
   </data>
@@ -554,6 +564,18 @@ Weg entweder:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Sichen</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Iwwer</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Kreditter</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Lizenz</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Hiweiser vun Drëtten</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Feeler</value>
@@ -1336,23 +1358,5 @@ See detailed description in the following link.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Hei kënnt Dir d'Dossieren uginn, déi Dir wëllt sécheren.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Sprooch</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Lizenz</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Kreditter</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Hiweiser vun Drëtten</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Iwwer</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>Den eegene Code vu BUtil ass fräi. Komponente vun Drëtten behalen hir Lizenzen a stinn ënner Hiweiser vun Drëtten.</value>
   </data>
 </root>

@@ -253,6 +253,9 @@
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>"{0}" каталогы юк.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Тел</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Озынлыгы:</value>
   </data>
@@ -333,6 +336,10 @@
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Уку һәм язу</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>FTPS серверыннан алынган сертификат {0} сәясәтен боза. Тоташу кабул ителмәячәк. Сез «уртадагы кеше» һөҗүменә очрадыгыз.
+Бу сертификатка ышансагыз, бу бурычны төзәтү режимында ачыгыз һәм «Сакларга» басыгыз. Кушымта бу сертификатны ышанычлы итеп яздырачак.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Ачык</value>
@@ -531,6 +538,9 @@ Changesзгәрешләр гадәттә түбән булганлыктан, а
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Бу урында сез файлларыгызның күчерелүен теләгән урыннарны өсти аласыз.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>BUtil үз коды җәмәгать милке. Өченче яклар компонентлары үз лицензияләрен саклый һәм Өченче яклар турында хәбәрләрдә күрсәтелгән.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Localирле дәүләт алыгыз</value>
   </data>
@@ -554,6 +564,18 @@ Changesзгәрешләр гадәттә түбән булганлыктан, а
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Эзләү</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Программа турында</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Рәхмәт</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Лицензия</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Өченче яклар турында хәбәрләр</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Хата</value>
@@ -1336,23 +1358,5 @@ See detailed description in the following link.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Монда сез резерв күчермәсен ясарга теләгән папкаларны күрсәтә аласыз.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Тел</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Лицензия</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Рәхмәт</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Өченче яклар турында хәбәрләр</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Программа турында</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>BUtil үз коды җәмәгать милке. Өченче яклар компонентлары үз лицензияләрен саклый һәм Өченче яклар турында хәбәрләрдә күрсәтелгән.</value>
   </data>
 </root>

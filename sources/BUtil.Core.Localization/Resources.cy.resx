@@ -253,6 +253,9 @@ Senario defnydd: Rydych chi'n copïo data i'r gweinydd pell. Mae yna broblem: ma
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Nid yw'r cyfeiriadur "{0}" yn bodoli.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Iaith</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Hyd:</value>
   </data>
@@ -333,6 +336,10 @@ Senario defnydd: Rydych chi'n copïo data i'r gweinydd pell. Mae yna broblem: ma
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Darllen ac ysgrifennu</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Mae'r dystysgrif a dderbyniwyd o'r gweinydd FTPS yn torri polisi {0}. Ni fydd y cysylltiad yn cael ei dderbyn. Rydych yn wynebu ymosodiad dyn-yn-y-canol.
+Os ydych yn ymddiried yn y dystysgrif hon, agorwch y dasg hon yn y modd Golygu a chliciwch Cadw. Bydd y rhaglen yn cofnodi'r dystysgrif hon fel un y gellir ymddiried ynddi.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Eglur</value>
@@ -531,6 +538,9 @@ Os gwelwch yn dda naill ai:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Yn y lle hwn gallwch ychwanegu lleoliadau lle yr hoffech i'ch ffeiliau gael eu copïo.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>Mae cod BUtil ei hun yn y parth cyhoeddus. Mae cydrannau trydydd parti yn cadw eu trwyddedau ac wedi'u rhestru o dan Hysbysiadau trydydd parti.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Cael cyflwr lleol</value>
   </data>
@@ -554,6 +564,18 @@ Os gwelwch yn dda naill ai:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Chwiliwch</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Ynghylch</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Cydnabyddiaeth</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Trwydded</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Hysbysiadau trydydd parti</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Gwall</value>
@@ -1336,23 +1358,5 @@ See detailed description in the following link.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Yma gallwch nodi'r ffolderi yr hoffech eu gwneud copi wrth gefn ohonynt.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Iaith</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Trwydded</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Cydnabyddiaeth</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Hysbysiadau trydydd parti</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Ynghylch</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>Mae cod BUtil ei hun yn y parth cyhoeddus. Mae cydrannau trydydd parti yn cadw eu trwyddedau ac wedi'u rhestru o dan Hysbysiadau trydydd parti.</value>
   </data>
 </root>

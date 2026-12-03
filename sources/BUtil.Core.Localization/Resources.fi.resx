@@ -253,6 +253,9 @@ Käyttöskenaario: Kopioit tietoja etäpalvelimelle. Ongelma: ISP laskee latausn
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Hakemistoa "{0}" ei löydy.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Kieli</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Kesto:</value>
   </data>
@@ -333,6 +336,10 @@ Käyttöskenaario: Kopioit tietoja etäpalvelimelle. Ongelma: ISP laskee latausn
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Luku ja kirjoitus</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>FTPS-palvelimelta saatu varmenne rikkoo käytäntöä {0}. Yhteyttä ei hyväksytä. Kohtaat välimieshyökkäyksen.
+Jos luotat tähän varmenteeseen, avaa tämä tehtävä muokkaustilassa ja valitse Tallenna. Sovellus merkitsee varmenteen luotetuksi.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Eksplisiittinen</value>
@@ -531,6 +538,9 @@ Ole hyvä ja joko:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Tässä paikassa voit lisätä sijainteja, joihin haluat tiedostojesi kopioitavan.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>BUtilin oma koodi on vapaata. Kolmansien osapuolten osat säilyttävät lisenssinsä ja ne on lueteltu kohdassa Kolmansien osapuolten ilmoitukset.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Hae paikallinen tila</value>
   </data>
@@ -554,6 +564,18 @@ Ole hyvä ja joko:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Haku</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Tietoja</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Tekijät</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Lisenssi</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Kolmansien osapuolten ilmoitukset</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Virhe</value>
@@ -1336,23 +1358,5 @@ Katso yksityiskohtainen kuvaus seuraavasta linkistä.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Tässä voit määrittää kansiot, jotka haluat varmuuskopioida.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Kieli</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Lisenssi</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Tekijät</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Kolmansien osapuolten ilmoitukset</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Tietoja</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>BUtilin oma koodi on vapaata. Kolmansien osapuolten osat säilyttävät lisenssinsä ja ne on lueteltu kohdassa Kolmansien osapuolten ilmoitukset.</value>
   </data>
 </root>

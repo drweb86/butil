@@ -313,6 +313,9 @@ Usage scenario: You copy data to remote server. There's a problem: ISP drops upl
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Directory "{0}" does not exist.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Language</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Duration:</value>
   </data>
@@ -393,6 +396,10 @@ Usage scenario: You copy data to remote server. There's a problem: ISP drops upl
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Read and write</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Received certificate from FTPS server violates policy {0}. Connection will not be accepted. You're facing Man-in-the-middle attack.
+If you trust this certificate, open this task in Edit mode and click Save. Application will record this certificate as trusted.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Explicit</value>
@@ -591,6 +598,9 @@ Please either:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>In this place you can add locations where you would like your files to be copied.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>BUtil's own code is in the public domain. Third-party components keep their own licenses and are listed under Third-party notices.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Get local state</value>
   </data>
@@ -614,6 +624,21 @@ Please either:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Search</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Credits</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>License</value>
+  </data>
+  <data name="Menu_Privacy" xml:space="preserve">
+    <value>Privacy</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Third-party notices</value>
   </data>
   <data name="Messages_Header_Question" xml:space="preserve">
     <value>Question</value>
@@ -647,9 +672,6 @@ Please either:
   </data>
   <data name="OptionalField_Hint" xml:space="preserve">
     <value>(optional)</value>
-  </data>
-<data name="Menu_Privacy" xml:space="preserve">
-    <value>Privacy</value>
   </data>
   <data name="Other_Menu_Title" xml:space="preserve">
     <value>Other</value>
@@ -1188,10 +1210,6 @@ See detailed description in the following link.</value>
   <data name="TimeoutTask_Title" xml:space="preserve">
     <value>Waiting for timeout...</value>
   </data>
-  <data name="Ftps_CertificateRejected" xml:space="preserve">
-    <value>Received certificate from FTPS server violates policy {0}. Connection will not be accepted. You're facing Man-in-the-middle attack.
-If you trust this certificate, open this task in Edit mode and click Save. Application will record this certificate as trusted.</value>
-  </data>
   <data name="TrustDetected_CertificateParseWarning" xml:space="preserve">
     <value>Certificate parse warning: {0}</value>
   </data>
@@ -1397,23 +1415,5 @@ If you trust this certificate, open this task in Edit mode and click Save. Appli
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Here you can specify folders you'd like to backup.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Language</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>License</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Credits</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Third-party notices</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>About</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>BUtil's own code is in the public domain. Third-party components keep their own licenses and are listed under Third-party notices.</value>
   </data>
 </root>

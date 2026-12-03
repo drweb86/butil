@@ -250,6 +250,9 @@ Kullanım senaryosu: Verileri uzak sunucuya kopyalıyorsunuz. Bir sorun var: ISS
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Klasör "{0}" mevcut değil.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Dil</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Süre:</value>
   </data>
@@ -330,6 +333,10 @@ Kullanım senaryosu: Verileri uzak sunucuya kopyalıyorsunuz. Bir sorun var: ISS
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Okuma ve yazma</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>FTPS sunucusundan alınan sertifika {0} ilkesini ihlal ediyor. Bağlantı kabul edilmeyecek. Ortadaki adam saldırısıyla karşı karşıyasınız.
+Bu sertifikaya güveniyorsanız bu görevi Düzenleme modunda açın ve Kaydet'e tıklayın. Uygulama bu sertifikayı güvenilir olarak kaydedecek.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Açık</value>
@@ -528,6 +535,9 @@ Lütfen şunlardan birini yapın:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Dosyalarınızın kopyalanmasını istediğiniz yerleri buraya ekleyebilirsiniz.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>BUtil'in kendi kodu kamu malıdır. Üçüncü taraf bileşenler kendi lisanslarını korur ve Üçüncü taraf bildirimlerinde listelenir.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Yerel durumu al</value>
   </data>
@@ -551,6 +561,18 @@ Lütfen şunlardan birini yapın:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Ara</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Hakkında</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Katkılar</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Lisans</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Üçüncü taraf bildirimleri</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Hata</value>
@@ -1333,23 +1355,5 @@ Aşağıdaki bağlantıda detaylı açıklama bulun.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Burada yedeklemek istediğiniz klasörleri belirtebilirsiniz.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Dil</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Lisans</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Katkılar</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Üçüncü taraf bildirimleri</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Hakkında</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>BUtil'in kendi kodu kamu malıdır. Üçüncü taraf bileşenler kendi lisanslarını korur ve Üçüncü taraf bildirimlerinde listelenir.</value>
   </data>
 </root>

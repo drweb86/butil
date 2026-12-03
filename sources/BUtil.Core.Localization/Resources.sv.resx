@@ -253,6 +253,9 @@ Användningsscenario: Du kopierar data till en fjärrserver. Det finns ett probl
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Katalogen "{0}" finns inte.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Språk</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Varaktighet:</value>
   </data>
@@ -333,6 +336,10 @@ Användningsscenario: Du kopierar data till en fjärrserver. Det finns ett probl
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Läs och skriv</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Certifikatet som togs emot från FTPS-servern bryter mot principen {0}. Anslutningen accepteras inte. Du utsätts för en man-in-the-middle-attack.
+Om du litar på det här certifikatet öppnar du den här uppgiften i redigeringsläge och klickar på Spara. Programmet registrerar certifikatet som betrott.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Explicit</value>
@@ -531,6 +538,9 @@ Vänligen välj:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Här kan du lägga till platser dit du vill kopiera dina filer.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>BUtils egen kod är allmän egendom. Komponenter från tredje part behåller sina licenser och listas under Meddelanden om tredje part.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Hämta lokal status</value>
   </data>
@@ -554,6 +564,18 @@ Vänligen välj:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Sök</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Om</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Medverkande</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Licens</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Meddelanden om tredje part</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Fel</value>
@@ -1336,23 +1358,5 @@ Se detaljerad beskrivning i följande länk.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Här kan du ange de mappar som du vill säkerhetskopiera.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Språk</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Licens</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Medverkande</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Meddelanden om tredje part</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Om</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>BUtils egen kod är allmän egendom. Komponenter från tredje part behåller sina licenser och listas under Meddelanden om tredje part.</value>
   </data>
 </root>

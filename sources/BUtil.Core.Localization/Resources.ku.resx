@@ -253,6 +253,9 @@ Senaryoya bikaranînê: Hûn daneyan li serverek dûr kopî dikin. Pirsgirêk he
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Peldanka "{0}" tune ye.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Ziman</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Dirêjahî:</value>
   </data>
@@ -333,6 +336,10 @@ Senaryoya bikaranînê: Hûn daneyan li serverek dûr kopî dikin. Pirsgirêk he
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Xwendin û nivîsandin</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Sertîfîkaya ku ji servera FTPS hatiye wergirtin polîtîkaya {0} binpê dike. Girêdan nayê pejirandin. Hûn rastî êrîşa navberê tên.
+Heke hûn ji vê sertîfîkayê bawer dikin, vê peywirê di moda guhartinê de vekin û Tomar bike bikirtînin. Sepan dê vê sertîfîkayê wekî pêbawer tomar bike.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Eşkere</value>
@@ -532,6 +539,9 @@ Ji kerema xwe:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Li vir hûn dikarin cihên ku dixwazin pelên we lê bêne kopîkirin zêde bikin.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>Koda xwe ya BUtil di qada giştî de ye. Pêkhateyên aliyên sêyem lîsansên xwe diparêzin û di Agahiyên aliyên sêyem de hatine nivîsandin.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Rewşa herêmî bistînin</value>
   </data>
@@ -555,6 +565,18 @@ Ji kerema xwe:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Bigerin</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Der barê</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Spas</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Lîsans</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Agahiyên aliyên sêyem</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Çewtî</value>
@@ -1337,23 +1359,5 @@ Ji bo danasîna berfireh lînka jêrîn bibînin.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Li vir hûn dikarin peldankên ku hûn dixwazin piştgirî bikin diyar bikin.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Ziman</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Lîsans</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Spas</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Agahiyên aliyên sêyem</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Der barê</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>Koda xwe ya BUtil di qada giştî de ye. Pêkhateyên aliyên sêyem lîsansên xwe diparêzin û di Agahiyên aliyên sêyem de hatine nivîsandin.</value>
   </data>
 </root>

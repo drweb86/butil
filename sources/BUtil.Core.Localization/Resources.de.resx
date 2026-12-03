@@ -253,6 +253,9 @@ Anwendungsszenario: Sie kopieren Daten auf einen entfernten Server. Es gibt ein 
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Verzeichnis "{0}" existiert nicht.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Sprache</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Dauer:</value>
   </data>
@@ -333,6 +336,10 @@ Anwendungsszenario: Sie kopieren Daten auf einen entfernten Server. Es gibt ein 
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Lesen und Schreiben</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Das vom FTPS-Server empfangene Zertifikat verletzt die Richtlinie {0}. Die Verbindung wird nicht akzeptiert. Sie sind einem Man-in-the-Middle-Angriff ausgesetzt.
+Wenn Sie diesem Zertifikat vertrauen, öffnen Sie diese Aufgabe im Bearbeitungsmodus und klicken Sie auf Speichern. Die Anwendung zeichnet dieses Zertifikat als vertrauenswürdig auf.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Explizit</value>
@@ -531,6 +538,9 @@ Bitte wählen Sie eine der folgenden Optionen:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Hier können Sie Speicherorte hinzufügen, an die Ihre Dateien kopiert werden sollen.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>BUtils eigener Code ist gemeinfrei. Komponenten Dritter behalten ihre Lizenzen und stehen unter Hinweise Dritter.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Lokalen Zustand abrufen</value>
   </data>
@@ -554,6 +564,18 @@ Bitte wählen Sie eine der folgenden Optionen:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Suchen</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Über</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Mitwirkende</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Lizenz</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Hinweise Dritter</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Fehler</value>
@@ -1336,23 +1358,5 @@ Siehe detaillierte Beschreibung im folgenden Link.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Hier können Sie die Ordner angeben, die Sie sichern möchten.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Sprache</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Lizenz</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Mitwirkende</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Hinweise Dritter</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Über</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>BUtils eigener Code ist gemeinfrei. Komponenten Dritter behalten ihre Lizenzen und stehen unter Hinweise Dritter.</value>
   </data>
 </root>

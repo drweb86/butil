@@ -253,6 +253,9 @@
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>הספרייה "{0}" לא קיימת.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>שפה</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>משך:</value>
   </data>
@@ -333,6 +336,10 @@
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>קריאה וכתיבה</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>האישור שהתקבל משרת FTPS מפר את המדיניות {0}. החיבור לא יתקבל. אתה ניצב בפני מתקפת אדם בתווך.
+אם אתה סומך על אישור זה, פתח משימה זו במצב עריכה ולחץ על שמור. היישום ירשום אישור זה כמהימן.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>מפורש</value>
@@ -531,6 +538,9 @@
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>כאן תוכל להוסיף מיקומים שאליהם תרצה שהקבצים שלך יועתקו.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>הקוד של BUtil עצמו הוא נחלת הכלל. רכיבי צד שלישי שומרים על הרישיונות שלהם ומפורטים בהודעות צד שלישי.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>קבל מצב מקומי</value>
   </data>
@@ -554,6 +564,18 @@
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>חיפוש</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>אודות</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>קרדיטים</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>רישיון</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>הודעות צד שלישי</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>שגיאה</value>
@@ -1336,23 +1358,5 @@ bin.
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>כאן ניתן לציין את התיקיות שברצונך לגבות.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>שפה</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>רישיון</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>קרדיטים</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>הודעות צד שלישי</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>אודות</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>הקוד של BUtil עצמו הוא נחלת הכלל. רכיבי צד שלישי שומרים על הרישיונות שלהם ומפורטים בהודעות צד שלישי.</value>
   </data>
 </root>

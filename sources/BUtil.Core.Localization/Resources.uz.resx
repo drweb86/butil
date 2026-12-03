@@ -253,6 +253,9 @@ Foydalanish stsenariysi: Siz masofaviy serverga ma'lumotlarni nusxalaysiz. Muamm
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>"{0}" katalogi mavjud emas.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Til</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Davomiylik:</value>
   </data>
@@ -333,6 +336,10 @@ Foydalanish stsenariysi: Siz masofaviy serverga ma'lumotlarni nusxalaysiz. Muamm
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>O‘qish va yozish</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>FTPS serveridan olingan sertifikat {0} siyosatini buzadi. Ulanish qabul qilinmaydi. Siz vositachi hujumiga duch keldingiz.
+Agar bu sertifikatga ishonsangiz, bu vazifani tahrirlash rejimida oching va Saqlash tugmasini bosing. Ilova bu sertifikatni ishonchli deb yozib qo‘yadi.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Aniq</value>
@@ -532,6 +539,9 @@ Iltimos:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Bu yerda fayllaringiz nusxalanadigan joylarni qo'shishingiz mumkin.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>BUtilning o'z kodi ommaviy mulk. Uchinchi tomon tarkibiy qismlari o'z litsenziyalarini saqlaydi va Uchinchi tomon eslatmalarida ko'rsatilgan.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Mahalliy holatni olish</value>
   </data>
@@ -555,6 +565,18 @@ Iltimos:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Qidirish</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Dastur haqida</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Mualliflar</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Litsenziya</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Uchinchi tomon eslatmalari</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Xato</value>
@@ -1337,23 +1359,5 @@ Batafsil tavsifni quyidagi havoladan ko'ring.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Bu yerda zaxiralamoqchi bo'lgan papkalarni ko'rsatishingiz mumkin.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Til</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Litsenziya</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Mualliflar</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Uchinchi tomon eslatmalari</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Dastur haqida</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>BUtilning o'z kodi ommaviy mulk. Uchinchi tomon tarkibiy qismlari o'z litsenziyalarini saqlaydi va Uchinchi tomon eslatmalarida ko'rsatilgan.</value>
   </data>
 </root>

@@ -253,6 +253,9 @@
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Директориумот „{0}" не постои.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Јазик</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Времетраење:</value>
   </data>
@@ -333,6 +336,10 @@
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Читање и запишување</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Сертификатот добиен од FTPS-серверот ја прекршува политиката {0}. Врската нема да биде прифатена. Се соочувате со напад од посредник.
+Ако му верувате на овој сертификат, отворете ја оваа задача во режим на уредување и кликнете Зачувај. Апликацијата ќе го запише овој сертификат како доверлив.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Експлицитно</value>
@@ -531,6 +538,9 @@
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Тука можете да додадете локации каде сакате вашите датотеки да се копираат.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>Сопствениот код на BUtil е јавно добро. Компонентите од трети страни ги задржуваат лиценците и се наведени во Известувања од трети страни.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Добивање локална состојба</value>
   </data>
@@ -554,6 +564,18 @@
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Пребарај</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>За програмата</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Заслуги</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Лиценца</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Известувања од трети страни</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Грешка</value>
@@ -1336,23 +1358,5 @@ bin.
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Тука можете да ги наведете папките за кои сакате да направите резервна копија.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Јазик</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Лиценца</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Заслуги</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Известувања од трети страни</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>За програмата</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>Сопствениот код на BUtil е јавно добро. Компонентите од трети страни ги задржуваат лиценците и се наведени во Известувања од трети страни.</value>
   </data>
 </root>

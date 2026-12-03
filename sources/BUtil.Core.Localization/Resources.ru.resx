@@ -253,6 +253,9 @@
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Папка "{0}" не найдена.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Язык</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Длительность:</value>
   </data>
@@ -333,6 +336,10 @@
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Чтение и запись</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Полученный сертификат сервера FTPS нарушает политику {0}. Подключение не будет принято. Вы столкнулись с атакой «человек посередине».
+Если вы доверяете этому сертификату, откройте эту задачу в режиме редактирования и нажмите «Сохранить». Приложение запишет этот сертификат как доверенный.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Явное</value>
@@ -532,6 +539,9 @@
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Здесь можно указать места, в которые поместить данные.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>Собственный код BUtil передан в общественное достояние. Сторонние компоненты сохраняют свои лицензии и перечислены в Уведомлениях о сторонних компонентах.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Получение локального состояния</value>
   </data>
@@ -555,6 +565,18 @@
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Поиск</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>О программе</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Участники</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Лицензия</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Уведомления о сторонних компонентах</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Ошибка</value>
@@ -1337,23 +1359,5 @@ bin.
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Здесь можно указать папки, которые вы хотите включить в резервную копию.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Язык</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Лицензия</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Участники</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Уведомления о сторонних компонентах</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>О программе</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>Собственный код BUtil передан в общественное достояние. Сторонние компоненты сохраняют свои лицензии и перечислены в Уведомлениях о сторонних компонентах.</value>
   </data>
 </root>

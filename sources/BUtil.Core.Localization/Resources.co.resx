@@ -253,6 +253,9 @@ Scenariu d'usu: Copiate i dati à u servitore remotu. Ci hè un prublema: l'ISP 
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>U repertoriu "{0}" ùn esiste micca.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Lingua</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Durata:</value>
   </data>
@@ -333,6 +336,10 @@ Scenariu d'usu: Copiate i dati à u servitore remotu. Ci hè un prublema: l'ISP 
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Lettura è scrittura</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>U certificatu ricevutu da u servitore FTPS viola a pulitica {0}. A cunnessione ùn serà micca accettata. Site di fronte à un attaccu d'intermediariu.
+S'è avete fiducia in stu certificatu, aprite stu compitu in modu di mudificazione è cliccate Salva. L'applicazione arregistrerà stu certificatu cum'è fidatu.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Esplicito</value>
@@ -531,6 +538,9 @@ Per piacè sia:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>In questu locu pudete aghjunghje lochi induve vulete chì i vostri fugliali sò copiati.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>U codice propiu di BUtil hè di duminiu publicu. I cumpunenti di terze parti tenenu e so licenze è sò elencati in Avvisi di terze parti.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Get statu lucale</value>
   </data>
@@ -554,6 +564,18 @@ Per piacè sia:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Ricerca</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Apprupositu</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Crediti</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Licenza</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Avvisi di terze parti</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Errore</value>
@@ -1336,23 +1358,5 @@ See detailed description in the following link.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Quì pudete specificà i cartulari chì vulete salvà in copia di salvezza.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Lingua</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Licenza</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Crediti</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Avvisi di terze parti</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Apprupositu</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>U codice propiu di BUtil hè di duminiu publicu. I cumpunenti di terze parti tenenu e so licenze è sò elencati in Avvisi di terze parti.</value>
   </data>
 </root>

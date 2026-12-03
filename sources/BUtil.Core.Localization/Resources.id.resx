@@ -250,6 +250,9 @@
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Direktori "{0}" tidak ada.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Bahasa</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Durasi:</value>
   </data>
@@ -330,6 +333,10 @@
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Baca dan tulis</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Sertifikat yang diterima dari server FTPS melanggar kebijakan {0}. Koneksi tidak akan diterima. Anda menghadapi serangan man-in-the-middle.
+Jika Anda memercayai sertifikat ini, buka tugas ini dalam mode Edit dan klik Simpan. Aplikasi akan mencatat sertifikat ini sebagai tepercaya.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Eksplisit</value>
@@ -528,6 +535,9 @@ Silakan:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Di tempat ini Anda dapat menambahkan lokasi di mana Anda ingin file Anda disalin.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>Kode milik BUtil berada di domain publik. Komponen pihak ketiga tetap pada lisensinya dan tercantum di Pemberitahuan pihak ketiga.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Dapatkan status lokal</value>
   </data>
@@ -551,6 +561,18 @@ Silakan:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Cari</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Tentang</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Kredit</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Lisensi</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Pemberitahuan pihak ketiga</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Kesalahan</value>
@@ -1333,23 +1355,5 @@ Silakan:
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Di sini Anda dapat menentukan folder yang ingin dicadangkan.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Bahasa</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Lisensi</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Kredit</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Pemberitahuan pihak ketiga</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Tentang</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>Kode milik BUtil berada di domain publik. Komponen pihak ketiga tetap pada lisensinya dan tercantum di Pemberitahuan pihak ketiga.</value>
   </data>
 </root>

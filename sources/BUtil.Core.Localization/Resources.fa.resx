@@ -253,6 +253,9 @@
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>دایرکتوری "{0}" وجود ندارد.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>زبان</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>مدت:</value>
   </data>
@@ -333,6 +336,10 @@
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>خواندن و نوشتن</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>گواهی دریافت‌شده از سرور FTPS سیاست {0} را نقض می‌کند. اتصال پذیرفته نخواهد شد. با حمله مرد میانی روبه‌رو هستید.
+اگر به این گواهی اعتماد دارید، این وظیفه را در حالت ویرایش باز کنید و روی ذخیره کلیک کنید. برنامه این گواهی را به‌عنوان مورد اعتماد ثبت می‌کند.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>صریح</value>
@@ -532,6 +539,9 @@
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>در اینجا می‌توانید مکان‌هایی را اضافه کنید که می‌خواهید فایل‌هایتان در آنجا کپی شوند.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>کد خود BUtil در مالکیت عمومی است. اجزای شخص ثالث مجوز خود را دارند و در اعلامیه‌های شخص ثالث آمده‌اند.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>دریافت وضعیت محلی</value>
   </data>
@@ -555,6 +565,18 @@
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>جستجو</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>درباره</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>دست‌اندرکاران</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>مجوز</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>اعلامیه‌های شخص ثالث</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>خطا</value>
@@ -1337,23 +1359,5 @@ bin.
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>در اینجا می‌توانید پوشه‌هایی را که می‌خواهید پشتیبان‌گیری شوند مشخص کنید.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>زبان</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>مجوز</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>دست‌اندرکاران</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>اعلامیه‌های شخص ثالث</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>درباره</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>کد خود BUtil در مالکیت عمومی است. اجزای شخص ثالث مجوز خود را دارند و در اعلامیه‌های شخص ثالث آمده‌اند.</value>
   </data>
 </root>

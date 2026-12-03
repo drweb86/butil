@@ -253,6 +253,9 @@ Suidheachadh cleachdaidh: Bidh thu a’ dèanamh lethbhreac den dàta gu frithea
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>Chan eil eòlaire "{0}" ann.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Cànan</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Ùine:</value>
   </data>
@@ -333,6 +336,10 @@ Suidheachadh cleachdaidh: Bidh thu a’ dèanamh lethbhreac den dàta gu frithea
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Leughadh is sgrìobhadh</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>Tha an teisteanas a fhuaireadh bhon fhrithealaiche FTPS a' briseadh poileasaidh {0}. Cha tèid an ceangal a ghabhail ris. Tha ionnsaigh fear-sa-mheadhan romhad.
+Ma tha earbsa agad san teisteanas seo, fosgail an obair seo ann am modh deasachaidh agus briog air Sàbhail. Clàraichidh an aplacaid an teisteanas seo mar earbsach.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Gu follaiseach</value>
@@ -531,6 +538,9 @@ Feuch an dàrna cuid:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>Anns an àite seo faodaidh tu àiteachan a chuir ris far am bu mhath leat na faidhlichean agad a chopaigeadh.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>Tha còd fhèin BUtil san raon phoblach. Cumaidh co-phàirtean treas-phàrtaidh an ceadachdan agus tha iad fo Bhrathan treas-phàrtaidh.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Faigh stàite ionadail</value>
   </data>
@@ -554,6 +564,18 @@ Feuch an dàrna cuid:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Rannsaich</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Mu dhèidhinn</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Cliù</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Ceadachd</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Brathan treas-phàrtaidh</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Mearachd</value>
@@ -1336,23 +1358,5 @@ See detailed description in the following link.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>An seo faodaidh tu na pasganan a bu toil leat cùl-taic a dhèanamh dhiubh a shònrachadh.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Cànan</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Ceadachd</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Cliù</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Brathan treas-phàrtaidh</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Mu dhèidhinn</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>Tha còd fhèin BUtil san raon phoblach. Cumaidh co-phàirtean treas-phàrtaidh an ceadachdan agus tha iad fo Bhrathan treas-phàrtaidh.</value>
   </data>
 </root>

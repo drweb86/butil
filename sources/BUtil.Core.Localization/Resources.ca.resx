@@ -253,6 +253,9 @@ Escenari d'ús: copieu dades al servidor remot. Hi ha un problema: l'ISP baixa l
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>El directori "{0}" no existeix.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>Llengua</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>Durada:</value>
   </data>
@@ -333,6 +336,10 @@ Escenari d'ús: copieu dades al servidor remot. Hi ha un problema: l'ISP baixa l
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>Lectura i escriptura</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>El certificat rebut del servidor FTPS infringeix la política {0}. La connexió no s'acceptarà. Us enfronteu a un atac d'intermediari.
+Si confieu en aquest certificat, obriu aquesta tasca en mode d'edició i feu clic a Desa. L'aplicació registrarà aquest certificat com a fiable.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>Explícit</value>
@@ -531,6 +538,9 @@ Si us plau:
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>En aquest lloc podeu afegir ubicacions on voleu que es copiessin els vostres fitxers.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>El codi propi de BUtil és de domini públic. Els components de tercers conserven les seves llicències i es llisten a Avisos de tercers.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>Obteniu l'estat local</value>
   </data>
@@ -554,6 +564,18 @@ Si us plau:
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>Cerca</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>Quant a</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>Crèdits</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>Llicència</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Avisos de tercers</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>Error</value>
@@ -1336,23 +1358,5 @@ See detailed description in the following link.</value>
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>Aquí podeu especificar les carpetes de les quals voleu fer una còpia de seguretat.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>Llengua</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>Llicència</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>Crèdits</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Avisos de tercers</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>Quant a</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>El codi propi de BUtil és de domini públic. Els components de tercers conserven les seves llicències i es llisten a Avisos de tercers.</value>
   </data>
 </root>

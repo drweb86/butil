@@ -250,6 +250,9 @@
   <data name="DirectoryStorage_Field_Directory_Validation_NotFound" xml:space="preserve">
     <value>डायरेक्टरी "{0}" अस्तित्वात नाही.</value>
   </data>
+  <data name="Document_Language" xml:space="preserve">
+    <value>भाषा</value>
+  </data>
   <data name="DurationMinutes_Field" xml:space="preserve">
     <value>कालावधी:</value>
   </data>
@@ -330,6 +333,10 @@
   </data>
   <data name="FolderAccess_Field_ReadWrite" xml:space="preserve">
     <value>वाचन आणि लेखन</value>
+  </data>
+  <data name="Ftps_CertificateRejected" xml:space="preserve">
+    <value>FTPS सर्व्हरकडून मिळालेले प्रमाणपत्र धोरण {0} चे उल्लंघन करते. कनेक्शन स्वीकारले जाणार नाही. तुम्हाला मध्यस्थ हल्ल्याचा सामना आहे.
+तुम्ही या प्रमाणपत्रावर विश्वास ठेवत असाल तर हे कार्य संपादन मोडमध्ये उघडा आणि जतन करा क्लिक करा. अनुप्रयोग हे प्रमाणपत्र विश्वसनीय म्हणून नोंदवेल.</value>
   </data>
   <data name="Ftps_Encryption_Option_Explicit" xml:space="preserve">
     <value>स्पष्ट</value>
@@ -528,6 +535,9 @@
   <data name="LeftMenu_Where_Hint" xml:space="preserve">
     <value>या ठिकाणी तुम्ही तुमच्या फाइल्स कॉपी करायच्या ठिकाणांची भर घालू शकता.</value>
   </data>
+  <data name="License_ThirdPartyNote" xml:space="preserve">
+    <value>BUtil चा स्वतःचा कोड सार्वजनिक आहे. तृतीय-पक्ष घटक त्यांचे परवाने ठेवतात आणि तृतीय-पक्ष सूचनांमध्ये दिले आहेत.</value>
+  </data>
   <data name="Local_State_Get" xml:space="preserve">
     <value>स्थानिक स्थिती मिळवा</value>
   </data>
@@ -551,6 +561,18 @@
   </data>
   <data name="MainWindow_SearchWatermark" xml:space="preserve">
     <value>शोध</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>परिचय</value>
+  </data>
+  <data name="Menu_Credits" xml:space="preserve">
+    <value>श्रेय</value>
+  </data>
+  <data name="Menu_License" xml:space="preserve">
+    <value>परवाना</value>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>तृतीय-पक्ष सूचना</value>
   </data>
   <data name="Messages_Header_Error" xml:space="preserve">
     <value>त्रुटी</value>
@@ -1333,23 +1355,5 @@
   </data>
   <data name="WhatTask_Description" xml:space="preserve">
     <value>येथे आपण बॅकअप घ्यायचे फोल्डर निर्दिष्ट करू शकता.</value>
-  </data>
-  <data name="Document_Language" xml:space="preserve">
-    <value>भाषा</value>
-  </data>
-  <data name="Menu_License" xml:space="preserve">
-    <value>परवाना</value>
-  </data>
-  <data name="Menu_Credits" xml:space="preserve">
-    <value>श्रेय</value>
-  </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>तृतीय-पक्ष सूचना</value>
-  </data>
-  <data name="Menu_About" xml:space="preserve">
-    <value>परिचय</value>
-  </data>
-  <data name="License_ThirdPartyNote" xml:space="preserve">
-    <value>BUtil चा स्वतःचा कोड सार्वजनिक आहे. तृतीय-पक्ष घटक त्यांचे परवाने ठेवतात आणि तृतीय-पक्ष सूचनांमध्ये दिले आहेत.</value>
   </data>
 </root>
