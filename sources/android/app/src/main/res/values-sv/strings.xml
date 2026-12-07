@@ -179,4 +179,18 @@
     <string name="trust_port_default">standard</string>
     <string name="trust_port_default_22">standard (22)</string>
     <string name="trust_cert_warning">Certifikat-parsningsvarning: %1$s</string>
+    <string name="menu_help">Hjälp</string>
+    <string name="menu_rate">Betygsätt appen</string>
+    <string name="menu_share">Dela appen</string>
+    <string name="share_message">BUtil säkerhetskopierar och synkroniserar filer. Inget konto och ingen reklam.\n%1$s</string>
+    <string name="exit_confirm">Vill du verkligen avsluta?</string>
+    <string name="exit_app">Avsluta</string>
+    <string name="rate_title">Betygsätt BUtil?</string>
+    <string name="rate_message">Om den här säkerhetskopian eller synkroniseringen var användbar hjälper ett betyg andra att hitta appen.</string>
+    <string name="rate_now">Betygsätt</string>
+    <string name="rate_later">Inte nu</string>
+    <string name="about_open_source">BUtil är öppen källkod. Den egna koden är tillägnad allmän egendom. Tredjepartskomponenter behåller sina egna licenser.</string>
+    <string name="help_schedule">Schema</string>
+    <string name="help_privacy">Lösenord du sparar krypteras på enheten. Det finns inget konto, ingen reklam och ingen telemetri.</string>
+    <string name="help_more">Om den här sidan inte svarar på din fråga finns källkoden och ärendelistan på projektsidan.</string>
 </resources>

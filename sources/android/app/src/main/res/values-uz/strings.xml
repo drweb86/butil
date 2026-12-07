@@ -184,4 +184,18 @@
     <string name="trust_port_default">standart</string>
     <string name="trust_port_default_22">standart (22)</string>
     <string name="trust_cert_warning">Sertifikatni tahlil qilish ogohlantirilshi: %1$s</string>
+    <string name="menu_help">Yordam</string>
+    <string name="menu_rate">Bu ilovani baholang</string>
+    <string name="menu_share">Bu ilovani ulashing</string>
+    <string name="share_message">BUtil fayllarni zaxiralaydi va moslaydi. Hisob yo‘q va reklama yo‘q.\n%1$s</string>
+    <string name="exit_confirm">Chiqishni xohlayotganingizga ishonchingiz komilmi?</string>
+    <string name="exit_app">Chiqish</string>
+    <string name="rate_title">BUtilni baholaysizmi?</string>
+    <string name="rate_message">Agar bu zaxira yoki sinxronizatsiya foydali bo‘lsa, baho boshqalarga ilovani topishga yordam beradi.</string>
+    <string name="rate_now">Baholash</string>
+    <string name="rate_later">Hozir emas</string>
+    <string name="about_open_source">BUtil ochiq manba. Uning o‘z kodi ommaviy mulkka bag‘ishlangan. Uchinchi tomon qismlari o‘z litsenziyalarini saqlaydi.</string>
+    <string name="help_schedule">Jadval</string>
+    <string name="help_privacy">Siz saqlagan parollar qurilmada shifrlanadi. Hisob yo‘q, reklama yo‘q va telemetriya yo‘q.</string>
+    <string name="help_more">Agar bu sahifa savolingizga javob bermasa, loyiha sahifasida manba va masalalar ro‘yxati bor.</string>
 </resources>

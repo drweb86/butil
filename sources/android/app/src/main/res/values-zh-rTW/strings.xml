@@ -193,4 +193,18 @@
     <string name="trust_port_default">預設</string>
     <string name="trust_port_default_22">預設 (22)</string>
     <string name="trust_cert_warning">憑證解析警告：%1$s</string>
+    <string name="menu_help">說明</string>
+    <string name="menu_rate">為這個應用程式評分</string>
+    <string name="menu_share">分享這個應用程式</string>
+    <string name="share_message">BUtil 備份並同步檔案。沒有帳戶，也沒有廣告。\n%1$s</string>
+    <string name="exit_confirm">確定要結束嗎？</string>
+    <string name="exit_app">結束</string>
+    <string name="rate_title">為 BUtil 評分？</string>
+    <string name="rate_message">如果這次備份或同步有用，評分可以幫助其他人找到這個應用程式。</string>
+    <string name="rate_now">評分</string>
+    <string name="rate_later">現在不要</string>
+    <string name="about_open_source">BUtil 是開源軟體。它自己的程式碼已貢獻給公有領域。第三方元件仍使用各自的授權。</string>
+    <string name="help_schedule">排程</string>
+    <string name="help_privacy">您儲存的密碼會在裝置上加密。沒有帳戶，沒有廣告，也沒有遙測。</string>
+    <string name="help_more">如果此頁沒有回答您的問題，專案頁面有原始碼和問題清單。</string>
 </resources>

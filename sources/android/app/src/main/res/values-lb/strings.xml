@@ -183,4 +183,18 @@
     <string name="trust_port_default">Default</string>
     <string name="trust_port_default_22">Standard (22)</string>
     <string name="trust_cert_warning">Certificate Parse Warnung: %1$s</string>
+    <string name="menu_help">Hëllef</string>
+    <string name="menu_rate">Bewäert dës App</string>
+    <string name="menu_share">Deelt dës App</string>
+    <string name="share_message">BUtil séchert an synchroniséiert Dateien. Kee Kont a keng Reklamm.\n%1$s</string>
+    <string name="exit_confirm">Sidd dir sécher, datt dir wëllt erausgoen?</string>
+    <string name="exit_app">Erausgoen</string>
+    <string name="rate_title">BUtil bewäerten?</string>
+    <string name="rate_message">Wann dës Sécherung oder Synchroniséierung nëtzlech war, hëlleft eng Bewäertung anere Leit d\'App ze fannen.</string>
+    <string name="rate_now">Bewäerten</string>
+    <string name="rate_later">Net elo</string>
+    <string name="about_open_source">BUtil huet eng oppe Quell. Säin eegene Code ass dem ëffentlechen Domän gewidmet. Drëtt-Partei-Komponente behalen hir eege Lizenzen.</string>
+    <string name="help_schedule">Zäitplang</string>
+    <string name="help_privacy">Passwierder, déi dir späichert, ginn um Apparat verschlësselt. Et gëtt kee Kont, keng Reklamm a keng Telemetrie.</string>
+    <string name="help_more">Wann dës Säit d\'Fro net beäntwert, sinn op der Projetssäit de Quelltext an d\'Lëscht vun de Problemer.</string>
 </resources>

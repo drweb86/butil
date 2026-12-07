@@ -189,4 +189,18 @@
     <string name="trust_port_default">डिफ़ॉल्ट</string>
     <string name="trust_port_default_22">डिफ़ॉल्ट (22)</string>
     <string name="trust_cert_warning">प्रमाणपत्र पार्स चेतावनी: %1$s</string>
+    <string name="menu_help">सहायता</string>
+    <string name="menu_rate">इस ऐप को रेट करें</string>
+    <string name="menu_share">इस ऐप को साझा करें</string>
+    <string name="share_message">BUtil फ़ाइलों का बैकअप लेता है और उन्हें समन्वयित करता है. कोई खाता नहीं और कोई विज्ञापन नहीं.\n%1$s</string>
+    <string name="exit_confirm">क्या आप वाकई बाहर निकलना चाहते हैं?</string>
+    <string name="exit_app">बाहर निकलें</string>
+    <string name="rate_title">BUtil को रेट करें?</string>
+    <string name="rate_message">यदि यह बैकअप या समन्वय उपयोगी रहा, तो रेटिंग अन्य लोगों को ऐप ढूँढने में मदद करती है.</string>
+    <string name="rate_now">रेट करें</string>
+    <string name="rate_later">अभी नहीं</string>
+    <string name="about_open_source">BUtil ओपन सोर्स है. उसका अपना कोड सार्वजनिक क्षेत्र को समर्पित है. तृतीय-पक्ष घटक अपने लाइसेंस रखते हैं.</string>
+    <string name="help_schedule">शेड्यूल</string>
+    <string name="help_privacy">आप जो पासवर्ड सहेजते हैं वे डिवाइस पर एन्क्रिप्ट होते हैं. कोई खाता नहीं, कोई विज्ञापन नहीं, और कोई टेलीमेट्री नहीं.</string>
+    <string name="help_more">यदि यह पृष्ठ आपके प्रश्न का उत्तर नहीं देता, तो परियोजना पृष्ठ पर स्रोत और समस्या सूची है.</string>
 </resources>

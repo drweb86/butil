@@ -1,10 +1,31 @@
-<p>BUtil bën kopje rezervë, sinkronizon dhe rikthen skedarë. Kopjet rritëse ruajnë vetëm atë që ndryshoi. Heqja e dublikatave mban një kopje kur i njëjti skedar shfaqet më shumë se një herë.</p>
-<p><b>Ku shkojnë skedarët</b></p>
-<p>Dërgoni kopjet në një dosje, në një NAS (SMB/CIFS) ose në WebDAV, ruajtje të përputhshme me S3, NFS, Azure Blob, SFTP ose FTPS.</p>
+<p>BUtil mban një kopje rezervë të dosjeve që zgjidhni dhe ju ndihmon të qëndroni të rregullt pa krijuar llogari. Një kopje rritëse ruan vetëm atë që ndryshoi nga ekzekutimi i mëparshëm, kështu që ekzekutimet e mëvonshme mund të kursejnë kohë dhe të dërgojnë më pak të dhëna. Heqja e dublikatave mban një kopje kur i njëjti skedar shfaqet në më shumë se një dosje. Kur ju duhet diçka prapa, riktheni një version nga ruajtja që kontrolloni.</p>
+<p>Sinkronizimi i dosjeve mban një dosje në një linjë me një vend të përbashkët. Përdoreni për të bartur dokumente midis një telefoni dhe një kompjuteri, ose për të mbajtur të njëjtën dosje në dy telefona. Nisni përsëri sinkronizimin e dosjeve pasi skedarët ndryshojnë në një pajisje tjetër. Versionet më të vjetra mbeten në ruajtje kur një skedar zëvendësohet, kështu që mund të rikuperoni një kopje më të hershme.</p>
+<p><b>Veçori kryesore</b></p>
 <ul>
-<li>Sinkronizoni një dosje përmes ruajtjes që kontrolloni dhe mbani versionet më të vjetra kur skedarët ndryshojnë.</li>
-<li>Importoni figura, video dhe audio nga një kartë SD ose nga një aparat fotografik.</li>
-<li>Nisni detyra sipas një orari, edhe nga konsola.</li>
+<li>Kopje rritëse e dosjeve të zgjedhura, me rikthim të një versioni më të hershëm.</li>
+<li>Sinkronizim i një dosjeje përmes ruajtjes që kontrolloni, në mënyrë leximi, shkrimi ose dykahëshe.</li>
+<li>Import i figurave, videos dhe audios nga një kartë SD, një dosje kamere ose një telefon tjetër.</li>
+<li>Ndarje e një dosjeje të zgjedhur në rrjetin lokal me FTPS ndërsa një detyrë po ekzekutohet.</li>
+<li>Kriptim AES-256 për përmbajtjen e kopjes dhe kriptim i fjalëkalimeve të ruajtura në pajisje.</li>
+<li>Një orar për ditët e zgjedhura dhe një orë, plus një ekzekutim pas rinisjes së pajisjes.</li>
+<li>Mjete për të kriptuar ose dekriptuar një skedar me AES-256 dhe për të ngjeshur ose çngjeshur Brotli.</li>
 </ul>
-<p>Fjalëkalimet që ruani shifrohen në pajisje. Nuk ka llogari, reklamë dhe telemetri.</p>
-<p>BUtil është me kod të hapur. Kodi i vet i është dhënë domenit publik. Përbërësit e palëve të treta mbajnë licencat e tyre.</p>
+<p><b>Ruajtje e mbështetur</b></p>
+<p>Dërgoni një kopje, një ngarkim ose një sinkronizim dosjesh te një vend që e menaxhoni tashmë. Çdo detyrë ka destinacionin e vet. BUtil nuk kërkon një server të vetin.</p>
+<ul>
+<li>Një dosje në pajisje, një kartë SD ose një disk tjetër që zgjidhni.</li>
+<li>Një NAS përmes SMB/CIFS, për një ndarje skedarësh në shtëpi ose në zyrë.</li>
+<li>WebDAV, duke përfshirë Nextcloud, ownCloud, Synology dhe Yandex Disk.</li>
+<li>Ruajtje objektesh e përputhshme me S3, duke përfshirë AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO dhe Huawei OBS.</li>
+<li>NFS, Azure Blob Storage, SFTP dhe FTPS.</li>
+</ul>
+<p><b>Siguria</b></p>
+<p>Fjalëkalimet që ruani shifrohen në pajisje. Një detyrë kopjeje mund të kriptojë përmbajtjen e skedarëve me AES-256 para se të largohen nga telefoni. Nuk ka llogari për t'u regjistruar, nuk ka reklamë dhe nuk ka telemetri. BUtil nuk ju kërkon të hyni dhe nuk shet një plan cloud. Përdorni një disk, një NAS ose një bucket të cilit i besoni tashmë.</p>
+<p><b>Orari</b></p>
+<p>Zgjidhni ditët dhe orën. Mund ta nisni detyrën edhe nga lista. Android mund ta vonojë ekzekutimin derisa të lejoni alarmet dhe kujtesat për BUtil. Kuota kufizon sa të dhëna dërgon një ekzekutim. Në kufi, skedarët e mbetur presin ekzekutimin tjetër. Lista tregon nëse i fundit përfundoi, ndaloi ose dështoi, dhe mund të hapni regjistrin.</p>
+<p><b>Rikthimi dhe versionet</b></p>
+<p>Kopja rritëse i mban versionet në ruajtjen e asaj detyre. Mos e përdorni për një detyrë tjetër ose për skedarë të palidhur. Për rikthim, zgjidhni të njëjtën ruajtje dhe të njëjtin fjalëkalim, ngarkoni versionet dhe zgjidhni atë që doni. Sinkronizimi mund të mbajë versione të mëparshme. Nëse i njëjti skedar ndryshoi në dy vende, mbahet kopja më e re dhe e vjetra mbetet për rikthim.</p>
+<p><b>Kod i hapur</b></p>
+<p>BUtil është me kod të hapur. Kodi i vet i është dhënë domenit publik. Përbërësit e palëve të treta mbajnë licencat e tyre. Mund ta lexoni projektin dhe ta ndërtoni. Destinacionet dhe ruajtja e kopjeve mbeten tuajat nëse ndaloni së përdoruri aplikacionin.</p>
+<p><b>Për kë është</b></p>
+<p>Përdorni BUtil për një kopje fotosh dhe dokumentesh, një kopje NAS të një dosjeje ose një sinkronizim pa llogari furnizuesi. U përshtatet kujt ka tashmë një disk, një NAS ose një bucket.</p>

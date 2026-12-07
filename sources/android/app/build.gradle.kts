@@ -1,6 +1,25 @@
+import com.android.build.api.dsl.ApplicationProductFlavor
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.plugin.compose")
+}
+
+fun ApplicationProductFlavor.storeListing(
+    listingUrl: String,
+    rating: Boolean,
+    ratingUri: String = "",
+    storePackage: String = "",
+    ratingAction: String = "",
+    ratingExtra: String = "",
+) {
+    fun quote(value: String) = "\"" + value.replace("\\", "\\\\").replace("\"", "\\\"") + "\""
+    buildConfigField("String", "STORE_LISTING_URL", quote(listingUrl))
+    buildConfigField("boolean", "STORE_RATING", rating.toString())
+    buildConfigField("String", "STORE_RATING_URI", quote(ratingUri))
+    buildConfigField("String", "STORE_PACKAGE", quote(storePackage))
+    buildConfigField("String", "STORE_RATING_ACTION", quote(ratingAction))
+    buildConfigField("String", "STORE_RATING_EXTRA", quote(ratingExtra))
 }
 
 val screenshots = findProperty("screenshots")?.toString() == "true"
@@ -33,7 +52,10 @@ android {
         }
     }
 
+    // policy × store. Each store flavor embeds only its own listing URL.
+    // A binary scan of the F-Droid APK must not find Play, RuStore, or AppGallery.
     flavorDimensions += "policy"
+    flavorDimensions += "store"
     productFlavors {
         create("general") {
             dimension = "policy"
@@ -43,6 +65,51 @@ android {
         create("chinaPiplPolicy") {
             dimension = "policy"
             buildConfigField("boolean", "CHINA_PIPL_POLICY", "true")
+        }
+        create("fdroid") {
+            dimension = "store"
+            isDefault = true
+            storeListing("https://f-droid.org/packages/com.siarheikuchuk.butil", rating = false)
+        }
+        create("google") {
+            dimension = "store"
+            storeListing(
+                listingUrl = "https://play.google.com/store/apps/details?id=com.siarheikuchuk.butil",
+                rating = true,
+                ratingUri = "market://details?id=com.siarheikuchuk.butil",
+                storePackage = "com.android.vending",
+            )
+        }
+        create("rustore") {
+            dimension = "store"
+            storeListing(
+                listingUrl = "https://www.rustore.ru/catalog/app/com.siarheikuchuk.butil",
+                rating = true,
+                ratingUri = "rustore://apps.rustore.ru/app/com.siarheikuchuk.butil",
+                storePackage = "ru.vk.store",
+            )
+        }
+        create("huawei") {
+            dimension = "store"
+            storeListing(
+                listingUrl = "https://appgallery.huawei.com/app/C119872861",
+                rating = true,
+                ratingUri = "appmarket://details?id=com.siarheikuchuk.butil",
+                storePackage = "com.huawei.appmarket",
+                ratingAction = "com.huawei.appmarket.intent.action.AppDetail",
+                ratingExtra = "APP_PACKAGENAME",
+            )
+        }
+    }
+
+    // The project-page button, its label, and the code that opens it are compiled
+    // only into F-Droid, Google, and RuStore. The Huawei source set supplies an empty stub.
+    sourceSets {
+        listOf("fdroid", "google", "rustore").forEach { flavor ->
+            getByName(flavor) {
+                kotlin.directories.add("src/projectPage/java")
+                res.directories.add("src/projectPage/res")
+            }
         }
     }
 
@@ -66,7 +133,7 @@ android {
             isMinifyEnabled = false
             signingConfig = signingConfigs.findByName("release")
         }
-        // Google Play bundle only. The release APK, release AAB, and China AAB stay unminified.
+        // Google Play bundle only. The standalone APK and the RuStore and Huawei AABs stay unminified.
         create("play") {
             initWith(getByName("release"))
             matchingFallbacks += listOf("release")
@@ -192,7 +259,12 @@ abstract class CopyLicenseDocumentsTask : DefaultTask() {
 
 androidComponents {
     beforeVariants { builder ->
-        if (builder.buildType == "play" && builder.flavorName == "chinaPiplPolicy") {
+        val policy = builder.productFlavors.firstOrNull { it.first == "policy" }?.second
+        val store = builder.productFlavors.firstOrNull { it.first == "store" }?.second
+        val china = policy == "chinaPiplPolicy"
+        val huawei = store == "huawei"
+        // Huawei AppGallery gets the China consent build. The other stores do not.
+        if (china != huawei || (builder.buildType == "play" && store != "google")) {
             builder.enable = false
             return@beforeVariants
         }
@@ -228,7 +300,7 @@ androidComponents {
             copyLicenses,
             CopyLicenseDocumentsTask::outputDir,
         )
-        if (variant.flavorName == "chinaPiplPolicy" && variant.buildType == "debug") {
+        if (variant.name.startsWith("chinaPiplPolicy") && variant.buildType == "debug") {
             variant.applicationId.set("com.siarheikuchuk.butil.chinapipl.debug")
         }
     }

@@ -189,4 +189,18 @@
     <string name="trust_port_default">oletus</string>
     <string name="trust_port_default_22">oletus (22)</string>
     <string name="trust_cert_warning">Varmenteen jäsennysvaroitus: %1$s</string>
+    <string name="menu_help">Ohje</string>
+    <string name="menu_rate">Arvostele tämä sovellus</string>
+    <string name="menu_share">Jaa tämä sovellus</string>
+    <string name="share_message">BUtil varmuuskopioi ja synkronoi tiedostoja. Ei tiliä eikä mainoksia.\n%1$s</string>
+    <string name="exit_confirm">Haluatko varmasti poistua?</string>
+    <string name="exit_app">Poistu</string>
+    <string name="rate_title">Arvostele BUtil?</string>
+    <string name="rate_message">Jos tämä varmuuskopio tai synkronointi oli hyödyllinen, arvio auttaa muita löytämään sovelluksen.</string>
+    <string name="rate_now">Arvostele</string>
+    <string name="rate_later">Ei nyt</string>
+    <string name="about_open_source">BUtil on avointa lähdekoodia. Sen oma koodi on omistettu public domainille. Kolmansien osapuolten osat säilyttävät omat lisenssinsä.</string>
+    <string name="help_schedule">Aikataulu</string>
+    <string name="help_privacy">Tallentamasi salasanat salataan laitteessa. Tiliä, mainontaa eikä telemetriaa ole.</string>
+    <string name="help_more">Jos tämä sivu ei vastaa kysymykseesi, projektisivulla on lähdekoodi ja ongelmaluettelo.</string>
 </resources>

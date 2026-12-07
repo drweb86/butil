@@ -1,13 +1,43 @@
-BUtil sao lưu, đồng bộ và khôi phục tệp. Bản sao lưu tăng dần chỉ giữ phần đã thay đổi. Khử trùng lặp giữ một bản khi cùng một tệp xuất hiện nhiều lần.
+BUtil giữ một bản sao của các thư mục bạn chọn, và giúp bạn sắp xếp tệp mà không tạo tài khoản. Bản sao lưu tăng dần chỉ lưu những gì đã thay đổi kể từ lần chạy trước, nên các lần chạy sau có thể tiết kiệm thời gian và gửi ít dữ liệu hơn. Khử trùng lặp giữ một bản khi cùng một tệp xuất hiện trong nhiều hơn một thư mục. Khi cần lấy lại, hãy khôi phục một phiên bản từ kho do bạn kiểm soát.
 
-Tệp được gửi đi đâu
+Một đồng bộ thư mục giữ một thư mục thẳng hàng với một vị trí dùng chung. Hãy dùng nó để mang tài liệu giữa điện thoại và máy tính, hoặc để giữ cùng một thư mục trên hai điện thoại. Hãy chạy đồng bộ thư mục lần nữa sau khi tệp thay đổi trên thiết bị khác. Phiên bản cũ hơn vẫn nằm trong kho khi một tệp bị thay thế, nên bạn có thể lấy lại bản trước đó.
 
-Gửi bản sao lưu tới một thư mục, NAS (SMB/CIFS), hoặc WebDAV, kho tương thích S3, NFS, Azure Blob, SFTP hoặc FTPS.
+Tính năng chính
 
-- Đồng bộ một thư mục qua kho do bạn kiểm soát, và giữ phiên bản cũ khi tệp thay đổi.
-- Nhập hình, video và âm thanh từ thẻ SD hoặc máy ảnh.
-- Chạy tác vụ theo lịch, kể cả từ bảng điều khiển.
+- Sao lưu tăng dần các thư mục đã chọn, kèm khôi phục một phiên bản trước.
+- Đồng bộ một thư mục qua kho do bạn kiểm soát, ở chế độ đọc, ghi hoặc hai chiều.
+- Nhập hình, video và âm thanh từ thẻ SD, thư mục máy ảnh hoặc một điện thoại khác.
+- Chia sẻ một thư mục đã chọn trên mạng cục bộ bằng FTPS khi một tác vụ đang chạy.
+- Mã hóa AES-256 cho nội dung sao lưu, và mã hóa mật khẩu đã lưu trên thiết bị.
+- Một lịch cho các ngày đã chọn và một giờ, cùng một lần chạy sau khi thiết bị khởi động lại.
+- Công cụ để mã hóa hoặc giải mã một tệp bằng AES-256, và để nén hoặc giải nén Brotli.
 
-Mật khẩu bạn lưu được mã hóa trên thiết bị. Không có tài khoản, quảng cáo và đo từ xa.
+Kho được hỗ trợ
 
-BUtil là mã nguồn mở. Mã của chính nó được dành cho phạm vi công cộng. Thành phần của bên thứ ba giữ giấy phép riêng.
+Gửi một bản sao lưu, một lần tải lên, hoặc một đồng bộ thư mục tới nơi bạn đã quản lý. Mỗi tác vụ có đích riêng. BUtil không cần một máy chủ của riêng nó, và bạn tiếp tục dùng nơi mình đã tin cậy.
+
+- Một thư mục trên thiết bị, một thẻ SD, hoặc một ổ đĩa khác mà bạn chọn.
+- Một NAS qua SMB/CIFS, cho phần chia sẻ tệp ở nhà hoặc nơi làm việc.
+- WebDAV, gồm Nextcloud, ownCloud, Synology và Yandex Disk.
+- Kho đối tượng tương thích S3, gồm AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO và Huawei OBS.
+- NFS, Azure Blob Storage, SFTP và FTPS.
+
+Bảo mật
+
+Mật khẩu bạn lưu được mã hóa trên thiết bị. Một tác vụ sao lưu có thể mã hóa nội dung tệp bằng AES-256 trước khi chúng rời điện thoại. Không có tài khoản để đăng ký, không có quảng cáo và không có đo từ xa. BUtil không yêu cầu bạn đăng nhập, và không bán một gói đám mây. Bạn dùng một đĩa, một NAS hoặc một bucket mà bạn đã tin cậy.
+
+Lịch
+
+Chọn các ngày và giờ trong ngày. Bạn cũng có thể tự bắt đầu một tác vụ từ danh sách tác vụ. Android có thể trì hoãn một lần chạy đã lên lịch cho đến khi bạn cho phép báo thức và lời nhắc cho BUtil. Một hạn mức có thể giới hạn lượng dữ liệu mà một lần chạy gửi đi. Khi đạt hạn mức, các tệp còn lại chờ lần chạy sau. Danh sách tác vụ cho biết lần chạy gần nhất đã xong, đã dừng hay đã thất bại, và bạn có thể mở nhật ký.
+
+Khôi phục và phiên bản
+
+Một bản sao lưu tăng dần giữ các phiên bản trong kho thuộc về tác vụ đó. Đừng dùng lại kho đó cho một tác vụ khác hoặc cho tệp không liên quan. Để khôi phục, hãy chọn cùng một kho và cùng một mật khẩu, tải các phiên bản, rồi chọn bản bạn muốn. Đồng bộ cũng có thể giữ các phiên bản trước. Nếu cùng một tệp thay đổi ở hai nơi, bản có thời điểm sửa muộn hơn được giữ lại, và bản cũ hơn vẫn có thể khôi phục.
+
+Mã nguồn mở
+
+BUtil là mã nguồn mở. Mã của chính nó được dành cho phạm vi công cộng. Thành phần của bên thứ ba giữ giấy phép riêng. Bạn có thể đọc dự án và tự xây dựng nó. Đích đến và kho sao lưu vẫn là của bạn nếu bạn ngừng dùng ứng dụng.
+
+Dành cho ai
+
+Dùng BUtil cho một bản sao lưu tệp của ảnh và tài liệu, một bản sao lưu NAS của một thư mục đã chọn, hoặc một lần đồng bộ không phụ thuộc tài khoản của nhà cung cấp. Ứng dụng hợp với người đã có một đĩa, một NAS hoặc một bucket lưu đối tượng và muốn điện thoại sao chép tệp tới đó theo lịch.

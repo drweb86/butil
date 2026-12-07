@@ -1,13 +1,43 @@
-BUtil fai copies, sincroniza y restaura ficheros. Les copies incrementales guarden solo lo que camudó. La deduplicación dexa una copia cuando'l mesmu ficheru apaez más d'una vegada.
+BUtil guarda una copia de les carpetes que escueyes, y ayúdate a tener los ficheros ordenaos ensin crear una cuenta. Una copia incremental guarda namás lo que camudó dende la execución anterior, asina que les siguientes puen aforrar tiempu y unviar menos datos. La deduplicación dexa una copia cuando'l mesmu ficheru apaez en más d'una carpeta. Cuando necesites daqué de vuelta, restaura una versión dende un almacenamientu que xestiones tú.
 
-Ónde van los ficheros
+La sincronización de carpetes caltién una carpeta alliniada con un llugar compartíu. Úsala pa llevar documentos ente un teléfonu y un ordenador, o pa caltener la mesma carpeta en dos teléfonos. Executa otra vegada la sincronización de carpetes dempués de que los ficheros camuden n'otru preséu. Les versiones anteriores queden nel almacenamientu cuando se sustitúi un ficheru, asina que pues recuperar una copia anterior.
 
-Unvia les copies a una carpeta, a un NAS (SMB/CIFS) o a WebDAV, almacenamientu compatible con S3, NFS, Azure Blob, SFTP o FTPS.
+Funciones principales
 
-- Sincroniza una carpeta al traviés d'un almacenamientu que controles y conserva versiones anteriores cuando los ficheros camuden.
-- Importa imáxenes, videu y audiu dende una tarxeta SD o una cámara.
-- Executa xeres con una programación, tamién dende la consola.
+- Copia incremental de carpetes escoyíes, con restauración d'una versión anterior.
+- Alliniación d'una carpeta al traviés d'almacenamientu que xestiones, en mou de llectura, escritura o dos sentidos.
+- Importación de semeyes, videu y audiu dende una tarxeta SD, una carpeta de cámara o otru teléfonu.
+- Compartición d'una carpeta escoyida na rede llocal con FTPS mientres una xera ta n'execución.
+- Cifráu AES-256 del conteníu de la copia, y cifráu de les contraseñes guardaes nel preséu.
+- Una programación pa díes escoyíos y una hora, amás d'una execución dempués de reaniciar el preséu.
+- Ferramientes pa cifrar o descifrar un ficheru con AES-256, y pa comprimir o descomprimir Brotli.
 
-Les contraseñes que guardes cífrense nel preséu. Nun hai cuenta, nin publicidá, nin telemetría.
+Almacenamientu sofitáu
 
-BUtil ye de códigu abiertu. El so códigu propiu ta dedicáu al dominiu públicu. Los componentes de terceros caltienen les sos llicencies.
+Unvia una copia, una xuba o la sincronización de carpetes a un sitiu que yá xestiones. Cada xera tien el so destín. BUtil nun necesita un sirvidor propiu.
+
+- Una carpeta nel preséu, una tarxeta SD o otra unidá que escueyas.
+- Un NAS per SMB/CIFS, pa una compartición de ficheros en casa o na oficina.
+- WebDAV, incluyíos Nextcloud, ownCloud, Synology y Yandex Disk.
+- Almacenamientu d'oxetos compatible con S3, incluyíos AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO y Huawei OBS.
+- NFS, Azure Blob Storage, SFTP y FTPS.
+
+Seguranza
+
+Les contraseñes que guardes cífrense nel preséu. Una xera de copia pue cifrar el conteníu de los ficheros con AES-256 enantes de que salgan del teléfonu. Nun hai cuenta que rexistrar, nun hai anuncios y nun hai telemetría. BUtil nun te pide aniciar sesión, y nun viende un plan na nube. Uses un discu, un NAS o un balde nel que yá confíes.
+
+Programación
+
+Escueyi los díes y la hora. Pues entamar una xera dende la llista. Android pue retrasar una execución hasta que permitas alarmes y recordatorios pa BUtil. Una cuota pue llendar los datos d'una execución. Na llende, los ficheros que queden esperen. La llista amuesa si la última acabó, paró o falló, y pues abrir el rexistru.
+
+Restauración y versiones
+
+Una copia incremental caltién les versiones nel almacenamientu d'esa xera. Nun reutilices esi almacenamientu pa otra xera nin pa otros ficheros. Pa restaurar, escueyi'l mesmu almacenamientu y la mesma contraseña, carga les versiones y escueyi una. La sincronización pue caltener versiones anteriores. Si'l mesmu ficheru camudó en dos sitios, quéase la copia más nueva, y la antigua sigue pa restaurar.
+
+Códigu abiertu
+
+BUtil ye de códigu abiertu. El so códigu ta dedicáu al dominiu públicu. Los componentes de terceros caltienen les sos llicencies. Pues lleer el proyeutu y construyilu. Los destinos y l'almacenamientu siguen siendo tuyos si dexes l'aplicación.
+
+Pa quién ye
+
+Usa BUtil pa copia de semeyes y documentos, copia NAS, o alliniamientu ensin cuenta de proveedor. Val pa quien tien discu, NAS o balde y quier copia programada.

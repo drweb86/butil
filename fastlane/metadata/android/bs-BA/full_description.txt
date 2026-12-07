@@ -1,10 +1,31 @@
-<p>BUtil pravi rezervne kopije, sinhronizuje i vraća datoteke. Inkrementalne kopije čuvaju samo ono što se promijenilo. Deduplikacija ostavlja jednu kopiju kada se ista datoteka pojavi više puta.</p>
-<p><b>Kuda idu datoteke</b></p>
-<p>Šaljite kopije u folder, na NAS (SMB/CIFS) ili na WebDAV, skladište usklađeno sa S3, NFS, Azure Blob, SFTP ili FTPS.</p>
+<p>BUtil čuva rezervnu kopiju foldera koje odaberete i pomaže vam da ostanete uredni bez otvaranja naloga. Inkrementalna kopija sprema samo ono što se promijenilo od prethodnog pokretanja, pa kasnija pokretanja mogu uštedjeti vrijeme i poslati manje podataka. Deduplikacija ostavlja jednu kopiju kad se ista datoteka pojavi u više foldera. Kad vam nešto treba nazad, vratite verziju iz skladišta koje kontrolirate.</p>
+<p>Sinhronizacija foldera drži jedan folder usklađenim sa zajedničkim mjestom. Upotrijebite je da prenosite dokumente između telefona i računara ili da isti folder držite na dva telefona. Ponovo pokrenite sinhronizaciju foldera nakon što se datoteke promijene na drugom uređaju. Starije verzije ostaju u skladištu kad se datoteka zamijeni, pa možete vratiti raniju kopiju.</p>
+<p><b>Ključne mogućnosti</b></p>
 <ul>
-<li>Sinhronizujte folder preko skladišta kojim upravljate i zadržite starije verzije kada se datoteke promijene.</li>
-<li>Uvezite slike, video i zvuk sa SD kartice ili iz fotoaparata.</li>
-<li>Pokrećite zadatke po rasporedu, uključujući iz konzole.</li>
+<li>Inkrementalna kopija odabranih foldera, s vraćanjem ranije verzije.</li>
+<li>Sinhronizacija foldera kroz skladište koje kontrolirate, u načinu čitanja, pisanja ili u oba smjera.</li>
+<li>Uvoz slika, videa i zvuka sa SD kartice, iz foldera kamere ili s drugog telefona.</li>
+<li>Dijeljenje odabranog foldera na lokalnoj mreži putem FTPS-a dok zadatak radi.</li>
+<li>AES-256 šifriranje sadržaja kopije i šifriranje lozinki sačuvanih na uređaju.</li>
+<li>Raspored za odabrane dane i sat, te pokretanje nakon ponovnog pokretanja uređaja.</li>
+<li>Alati za šifriranje ili dešifriranje datoteke s AES-256 i za sažimanje ili raspakivanje Brotli.</li>
 </ul>
-<p>Lozinke koje sačuvate šifruju se na uređaju. Nema naloga, reklama ni telemetrije.</p>
-<p>BUtil je otvorenog koda. Vlastiti kod predat je u javno vlasništvo. Komponente trećih strana zadržavaju vlastite licence.</p>
+<p><b>Podržano skladište</b></p>
+<p>Pošaljite kopiju, prijenos ili sinhronizaciju foldera na mjesto kojim već upravljate. Svaki zadatak ima vlastito odredište. BUtil ne traži vlastiti server.</p>
+<ul>
+<li>Folder na uređaju, SD kartica ili drugi disk koji odaberete.</li>
+<li>NAS preko SMB/CIFS, za dijeljenje datoteka kod kuće ili u kancelariji.</li>
+<li>WebDAV, uključujući Nextcloud, ownCloud, Synology i Yandex Disk.</li>
+<li>Objektno skladište usklađeno sa S3, uključujući AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO i Huawei OBS.</li>
+<li>NFS, Azure Blob Storage, SFTP i FTPS.</li>
+</ul>
+<p><b>Sigurnost</b></p>
+<p>Lozinke koje sačuvate šifriraju se na uređaju. Zadatak kopije može šifrirati sadržaj datoteka s AES-256 prije nego napuste telefon. Nema naloga za registraciju, nema reklama i nema telemetrije. BUtil ne traži prijavu i ne prodaje plan u oblaku. Koristite disk, NAS ili bucket kojem već vjerujete.</p>
+<p><b>Raspored</b></p>
+<p>Odaberite dane i doba dana. Zadatak možete pokrenuti i sami sa spiska zadataka. Android može odgoditi zakazano pokretanje dok BUtilu ne dozvolite alarme i podsjetnike. Kvota može ograničiti koliko podataka jedno pokretanje šalje. Kad je granica dostignuta, preostale datoteke čekaju sljedeće pokretanje. Spisak zadataka pokazuje je li zadnje pokretanje završilo, stalo ili nije uspjelo, a dnevnik možete otvoriti.</p>
+<p><b>Vraćanje i verzije</b></p>
+<p>Inkrementalna kopija čuva verzije u skladištu koje pripada tom zadatku. Ne upotrebljavajte to skladište za drugi zadatak ili za nepovezane datoteke. Za vraćanje odaberite isto skladište i istu lozinku, učitajte verzije i odaberite željenu. Sinhronizacija također može čuvati prethodne verzije. Ako se ista datoteka promijenila na dva mjesta, ostaje kopija s kasnijim vremenom izmjene, a starija ostaje dostupna za vraćanje.</p>
+<p><b>Otvoreni kod</b></p>
+<p>BUtil je otvorenog koda. Vlastiti kod predat je u javno vlasništvo. Komponente trećih strana zadržavaju vlastite licence. Projekt možete čitati i izgraditi. Odredišta i skladište kopija ostaju vaši ako prestanete upotrebljavati aplikaciju.</p>
+<p><b>Za koga je</b></p>
+<p>Upotrijebite BUtil za kopiju fotografija i dokumenata, NAS kopiju odabranog foldera ili sinhronizaciju koja ne zavisi od naloga dobavljača. Odgovara ljudima koji već imaju disk, NAS ili bucket objektnog skladišta i žele da telefon tamo kopira datoteke prema rasporedu.</p>

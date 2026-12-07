@@ -1,10 +1,31 @@
-<p>BUtil esegue il backup, sincronizza e ripristina i file. I backup incrementali conservano solo ciò che è cambiato. La deduplicazione tiene una sola copia quando lo stesso file compare più di una volta.</p>
-<p><b>Dove vanno i file</b></p>
-<p>Invia i backup a una cartella, a un NAS (SMB/CIFS) oppure a WebDAV, archiviazione compatibile con S3, NFS, Azure Blob, SFTP o FTPS.</p>
+<p>BUtil conserva una copia delle cartelle che scegli e ti aiuta a tenere i file in ordine senza creare un account. Un backup incrementale memorizza solo i cambiamenti dall'esecuzione precedente, così le successive richiedono meno tempo e inviano meno dati. La deduplicazione tiene una sola copia se lo stesso file è in più di una cartella. Per recuperare qualcosa, ripristina una versione da un'archiviazione che controlli.</p>
+<p>Una sincronizzazione delle cartelle allinea una cartella a una posizione condivisa. Porta documenti tra un telefono e un computer, o tiene la stessa cartella su due telefoni. Esegui di nuovo la sincronizzazione delle cartelle dopo un cambiamento su un altro dispositivo. Le versioni precedenti restano se un file viene sostituito, così recuperi una copia precedente.</p>
+<p><b>Funzioni principali</b></p>
 <ul>
-<li>Sincronizza una cartella tramite un archivio che controlli e conserva le versioni precedenti quando i file cambiano.</li>
-<li>Importa immagini, video e audio da una scheda SD o da una fotocamera.</li>
-<li>Esegui le attività in base a una pianificazione, anche dalla console.</li>
+<li>Backup incrementale delle cartelle scelte, con ripristino di una versione precedente.</li>
+<li>Sincronizzazione di una cartella tramite un'archiviazione che controlli, in lettura, in scrittura o nei due sensi.</li>
+<li>Importazione di immagini, video e audio da una scheda SD, da una cartella della fotocamera o da un altro telefono.</li>
+<li>Condivisione di una cartella scelta sulla rete locale con FTPS durante un'attività.</li>
+<li>Crittografia AES-256 dei backup e delle password salvate sul dispositivo.</li>
+<li>Giorni e orario a scelta, più un'esecuzione dopo il riavvio.</li>
+<li>Strumenti per cifrare o decifrare un file con AES-256 e per comprimere o decomprimere Brotli.</li>
 </ul>
-<p>Le password che salvi sono cifrate sul dispositivo. Non c'è un account, non c'è pubblicità e non c'è telemetria.</p>
-<p>BUtil è open source. Il suo codice è dedicato al pubblico dominio. I componenti di terze parti mantengono le proprie licenze.</p>
+<p><b>Archiviazione supportata</b></p>
+<p>Invia un backup, un caricamento o una sincronizzazione delle cartelle in un luogo che già gestisci. Ogni attività ha la propria destinazione. BUtil non richiede un server proprio.</p>
+<ul>
+<li>Una cartella sul dispositivo, una scheda SD o un'altra unità che selezioni.</li>
+<li>Un NAS tramite SMB/CIFS, per una condivisione di file a casa o in ufficio.</li>
+<li>WebDAV, inclusi Nextcloud, ownCloud, Synology e Yandex Disk.</li>
+<li>Archiviazione di oggetti compatibile con S3, inclusi AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO e Huawei OBS.</li>
+<li>NFS, Azure Blob Storage, SFTP e FTPS.</li>
+</ul>
+<p><b>Sicurezza</b></p>
+<p>Le password che salvi sono cifrate sul dispositivo. Un backup può cifrare i file con AES-256 prima che lascino il telefono. Non c'è un account da registrare, non c'è pubblicità e non c'è telemetria. BUtil non chiede l'accesso e non vende un piano cloud. Usi un disco, un NAS o un bucket di cui ti fidi già.</p>
+<p><b>Pianificazione</b></p>
+<p>Scegli i giorni e l'ora, o avvia un'attività dall'elenco. Android può ritardare l'esecuzione finché non consenti sveglie e promemoria per BUtil. Una quota limita i dati inviati. Poi i file restanti attendono la successiva. L'elenco mostra se l'ultima esecuzione è terminata, si è fermata o non è riuscita, e puoi aprire il registro.</p>
+<p><b>Ripristino e versioni</b></p>
+<p>Un backup incrementale conserva le versioni nell'archiviazione di quell'attività. Non riusarla per un'altra attività o per file non correlati. Per ripristinare, usa la stessa archiviazione e la stessa password, carica le versioni e scegli. Anche la sincronizzazione può conservare le versioni precedenti. Se un file è cambiato in due posti, resta la copia modificata più di recente, e la più vecchia si può ripristinare.</p>
+<p><b>Open source</b></p>
+<p>BUtil è open source. Il suo codice è dedicato al pubblico dominio. I componenti di terze parti mantengono le proprie licenze. Puoi leggere il progetto e compilarlo. Destinazioni e archiviazione restano tue se smetti di usare l'app.</p>
+<p><b>A chi è rivolto</b></p>
+<p>Usa BUtil per un backup di foto e documenti, un backup su NAS di una cartella o una sincronizzazione senza account del fornitore. È adatto a chi ha già un disco, un NAS o un bucket di archiviazione oggetti e vuole che il telefono copi lì i file secondo una pianificazione.</p>

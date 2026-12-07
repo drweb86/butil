@@ -2,18 +2,22 @@
 
 package com.siarheikuchuk.butil.ui.controls
 
+import android.app.Activity
 import androidx.activity.compose.BackHandler
-import androidx.compose.foundation.layout.calculateEndPadding
-import androidx.compose.foundation.layout.calculateStartPadding
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.calculateEndPadding
+import androidx.compose.foundation.layout.calculateStartPadding
+import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Menu
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
@@ -25,6 +29,7 @@ import androidx.compose.material3.NavigationDrawerItem
 import androidx.compose.material3.NavigationDrawerItemDefaults
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
@@ -44,6 +49,10 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.siarheikuchuk.butil.BuildConfig
 import com.siarheikuchuk.butil.R
+import com.siarheikuchuk.butil.core.feedback.ReviewPrompt
+import com.siarheikuchuk.butil.core.feedback.canRateThisBuild
+import com.siarheikuchuk.butil.core.feedback.openRating
+import com.siarheikuchuk.butil.core.feedback.shareApp
 import com.siarheikuchuk.butil.core.tasks.UploadScheduler
 import kotlinx.coroutines.launch
 
@@ -65,6 +74,8 @@ private sealed interface AppPage {
     data class UploadRun(val name: String) : AppPage
 
     data object About : AppPage
+
+    data object Help : AppPage
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -79,6 +90,9 @@ fun MainWindow(
     var tasksRevision by remember { mutableStateOf(0) }
     val drawerState = androidx.compose.material3.rememberDrawerState(androidx.compose.material3.DrawerValue.Closed)
     val scope = rememberCoroutineScope()
+    var confirmExit by remember { mutableStateOf(false) }
+    var askForRating by remember { mutableStateOf(false) }
+    val canRate = remember { canRateThisBuild() }
 
     LaunchedEffect(Unit) {
         UploadScheduler.rescheduleAll(context)
@@ -86,12 +100,15 @@ fun MainWindow(
     LaunchedEffect(showStatusPreview) {
         if (showStatusPreview) page = AppPage.StatusPreview
     }
+    BackHandler(enabled = page is AppPage.Tasks && !confirmExit && !BuildConfig.SCREENSHOTS) {
+        confirmExit = true
+    }
     BackHandler(enabled = page !is AppPage.Tasks) {
-            if (page is AppPage.UploadEditor || page is AppPage.UploadRun || page is AppPage.Editor || page is AppPage.Restore) {
-                tasksRevision++
-            }
-            page = if (page is AppPage.Markdown) AppPage.About else AppPage.Tasks
+        if (page is AppPage.UploadEditor || page is AppPage.UploadRun || page is AppPage.Editor || page is AppPage.Restore) {
+            tasksRevision++
         }
+        page = if (page is AppPage.Markdown) AppPage.About else AppPage.Tasks
+    }
         ModalNavigationDrawer(
             drawerState = drawerState,
             drawerContent = {
@@ -103,6 +120,15 @@ fun MainWindow(
                     },
                     onOpenPrivacy = onOpenPrivacy,
                     onOpenLicense = onOpenLicense,
+                    canRate = canRate,
+                    onRate = {
+                        scope.launch { drawerState.close() }
+                        context.openRating()
+                    },
+                    onShare = {
+                        scope.launch { drawerState.close() }
+                        context.shareApp()
+                    },
                 )
             },
         ) {
@@ -130,6 +156,13 @@ fun MainWindow(
                     )
                 },
             ) { padding ->
+                // Scaffold padding already includes the navigation bar. Consume it before
+                // imePadding so the keyboard does not add that inset a second time.
+                val contentModifier = Modifier
+                    .padding(padding)
+                    .consumeWindowInsets(padding)
+                    .imePadding()
+                    .fillMaxSize()
                 when (val current = page) {
                     AppPage.Tasks -> TasksView(
                         revision = tasksRevision,
@@ -139,7 +172,7 @@ fun MainWindow(
                         },
                         onRun = { page = AppPage.UploadRun(it) },
                         onRestore = { page = AppPage.Restore(it) },
-                        modifier = Modifier.padding(padding),
+                        modifier = contentModifier,
                     )
                     is AppPage.UploadEditor -> UploadFolderEditor(
                         existingName = current.existingName,
@@ -147,7 +180,7 @@ fun MainWindow(
                             tasksRevision++
                             page = AppPage.Tasks
                         },
-                        modifier = Modifier.padding(padding),
+                        modifier = contentModifier,
                     )
                     is AppPage.Editor -> TaskEditor(
                         kind = current.kind,
@@ -156,12 +189,12 @@ fun MainWindow(
                             tasksRevision++
                             page = AppPage.Tasks
                         },
-                        modifier = Modifier.padding(padding),
+                        modifier = contentModifier,
                     )
                     is AppPage.Restore -> RestorePage(
                         taskName = current.taskName,
                         onClose = { page = AppPage.Tasks },
-                        modifier = Modifier.padding(padding),
+                        modifier = contentModifier,
                     )
                     is AppPage.UploadRun -> UploadRunPage(
                         name = current.name,
@@ -169,26 +202,65 @@ fun MainWindow(
                             tasksRevision++
                             page = AppPage.Tasks
                         },
-                        modifier = Modifier.padding(padding),
+                        onSucceeded = {
+                            if (ReviewPrompt.shouldAsk(context)) askForRating = true
+                        },
+                        modifier = contentModifier,
                     )
                     is AppPage.Tool -> TechnicalFileToolView(
                         kind = current.kind,
                         onClose = { page = AppPage.Tasks },
-                        modifier = Modifier.padding(padding),
+                        modifier = contentModifier,
                     )
-                    AppPage.StatusPreview -> TaskStatusPreview(Modifier.padding(padding))
+                    AppPage.StatusPreview -> TaskStatusPreview(contentModifier)
                     is AppPage.Markdown -> MarkdownPageView(
                         page = current.page,
                         onClose = { page = AppPage.About },
-                        modifier = Modifier.padding(padding),
+                        modifier = contentModifier,
                     )
+                    AppPage.Help -> HelpPage(contentModifier)
                     AppPage.About -> AboutPage(
                         onOpen = { page = AppPage.Markdown(it) },
-                        modifier = Modifier.padding(padding),
+                        modifier = contentModifier,
                     )
                 }
             }
         }
+    if (confirmExit) {
+        AlertDialog(
+            onDismissRequest = { confirmExit = false },
+            title = { Text(stringResource(R.string.exit_confirm)) },
+            confirmButton = {
+                TextButton(onClick = { (context as Activity).finish() }) {
+                    Text(stringResource(R.string.exit_app))
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { confirmExit = false }) {
+                    Text(stringResource(R.string.button_cancel))
+                }
+            },
+        )
+    }
+    if (askForRating) {
+        LaunchedEffect(Unit) { ReviewPrompt.markAsked(context) }
+        AlertDialog(
+            onDismissRequest = { askForRating = false },
+            title = { Text(stringResource(R.string.rate_title)) },
+            text = { Text(stringResource(R.string.rate_message)) },
+            confirmButton = {
+                TextButton(onClick = {
+                    askForRating = false
+                    context.openRating()
+                }) { Text(stringResource(R.string.rate_now)) }
+            },
+            dismissButton = {
+                TextButton(onClick = { askForRating = false }) {
+                    Text(stringResource(R.string.rate_later))
+                }
+            },
+        )
+    }
 }
 
 @Composable
@@ -197,6 +269,9 @@ private fun AppMenu(
     onSelect: (AppPage) -> Unit,
     onOpenPrivacy: () -> Unit,
     onOpenLicense: () -> Unit,
+    canRate: Boolean,
+    onRate: () -> Unit,
+    onShare: () -> Unit,
 ) {
     val layoutDirection = LocalLayoutDirection.current
     val itemPadding = NavigationDrawerItemDefaults.ItemPadding
@@ -290,6 +365,26 @@ private fun AppMenu(
             )
             DrawerDivider()
             DrawerItem(
+                labelRes = R.string.menu_help,
+                icon = DrawerIcons.Help,
+                selected = page is AppPage.Help,
+                onClick = { onSelect(AppPage.Help) },
+            )
+            if (canRate) {
+                DrawerItem(
+                    labelRes = R.string.menu_rate,
+                    icon = DrawerIcons.Star,
+                    selected = false,
+                    onClick = onRate,
+                )
+            }
+            DrawerItem(
+                labelRes = R.string.menu_share,
+                icon = DrawerIcons.Share,
+                selected = false,
+                onClick = onShare,
+            )
+            DrawerItem(
                 labelRes = R.string.menu_license,
                 icon = DrawerIcons.Gavel,
                 selected = false,
@@ -343,12 +438,20 @@ private fun DrawerItem(
 }
 
 @Composable
-private fun AboutPage(onOpen: (MarkdownPage) -> Unit, modifier: Modifier = Modifier) {
-    Column(modifier.padding(vertical = 8.dp)) {
+private fun AboutPage(
+    onOpen: (MarkdownPage) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Column(modifier.verticalScroll(rememberScrollState()).padding(vertical = 8.dp)) {
         Text(
             text = stringResource(R.string.menu_about),
             modifier = Modifier.padding(horizontal = 28.dp, vertical = 16.dp),
             style = MaterialTheme.typography.titleMedium,
+        )
+        Text(
+            text = stringResource(R.string.about_open_source),
+            modifier = Modifier.padding(horizontal = 28.dp, vertical = 8.dp),
+            style = MaterialTheme.typography.bodyMedium,
         )
         NavigationDrawerItem(
             label = { Text(stringResource(R.string.menu_credits)) },
@@ -360,5 +463,6 @@ private fun AboutPage(onOpen: (MarkdownPage) -> Unit, modifier: Modifier = Modif
             selected = false,
             onClick = { onOpen(MarkdownPage.ThirdPartyNotices) },
         )
+        AboutProjectItem()
     }
 }

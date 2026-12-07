@@ -1,10 +1,31 @@
-<p>BUtil maak rugsteun, sinkroniseer en herstel lêers. Inkrementele rugsteun stoor net wat verander het. Ontdubbeling hou een kopie wanneer dieselfde lêer meer as een keer voorkom.</p>
-<p><b>Waar die lêers heen gaan</b></p>
-<p>Stuur rugsteun na ’n vouer, ’n NAS (SMB/CIFS), of na WebDAV, S3-versoenbare berging, NFS, Azure Blob, SFTP of FTPS.</p>
+<p>BUtil hou ’n ekstra kopie van die vouers wat jy kies, en dit help jou om lêers georden te hou sonder om ’n rekening te skep. ’n Inkrementele rugsteun stoor net wat sedert die vorige lopie verander het, sodat latere lopies tyd kan spaar en minder data kan stuur. Ontdubbeling hou een kopie wanneer dieselfde lêer in meer as een vouer verskyn. Wanneer jy iets terug nodig het, herstel ’n weergawe uit berging wat jy self bestuur.</p>
+<p>Vouersinkronisering hou een vouer in lyn met ’n gedeelde plek. Gebruik dit om dokumente tussen ’n foon en ’n rekenaar te dra, of om dieselfde vouer op twee fone te hou. Laat vouersinkronisering weer loop nadat lêers op ’n ander toestel verander het. Ouer weergawes bly in die berging wanneer ’n lêer vervang word, sodat jy ’n vroeër kopie kan terugkry.</p>
+<p><b>Belangrike kenmerke</b></p>
 <ul>
-<li>Sinkroniseer ’n vouer deur berging wat jy beheer, en hou ouer weergawes wanneer lêers verander.</li>
-<li>Voer prente, video en klank van ’n SD-kaart of ’n kamera in.</li>
-<li>Voer take volgens ’n skedule uit, ook vanaf die konsole.</li>
+<li>Inkrementele rugsteun van gekose vouers, met herstel van ’n vroeër weergawe.</li>
+<li>Belyning van ’n vouer deur berging wat jy bestuur, in lees-, skryf- of tweerigtingmodus.</li>
+<li>Invoer van prente, video en klank vanaf ’n SD-kaart, ’n kameravouer of ’n ander foon.</li>
+<li>Deling van ’n gekose vouer op die plaaslike netwerk met FTPS terwyl ’n taak loop.</li>
+<li>AES-256-enkripsie vir rugsteuninhoud, en enkripsie van wagwoorde wat op die toestel gestoor word.</li>
+<li>’n Skedule vir gekose dae en ’n kloktyd, plus ’n lopie nadat die toestel herbegin.</li>
+<li>Gereedskap om ’n lêer met AES-256 te enkripteer of te ontsyfer, en om Brotli te pers of oop te maak.</li>
 </ul>
-<p>Wagwoorde wat jy stoor, word op die toestel geïnkripteer. Daar is geen rekening, advertensies of telemetrie nie.</p>
-<p>BUtil is oopbron. Sy eie kode is aan die openbare domein gewy. Derdeparty-komponente hou hul eie lisensies.</p>
+<p><b>Ondersteunde berging</b></p>
+<p>Stuur ’n rugsteun, ’n oplaai of vouersinkronisering na ’n plek wat jy reeds bestuur. Elke taak het sy eie bestemming. BUtil het nie ’n eie bediener nodig nie.</p>
+<ul>
+<li>’n Vouer op die toestel, ’n SD-kaart of ’n ander skyf wat jy kies.</li>
+<li>’n NAS oor SMB/CIFS, vir ’n lêerdeling by die huis of kantoor.</li>
+<li>WebDAV, insluitend Nextcloud, ownCloud, Synology en Yandex Disk.</li>
+<li>S3-versoenbare objekberging, insluitend AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO en Huawei OBS.</li>
+<li>NFS, Azure Blob Storage, SFTP en FTPS.</li>
+</ul>
+<p><b>Sekuriteit</b></p>
+<p>Wagwoorde wat jy stoor, word op die toestel geënkripteer. ’n Rugsteuntaak kan lêerinhoud met AES-256 enkripteer voordat dit die foon verlaat. Daar is geen rekening om te registreer nie, geen advertensies nie, en geen telemetrie nie. BUtil vra jou nie om aan te meld nie, en dit verkoop nie ’n wolkplan nie. Jy gebruik ’n skyf, ’n NAS of ’n emmer wat jy reeds vertrou.</p>
+<p><b>Skedulering</b></p>
+<p>Kies die dae en die tyd van die dag. Jy kan ook self ’n taak uit die takelys begin. Android kan ’n geskeduleerde lopie uitstel totdat jy alarms en herinneringe vir BUtil toelaat. ’n Kwota kan beperk hoeveel data een lopie stuur. Wanneer die limiet bereik word, wag die oorblywende lêers vir die volgende lopie. Die takelys wys of die laaste lopie klaar is, gestop het of misluk het, en jy kan die log oopmaak.</p>
+<p><b>Herstel en weergawes</b></p>
+<p>’n Inkrementele rugsteun hou weergawes in die berging wat aan daardie taak behoort. Moenie daardie berging vir ’n ander taak of vir onverwante lêers hergebruik nie. Om te herstel, kies dieselfde berging en dieselfde wagwoord, laai die weergawes en kies die een wat jy wil hê. Sinkronisering kan vorige weergawes ook hou. As dieselfde lêer op twee plekke verander het, word die kopie met die latere wysigingstyd gehou, en die ouer kopie bly beskikbaar om te herstel.</p>
+<p><b>Oopbron</b></p>
+<p>BUtil is oopbron. Sy eie kode is aan die openbare domein toegewy. Derdeparty-komponente hou hul eie lisensies. Jy kan die projek lees en bou. Die bestemmings en die rugsteunberging bly joune as jy ophou om die app te gebruik.</p>
+<p><b>Vir wie dit is</b></p>
+<p>Gebruik BUtil vir rugsteun van foto’s en dokumente, NAS-rugsteun, of belyning sonder verkoperrekening. Dit pas by mense met skyf, NAS of emmer wat op ’n skedule kopieer.</p>

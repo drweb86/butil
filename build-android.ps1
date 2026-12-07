@@ -6,8 +6,9 @@
 #   powershell -File build-android.ps1 -Screenshots
 # -Screenshots builds the English store-capture APK
 # (com.siarheikuchuk.butil.screenshots). It is not a release.
-# Debug APK: Output/butil_android_debug.apk
-# Release APK: Output/butil_<version>_android.apk
+# Debug APK: Output/butil_android_debug.apk (F-Droid flavor)
+# Release: Output/butil_<version>_android.apk (standalone, F-Droid flavor),
+#   android_google.aab, android_rustore.aab, android_huawei.aab
 # Release reads CHANGELOG.md when -VersionName is omitted.
 # Signing uses ANDROID_KEYSTORE_FILE, ANDROID_KEYSTORE_PASSWORD,
 # ANDROID_KEY_ALIAS, and ANDROID_KEY_PASSWORD when they are set.
@@ -110,32 +111,61 @@ $sdkDirProp = ($sdk -replace '\\', '\\') -replace ':', '\:'
 Set-Content -Path (Join-Path $AndroidRoot "local.properties") -Value "sdk.dir=$sdkDirProp" -Encoding ASCII
 
 $apkOutputs = Join-Path $AndroidRoot "app\build\outputs\apk"
+$bundleOutputs = Join-Path $AndroidRoot "app\build\outputs\bundle"
 
 if ($Release -and $Screenshots) {
     throw "-Screenshots is a debug store-capture build and cannot be combined with -Release."
 }
 
-if ($Release) {
-    Invoke-Gradle @("assembleGeneralRelease")
-    $releaseDir = Join-Path $apkOutputs "general\release"
-    $apk = @("app-general-release.apk", "app-general-release-unsigned.apk") |
-        ForEach-Object { Join-Path $releaseDir $_ } |
+function Copy-First($dir, $names, $fileName, $versionedName) {
+    $src = $names |
+        ForEach-Object { Join-Path $dir $_ } |
         Where-Object { Test-Path $_ } |
         Select-Object -First 1
-    $copied = Copy-ToOutput $apk "butil_android.apk"
-    if ($VersionName) {
-        Copy-ToOutput $copied "butil_${VersionName}_android.apk" | Out-Null
+    $copied = Copy-ToOutput $src $fileName
+    if ($VersionName -and $versionedName) {
+        Copy-ToOutput $copied $versionedName | Out-Null
+    }
+    return $copied
+}
+
+if ($Release) {
+    Invoke-Gradle @(
+        "assembleGeneralFdroidRelease",
+        "bundleGeneralRustoreRelease",
+        "bundleChinaPiplPolicyHuaweiRelease",
+        "bundleGeneralGooglePlay"
+    )
+    $copied = Copy-First (Join-Path $apkOutputs "generalFdroid\release") @(
+        "app-general-fdroid-release.apk",
+        "app-general-fdroid-release-unsigned.apk"
+    ) "butil_android.apk" "butil_${VersionName}_android.apk"
+    Copy-First (Join-Path $bundleOutputs "generalGooglePlay") @(
+        "app-general-google-play.aab",
+        "app-general-google-play-unsigned.aab"
+    ) "butil_android_google.aab" "butil_${VersionName}_android_google.aab" | Out-Null
+    Copy-First (Join-Path $bundleOutputs "generalRustoreRelease") @(
+        "app-general-rustore-release.aab",
+        "app-general-rustore-release-unsigned.aab"
+    ) "butil_android_rustore.aab" "butil_${VersionName}_android_rustore.aab" | Out-Null
+    Copy-First (Join-Path $bundleOutputs "chinaPiplPolicyHuaweiRelease") @(
+        "app-chinaPiplPolicy-huawei-release.aab",
+        "app-chinaPiplPolicy-huawei-release-unsigned.aab"
+    ) "butil_android_huawei.aab" "butil_${VersionName}_android_huawei.aab" | Out-Null
+    $mapping = Join-Path $AndroidRoot "app\build\outputs\mapping\generalGooglePlay\mapping.txt"
+    if (Test-Path $mapping) {
+        Copy-ToOutput $mapping "butil_${VersionName}_android_google.mapping.txt" | Out-Null
     }
     $packageId = "com.siarheikuchuk.butil"
 } elseif ($Screenshots) {
     # -Pscreenshots=true rewrites the application id, so it cannot share a Gradle
-    # run with the normal debug build.
-    Invoke-Gradle @("assembleGeneralDebug") @("-Pscreenshots=true")
-    $copied = Copy-ToOutput (Join-Path $apkOutputs "general\debug\app-general-debug.apk") "butil_android_screenshots_debug.apk"
+    # run with the normal debug build. Store images use the F-Droid flavor.
+    Invoke-Gradle @("assembleGeneralFdroidDebug") @("-Pscreenshots=true")
+    $copied = Copy-ToOutput (Join-Path $apkOutputs "generalFdroid\debug\app-general-fdroid-debug.apk") "butil_android_screenshots_debug.apk"
     $packageId = "com.siarheikuchuk.butil.screenshots"
 } else {
-    Invoke-Gradle @("assembleGeneralDebug")
-    $copied = Copy-ToOutput (Join-Path $apkOutputs "general\debug\app-general-debug.apk") "butil_android_debug.apk"
+    Invoke-Gradle @("assembleGeneralFdroidDebug")
+    $copied = Copy-ToOutput (Join-Path $apkOutputs "generalFdroid\debug\app-general-fdroid-debug.apk") "butil_android_debug.apk"
     $packageId = "com.siarheikuchuk.butil"
 }
 

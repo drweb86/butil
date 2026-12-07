@@ -179,4 +179,18 @@
     <string name="trust_port_default">domyślny</string>
     <string name="trust_port_default_22">domyślny (22)</string>
     <string name="trust_cert_warning">Ostrzeżenie parsowania certyfikatu: %1$s</string>
+    <string name="menu_help">Pomoc</string>
+    <string name="menu_rate">Oceń tę aplikację</string>
+    <string name="menu_share">Udostępnij tę aplikację</string>
+    <string name="share_message">BUtil tworzy kopie zapasowe i synchronizuje pliki. Bez konta i bez reklam.\n%1$s</string>
+    <string name="exit_confirm">Czy na pewno chcesz wyjść?</string>
+    <string name="exit_app">Wyjdź</string>
+    <string name="rate_title">Ocenić BUtil?</string>
+    <string name="rate_message">Jeśli ta kopia lub synchronizacja była przydatna, ocena pomaga innym osobom znaleźć aplikację.</string>
+    <string name="rate_now">Oceń</string>
+    <string name="rate_later">Nie teraz</string>
+    <string name="about_open_source">BUtil jest open source. Własny kod jest oddany do domeny publicznej. Składniki innych firm zachowują własne licencje.</string>
+    <string name="help_schedule">Harmonogram</string>
+    <string name="help_privacy">Hasła, które zapisujesz, są szyfrowane na urządzeniu. Nie ma konta, reklam ani telemetrii.</string>
+    <string name="help_more">Jeśli ta strona nie odpowiada na twoje pytanie, strona projektu zawiera kod źródłowy i listę zgłoszeń.</string>
 </resources>

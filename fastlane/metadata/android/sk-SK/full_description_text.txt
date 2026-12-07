@@ -1,13 +1,43 @@
-BUtil zálohuje, synchronizuje a obnovuje súbory. Prírastkové zálohy ukladajú len to, čo sa zmenilo. Deduplikácia ponechá jednu kópiu, keď sa ten istý súbor objaví viackrát.
+BUtil uchováva kópiu priečinkov, ktoré vyberiete, a pomáha udržať poriadok bez založenia účtu. Prírastková záloha ukladá len to, čo sa od predchádzajúceho behu zmenilo, takže neskoršie behy môžu zabrať menej času a odoslať menej údajov. Deduplikácia ponechá jednu kópiu, keď sa ten istý súbor objaví vo viacerých priečinkoch. Keď niečo potrebujete späť, obnovte verziu z úložiska, ktoré ovládate.
 
-Kam súbory smerujú
+Synchronizácia priečinkov drží jeden priečinok v súlade so zdieľaným umiestnením. Použite ju na prenos dokumentov medzi telefónom a počítačom alebo na ten istý priečinok v dvoch telefónoch. Spustite synchronizáciu priečinkov znova, keď sa súbory zmenia na inom zariadení. Staršie verzie zostávajú v úložisku, keď je súbor nahradený, takže možno obnoviť skoršiu kópiu.
 
-Posielajte zálohy do priečinka, na NAS (SMB/CIFS) alebo na WebDAV, úložisko kompatibilné s S3, NFS, Azure Blob, SFTP alebo FTPS.
+Hlavné funkcie
 
-- Synchronizujte priečinok cez úložisko, ktoré ovládate, a uchovávajte staršie verzie, keď sa súbory zmenia.
-- Importujte obrázky, video a zvuk z karty SD alebo z fotoaparátu.
-- Spúšťajte úlohy podľa plánu, aj z konzoly.
+- Prírastková záloha vybraných priečinkov s obnovením skoršej verzie.
+- Synchronizácia priečinka cez úložisko, ktoré ovládate, v režime čítania, zápisu alebo oboma smermi.
+- Import obrázkov, videa a zvuku z karty SD, z priečinka fotoaparátu alebo z iného telefónu.
+- Zdieľanie vybraného priečinka v miestnej sieti cez FTPS, kým úloha beží.
+- Šifrovanie AES-256 obsahu záloh a šifrovanie hesiel uložených v zariadení.
+- Plán pre vybrané dni a čas plus beh po reštarte zariadenia.
+- Nástroje na zašifrovanie alebo dešifrovanie súboru pomocou AES-256 a na kompresiu alebo dekompresiu Brotli.
 
-Heslá, ktoré uložíte, sa v zariadení šifrujú. Nie je tu účet, reklama ani telemetria.
+Podporované úložisko
 
-BUtil je open source. Vlastný kód je venovaný public domain. Komponenty tretích strán si ponechávajú vlastné licencie.
+Odošlite zálohu, nahratie alebo synchronizáciu priečinkov na miesto, ktoré už spravujete. Každá úloha má vlastný cieľ. BUtil nevyžaduje vlastný server.
+
+- Priečinok v zariadení, karta SD alebo iný disk, ktorý vyberiete.
+- NAS cez SMB/CIFS na zdieľanie súborov doma alebo v kancelárii.
+- WebDAV, vrátane Nextcloud, ownCloud, Synology a Yandex Disk.
+- Objektové úložisko kompatibilné s S3, vrátane AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO a Huawei OBS.
+- NFS, Azure Blob Storage, SFTP a FTPS.
+
+Zabezpečenie
+
+Heslá, ktoré uložíte, sa v zariadení šifrujú. Úloha zálohy môže obsah súborov zašifrovať pomocou AES-256 skôr, ako opustia telefón. Nie je tu účet na registráciu, reklama ani telemetria. BUtil nevyžaduje prihlásenie a nepredáva cloudovú tarifu. Používate disk, NAS alebo bucket, ktorému už dôverujete.
+
+Plánovanie
+
+Vyberte dni a dennú dobu. Úlohu môžete spustiť aj zo zoznamu úloh. Android môže odložiť naplánovaný beh, kým nepovolíte budíky a pripomienky pre BUtil. Kvótou možno obmedziť, koľko údajov jeden beh odošle. Po dosiahnutí limitu zvyšné súbory čakajú na ďalší beh. Zoznam úloh ukazuje, či posledný beh skončil, zastavil sa alebo zlyhal, a môžete otvoriť protokol.
+
+Obnova a verzie
+
+Prírastková záloha uchováva verzie v úložisku, ktoré patrí k danej úlohe. Toto úložisko nepoužívajte na inú úlohu ani na nesúvisiace súbory. Na obnovu zvoľte to isté úložisko a to isté heslo, načítajte verzie a vyberte tú, ktorú chcete. Synchronizácia môže uchovať aj predchádzajúce verzie. Ak sa ten istý súbor zmenil na dvoch miestach, zostane kópia s neskorším časom zmeny a staršia zostane k dispozícii na obnovu.
+
+Open source
+
+BUtil je open source. Vlastný kód je venovaný verejnej doméne. Komponenty tretích strán si ponechávajú vlastné licencie. Projekt môžete čítať a zostaviť. Ciele a úložisko záloh zostanú vaše, ak aplikáciu prestanete používať.
+
+Pre koho je
+
+Používajte BUtil na zálohu fotiek a dokumentov, zálohu vybraného priečinka na NAS alebo synchronizáciu, ktorá nezávisí od účtu dodávateľa. Hodí sa ľuďom, ktorí už majú disk, NAS alebo bucket objektového úložiska a chcú, aby telefón kopíroval súbory tam podľa plánu.

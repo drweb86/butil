@@ -188,4 +188,18 @@
     <string name="trust_port_default">подразумевано</string>
     <string name="trust_port_default_22">подразумевано (22)</string>
     <string name="trust_cert_warning">Упозорење при анализи сертификата: %1$s</string>
+    <string name="menu_help">Помоћ</string>
+    <string name="menu_rate">Оцените апликацију</string>
+    <string name="menu_share">Поделите апликацију</string>
+    <string name="share_message">BUtil прави резервне копије и синхронизује датотеке. Нема налога и нема реклама.\n%1$s</string>
+    <string name="exit_confirm">Да ли сте сигурни да желите да изађете?</string>
+    <string name="exit_app">Излаз</string>
+    <string name="rate_title">Оцените BUtil?</string>
+    <string name="rate_message">Ако је ова копија или синхронизација била корисна, оцена помаже другим људима да пронађу апликацију.</string>
+    <string name="rate_now">Оцените</string>
+    <string name="rate_later">Не сада</string>
+    <string name="about_open_source">BUtil је отвореног кода. Сопствени код предат је у јавно власништво. Компоненте трећих страна задржавају сопствене лиценце.</string>
+    <string name="help_schedule">Распоред</string>
+    <string name="help_privacy">Лозинке које сачувате шифрују се на уређају. Нема налога, реклама ни телеметрије.</string>
+    <string name="help_more">Ако ова страница не одговара на питање, страница пројекта има извор и списак проблема.</string>
 </resources>

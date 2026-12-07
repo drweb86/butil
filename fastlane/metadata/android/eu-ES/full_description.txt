@@ -1,10 +1,31 @@
-<p>BUtil-ek fitxategiak babeskopiatu, sinkronizatu eta leheneratzen ditu. Kopia gehigarriek aldatutakoa soilik gordetzen dute. Bikoiztuen kentzeak kopia bakarra uzten du fitxategi bera behin baino gehiagotan agertzen denean.</p>
-<p><b>Fitxategiak nora doazen</b></p>
-<p>Bidali babeskopiak karpeta batera, NAS batera (SMB/CIFS) edo WebDAV, S3 bateragarria, NFS, Azure Blob, SFTP edo FTPS biltegira.</p>
+<p>BUtil-ek aukeratzen dituzun karpeten ordezko kopia gordetzen du, konturik gabe antolatuta egoten laguntzeko. Kopia gehigarriak aurreko exekuziotik aldatutakoa soilik gordetzen du, eta geroko exekuzioek denbora eta datuak aurreztu ditzakete. Bikoiztuen kentzeak kopia bakarra uzten du fitxategi bera hainbat karpetatan dagoenean. Zerbait berreskuratu behar duzunean, leheneratu bertsio bat kontrolatzen duzun biltegitik.</p>
+<p>Karpeten sinkronizazioak karpeta bat leku partekatuarekin lerrokatzen du. Erabili dokumentuak telefono eta ordenagailu artean eramateko, edo karpeta bera bi telefonotan edukitzeko. Exekutatu berriro karpeten sinkronizazioa fitxategiak beste gailu batean aldatzen direnean. Bertsio zaharragoak biltegian geratzen dira fitxategia ordezkatzen denean, eta kopia lehenagokoa berreskura dezakezu.</p>
+<p><b>Ezaugarri nagusiak</b></p>
 <ul>
-<li>Sinkronizatu karpeta bat zuk kontrolatzen duzun biltegi baten bidez, eta gorde bertsio zaharragoak fitxategiak aldatzen direnean.</li>
-<li>Inportatu irudiak, bideoa eta audioa SD txartel edo kamera batetik.</li>
-<li>Exekutatu atazak egutegi baten arabera, kontsolatik ere.</li>
+<li>Hautatutako karpeten kopia gehigarria, bertsio lehenago bat leheneratuta.</li>
+<li>Karpeta baten sinkronizazioa zuk kontrolatzen duzun biltegiaren bidez, irakurketa, idazketa edo bi noranzkoetan.</li>
+<li>Irudi, bideo eta audioaren inportazioa SD txarteletik, kamera-karpetatik edo beste telefono batetik.</li>
+<li>Hautatutako karpeta bat sare lokalean FTPS bidez partekatzea, zeregina exekutatzen ari den bitartean.</li>
+<li>AES-256 enkriptatzea kopiaren edukirako, eta gailuan gordetako pasahitzen enkriptatzea.</li>
+<li>Hautatutako egun eta ordu baterako programazioa, eta exekuzioa gailua berrabiarazi ondoren.</li>
+<li>Fitxategi bat AES-256 bidez enkriptatzeko edo desenkriptatzeko tresnak, eta Brotli konprimitzeko edo deskonprimitzeko.</li>
 </ul>
-<p>Gordetzen dituzun pasahitzak gailuan zifratzen dira. Ez dago konturik, iragarkirik eta telemetriarik.</p>
-<p>BUtil kode irekikoa da. Bere kodea jabari publikora eskainita dago. Hirugarrenen osagaiek beren lizentziak gordetzen dituzte.</p>
+<p><b>Onartutako biltegia</b></p>
+<p>Bidali kopia bat, karga bat edo karpeten sinkronizazioa kudeatzen duzun leku batera. Zeregin bakoitzak helmuga du. BUtil-ek ez du zerbitzari propiorik behar.</p>
+<ul>
+<li>Gailuko karpeta bat, SD txartel bat edo hautatzen duzun beste unitate bat.</li>
+<li>NAS bat SMB/CIFS bidez, etxeko edo bulegoko fitxategi-partekatzerako.</li>
+<li>WebDAV, Nextcloud, ownCloud, Synology eta Yandex Disk barne.</li>
+<li>S3 bateragarria den objektu-biltegia, AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO eta Huawei OBS barne.</li>
+<li>NFS, Azure Blob Storage, SFTP eta FTPS.</li>
+</ul>
+<p><b>Segurtasuna</b></p>
+<p>Gordetzen dituzun pasahitzak gailuan zifratzen dira. Kopia-zereginak fitxategien edukia AES-256 bidez enkripta dezake telefonotik irten aurretik. Ez dago konturik, ez iragarkirik eta ez telemetriarik. BUtil-ek ez dizu saioa hasteko eskatzen eta ez du hodeiko planik saltzen. Fidatzen zaren disko bat, NAS bat edo bucket bat erabiltzen duzu.</p>
+<p><b>Programazioa</b></p>
+<p>Aukeratu egunak eta ordua. Zeregina zerrendatik ere abiaraz dezakezu. Android-ek exekuzioa atzeratu dezake BUtili alarmak eta oroigarriak baimendu arte. Kuotak exekuzio baten datuak mugatzen ditu. Mugan, gainerako fitxategiek hurrengoaren zain egoten dira. Zerrendak erakusten du azkena amaitu, gelditu edo huts egin duen, eta erregistroa ireki dezakezu.</p>
+<p><b>Leheneratzea eta bertsioak</b></p>
+<p>Kopia gehigarriak bertsioak zeregin horren biltegian gordetzen ditu. Ez erabili biltegi hori beste zeregin baterako edo fitxategi arrotzetarako. Leheneratzeko, aukeratu biltegi bera eta pasahitz bera, kargatu bertsioak eta hautatu nahi duzuna. Sinkronizazioak aurreko bertsioak ere gorde ditzake. Fitxategi bera bi lekutan aldatu bada, beranduagoko kopia geratzen da, eta zaharragoa leheneratzeko geratzen da.</p>
+<p><b>Kode irekia</b></p>
+<p>BUtil kode irekikoa da. Bere kodea jabari publikora eskainita dago. Hirugarrenen osagaiek beren lizentziak gordetzen dituzte. Proiektua irakurri eta eraiki dezakezu. Helmugak eta kopien biltegia zureak dira aplikazioa uzten baduzu.</p>
+<p><b>Norentzat den</b></p>
+<p>Erabili BUtil argazki eta dokumentuen kopiarako, karpeta baten NAS kopiarako edo hornitzaile-konturik gabeko sinkronizaziorako. Disko bat, NAS bat edo bucket bat dutenei egokitzen zaie.</p>

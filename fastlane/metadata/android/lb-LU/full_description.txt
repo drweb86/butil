@@ -1,10 +1,31 @@
-<p>BUtil séchert, synchroniséiert a stellt Fichieren erëm hier. Inkrementell Sécherunge späicheren nëmmen dat, wat geännert huet. Deduplizéierung hält eng Kopie, wann déi selwecht Datei méi wéi eemol virkënnt.</p>
-<p><b>Wou d'Fichiere hi ginn</b></p>
-<p>Schéckt Sécherungen an en Dossier, op en NAS (SMB/CIFS) oder op WebDAV, S3-kompatibelen Späicher, NFS, Azure Blob, SFTP oder FTPS.</p>
+<p>BUtil hält eng Extra-Kopie vun den Dossieren, déi dir wielt, a hëlleft Iech Dateien uerdentlech ze halen ouni e Kont unzeleeën. Eng inkrementell Sécherung späichert nëmmen dat, wat zanter dem leschte Laf geännert huet, sou datt spéider Leef Zäit spuere kënnen a manner Donnéeë schécken. Deduplizéierung hält eng Kopie, wann déi selwecht Datei a méi wéi engem Dossier läit. Wann dir eppes zréck braucht, restauréiert eng Versioun aus engem Späicher, deen dir selwer verwalt.</p>
+<p>Dossiersynchroniséierung hält een Dossier mam selwechte Stand wéi eng gemeinsam Plaz. Benotzt se, fir Dokumenter tëscht engem Telefon an engem Computer ze droen, oder fir de selwechte Dossier op zwee Telefonen ze halen. Start Dossiersynchroniséierung erëm, nodeems Dateien op engem aneren Apparat geännert hunn. Eeler Versioune bleiwen am Späicher, wann eng Datei ersat gëtt, sou datt dir eng fréier Kopie zeréckkritt.</p>
+<p><b>Wichteg Funktiounen</b></p>
 <ul>
-<li>Synchroniséiert en Dossier iwwer Späicher, deen Dir kontrolléiert, a hält méi al Versiounen, wann Dateie sech änneren.</li>
-<li>Importéiert Biller, Video an Audio vun enger SD-Kaart oder enger Kamera.</li>
-<li>Féiert Aufgaben no engem Zäitplang aus, och vun der Konsole.</li>
+<li>Inkrementell Sécherung vun ausgewielten Dossieren, mat Restauréierung vun enger fréierer Versioun.</li>
+<li>Ofgläich vun engem Dossier iwwer Späicher, deen dir verwalt, am Lies-, Schreif- oder Zwee-Wee-Modus.</li>
+<li>Import vu Biller, Video an Audio vun enger SD-Kaart, engem Kamera-Dossier oder engem aneren Telefon.</li>
+<li>Deele vun engem ausgewielten Dossier am lokale Reseau mat FTPS, soulaang eng Aufgab leeft.</li>
+<li>AES-256-Verschlësselung fir de Sécherungsinhalt an d'Verschlësselung vu Passwierder, déi um Apparat gespäichert sinn.</li>
+<li>En Zäitplang fir ausgewielte Deeg an eng Auerzäit, plus e Laf nodeems den Apparat nei start.</li>
+<li>Geschier, fir eng Datei mat AES-256 ze verschlësselen oder z'entschlësselen, a fir Brotli ze kompriméieren oder z'entpacken.</li>
 </ul>
-<p>Passwierder, déi Dir späichert, ginn um Apparat verschlësselt. Et gëtt kee Kont, keng Reklamm a keng Telemetrie.</p>
-<p>BUtil ass Open Source. Den eegene Code ass dem Public Domain gewidmet. Komponente vun Drëtt behalen hir eege Lizenzen.</p>
+<p><b>Ënnerstëtzte Späicher</b></p>
+<p>Schéckt eng Sécherung, en Upload oder Dossiersynchroniséierung op eng Plaz, déi dir scho verwalt. All Aufgab huet hiren eegenen Zilort. BUtil brauch kee Server fir sech eleng.</p>
+<ul>
+<li>En Dossier um Apparat, eng SD-Kaart oder en aneren Drive, deen dir wielt.</li>
+<li>En NAS iwwer SMB/CIFS, fir eng Dateideelung doheem oder am Büro.</li>
+<li>WebDAV, dorënner Nextcloud, ownCloud, Synology an Yandex Disk.</li>
+<li>S3-kompatibele Objetspäicher, dorënner AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO an Huawei OBS.</li>
+<li>NFS, Azure Blob Storage, SFTP an FTPS.</li>
+</ul>
+<p><b>Sécherheet</b></p>
+<p>Passwierder ginn um Apparat verschlësselt. Eng Sécherungsaufgab kann den Inhalt mat AES-256 verschlësselen, ier en den Telefon verléisst. Et gëtt kee Kont, keng Reklamm a keng Telemetrie. BUtil freet keng Umeldung a verkeeft kee Cloud-Plang. Dir benotzt eng Disk, en NAS oder e Eemer, deem dir vertraut.</p>
+<p><b>Zäitplang</b></p>
+<p>Wielt d'Deeg an d'Auerzäit. Dir kënnt eng Aufgab aus der Lëscht starten. Android kann e Laf verzögeren, bis dir Alarmer an Erënnerunge fir BUtil erlaabt. Eng Quota kann d'Donnéeë vun engem Laf limitéieren. Um Limitt waarde déi reschtlech Dateien. D'Lëscht weist, ob de leschte Laf fäerdeg, gestoppt oder feelgeschloen ass, an dir kënnt de Log opmaachen.</p>
+<p><b>Restauréierung a Versiounen</b></p>
+<p>Eng inkrementell Sécherung hält Versiounen am Späicher vun där Aufgab. Benotzt dee Späicher net fir eng aner Aufgab oder aner Dateien. Fir ze restauréieren, wielt dee selwechte Späicher an datselwecht Passwuert, luet d'Versiounen a wielt eng. Synchroniséierung kann och al Versiounen halen. Wann déi selwecht Datei op zwou Plaze geännert huet, bleift déi méi spéit Kopie, an déi eeler ass nach do fir ze restauréieren.</p>
+<p><b>Oppene Quell</b></p>
+<p>BUtil huet eng oppe Quell. Säi Code ass dem ëffentlechen Domän gewidmet. Drëtt-Partei-Komponente behalen hir Lizenzen. Lies a bau. Ziler a Späicher bleiwen är, wann dir ophält.</p>
+<p><b>Fir wien</b></p>
+<p>Benotzt BUtil fir Sécherung vu Fotoen, Dokumenter, NAS oder Ofgläich ouni Ubidderkont. Et passt fir Leit mat Disk, NAS oder Eemer an engem Zäitplang.</p>

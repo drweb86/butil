@@ -189,4 +189,18 @@
     <string name="trust_port_default">افتراضي</string>
     <string name="trust_port_default_22">افتراضي (22)</string>
     <string name="trust_cert_warning">تحذير تحليل الشهادة: %1$s</string>
+    <string name="menu_help">مساعدة</string>
+    <string name="menu_rate">قيّم هذا التطبيق</string>
+    <string name="menu_share">شارك هذا التطبيق</string>
+    <string name="share_message">BUtil ينسخ الملفات احتياطيًا ويزامنها. بلا حساب وبلا إعلانات.\n%1$s</string>
+    <string name="exit_confirm">هل تريد الخروج بالتأكيد؟</string>
+    <string name="exit_app">خروج</string>
+    <string name="rate_title">تقييم BUtil؟</string>
+    <string name="rate_message">إذا كان هذا النسخ أو المزامنة مفيدًا، فالتقييم يساعد آخرين على إيجاد التطبيق.</string>
+    <string name="rate_now">قيّم</string>
+    <string name="rate_later">ليس الآن</string>
+    <string name="about_open_source">BUtil مفتوح المصدر. كوده الخاص مُهدى إلى الملك العام. تحتفظ المكوّنات الخارجية بتراخيصها.</string>
+    <string name="help_schedule">الجدول</string>
+    <string name="help_privacy">كلمات المرور التي تحفظها تُشفَّر على الجهاز. لا يوجد حساب، ولا إعلانات، ولا قياس عن بعد.</string>
+    <string name="help_more">إذا لم تُجب هذه الصفحة عن سؤالك، ففي صفحة المشروع المصدر وقائمة المسائل.</string>
 </resources>

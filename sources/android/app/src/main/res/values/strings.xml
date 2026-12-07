@@ -205,4 +205,18 @@
     <string name="trust_port_default">default</string>
     <string name="trust_port_default_22">default (22)</string>
     <string name="trust_cert_warning">Certificate parse warning: %1$s</string>
+    <string name="menu_help">Help</string>
+    <string name="menu_rate">Rate this app</string>
+    <string name="menu_share">Share this app</string>
+    <string name="share_message">BUtil backs up and syncs files. No account and no ads.\n%1$s</string>
+    <string name="exit_confirm">Are you sure you want to exit?</string>
+    <string name="exit_app">Exit</string>
+    <string name="rate_title">Rate BUtil?</string>
+    <string name="rate_message">If this backup or sync was useful, a rating helps other people find the app.</string>
+    <string name="rate_now">Rate</string>
+    <string name="rate_later">Not now</string>
+    <string name="about_open_source">BUtil is open source. Its own code is dedicated to the public domain. Third-party components keep their own licenses.</string>
+    <string name="help_schedule">Schedule</string>
+    <string name="help_privacy">Passwords you save are encrypted on the device. There is no account, no advertising, and no telemetry.</string>
+    <string name="help_more">If this page does not answer your question, the project page has the source and the issue list.</string>
 </resources>

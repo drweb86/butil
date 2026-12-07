@@ -1,10 +1,31 @@
-<p>Mae BUtil yn copïo wrth gefn, yn cydamseru ac yn adfer ffeiliau. Mae copïau cynyddrannol yn cadw dim ond yr hyn a newidiodd. Mae dad-ddyblygu yn cadw un copi pan fydd yr un ffeil yn ymddangos fwy nag unwaith.</p>
-<p><b>I ble mae'r ffeiliau'n mynd</b></p>
-<p>Anfonwch gopïau i ffolder, i NAS (SMB/CIFS), neu i WebDAV, storfa sy'n gydnaws â S3, NFS, Azure Blob, SFTP neu FTPS.</p>
+<p>Mae BUtil yn cadw copi sbâr o'r ffolderi a ddewiswch, ac mae'n helpu i gadw ffeiliau'n drefnus heb greu cyfrif. Mae copi wrth gefn cynyddrannol yn storio dim ond yr hyn a newidiodd ers y rhediad blaenorol, felly gall rhediadau diweddarach arbed amser ac anfon llai o ddata. Mae dad-ddyblygu yn cadw un copi pan fydd yr un ffeil yn ymddangos mewn mwy nag un ffolder. Pan fydd angen rhywbeth yn ôl, adferwch fersiwn o storfa rydych chi'n ei rheoli.</p>
+<p>Mae cydamseru ffolderi yn cadw un ffolder yn unol â lleoliad a rennir. Defnyddiwch ef i gario dogfennau rhwng ffôn a chyfrifiadur, neu i gadw'r un ffolder ar ddau ffôn. Rhedwch cydamseru ffolderi eto ar ôl i ffeiliau newid ar ddyfais arall. Mae fersiynau hŷn yn aros yn y storfa pan gaiff ffeil ei disodli, felly gallwch adfer copi cynharach.</p>
+<p><b>Nodweddion allweddol</b></p>
 <ul>
-<li>Cydamserwch ffolder drwy storfa rydych chi'n ei rheoli, a chadwch fersiynau hŷn pan fydd ffeiliau'n newid.</li>
-<li>Mewnforiwch luniau, fideo a sain o gerdyn SD neu gamera.</li>
-<li>Rhedeg tasgau ar amserlen, gan gynnwys o'r consol.</li>
+<li>Copi wrth gefn cynyddrannol o ffolderi a ddewiswyd, gydag adfer fersiwn gynharach.</li>
+<li>Alinio ffolder drwy storfa rydych chi'n ei rheoli, yn y modd darllen, ysgrifennu neu ddau gyfeiriad.</li>
+<li>Mewnforio lluniau, fideo a sain o gerdyn SD, ffolder camera neu ffôn arall.</li>
+<li>Rhannu ffolder a ddewiswyd ar y rhwydwaith lleol gyda FTPS tra bo tasg yn rhedeg.</li>
+<li>Amgryptio AES-256 ar gyfer cynnwys y copi wrth gefn, ac amgryptio cyfrineiriau a gedwir ar y ddyfais.</li>
+<li>Amserlen ar gyfer dyddiau a ddewiswyd ac amser cloc, ynghyd â rhediad ar ôl i'r ddyfais ailgychwyn.</li>
+<li>Offer i amgryptio neu ddadgryptio ffeil gydag AES-256, ac i gywasgu neu ddatgywasgu Brotli.</li>
 </ul>
-<p>Mae cyfrineiriau rydych chi'n eu cadw yn cael eu hamgryptio ar y ddyfais. Does dim cyfrif, dim hysbysebion a dim telemetreg.</p>
-<p>Mae BUtil yn god agored. Mae ei god ei hun wedi'i gysegru i'r parth cyhoeddus. Mae cydrannau trydydd parti yn cadw eu trwyddedau eu hunain.</p>
+<p><b>Storfa a gefnogir</b></p>
+<p>Anfonwch gopi wrth gefn, uwchlwythiad neu cydamseru ffolderi i le rydych chi eisoes yn ei reoli. Mae gan bob tasg ei chyrchfan ei hun. Nid oes angen gweinydd ei hun ar BUtil.</p>
+<ul>
+<li>Ffolder ar y ddyfais, cerdyn SD neu yriant arall a ddewiswch.</li>
+<li>NAS dros SMB/CIFS, ar gyfer rhannu ffeiliau gartref neu yn y swyddfa.</li>
+<li>WebDAV, gan gynnwys Nextcloud, ownCloud, Synology ac Yandex Disk.</li>
+<li>Storfa gwrthrychau sy'n gydnaws ag S3, gan gynnwys AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO a Huawei OBS.</li>
+<li>NFS, Azure Blob Storage, SFTP ac FTPS.</li>
+</ul>
+<p><b>Diogelwch</b></p>
+<p>Mae cyfrineiriau a gadwch yn cael eu hamgryptio ar y ddyfais. Gall tasg copi wrth gefn amgryptio cynnwys ffeiliau gydag AES-256 cyn iddynt adael y ffôn. Nid oes cyfrif i'w gofrestru, nid oes hysbysebion, ac nid oes telemetreg. Nid yw BUtil yn gofyn i chi fewngofnodi, ac nid yw'n gwerthu cynllun cwmwl. Rydych chi'n defnyddio disg, NAS neu fwced rydych chi eisoes yn ymddiried ynddo.</p>
+<p><b>Amserlennu</b></p>
+<p>Dewiswch y dyddiau a'r amser. Gallwch ddechrau tasg o'r rhestr. Gall Android oedi rhediad nes i chi ganiatáu larymau ac atgoffion ar gyfer BUtil. Gall cwota gyfyngu ar ddata un rhediad. Ar y terfyn, mae'r gweddill yn aros. Mae'r rhestr yn dangos a orffennodd, a stopiodd neu a fethodd y rhediad diwethaf, a gallwch agor y lòg.</p>
+<p><b>Adfer a fersiynau</b></p>
+<p>Mae copi wrth gefn cynyddrannol yn cadw fersiynau yn storfa'r dasg honno. Peidiwch ag ailddefnyddio'r storfa honno ar gyfer tasg arall neu ffeiliau eraill. I adfer, dewiswch yr un storfa a'r un cyfrinair, llwythwch y fersiynau a dewiswch un. Gall cydamseru gadw hen fersiynau. Os newidiodd yr un ffeil mewn dau le, cedwir y copi diweddaraf, ac mae'r hŷn ar gael i'w adfer.</p>
+<p><b>Cod agored</b></p>
+<p>Mae BUtil yn god agored. Mae ei god wedi'i gyflwyno i'r parth cyhoeddus. Mae cydrannau trydydd parti yn cadw eu trwyddedau. Gallwch ddarllen y prosiect a'i adeiladu. Mae cyrchfannau a storfa'n aros yn eiddo i chi os rhoddwch y gorau i'r ap.</p>
+<p><b>Ar gyfer pwy</b></p>
+<p>Defnyddiwch BUtil ar gyfer copi o luniau a dogfennau, copi NAS o ffolder, neu aliniad heb gyfrif gwerthwr. Mae'n addas i bobl â disg, NAS neu fwced sydd am i'r ffôn gopïo ffeiliau ar amserlen.</p>

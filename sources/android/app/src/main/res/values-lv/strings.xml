@@ -191,4 +191,18 @@
     <string name="trust_port_default">noklusējuma</string>
     <string name="trust_port_default_22">noklusējuma (22)</string>
     <string name="trust_cert_warning">Sertifikāta analīzes brīdinājums: %1$s</string>
+    <string name="menu_help">Palīdzība</string>
+    <string name="menu_rate">Novērtēt šo lietotni</string>
+    <string name="menu_share">Kopīgot šo lietotni</string>
+    <string name="share_message">BUtil dublē un sinhronizē failus. Bez konta un bez reklāmām.\n%1$s</string>
+    <string name="exit_confirm">Vai tiešām vēlaties iziet?</string>
+    <string name="exit_app">Iziet</string>
+    <string name="rate_title">Vai novērtēt BUtil?</string>
+    <string name="rate_message">Ja šis dublējums vai sinhronizācija bija noderīga, novērtējums palīdz citiem cilvēkiem atrast lietotni.</string>
+    <string name="rate_now">Novērtēt</string>
+    <string name="rate_later">Ne tagad</string>
+    <string name="about_open_source">BUtil ir atvērtais pirmkods. Paša kods ir veltīts publiskajam domēnam. Trešo pušu komponenti patur savas licences.</string>
+    <string name="help_schedule">Grafiks</string>
+    <string name="help_privacy">Saglabātās paroles tiek šifrētas ierīcē. Nav konta, reklāmas un telemetrijas.</string>
+    <string name="help_more">Ja šī lapa neatbild uz jautājumu, projekta lapā ir pirmkods un problēmu saraksts.</string>
 </resources>

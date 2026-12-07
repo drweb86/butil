@@ -187,4 +187,18 @@
     <string name="trust_port_default">デフォルト</string>
     <string name="trust_port_default_22">デフォルト (22)</string>
     <string name="trust_cert_warning">証明書解析警告: %1$s</string>
+    <string name="menu_help">ヘルプ</string>
+    <string name="menu_rate">このアプリを評価</string>
+    <string name="menu_share">このアプリを共有</string>
+    <string name="share_message">BUtil はファイルをバックアップし、同期します。アカウントも広告もありません。\n%1$s</string>
+    <string name="exit_confirm">終了してもよろしいですか？</string>
+    <string name="exit_app">終了</string>
+    <string name="rate_title">BUtil を評価しますか？</string>
+    <string name="rate_message">このバックアップまたは同期が役に立った場合、評価は他の人がアプリを見つける助けになります。</string>
+    <string name="rate_now">評価</string>
+    <string name="rate_later">今はしない</string>
+    <string name="about_open_source">BUtil はオープンソースです。独自のコードはパブリックドメインに捧げられています。第三者の部品はそれぞれのライセンスのままです。</string>
+    <string name="help_schedule">スケジュール</string>
+    <string name="help_privacy">保存したパスワードは端末上で暗号化されます。アカウントも、広告も、テレメトリもありません。</string>
+    <string name="help_more">このページで疑問が解消しない場合、プロジェクトページにソースと課題一覧があります。</string>
 </resources>

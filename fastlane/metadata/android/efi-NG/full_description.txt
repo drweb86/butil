@@ -1,10 +1,31 @@
-<p>BUtil enam backup, sync ndien fiak mme file. Backup se osụhọde enim ndien se ekpụhọde. Deduplication enim kiet ke ini file kiet owụt akan ini kiet.</p>
-<p><b>Mme file ẹka mmọñ</b></p>
-<p>Dọn backup ka folder, NAS (SMB/CIFS), me WebDAV, storage se eyomde ye S3, NFS, Azure Blob, SFTP me FTPS.</p>
+<p>BUtil enim kopy enwen ke mme folder se afo asatde, onyụn̄ n̄wam fi ndinam mme file eyene usụn̄ ke ini afo mibọhọ account. Incremental backup enim kpọt se ekpụhọde oto ini akpatre, ntre ini enwen ekeme ndi bọk ini onyụn̄ dọn̄ data ekpri. Deduplication enim kopy kiet ke ini file kiet odude ke folder efen. Ke ini afo oyomde n̄kpọ edem, fiak version kiet oto storage se afo anamde enye.</p>
+<p>Ndinam folder ukem enem folder kiet ye ebiet ekemde. Kama enye ndi sio mme nwed oto phone ka computer, midighe ndinim folder kiet ke phone iba. Nam ndinam folder ukem ini kiet eken ke ini mme file ema ekpụhọ ke defais enwen. Mme version akpa ediduñ ke storage ke ini ema ekpụhọ file, ntre afo ekeme ndi fiak kopy se ekebede.</p>
+<p><b>Mme n̄kpọ akpan</b></p>
 <ul>
-<li>Sync folder nto storage se afo akara, nyụn̄ nim mme version akpa ke ini file ẹkpụhọde.</li>
-<li>Dat ndise, video ye uyo nto SD card me camera.</li>
-<li>Nam utom ke edinam, ye nto console.</li>
+<li>Incremental backup ke mme folder se esatde, ye ndifiak version se ekebede.</li>
+<li>Ndinam folder kiet ye storage se afo anamde, ke mode edikot, ediwet midighe usụn̄ iba.</li>
+<li>Import mme ndise, video ye audio oto SD card, folder camera midighe phone enwen.</li>
+<li>Buana folder se esatde ke network fo ye FTPS ke ini utom asụhọde.</li>
+<li>AES-256 encryption ke n̄kpọ backup, ye encryption ke mme password se enim ke defais.</li>
+<li>Schedule ke mme usen se esatde ye ini kiet, ye ndinam ke ini defais ema tọn̄ọ.</li>
+<li>Mme n̄kpọ-utom ndi encrypt midighe decrypt file ye AES-256, ndien ndi compress midighe decompress Brotli.</li>
 </ul>
-<p>Mme password emi afo enimde ẹkọd ke defais. Account ibaha, advert ibaha, telemetry ibaha.</p>
-<p>BUtil edi open source. Code esie enọ public domain. Mme part n̄ka enwen ẹnim license mmọ.</p>
+<p><b>Storage se enyimede</b></p>
+<p>Dọn̄ backup, upload midighe ndinam folder ukem ka ebiet se afo anamde tutu idahaemi. Utom kiet ekiet enyene ebiet esie. BUtil iyomke server esie.</p>
+<ul>
+<li>Folder ke defais, SD card midighe drive enwen se afo asatde.</li>
+<li>NAS ke SMB/CIFS, ndi buana file ke ufọk midighe office.</li>
+<li>WebDAV, nte Nextcloud, ownCloud, Synology ye Yandex Disk.</li>
+<li>Object storage se eyene S3, nte AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO ye Huawei OBS.</li>
+<li>NFS, Azure Blob Storage, SFTP ye FTPS.</li>
+</ul>
+<p><b>Ukpeme</b></p>
+<p>Mme password se afo enimde eye encrypt ke defais. Utom backup ekeme ndi encrypt n̄kpọ file ye AES-256 mbemiso mmọ oworo phone. Account ndi register iduhe, advertisement iduhe, ndien telemetry iduhe. BUtil iyomke fi ndi sign in, onyụn̄ iyakke cloud plan. Afo kama disk, NAS midighe bucket se afo enịmde idem.</p>
+<p><b>Schedule</b></p>
+<p>Sat mme usen ye ini usen. Afo ekeme n̄ko ndi tọn̄ọ utom oto list utom. Android ekeme ndi biọkọ utom se edọn̄ọde tutu afo ayak alarm ye mme anditi ono BUtil. Quota ekeme ndi biọkọ data se utom kiet edọn̄de. Ke ini ema ekesim limit, mme file enwen ekpọn̄ ini enwen. List utom owut mme akpatre ema okure, etre midighe ikaha, ndien afo ekeme ndi kubode log.</p>
+<p><b>Ndifiak ye mme version</b></p>
+<p>Incremental backup enim mme version ke storage utom oro. Ku kama storage oro ke utom enwen midighe mme file se inyeneke ufọn. Ndifiak, sat storage kiet ye password kiet, load mme version ndien sat se afo oyomde. Sync ekeme ndinim mme version se ekebede n̄ko. Edieke file kiet ekpụhọde ke ebiet iba, kopy se enyenede ini ekpụhọde akpatre eyedụn̄, ndien kopy akpa ediduñ ndifiak.</p>
+<p><b>Open source</b></p>
+<p>BUtil edi open source. Code esie eye enọ public domain. Mme n̄kpọ mbon enwen enim license mmọ. Afo ekeme ndikot project onyụn̄ nam enye. Mme ebiet ye storage backup ediduñ nnyin edieke afo etre ndikama app.</p>
+<p><b>Abaña anie</b></p>
+<p>Kama BUtil ndinam backup mme ndise ye mme nwed, backup NAS ke folder se esatde, midighe ndinam se inyeneke account vendor. Enye enem mbon se enyenede disk, NAS midighe bucket object storage, se oyomde phone ekopy mme file do ke schedule.</p>

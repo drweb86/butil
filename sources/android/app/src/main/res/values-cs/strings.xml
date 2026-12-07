@@ -183,4 +183,18 @@
     <string name="trust_port_default">výchozí</string>
     <string name="trust_port_default_22">výchozí (22)</string>
     <string name="trust_cert_warning">Varování při analýze certifikátu: %1$s</string>
+    <string name="menu_help">Nápověda</string>
+    <string name="menu_rate">Ohodnotit tuto aplikaci</string>
+    <string name="menu_share">Sdílet tuto aplikaci</string>
+    <string name="share_message">BUtil zálohuje a synchronizuje soubory. Bez účtu a bez reklam.\n%1$s</string>
+    <string name="exit_confirm">Opravdu chcete skončit?</string>
+    <string name="exit_app">Ukončit</string>
+    <string name="rate_title">Ohodnotit BUtil?</string>
+    <string name="rate_message">Pokud byla tato záloha nebo synchronizace užitečná, hodnocení pomůže dalším lidem aplikaci najít.</string>
+    <string name="rate_now">Ohodnotit</string>
+    <string name="rate_later">Teď ne</string>
+    <string name="about_open_source">BUtil je open source. Vlastní kód je věnován veřejné doméně. Komponenty třetích stran si ponechávají vlastní licence.</string>
+    <string name="help_schedule">Plán</string>
+    <string name="help_privacy">Hesla, která uložíte, se na zařízení šifrují. Není tu účet, reklama ani telemetrie.</string>
+    <string name="help_more">Pokud tato stránka neodpoví na vaši otázku, stránka projektu obsahuje zdrojový kód a seznam problémů.</string>
 </resources>

@@ -1,13 +1,43 @@
-BUtil dey back up, sync, and restore files. Incremental backup dey keep only wetin change. Deduplication dey leave one copy when the same file show more than once.
+BUtil dey keep extra copy of di folders wey you choose, and e dey help you arrange files without to open account. Incremental backup dey store only wetin don change since di last run, so later runs fit save time and send less data. Deduplication dey keep one copy when di same file show for more than one folder. When you need something back, restore one version from storage wey you dey manage.
 
-Where the files dey go
+Make di folders match dey keep one folder with di same level as one shared place. Use am to carry documents between phone and computer, or to keep di same folder for two phones. Do make di folders match again after files change for another device. Old versions go still dey for storage when file don replace, so you fit collect earlier copy.
 
-Send backup go folder, NAS (SMB/CIFS), or WebDAV, S3-compatible storage, NFS, Azure Blob, SFTP, or FTPS.
+Main things
 
-- Sync folder through storage wey you control, and keep older versions when files change.
-- Import pictures, video, and audio from SD card or camera.
-- Run tasks on schedule, including from the console.
+- Incremental backup of folders wey you choose, with restore of earlier version.
+- To line one folder through storage wey you dey manage, for read, write, or two-way mode.
+- Import of pictures, video, and audio from SD card, camera folder, or another phone.
+- Sharing of one folder wey you choose for local network with FTPS while task dey run.
+- AES-256 encryption for backup contents, and encryption of passwords wey you save for di device.
+- Schedule for days wey you choose and one clock time, plus run after di device restart.
+- Tools to encrypt or decrypt file with AES-256, and to compress or decompress Brotli.
 
-Passwords wey you save dey encrypted for the device. No account, no advert, and no telemetry.
+Storage wey e support
 
-BUtil na open source. E own code don go public domain. Third-party parts still keep their own licenses.
+Send backup, upload, or make di folders match go place wey you don dey manage. Each task get im own destination. BUtil no need server wey be im own.
+
+- Folder for di device, SD card, or another drive wey you choose.
+- NAS over SMB/CIFS, for home or office file share.
+- WebDAV, including Nextcloud, ownCloud, Synology, and Yandex Disk.
+- S3-compatible object storage, including AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, and Huawei OBS.
+- NFS, Azure Blob Storage, SFTP, and FTPS.
+
+Security
+
+Passwords wey you save dey encrypted for di device. Backup task fit encrypt file contents with AES-256 before dem leave di phone. No account to register, no advertising, and no telemetry. BUtil no go ask you to sign in, and e no dey sell cloud plan. You dey use disk, NAS, or bucket wey you don trust.
+
+Schedule
+
+Choose di days and di time of day. You fit also start task yourself from di task list. Android fit delay scheduled run until you allow alarms and reminders for BUtil. Quota fit limit how much data one run go send. When di limit reach, di files wey remain go wait for di next run. Di task list dey show whether di last run finish, stop, or fail, and you fit open di log.
+
+Restore and versions
+
+Incremental backup dey keep versions for di storage wey belong to dat task. No use dat storage again for another task or for files wey no relate. To restore, choose di same storage and di same password, load di versions, and pick di one wey you want. Sync fit keep previous versions too. If di same file change for two places, di copy with later modification time go stay, and di older copy go still dey to restore.
+
+Open source
+
+BUtil na open source. Im own code dey dedicated to di public domain. Third-party components go keep their own licenses. You fit read di project and build am. Di destinations and di backup storage go still be your own if you stop to use di app.
+
+Who e be for
+
+Use BUtil for file backup of photos and documents, NAS backup of one folder wey you choose, or lining wey no depend on vendor account. E fit people wey don get disk, NAS, or object-storage bucket and wan make di phone copy files there on schedule.

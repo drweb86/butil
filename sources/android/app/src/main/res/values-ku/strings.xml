@@ -187,4 +187,18 @@
     <string name="trust_port_default">standard</string>
     <string name="trust_port_default_22">standard (22)</string>
     <string name="trust_cert_warning">Hişyariya parskirina sertîfîkayê: %1$s</string>
+    <string name="menu_help">Alîkarî</string>
+    <string name="menu_rate">Vê sepanê binirxîne</string>
+    <string name="menu_share">Vê sepanê parve bike</string>
+    <string name="share_message">BUtil pelan hilîne û hevdem dike. Hesab tune ye û reklam tune ye.\n%1$s</string>
+    <string name="exit_confirm">Tu bawer î ku dixwazî derkevî?</string>
+    <string name="exit_app">Derketin</string>
+    <string name="rate_title">BUtil binirxîne?</string>
+    <string name="rate_message">Heke ev hilanîn an hevdemkirin bikêr bû, nirxandin alîkariya kesên din dike ku sepanê bibînin.</string>
+    <string name="rate_now">Binirxîne</string>
+    <string name="rate_later">Ne niha</string>
+    <string name="about_open_source">BUtil çavkaniya vekirî ye. Koda wê ya xwe ji qada giştî re hatiye diyarkirin. Parçeyên aliyê sêyem lîsansên xwe diparêzin.</string>
+    <string name="help_schedule">Plankirin</string>
+    <string name="help_privacy">Şîfreyên ku hûn tomar dikin li ser amûrê tên şîfrekirin. Hesab tune ye, reklam tune ye, û telemetrî tune ye.</string>
+    <string name="help_more">Heke ev rûpel bersiva pirsa we nade, li rûpela projeyê çavkanî û lîsteya pirsgirêkan hene.</string>
 </resources>

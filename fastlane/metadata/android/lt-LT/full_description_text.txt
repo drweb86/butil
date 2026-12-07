@@ -1,13 +1,43 @@
-BUtil kuria atsargines kopijas, sinchronizuoja ir atkuria failus. Prieauginės kopijos saugo tik tai, kas pasikeitė. Pasikartojimų šalinimas palieka vieną kopiją, kai tas pats failas pasitaiko daugiau nei kartą.
+BUtil saugo pasirinktų aplankų atsarginę kopiją ir padeda išlikti tvarkingiems nekuriant paskyros. Prieauginė kopija saugo tik tai, kas pasikeitė nuo ankstesnio vykdymo, todėl vėlesni vykdymai gali sutaupyti laiko ir siųsti mažiau duomenų. Pasikartojimų šalinimas palieka vieną kopiją, kai tas pats failas pasirodo daugiau nei viename aplanke. Kai ko nors vėl prireikia, atkurkite versiją iš saugyklos, kurią valdote.
 
-Kur siunčiami failai
+Aplankų sinchronizavimas laiko vieną aplanką sutapdintą su bendra vieta. Naudokite jį dokumentams nešti tarp telefono ir kompiuterio arba tam pačiam aplankui laikyti dviejuose telefonuose. Vėl paleiskite aplankų sinchronizavimą, kai failai pasikeičia kitame įrenginyje. Senesnės versijos lieka saugykloje, kai failas pakeičiamas, todėl galite atgauti ankstesnę kopiją.
 
-Siųskite kopijas į aplanką, į NAS (SMB/CIFS) arba į WebDAV, su S3 suderinamą saugyklą, NFS, Azure Blob, SFTP ar FTPS.
+Pagrindinės funkcijos
 
-- Sinchronizuokite aplanką per saugyklą, kurią valdote, ir laikykite senesnes versijas, kai failai keičiasi.
-- Importuokite vaizdus, vaizdo įrašus ir garsą iš SD kortelės ar fotoaparato.
-- Vykdykite užduotis pagal tvarkaraštį, taip pat iš konsolės.
+- Pasirinktų aplankų prieauginė kopija ir ankstesnės versijos atkūrimas.
+- Aplanko sinchronizavimas per saugyklą, kurią valdote, skaitymo, rašymo arba abiem kryptimis.
+- Vaizdų, vaizdo įrašų ir garso importas iš SD kortelės, fotoaparato aplanko ar kito telefono.
+- Pasirinkto aplanko bendrinimas vietiniame tinkle per FTPS, kol užduotis vykdoma.
+- AES-256 šifravimas kopijos turiniui ir įrenginyje įrašytų slaptažodžių šifravimas.
+- Tvarkaraštis pasirinktoms dienoms ir valandai, taip pat vykdymas iš naujo paleidus įrenginį.
+- Įrankiai failui šifruoti arba iššifruoti su AES-256 ir Brotli glaudinti arba išglaudinti.
 
-Įrašyti slaptažodžiai šifruojami įrenginyje. Nėra paskyros, reklamos ir telemetrijos.
+Palaikoma saugykla
 
-BUtil yra atvirojo kodo. Nuosavas kodas skirtas viešajai sričiai. Trečiųjų šalių komponentai išlaiko savo licencijas.
+Siųskite kopiją, įkėlimą arba aplankų sinchronizavimą į vietą, kurią jau tvarkote. Kiekviena užduotis turi savo paskirties vietą. BUtil nereikalauja savo serverio.
+
+- Aplankas įrenginyje, SD kortelė arba kitas diskas, kurį pasirenkate.
+- NAS per SMB/CIFS, namų arba biuro failų bendrinimui.
+- WebDAV, įskaitant Nextcloud, ownCloud, Synology ir Yandex Disk.
+- Su S3 suderinama objektų saugykla, įskaitant AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO ir Huawei OBS.
+- NFS, Azure Blob Storage, SFTP ir FTPS.
+
+Saugumas
+
+Įrašyti slaptažodžiai šifruojami įrenginyje. Kopijos užduotis gali šifruoti failų turinį su AES-256 prieš jiems paliekant telefoną. Nėra paskyros registracijai, nėra reklamos ir nėra telemetrijos. BUtil neprašo prisijungti ir neparduoda debesijos plano. Naudojate diską, NAS arba bucket, kuriuo jau pasitikite.
+
+Tvarkaraštis
+
+Pasirinkite dienas ir paros laiką. Užduotį galite paleisti ir patys iš užduočių sąrašo. Android gali atidėti suplanuotą vykdymą, kol leisite BUtil žadintuvus ir priminimus. Kvota gali riboti, kiek duomenų vienas vykdymas siunčia. Pasiekus ribą, likę failai laukia kito vykdymo. Užduočių sąrašas rodo, ar paskutinis vykdymas baigėsi, sustojo, ar nepavyko, ir galite atidaryti žurnalą.
+
+Atkūrimas ir versijos
+
+Prieauginė kopija laiko versijas tos užduoties saugykloje. Nenaudokite tos saugyklos kitai užduočiai ar nesusijusiems failams. Norėdami atkurti, pasirinkite tą pačią saugyklą ir tą patį slaptažodį, įkelkite versijas ir išsirinkite norimą. Sinchronizavimas taip pat gali laikyti ankstesnes versijas. Jei tas pats failas pasikeitė dviejose vietose, paliekama kopija su vėlesniu keitimo laiku, o senesnė lieka prieinama atkurti.
+
+Atvirasis kodas
+
+BUtil yra atvirojo kodo. Nuosavas kodas skirtas viešajai sričiai. Trečiųjų šalių komponentai išlaiko savo licencijas. Projektą galite skaityti ir sukurti. Paskirties vietos ir kopijų saugykla lieka jūsų, jei nustosite naudoti programą.
+
+Kam skirta
+
+Naudokite BUtil nuotraukų ir dokumentų failų kopijai, pasirinkto aplanko NAS kopijai arba sinchronizavimui, kuris nepriklauso nuo teikėjo paskyros. Tinka žmonėms, kurie jau turi diską, NAS arba objektų saugyklos bucket ir nori, kad telefonas kopijuotų failus ten pagal tvarkaraštį.

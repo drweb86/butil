@@ -1,10 +1,31 @@
-<p>BUtil mencadangkan, menyinkronkan, dan memulihkan berkas. Cadangan inkremental hanya menyimpan yang berubah. Deduplikasi menyisakan satu salinan bila berkas yang sama muncul lebih dari sekali.</p>
-<p><b>Ke mana berkas pergi</b></p>
-<p>Kirim cadangan ke folder, NAS (SMB/CIFS), atau ke WebDAV, penyimpanan yang kompatibel dengan S3, NFS, Azure Blob, SFTP, atau FTPS.</p>
+<p>BUtil menyimpan salinan folder yang Anda pilih dan membantu merapikan berkas tanpa membuat akun. Cadangan inkremental hanya menyimpan yang berubah sejak eksekusi sebelumnya, jadi eksekusi berikutnya menghemat waktu dan mengirim lebih sedikit data. Deduplikasi menyisakan satu salinan bila berkas yang sama muncul di lebih dari satu folder. Untuk mengambil kembali, pulihkan versi dari penyimpanan yang Anda kendalikan.</p>
+<p>Sebuah sinkronisasi folder menjaga satu folder selaras dengan lokasi bersama. Gunakan untuk membawa dokumen antara ponsel dan komputer, atau menjaga folder yang sama di dua ponsel. Jalankan sinkronisasi folder lagi setelah berkas berubah di perangkat lain. Versi lebih lama tetap di penyimpanan saat berkas diganti, sehingga salinan lebih awal dapat diambil kembali.</p>
+<p><b>Fitur utama</b></p>
 <ul>
-<li>Sinkronkan folder lewat penyimpanan yang Anda kendalikan, dan simpan versi lama saat berkas berubah.</li>
-<li>Impor gambar, video, dan audio dari kartu SD atau kamera.</li>
-<li>Jalankan tugas sesuai jadwal, termasuk dari konsol.</li>
+<li>Cadangan inkremental folder terpilih, dengan pemulihan versi lebih awal.</li>
+<li>Sinkronisasi sebuah folder lewat penyimpanan yang Anda kendalikan, mode baca, tulis, atau dua arah.</li>
+<li>Impor gambar, video, dan audio dari kartu SD, folder kamera, atau ponsel lain.</li>
+<li>Berbagi folder terpilih di jaringan lokal dengan FTPS selagi tugas berjalan.</li>
+<li>Enkripsi AES-256 untuk isi cadangan, dan enkripsi kata sandi yang disimpan di perangkat.</li>
+<li>Jadwal untuk hari terpilih dan satu jam, serta eksekusi setelah perangkat dimulai ulang.</li>
+<li>Alat untuk mengenkripsi atau mendekripsi berkas dengan AES-256, serta mengompresi atau mendekompresi Brotli.</li>
 </ul>
-<p>Kata sandi yang Anda simpan dienkripsi di perangkat. Tidak ada akun, iklan, dan telemetri.</p>
-<p>BUtil adalah sumber terbuka. Kodenya sendiri dipersembahkan ke domain publik. Komponen pihak ketiga tetap memakai lisensinya.</p>
+<p><b>Penyimpanan yang didukung</b></p>
+<p>Kirim cadangan, unggahan, atau sinkronisasi folder ke tempat yang sudah Anda kelola. Setiap tugas punya tujuan sendiri. BUtil tidak membutuhkan server sendiri.</p>
+<ul>
+<li>Folder di perangkat, kartu SD, atau drive lain yang Anda pilih.</li>
+<li>NAS lewat SMB/CIFS, untuk berbagi berkas di rumah atau di kantor.</li>
+<li>WebDAV, termasuk Nextcloud, ownCloud, Synology, dan Yandex Disk.</li>
+<li>Penyimpanan objek yang kompatibel dengan S3, termasuk AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, dan Huawei OBS.</li>
+<li>NFS, Azure Blob Storage, SFTP, dan FTPS.</li>
+</ul>
+<p><b>Keamanan</b></p>
+<p>Kata sandi yang Anda simpan dienkripsi di perangkat. Tugas cadangan dapat mengenkripsi isi berkas dengan AES-256 sebelum berkas meninggalkan ponsel. Tidak ada akun, tidak ada iklan, dan tidak ada telemetri. BUtil tidak meminta Anda masuk dan tidak menjual paket awan. Anda memakai disk, NAS, atau bucket yang sudah dipercaya.</p>
+<p><b>Jadwal</b></p>
+<p>Pilih hari dan waktu. Tugas juga dapat dimulai dari daftar tugas. Android dapat menunda jadwal sampai Anda mengizinkan alarm dan pengingat untuk BUtil. Batas dapat membatasi data yang dikirim satu eksekusi. Setelah batas tercapai, berkas sisanya menunggu eksekusi berikutnya. Daftar tugas menunjukkan apakah eksekusi terakhir selesai, berhenti, atau gagal, dan log dapat dibuka.</p>
+<p><b>Pemulihan dan versi</b></p>
+<p>Cadangan inkremental menyimpan versi di penyimpanan milik tugas itu. Jangan memakai ulang penyimpanan itu untuk tugas lain atau berkas yang tidak terkait. Untuk memulihkan, pilih penyimpanan dan kata sandi yang sama, muat versi, lalu pilih yang diinginkan. Sinkronisasi juga dapat menyimpan versi sebelumnya. Jika berkas yang sama berubah di dua tempat, salinan dengan waktu perubahan lebih akhir disimpan, dan salinan lebih lama tetap dapat dipulihkan.</p>
+<p><b>Sumber terbuka</b></p>
+<p>BUtil adalah sumber terbuka. Kode miliknya dipersembahkan ke domain publik. Komponen pihak ketiga tetap memakai lisensinya sendiri. Anda dapat membaca proyek dan membangunnya. Tujuan dan penyimpanan cadangan tetap milik Anda bila Anda berhenti memakai aplikasi.</p>
+<p><b>Untuk siapa</b></p>
+<p>Pakai BUtil untuk cadangan berkas foto dan dokumen, cadangan NAS folder terpilih, atau sinkronisasi tanpa akun penyedia. Cocok bagi orang yang punya disk, NAS, atau bucket dan ingin ponsel menyalin berkas ke sana.</p>

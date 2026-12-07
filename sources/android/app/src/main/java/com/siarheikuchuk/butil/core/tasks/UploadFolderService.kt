@@ -66,18 +66,18 @@ class UploadFolderService : Service() {
                 if (error == null) {
                     store.writeStatus(name, "Finished successfully.")
                     note(runLog, "Upload finished.")
-                    UploadRunLog.mark(false)
+                    UploadRunLog.mark(succeeded = true)
                 } else {
                     store.writeStatus(name, error)
                     note(runLog, error)
-                    UploadRunLog.mark(true)
+                    UploadRunLog.mark(succeeded = false)
                 }
             } catch (error: Exception) {
                 if (error is kotlinx.coroutines.CancellationException) throw error
                 val message = error.message ?: error.toString()
                 store.writeStatus(name, message)
                 note(runLog, message)
-                UploadRunLog.mark(true)
+                UploadRunLog.mark(succeeded = false)
             } finally {
                 runningName = null
                 withContext(NonCancellable) {
@@ -198,6 +198,7 @@ class UploadFolderService : Service() {
 object UploadRunLog {
     val lines = mutableStateListOf<String>()
     var failed by mutableStateOf(false)
+    var succeeded by mutableStateOf(false)
     var active by mutableStateOf(false)
     private val main = Handler(Looper.getMainLooper())
 
@@ -205,6 +206,7 @@ object UploadRunLog {
         onMain {
             lines.clear()
             failed = false
+            succeeded = false
             active = true
         }
     }
@@ -213,8 +215,11 @@ object UploadRunLog {
         onMain { lines.add(line) }
     }
 
-    fun mark(failedRun: Boolean) {
-        onMain { failed = failedRun }
+    fun mark(succeeded: Boolean) {
+        onMain {
+            this.succeeded = succeeded
+            failed = !succeeded
+        }
     }
 
     fun finish() {

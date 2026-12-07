@@ -189,4 +189,18 @@
     <string name="trust_port_default">defaŭlte</string>
     <string name="trust_port_default_22">defaŭlta (22)</string>
     <string name="trust_cert_warning">Averto pri analiza atestilo: %1$s</string>
+    <string name="menu_help">Helpo</string>
+    <string name="menu_rate">Taksu ĉi tiun aplikaĵon</string>
+    <string name="menu_share">Kunhavigu ĉi tiun aplikaĵon</string>
+    <string name="share_message">BUtil sekurkopias kaj sinkronigas dosierojn. Sen konto kaj sen reklamoj.\n%1$s</string>
+    <string name="exit_confirm">Ĉu vi certas, ke vi volas eliri?</string>
+    <string name="exit_app">Eliri</string>
+    <string name="rate_title">Taksi BUtil?</string>
+    <string name="rate_message">Se ĉi tiu sekurkopio aŭ sinkronigo estis utila, takso helpas aliajn homojn trovi la aplikaĵon.</string>
+    <string name="rate_now">Taksi</string>
+    <string name="rate_later">Ne nun</string>
+    <string name="about_open_source">BUtil estas malfermita kodo. Ĝia propra kodo estas dediĉita al la publika domeno. Triapartaj komponantoj konservas siajn proprajn permesilojn.</string>
+    <string name="help_schedule">Horaro</string>
+    <string name="help_privacy">Pasvortoj, kiujn vi konservas, estas ĉifritaj sur la aparato. Ne estas konto, ne estas reklamoj, kaj ne estas telemetrio.</string>
+    <string name="help_more">Se ĉi tiu paĝo ne respondas vian demandon, la projekta paĝo havas la fonton kaj la liston de problemoj.</string>
 </resources>

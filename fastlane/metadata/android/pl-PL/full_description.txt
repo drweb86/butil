@@ -1,10 +1,31 @@
-<p>BUtil tworzy kopie zapasowe, synchronizuje i przywraca pliki. Kopie przyrostowe zapisują tylko to, co się zmieniło. Deduplikacja zostawia jedną kopię, gdy ten sam plik występuje więcej niż raz.</p>
-<p><b>Dokąd trafiają pliki</b></p>
-<p>Wysyłaj kopie do folderu, na serwer NAS (SMB/CIFS) albo do WebDAV, magazynu zgodnego z S3, NFS, Azure Blob, SFTP lub FTPS.</p>
+<p>BUtil trzyma kopię folderów, które wybierasz, i pomaga utrzymać porządek bez zakładania konta. Kopia przyrostowa zapisuje tylko to, co zmieniło się od poprzedniego uruchomienia, więc kolejne mogą zająć mniej czasu i wysłać mniej danych. Deduplikacja zostawia jedną kopię, gdy ten sam plik występuje w więcej niż jednym folderze. Gdy chcesz coś odzyskać, przywróć wersję z magazynu, który kontrolujesz.</p>
+<p>Synchronizacja folderów ustawia jeden folder zgodnie ze wspólną lokalizacją. Użyj jej, aby przenosić dokumenty między telefonem a komputerem albo trzymać ten sam folder na dwóch telefonach. Uruchom synchronizację folderów ponownie, gdy pliki zmienią się na innym urządzeniu. Starsze wersje zostają w magazynie, gdy plik zostanie zastąpiony, więc można odzyskać wcześniejszą kopię.</p>
+<p><b>Najważniejsze funkcje</b></p>
 <ul>
-<li>Synchronizuj folder przez magazyn, który kontrolujesz, i zachowuj starsze wersje, gdy pliki się zmieniają.</li>
-<li>Importuj obrazy, wideo i dźwięk z karty SD lub aparatu.</li>
-<li>Uruchamiaj zadania według harmonogramu, także z konsoli.</li>
+<li>Przyrostowa kopia wybranych folderów, z przywracaniem wcześniejszej wersji.</li>
+<li>Synchronizacja folderu przez magazyn, który kontrolujesz, w trybie odczytu, zapisu albo dwukierunkowym.</li>
+<li>Import zdjęć, wideo i dźwięku z karty SD, folderu aparatu albo innego telefonu.</li>
+<li>Udostępnianie wybranego folderu w sieci lokalnej przez FTPS, gdy zadanie jest uruchomione.</li>
+<li>Szyfrowanie AES-256 treści kopii oraz szyfrowanie haseł zapisanych na urządzeniu.</li>
+<li>Harmonogram dla wybranych dni i godziny oraz uruchomienie po restarcie urządzenia.</li>
+<li>Narzędzia do szyfrowania i odszyfrowania pliku algorytmem AES-256 oraz do kompresji i dekompresji Brotli.</li>
 </ul>
-<p>Zapisywane hasła są szyfrowane na urządzeniu. Nie ma konta, reklam ani telemetrii.</p>
-<p>BUtil jest open source. Własny kod jest oddany do domeny publicznej. Składniki innych firm zachowują własne licencje.</p>
+<p><b>Obsługiwany magazyn</b></p>
+<p>Wyślij kopię, przesłanie albo synchronizację folderów do miejsca, którym już zarządzasz. Każde zadanie ma własny cel. BUtil nie wymaga własnego serwera.</p>
+<ul>
+<li>Folder na urządzeniu, karta SD albo inny dysk, który wybierasz.</li>
+<li>NAS przez SMB/CIFS, do udziału plików w domu albo w biurze.</li>
+<li>WebDAV, w tym Nextcloud, ownCloud, Synology i Yandex Disk.</li>
+<li>Magazyn obiektów zgodny z S3, w tym AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO i Huawei OBS.</li>
+<li>NFS, Azure Blob Storage, SFTP i FTPS.</li>
+</ul>
+<p><b>Bezpieczeństwo</b></p>
+<p>Hasła, które zapisujesz, są szyfrowane na urządzeniu. Zadanie kopii może zaszyfrować treść plików algorytmem AES-256, zanim opuszczą telefon. Nie ma konta do rejestracji, reklam ani telemetrii. BUtil nie prosi o logowanie i nie sprzedaje planu w chmurze. Korzystasz z dysku, serwera NAS albo bucketa, któremu już ufasz.</p>
+<p><b>Harmonogram</b></p>
+<p>Wybierz dni i godzinę. Zadanie możesz też uruchomić z listy zadań. Android może opóźnić zaplanowane uruchomienie, aż zezwolisz na alarmy i przypomnienia dla BUtil. Limit może ograniczyć, ile danych wyśle jedno uruchomienie. Po osiągnięciu limitu pozostałe pliki czekają na kolejne. Lista zadań pokazuje, czy ostatnie uruchomienie zakończyło się, zatrzymało czy nie powiodło, i możesz otworzyć dziennik.</p>
+<p><b>Przywracanie i wersje</b></p>
+<p>Kopia przyrostowa trzyma wersje w magazynie należącym do tego zadania. Nie używaj tego magazynu do innego zadania ani do niepowiązanych plików. Aby przywrócić, wybierz ten sam magazyn i to samo hasło, wczytaj wersje i wskaż tę, której potrzebujesz. Synchronizacja też może zachować poprzednie wersje. Jeśli ten sam plik zmienił się w dwóch miejscach, zostaje kopia z późniejszym czasem modyfikacji, a starsza pozostaje dostępna do przywrócenia.</p>
+<p><b>Open source</b></p>
+<p>BUtil jest open source. Własny kod jest oddany do domeny publicznej. Składniki innych firm zachowują własne licencje. Możesz czytać projekt i go budować. Miejsca docelowe i magazyn kopii zostają twoje, gdy przestaniesz używać aplikacji.</p>
+<p><b>Dla kogo</b></p>
+<p>Używaj BUtil do kopii zdjęć i dokumentów, kopii NAS wybranego folderu albo synchronizacji, która nie zależy od konta dostawcy. Pasuje osobom, które już mają dysk, NAS albo bucket magazynu obiektów i chcą, aby telefon kopiował tam pliki według harmonogramu.</p>

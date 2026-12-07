@@ -77,4 +77,18 @@
     <string name="trust_ftps_self_signed">Wen dem test di connection, dem find one certificate wey sign imself.</string>
     <string name="trust_ftps_next">Dem don save am for di certificate hex field. Di next connection go accept am.</string>
     <string name="trust_ftps_compare">Compare dis fingerprints with di ones wey you expect. If dem match, tap OK again. If dem no match, e fit be man-in-the-middle attack, or antivirus or MDM software dey intercept di connection.</string>
+    <string name="menu_help">Help</string>
+    <string name="menu_rate">Rate dis app</string>
+    <string name="menu_share">Share dis app</string>
+    <string name="share_message">BUtil dey back up and sync files. No account and no ads.\n%1$s</string>
+    <string name="exit_confirm">You sure say you wan comot?</string>
+    <string name="exit_app">Comot</string>
+    <string name="rate_title">Rate BUtil?</string>
+    <string name="rate_message">If dis backup or sync help you, rating go help other people find di app.</string>
+    <string name="rate_now">Rate</string>
+    <string name="rate_later">No be now</string>
+    <string name="about_open_source">BUtil na open source. Im own code dey for public domain. Third-party components go keep their own licenses.</string>
+    <string name="help_schedule">Schedule</string>
+    <string name="help_privacy">Passwords wey you save dey encrypted for di device. No account, no advertising, and no telemetry.</string>
+    <string name="help_more">If dis page no answer your question, di project page get di source and di issue list.</string>
 </resources>

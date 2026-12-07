@@ -1,7 +1,10 @@
 #!/usr/bin/env bash
-# Release APK and AAB for the Android app, the China PIPL-policy AAB, and the
-# minified Google Play AAB. The China bundle requires privacy and license
-# agreement before use. The Play bundle is the only minified, obfuscated output.
+# One standalone APK for direct install, plus one AAB per store.
+# The APK is generalFdroid and contains only the F-Droid link.
+# RuStore is generalRustore. Google Play is the minified generalGoogle play bundle.
+# Huawei is chinaPiplPolicyHuawei and asks for the privacy policy and license.
+# Each bundle contains only that store's listing link.
+# The Play bundle is the only minified, obfuscated output.
 # Required env: VERSION (date from CHANGELOG.md, for example 2026.10.08)
 # Optional signing env:
 #   ANDROID_KEYSTORE_FILE, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD
@@ -33,102 +36,51 @@ unset GRADLE_OPTS || true
 (
   cd "$ANDROID_ROOT"
   sh ./gradlew --no-daemon \
-    assembleGeneralRelease \
-    bundleGeneralRelease \
-    bundleChinaPiplPolicyRelease \
-    bundleGeneralPlay \
+    assembleGeneralFdroidRelease \
+    bundleGeneralRustoreRelease \
+    bundleChinaPiplPolicyHuaweiRelease \
+    bundleGeneralGooglePlay \
     -PappVersionName="$VERSION" \
     -PappVersionCode="$VERSION_CODE"
 )
 
-apk=""
-for candidate in \
-  "$ANDROID_ROOT/app/build/outputs/apk/general/release/app-general-release.apk" \
-  "$ANDROID_ROOT/app/build/outputs/apk/general/release/app-general-release-unsigned.apk"
-do
-  if [ -f "$candidate" ]; then
-    apk="$candidate"
-    break
-  fi
-done
-if [ -z "$apk" ]; then
-  echo "Release APK not found."
-  find "$ANDROID_ROOT/app/build/outputs" -name '*.apk' -type f || true
-  exit 1
-fi
+first_existing() {
+  for candidate in "$@"; do
+    if [ -f "$candidate" ]; then
+      printf '%s\n' "$candidate"
+      return 0
+    fi
+  done
+  return 1
+}
 
-aab=""
-for candidate in \
-  "$ANDROID_ROOT/app/build/outputs/bundle/generalRelease/app-general-release.aab" \
-  "$ANDROID_ROOT/app/build/outputs/bundle/generalRelease/app-general-release-unsigned.aab"
-do
-  if [ -f "$candidate" ]; then
-    aab="$candidate"
-    break
+copy_output() {
+  local label="$1"
+  local dest="$2"
+  shift 2
+  local src
+  if ! src=$(first_existing "$@"); then
+    echo "$label not found."
+    find "$ANDROID_ROOT/app/build/outputs" -type f \( -name '*.apk' -o -name '*.aab' -o -name 'mapping.txt' \) || true
+    exit 1
   fi
-done
-if [ -z "$aab" ]; then
-  echo "Release AAB not found."
-  find "$ANDROID_ROOT/app/build/outputs" -name '*.aab' -type f || true
-  exit 1
-fi
-
-china_aab=""
-for candidate in \
-  "$ANDROID_ROOT/app/build/outputs/bundle/chinaPiplPolicyRelease/app-chinaPiplPolicy-release.aab" \
-  "$ANDROID_ROOT/app/build/outputs/bundle/chinaPiplPolicyRelease/app-chinaPiplPolicy-release-unsigned.aab"
-do
-  if [ -f "$candidate" ]; then
-    china_aab="$candidate"
-    break
-  fi
-done
-if [ -z "$china_aab" ]; then
-  echo "China PIPL policy AAB not found."
-  find "$ANDROID_ROOT/app/build/outputs" -name '*.aab' -type f || true
-  exit 1
-fi
-
-play_aab=""
-for candidate in \
-  "$ANDROID_ROOT/app/build/outputs/bundle/generalPlay/app-general-play.aab" \
-  "$ANDROID_ROOT/app/build/outputs/bundle/generalPlay/app-general-play-unsigned.aab"
-do
-  if [ -f "$candidate" ]; then
-    play_aab="$candidate"
-    break
-  fi
-done
-if [ -z "$play_aab" ]; then
-  echo "Google Play AAB not found."
-  find "$ANDROID_ROOT/app/build/outputs" -name '*.aab' -type f || true
-  exit 1
-fi
-
-mapping="$ANDROID_ROOT/app/build/outputs/mapping/generalPlay/mapping.txt"
-if [ ! -f "$mapping" ]; then
-  echo "Google Play mapping file not found."
-  exit 1
-fi
+  cp "$src" "$dest"
+  echo "$label: $dest"
+  ls -lh "$dest"
+}
 
 mkdir -p "$OUT_DIR"
-dest_apk="$OUT_DIR/butil_${VERSION}_android.apk"
-dest_aab="$OUT_DIR/butil_${VERSION}_android.aab"
-dest_china_aab="$OUT_DIR/butil_${VERSION}_android_china.aab"
-dest_play_aab="$OUT_DIR/butil_${VERSION}_android_google_play.aab"
-dest_mapping="$OUT_DIR/butil_${VERSION}_android_google_play.mapping.txt"
-cp "$apk" "$dest_apk"
-cp "$aab" "$dest_aab"
-cp "$china_aab" "$dest_china_aab"
-cp "$play_aab" "$dest_play_aab"
-cp "$mapping" "$dest_mapping"
-echo "APK: $dest_apk"
-ls -lh "$dest_apk"
-echo "AAB: $dest_aab"
-ls -lh "$dest_aab"
-echo "China PIPL AAB: $dest_china_aab"
-ls -lh "$dest_china_aab"
-echo "Google Play AAB: $dest_play_aab"
-ls -lh "$dest_play_aab"
-echo "Google Play mapping: $dest_mapping"
-ls -lh "$dest_mapping"
+copy_output "Standalone APK" "$OUT_DIR/butil_${VERSION}_android.apk" \
+  "$ANDROID_ROOT/app/build/outputs/apk/generalFdroid/release/app-general-fdroid-release.apk" \
+  "$ANDROID_ROOT/app/build/outputs/apk/generalFdroid/release/app-general-fdroid-release-unsigned.apk"
+copy_output "RuStore AAB" "$OUT_DIR/butil_${VERSION}_android_rustore.aab" \
+  "$ANDROID_ROOT/app/build/outputs/bundle/generalRustoreRelease/app-general-rustore-release.aab" \
+  "$ANDROID_ROOT/app/build/outputs/bundle/generalRustoreRelease/app-general-rustore-release-unsigned.aab"
+copy_output "Huawei AAB" "$OUT_DIR/butil_${VERSION}_android_huawei.aab" \
+  "$ANDROID_ROOT/app/build/outputs/bundle/chinaPiplPolicyHuaweiRelease/app-chinaPiplPolicy-huawei-release.aab" \
+  "$ANDROID_ROOT/app/build/outputs/bundle/chinaPiplPolicyHuaweiRelease/app-chinaPiplPolicy-huawei-release-unsigned.aab"
+copy_output "Google Play AAB" "$OUT_DIR/butil_${VERSION}_android_google.aab" \
+  "$ANDROID_ROOT/app/build/outputs/bundle/generalGooglePlay/app-general-google-play.aab" \
+  "$ANDROID_ROOT/app/build/outputs/bundle/generalGooglePlay/app-general-google-play-unsigned.aab"
+copy_output "Google Play mapping" "$OUT_DIR/butil_${VERSION}_android_google.mapping.txt" \
+  "$ANDROID_ROOT/app/build/outputs/mapping/generalGooglePlay/mapping.txt"

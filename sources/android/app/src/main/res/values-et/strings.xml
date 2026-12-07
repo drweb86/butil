@@ -188,4 +188,18 @@
     <string name="trust_port_default">vaikimisi</string>
     <string name="trust_port_default_22">vaikimisi (22)</string>
     <string name="trust_cert_warning">Sertifikaadi sõelumise hoiatus: %1$s</string>
+    <string name="menu_help">Abi</string>
+    <string name="menu_rate">Hinnake seda rakendust</string>
+    <string name="menu_share">Jagage seda rakendust</string>
+    <string name="share_message">BUtil varundab ja sünkroonib faile. Kontot ega reklaame ei ole.\n%1$s</string>
+    <string name="exit_confirm">Kas olete kindel, et soovite väljuda?</string>
+    <string name="exit_app">Väljuge</string>
+    <string name="rate_title">Kas hinnata BUtilit?</string>
+    <string name="rate_message">Kui see varukoopia või sünkroonimine oli kasulik, aitab hinnang teistel inimestel rakendust leida.</string>
+    <string name="rate_now">Hinnake</string>
+    <string name="rate_later">Mitte praegu</string>
+    <string name="about_open_source">BUtil on avatud lähtekoodiga. Oma kood on pühendatud avalikule omandile. Kolmandate osapoolte komponendid säilitavad oma litsentsid.</string>
+    <string name="help_schedule">Ajakava</string>
+    <string name="help_privacy">Salvestatud paroolid krüptitakse seadmes. Kontot, reklaami ega telemeetriat ei ole.</string>
+    <string name="help_more">Kui see leht ei vasta küsimusele, on projekti lehel lähtekood ja probleemide loend.</string>
 </resources>

@@ -191,4 +191,18 @@
     <string name="trust_port_default">numatytasis</string>
     <string name="trust_port_default_22">numatytasis (22)</string>
     <string name="trust_cert_warning">Sertifikato analizės įspėjimas: %1$s</string>
+    <string name="menu_help">Pagalba</string>
+    <string name="menu_rate">Įvertinkite programą</string>
+    <string name="menu_share">Bendrinkite programą</string>
+    <string name="share_message">BUtil kuria atsargines kopijas ir sinchronizuoja failus. Be paskyros ir be reklamų.\n%1$s</string>
+    <string name="exit_confirm">Ar tikrai norite išeiti?</string>
+    <string name="exit_app">Išeiti</string>
+    <string name="rate_title">Įvertinti BUtil?</string>
+    <string name="rate_message">Jei ši kopija ar sinchronizavimas buvo naudingi, įvertinimas padeda kitiems žmonėms rasti programą.</string>
+    <string name="rate_now">Įvertinti</string>
+    <string name="rate_later">Ne dabar</string>
+    <string name="about_open_source">BUtil yra atvirojo kodo. Nuosavas kodas skirtas viešajai sričiai. Trečiųjų šalių komponentai išlaiko savo licencijas.</string>
+    <string name="help_schedule">Tvarkaraštis</string>
+    <string name="help_privacy">Įrašyti slaptažodžiai šifruojami įrenginyje. Nėra paskyros, reklamos ir telemetrijos.</string>
+    <string name="help_more">Jei šis puslapis neatsako į klausimą, projekto puslapyje yra šaltinis ir problemų sąrašas.</string>
 </resources>

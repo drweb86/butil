@@ -1,13 +1,43 @@
-BUtil maakt back-ups, synchroniseert en herstelt bestanden. Incrementele back-ups bewaren alleen wat veranderd is. Deduplicatie houdt één kopie wanneer hetzelfde bestand meer dan eens voorkomt.
+BUtil bewaart een kopie van de mappen die u kiest en helpt u geordend te blijven zonder een account. Een incrementele back-up bewaart alleen wijzigingen sinds de vorige run, zodat latere runs minder tijd kosten en minder gegevens sturen. Deduplicatie houdt één kopie als hetzelfde bestand in meer dan één map staat. Wilt u iets terug, dan herstelt u een versie uit opslag die u beheert.
 
-Waar de bestanden naartoe gaan
+Een mapsynchronisatie houdt één map gelijk met een gedeelde locatie. Ze brengt documenten tussen een telefoon en een computer, of houdt dezelfde map op twee telefoons. Voer de mapsynchronisatie opnieuw uit nadat bestanden op een ander apparaat veranderden. Oudere versies blijven als een bestand wordt vervangen, zodat u een eerdere kopie terugzet.
 
-Stuur back-ups naar een map, een NAS (SMB/CIFS), of naar WebDAV, S3-compatibele opslag, NFS, Azure Blob, SFTP of FTPS.
+Belangrijke functies
 
-- Synchroniseer een map via opslag die u beheert, en bewaar oudere versies wanneer bestanden veranderen.
-- Importeer afbeeldingen, video en audio van een SD-kaart of een camera.
-- Voer taken uit volgens een schema, ook vanaf de console.
+- Incrementele back-up van gekozen mappen, met herstel van een eerdere versie.
+- Synchronisatie van een map via opslag die u beheert, in lees-, schrijf- of tweerichtingsmodus.
+- Import van afbeeldingen, video en audio van een SD-kaart, een cameramap of een andere telefoon.
+- Delen van een gekozen map op het lokale netwerk met FTPS terwijl een taak loopt.
+- AES-256-versleuteling van back-ups en van wachtwoorden die op het apparaat staan.
+- Dagen en een kloktijd naar keuze, plus een run na het herstarten van het apparaat.
+- Hulpmiddelen om een bestand met AES-256 te versleutelen of te ontsleutelen en om Brotli te comprimeren of te decomprimeren.
 
-Wachtwoorden die u opslaat, worden op het apparaat versleuteld. Er is geen account, geen reclame en geen telemetrie.
+Ondersteunde opslag
 
-BUtil is open source. De eigen code is aan het publieke domein gewijd. Onderdelen van derden houden hun eigen licenties.
+Stuur een back-up, een upload of een mapsynchronisatie naar een plek die u al beheert. Elke taak heeft een eigen bestemming. BUtil heeft geen eigen server nodig.
+
+- Een map op het apparaat, een SD-kaart of een andere schijf die u selecteert.
+- Een NAS via SMB/CIFS, voor een bestandsdeling thuis of op kantoor.
+- WebDAV, waaronder Nextcloud, ownCloud, Synology en Yandex Disk.
+- S3-compatibele objectopslag, waaronder AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO en Huawei OBS.
+- NFS, Azure Blob Storage, SFTP en FTPS.
+
+Beveiliging
+
+Wachtwoorden die u opslaat, worden op het apparaat versleuteld. Een back-up kan bestanden met AES-256 versleutelen voordat ze de telefoon verlaten. Geen account om te registreren, geen reclame en geen telemetrie. BUtil vraagt geen aanmelding en verkoopt geen cloudplan. U gebruikt een schijf, een NAS of een bucket die u al vertrouwt.
+
+Planning
+
+Kies de dagen en het tijdstip. U kunt een taak ook starten vanuit de lijst. Android kan een run uitstellen tot u alarmen en herinneringen voor BUtil toestaat. Een quotum begrenst de gegevens van één run. Daarna wachten de overige bestanden op de volgende run. De lijst toont of de laatste run voltooid, gestopt of mislukt is, en u kunt het logboek openen.
+
+Herstel en versies
+
+Een incrementele back-up bewaart versies in de opslag van die taak. Gebruik die opslag niet opnieuw voor een andere taak of voor losse bestanden. Om te herstellen kiest u dezelfde opslag en hetzelfde wachtwoord, laadt u de versies en kiest u. Synchronisatie kan eerdere versies ook bewaren. Veranderde hetzelfde bestand op twee plaatsen, dan blijft de latere wijziging en is de oudere te herstellen.
+
+Open source
+
+BUtil is open source. De eigen code is aan het publieke domein gewijd. Onderdelen van derden houden hun licenties. U kunt het project lezen en bouwen. Bestemmingen en back-upopslag blijven van u als u de app niet meer gebruikt.
+
+Voor wie het is
+
+Gebruik BUtil voor een back-up van foto's en documenten, een NAS-back-up van een map of synchronisatie zonder leveranciersaccount. Het past bij wie al een schijf, een NAS of een objectopslag-bucket heeft en wil dat de telefoon bestanden daar volgens een schema naartoe kopieert.

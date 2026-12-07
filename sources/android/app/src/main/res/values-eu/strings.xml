@@ -192,4 +192,18 @@
     <string name="trust_port_default">lehenetsia</string>
     <string name="trust_port_default_22">lehenetsia (22)</string>
     <string name="trust_cert_warning">Ziurtagiriaren analisiaren abisua: %1$s</string>
+    <string name="menu_help">Laguntza</string>
+    <string name="menu_rate">Baloratu aplikazio hau</string>
+    <string name="menu_share">Partekatu aplikazio hau</string>
+    <string name="share_message">BUtil-ek fitxategiak babeskopiatu eta sinkronizatzen ditu. Konturik eta iragarkirik gabe.\n%1$s</string>
+    <string name="exit_confirm">Ziur zaude irten nahi duzula?</string>
+    <string name="exit_app">Irten</string>
+    <string name="rate_title">BUtil baloratu?</string>
+    <string name="rate_message">Babeskopia edo sinkronizazio hau erabilgarria izan bada, balorazio batek beste jendeari aplikazioa aurkitzen laguntzen dio.</string>
+    <string name="rate_now">Baloratu</string>
+    <string name="rate_later">Orain ez</string>
+    <string name="about_open_source">BUtil kode irekikoa da. Bere kodea jabari publikora eskainita dago. Hirugarrenen osagaiek beren lizentziak gordetzen dituzte.</string>
+    <string name="help_schedule">Programazioa</string>
+    <string name="help_privacy">Gordetzen dituzun pasahitzak gailuan zifratzen dira. Ez dago konturik, iragarkirik eta telemetriarik.</string>
+    <string name="help_more">Orri honek galderari erantzuten ez badio, proiektuaren orrian daude iturburua eta arazoen zerrenda.</string>
 </resources>

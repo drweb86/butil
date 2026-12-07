@@ -179,4 +179,18 @@
     <string name="trust_port_default">Standard</string>
     <string name="trust_port_default_22">Standard (22)</string>
     <string name="trust_cert_warning">Zertifikat-Parse-Warnung: %1$s</string>
+    <string name="menu_help">Hilfe</string>
+    <string name="menu_rate">App bewerten</string>
+    <string name="menu_share">App teilen</string>
+    <string name="share_message">BUtil sichert und synchronisiert Dateien. Kein Konto und keine Werbung.\n%1$s</string>
+    <string name="exit_confirm">Möchten Sie die App wirklich beenden?</string>
+    <string name="exit_app">Beenden</string>
+    <string name="rate_title">BUtil bewerten?</string>
+    <string name="rate_message">Wenn diese Sicherung oder Synchronisierung hilfreich war, hilft eine Bewertung anderen Menschen, die App zu finden.</string>
+    <string name="rate_now">Bewerten</string>
+    <string name="rate_later">Nicht jetzt</string>
+    <string name="about_open_source">BUtil ist quelloffen. Der eigene Code ist der Gemeinfreiheit gewidmet. Komponenten Dritter behalten ihre eigenen Lizenzen.</string>
+    <string name="help_schedule">Zeitplan</string>
+    <string name="help_privacy">Gespeicherte Passwörter werden auf dem Gerät verschlüsselt. Es gibt kein Konto, keine Werbung und keine Telemetrie.</string>
+    <string name="help_more">Wenn diese Seite die Frage nicht beantwortet, liegen auf der Projektseite der Quelltext und die Problemliste.</string>
 </resources>

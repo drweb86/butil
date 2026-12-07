@@ -190,4 +190,18 @@
     <string name="trust_port_default">өгөгдмөл</string>
     <string name="trust_port_default_22">өгөгдмөл (22)</string>
     <string name="trust_cert_warning">Гэрчилгээ задлах сэрэмжлүүлэг: %1$s</string>
+    <string name="menu_help">Тусламж</string>
+    <string name="menu_rate">Энэ аппыг үнэл</string>
+    <string name="menu_share">Энэ аппыг хуваалц</string>
+    <string name="share_message">BUtil файлыг нөөцөлж, синхрончилдог. Бүртгэлгүй, зар сурталчилгаагүй.\n%1$s</string>
+    <string name="exit_confirm">Та гарахдаа итгэлтэй байна уу?</string>
+    <string name="exit_app">Гарах</string>
+    <string name="rate_title">BUtil-ийг үнэлэх үү?</string>
+    <string name="rate_message">Энэ нөөцлөлт эсвэл синхрончлол хэрэг болсон бол үнэлгээ бусдад аппыг олоход тусална.</string>
+    <string name="rate_now">Үнэлэх</string>
+    <string name="rate_later">Одоо биш</string>
+    <string name="about_open_source">BUtil нээлттэй эх. Өөрийн код нь нийтийн эзэмшилд зориулагдсан. Гуравдагч талын бүрэлдэхүүн өөрийн лицензээ хадгална.</string>
+    <string name="help_schedule">Хуваарь</string>
+    <string name="help_privacy">Таны хадгалсан нууц үг төхөөрөмж дээр шифрлэгдэнэ. Бүртгэл байхгүй, зар сурталчилгаа байхгүй, телеметр байхгүй.</string>
+    <string name="help_more">Энэ хуудас асуултад хариулахгүй бол төслийн хуудсанд эх код болон асуудлын жагсаалт бий.</string>
 </resources>

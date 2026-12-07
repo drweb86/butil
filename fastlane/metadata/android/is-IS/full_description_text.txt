@@ -1,13 +1,43 @@
-BUtil tekur afrit, samstillir og endurheimtir skrár. Stigvaxandi afrit geyma aðeins það sem breyttist. Tvítekning heldur einu eintaki þegar sama skrá kemur fyrir oftar en einu sinni.
+BUtil geymir auka eintak af möppunum sem þú velur og hjálpar þér að halda skrám skipulögðum án þess að stofna reikning. Stigvaxandi öryggisafrit vistar aðeins það sem breyttist frá síðustu keyrslu, svo seinni keyrslur geta sparað tíma og sent minna af gögnum. Tvítekjufjarlæging heldur einu eintaki þegar sama skrá birtist í fleiri en einni möppu. Þegar þú þarft eitthvað til baka skaltu endurheimta útgáfu úr geymslu sem þú stjórnar.
 
-Hvert skrárnar fara
+Samstilling möppu heldur einni möppu í samræmi við sameiginlegan stað. Notaðu hana til að flytja skjöl milli síma og tölvu eða til að halda sömu möppu á tveimur símum. Samstilling möppu keyrist aftur eftir að skrár breytast á öðru tæki. Eldri útgáfur verða eftir í geymslunni þegar skrá er skipt út, svo hægt er að ná fyrra eintaki.
 
-Sendu afrit í möppu, á NAS (SMB/CIFS) eða á WebDAV, S3-samhæfða geymslu, NFS, Azure Blob, SFTP eða FTPS.
+Helstu eiginleikar
 
-- Samstilltu möppu í gegnum geymslu sem þú stjórnar og geymdu eldri útgáfur þegar skrár breytast.
-- Flyttu inn myndir, myndskeið og hljóð af SD-korti eða myndavél.
-- Keyrðu verkefni eftir áætlun, einnig úr stjórnborði.
+- Stigvaxandi öryggisafrit valinna mappa, með endurheimt fyrri útgáfu.
+- Jöfnun möppu í gegnum geymslu sem þú stjórnar, í lestri, skrifun eða tvíátta ham.
+- Innflutningur mynda, myndbands og hljóðs af SD-korti, myndavélarmöppu eða öðrum síma.
+- Deiling valinnar möppu á staðarnetinu með FTPS meðan verkefni keyrir.
+- AES-256-dulritun á efni öryggisafrits og dulritun lykilorða sem vistuð eru á tækinu.
+- Áætlun fyrir valda daga og klukkutíma, auk keyrslu eftir endurræsingu tækisins.
+- Verkfæri til að dulrita eða afkóða skrá með AES-256 og til að þjappa eða afþjappa Brotli.
 
-Lykilorð sem þú vistar eru dulrituð á tækinu. Það er enginn reikningur, engar auglýsingar og engin fjarmæling.
+Studd geymsla
 
-BUtil er opinn hugbúnaður. Eigin kóði er helgaður almenningi. Íhlutir þriðja aðila halda eigin leyfum.
+Sendu öryggisafrit, upphleðslu eða samstilling möppu á stað sem þú stjórnar þegar. Hvert verkefni hefur sinn áfangastað. BUtil þarf ekki eigin netþjón.
+
+- Mappa á tækinu, SD-kort eða annar diskur sem þú velur.
+- NAS um SMB/CIFS, fyrir skráadeilingu heima eða á skrifstofu.
+- WebDAV, þar á meðal Nextcloud, ownCloud, Synology og Yandex Disk.
+- Hlutageymsla sem er samhæf við S3, þar á meðal AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO og Huawei OBS.
+- NFS, Azure Blob Storage, SFTP og FTPS.
+
+Öryggi
+
+Lykilorð sem þú vistar eru dulrituð á tækinu. Öryggisafritsverkefni getur dulritað efni skráa með AES-256 áður en þær yfirgefa símann. Það er enginn reikningur til skráningar, engar auglýsingar og engin fjarmæling. BUtil biður þig ekki um að skrá þig inn og selur ekki skýjaáætlun. Þú notar disk, NAS eða fötu sem þú treystir þegar.
+
+Áætlun
+
+Veldu dagana og tíma dags. Þú getur líka ræst verkefni sjálfur af verkefnalistanum. Android getur seinkað áætlaðri keyrslu þar til þú leyfir vekjara og áminningar fyrir BUtil. Kvóti getur takmarkað hversu mikil gögn ein keyrsla sendir. Þegar mörkunum er náð bíða skrárnar sem eftir eru næstu keyrslu. Verkefnalistinn sýnir hvort síðasta keyrsla lauk, stöðvaðist eða mistókst og þú getur opnað annálinn.
+
+Endurheimt og útgáfur
+
+Stigvaxandi öryggisafrit heldur útgáfum í geymslunni sem tilheyrir því verkefni. Ekki endurnota þá geymslu fyrir annað verkefni eða óskyldar skrár. Til að endurheimta skaltu velja sömu geymslu og sama lykilorð, hlaða útgáfunum og velja þá sem þú vilt. Samstilling getur einnig haldið fyrri útgáfum. Ef sama skrá breyttist á tveimur stöðum er eintakinu með síðari breytingartíma haldið og eldra eintakið er áfram tiltækt til endurheimtar.
+
+Opinn hugbúnaður
+
+BUtil er opinn hugbúnaður. Eigin kóði hans er tileinkaður almenningi. Íhlutir þriðja aðila halda eigin leyfum. Þú getur lesið verkefnið og byggt það. Áfangastaðirnir og geymsla öryggisafritsins haldast þín ef þú hættir að nota forritið.
+
+Fyrir hvern
+
+Notaðu BUtil fyrir skráaöryggisafrit ljósmynda og skjala, NAS-öryggisafrit valinnar möppu eða jöfnun sem er ekki háð reikningi söluaðila. Það hentar fólki sem á þegar disk, NAS eða fötu hlutageymslu og vill að síminn afriti skrár þangað samkvæmt áætlun.

@@ -1,10 +1,31 @@
-<p>BUtil dublē, sinhronizē un atjauno failus. Pakāpeniskās dublējumkopijas saglabā tikai to, kas mainījies. Dublēšanās noņemšana patur vienu kopiju, ja tas pats fails parādās vairāk nekā vienu reizi.</p>
-<p><b>Kurp faili nonāk</b></p>
-<p>Sūtiet dublējumkopijas uz mapi, NAS (SMB/CIFS) vai uz WebDAV, ar S3 saderīgu krātuvi, NFS, Azure Blob, SFTP vai FTPS.</p>
+<p>BUtil glabā rezerves kopiju mapēm, kuras izvēlaties, un palīdz palikt kārtībā, neveidojot kontu. Pakāpeniskā kopija saglabā tikai to, kas mainījies kopš iepriekšējās palaišanas, tāpēc vēlākās palaišanas var ietaupīt laiku un sūtīt mazāk datu. Dublēšanās noņemšana patur vienu kopiju, ja tas pats fails parādās vairāk nekā vienā mapē. Kad kaut kas jāatgūst, atjaunojiet versiju no krātuves, kuru kontrolējat.</p>
+<p>Mapju sinhronizācija tur vienu mapi salāgotu ar kopīgu vietu. Izmantojiet to, lai nestu dokumentus starp tālruni un datoru vai lai turētu vienu un to pašu mapi divos tālruņos. Palaidiet mapju sinhronizāciju vēlreiz, kad faili mainās citā ierīcē. Vecākas versijas paliek krātuvē, kad fails tiek aizstāts, tāpēc varat atgūt agrāku kopiju.</p>
+<p><b>Galvenās iespējas</b></p>
 <ul>
-<li>Sinhronizējiet mapi caur krātuvi, kuru kontrolējat, un paturiet vecākas versijas, kad faili mainās.</li>
-<li>Importējiet attēlus, video un audio no SD kartes vai kameras.</li>
-<li>Palaidiet uzdevumus pēc grafika, arī no konsoles.</li>
+<li>Izvēlēto mapju pakāpeniskā kopija ar agrākas versijas atjaunošanu.</li>
+<li>Mapes sinhronizācija caur krātuvi, kuru kontrolējat, lasīšanas, rakstīšanas vai divvirzienu režīmā.</li>
+<li>Attēlu, video un audio imports no SD kartes, kameras mapes vai cita tālruņa.</li>
+<li>Izvēlētās mapes koplietošana lokālajā tīklā ar FTPS, kamēr uzdevums darbojas.</li>
+<li>AES-256 šifrēšana kopijas saturam un ierīcē saglabāto paroļu šifrēšana.</li>
+<li>Grafiks izvēlētām dienām un pulksteņa laikam, kā arī palaišana pēc ierīces restartēšanas.</li>
+<li>Rīki, lai šifrētu vai atšifrētu failu ar AES-256 un lai saspiestu vai atspiestu Brotli.</li>
 </ul>
-<p>Saglabātās paroles tiek šifrētas ierīcē. Nav konta, reklāmas un telemetrijas.</p>
-<p>BUtil ir atvērtais pirmkods. Paša kods ir veltīts publiskajam domēnam. Trešo pušu komponenti patur savas licences.</p>
+<p><b>Atbalstītā krātuve</b></p>
+<p>Sūtiet kopiju, augšupielādi vai mapju sinhronizāciju uz vietu, kuru jau pārvaldāt. Katram uzdevumam ir savs mērķis. BUtil neprasa savu serveri.</p>
+<ul>
+<li>Mape ierīcē, SD karte vai cits disks, kuru izvēlaties.</li>
+<li>NAS caur SMB/CIFS, mājas vai biroja failu koplietošanai.</li>
+<li>WebDAV, tostarp Nextcloud, ownCloud, Synology un Yandex Disk.</li>
+<li>Ar S3 saderīga objektu krātuve, tostarp AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO un Huawei OBS.</li>
+<li>NFS, Azure Blob Storage, SFTP un FTPS.</li>
+</ul>
+<p><b>Drošība</b></p>
+<p>Saglabātās paroles tiek šifrētas ierīcē. Kopijas uzdevums var šifrēt failu saturu ar AES-256, pirms tie pamet tālruni. Nav reģistrējama konta, nav reklāmas un nav telemetrijas. BUtil neprasa pierakstīties un nepārdod mākoņa plānu. Izmantojat disku, NAS vai bucket, kuram jau uzticaties.</p>
+<p><b>Grafiks</b></p>
+<p>Izvēlieties dienas un diennakts laiku. Uzdevumu varat sākt arī pats no uzdevumu saraksta. Android var aizkavēt ieplānotu palaišanu, līdz BUtil atļaujat modinātājus un atgādinājumus. Kvota var ierobežot, cik daudz datu viena palaišana sūta. Kad limits ir sasniegts, atlikušie faili gaida nākamo palaišanu. Uzdevumu saraksts rāda, vai pēdējā palaišana pabeidzās, apstājās vai neizdevās, un varat atvērt žurnālu.</p>
+<p><b>Atjaunošana un versijas</b></p>
+<p>Pakāpeniskā kopija glabā versijas krātuvē, kas pieder šim uzdevumam. Neizmantojiet šo krātuvi citam uzdevumam vai nesaistītiem failiem. Lai atjaunotu, izvēlieties to pašu krātuvi un to pašu paroli, ielādējiet versijas un izvēlieties vajadzīgo. Arī sinhronizācija var paturēt iepriekšējās versijas. Ja tas pats fails mainījās divās vietās, tiek paturēta kopija ar vēlāku modificēšanas laiku, un vecākā paliek pieejama atjaunošanai.</p>
+<p><b>Atvērtais kods</b></p>
+<p>BUtil ir atvērtais pirmkods. Paša kods ir veltīts publiskajam domēnam. Trešo pušu komponenti patur savas licences. Projektu varat lasīt un būvēt. Mērķi un kopiju krātuve paliek jūsu, ja pārtraucat lietot lietotni.</p>
+<p><b>Kam tā der</b></p>
+<p>Izmantojiet BUtil fotoattēlu un dokumentu kopijai, izvēlētas mapes NAS kopijai vai sinhronizācijai, kas nav atkarīga no piegādātāja konta. Tā der cilvēkiem, kuriem jau ir disks, NAS vai objektu krātuves bucket un kuri vēlas, lai tālrunis kopē failus tur pēc grafika.</p>

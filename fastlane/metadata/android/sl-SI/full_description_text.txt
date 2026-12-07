@@ -1,13 +1,43 @@
-BUtil varnostno kopira, sinhronizira in obnavlja datoteke. Postopne kopije shranijo samo tisto, kar se je spremenilo. Odstranjevanje dvojnikov obdrži en izvod, ko se ista datoteka pojavi več kot enkrat.
+BUtil hrani rezervno kopijo map, ki jih izberete, in pomaga, da ostanete urejeni brez ustvarjanja računa. Postopna kopija shrani samo tisto, kar se je spremenilo od prejšnjega zagona, zato lahko poznejši zagoni prihranijo čas in pošljejo manj podatkov. Odstranjevanje dvojnikov obdrži en izvod, ko se ista datoteka pojavi v več kot eni mapi. Ko kaj potrebujete nazaj, obnovite različico iz shrambe, ki jo nadzorujete.
 
-Kam gredo datoteke
+Sinhronizacija map drži eno mapo poravnano s skupnim mestom. Uporabite jo za prenos dokumentov med telefonom in računalnikom ali da isto mapo držite na dveh telefonih. Sinhronizacijo map znova zaženite, ko se datoteke spremenijo na drugi napravi. Starejše različice ostanejo v shrambi, ko je datoteka zamenjana, zato lahko obnovite zgodnejši izvod.
 
-Pošljite kopije v mapo, na NAS (SMB/CIFS) ali v WebDAV, shrambo, združljivo s S3, NFS, Azure Blob, SFTP ali FTPS.
+Ključne zmožnosti
 
-- Sinhronizirajte mapo prek shrambe, ki jo upravljate, in obdržite starejše različice, ko se datoteke spremenijo.
-- Uvozite slike, video in zvok s kartice SD ali iz fotoaparata.
-- Zaganjajte opravila po urniku, tudi iz konzole.
+- Postopna kopija izbranih map, z obnovitvijo zgodnejše različice.
+- Sinhronizacija mape prek shrambe, ki jo nadzorujete, v načinu branja, pisanja ali v obe smeri.
+- Uvoz slik, videa in zvoka s kartice SD, iz mape fotoaparata ali z drugega telefona.
+- Deljenje izbrane mape v lokalnem omrežju prek FTPS, medtem ko opravilo teče.
+- Šifriranje AES-256 za vsebino kopije in šifriranje gesel, shranjenih v napravi.
+- Urnik za izbrane dni in uro ter zagon po vnovičnem zagonu naprave.
+- Orodja za šifriranje ali dešifriranje datoteke z AES-256 in za stiskanje ali razširjanje Brotli.
 
-Gesla, ki jih shranite, se v napravi šifrirajo. Ni računa, oglasov in telemetrije.
+Podprta shramba
 
-BUtil je odprta koda. Lastna koda je namenjena javni domeni. Komponente tretjih oseb obdržijo lastne licence.
+Pošljite kopijo, nalaganje ali sinhronizacijo map na mesto, ki ga že upravljate. Vsako opravilo ima lasten cilj. BUtil ne potrebuje lastnega strežnika.
+
+- Mapa v napravi, kartica SD ali drug pogon, ki ga izberete.
+- NAS prek SMB/CIFS, za deljenje datotek doma ali v pisarni.
+- WebDAV, vključno z Nextcloud, ownCloud, Synology in Yandex Disk.
+- Objektna shramba, združljiva s S3, vključno z AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO in Huawei OBS.
+- NFS, Azure Blob Storage, SFTP in FTPS.
+
+Varnost
+
+Gesla, ki jih shranite, se v napravi šifrirajo. Opravilo kopije lahko vsebino datotek šifrira z AES-256, preden zapustijo telefon. Ni računa za registracijo, ni oglasov in ni telemetrije. BUtil ne zahteva prijave in ne prodaja paketa v oblaku. Uporabite disk, NAS ali bucket, ki mu že zaupate.
+
+Urnik
+
+Izberite dneve in uro dneva. Opravilo lahko zaženete tudi sami s seznama opravil. Android lahko odloži načrtovani zagon, dokler BUtilu ne dovolite alarmov in opomnikov. Kvota lahko omeji, koliko podatkov pošlje en zagon. Ko je meja dosežena, preostale datoteke počakajo na naslednji zagon. Seznam opravil pokaže, ali se je zadnji zagon končal, ustavil ali spodletel, dnevnik pa lahko odprete.
+
+Obnovitev in različice
+
+Postopna kopija hrani različice v shrambi, ki pripada temu opravilu. Te shrambe ne uporabite znova za drugo opravilo ali za nepovezane datoteke. Za obnovitev izberite isto shrambo in isto geslo, naložite različice in izberite želeno. Tudi sinhronizacija lahko hrani prejšnje različice. Če se je ista datoteka spremenila na dveh mestih, ostane izvod s poznejšim časom spremembe, starejši pa ostane na voljo za obnovitev.
+
+Odprta koda
+
+BUtil je odprta koda. Lastna koda je namenjena javni domeni. Komponente tretjih oseb obdržijo lastne licence. Projekt lahko berete in ga zgradite. Cilji in shramba kopij ostanejo vaši, če prenehate uporabljati aplikacijo.
+
+Za koga je
+
+Uporabite BUtil za kopijo fotografij in dokumentov, NAS-kopijo izbrane mape ali sinhronizacijo, ki ni odvisna od računa ponudnika. Ustreza ljudem, ki že imajo disk, NAS ali bucket objektne shrambe in želijo, da telefon tja kopira datoteke po urniku.

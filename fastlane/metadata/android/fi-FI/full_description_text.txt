@@ -1,13 +1,43 @@
-BUtil varmuuskopioi, synkronoi ja palauttaa tiedostoja. Lisäävät varmuuskopiot tallentavat vain muuttuneen. Kaksoiskappaleiden poisto säilyttää yhden kopion, kun sama tiedosto esiintyy useammin kuin kerran.
+BUtil pitää kopion kansioista, jotka valitset, ja auttaa pitämään tiedostot järjestyksessä ilman tiliä. Lisäävä varmuuskopio tallentaa vain muutokset edellisen ajon jälkeen, joten myöhemmät ajot vievät vähemmän aikaa ja lähettävät vähemmän tietoa. Deduplikointi säilyttää yhden kopion, kun sama tiedosto on useammassa kuin yhdessä kansiossa. Kun tarvitset jotain takaisin, palauta versio tallennustilasta, jota hallitset.
 
-Minne tiedostot menevät
+Kansion synkronointi pitää yhden kansion samassa tilassa jaetun sijainnin kanssa. Sillä viet asiakirjoja puhelimen ja tietokoneen välillä tai pidät saman kansion kahdessa puhelimessa. Suorita kansion synkronointi uudelleen, kun tiedostot muuttuvat toisella laitteella. Vanhemmat versiot jäävät, kun tiedosto korvataan, jotta aiemman kopion voi palauttaa.
 
-Lähetä varmuuskopiot kansioon, NAS-laitteeseen (SMB/CIFS) tai WebDAViin, S3-yhteensopivaan tallennustilaan, NFS:ään, Azure Blob -tallennukseen, SFTP:hen tai FTPS:ään.
+Tärkeimmät ominaisuudet
 
-- Synkronoi kansio hallitsemasi tallennustilan kautta ja säilytä vanhemmat versiot, kun tiedostot muuttuvat.
-- Tuo kuvia, videota ja ääntä SD-kortilta tai kamerasta.
-- Suorita tehtäviä aikataulun mukaan, myös konsolista.
+- Lisäävä varmuuskopio valituista kansioista ja aiemman version palautus.
+- Synkronointi hallitsemasi tallennustilan kautta luku-, kirjoitus- tai kaksisuuntaisessa tilassa.
+- Kuvien, videon ja äänen tuonti SD-kortilta, kamerakansiosta tai toisesta puhelimesta.
+- Valitun kansion jakaminen lähiverkossa FTPS:llä tehtävän aikana.
+- AES-256-salaus varmuuskopioille ja laitteeseen tallennetuille salasanoille.
+- Valitut päivät ja kellonaika sekä ajo laitteen uudelleenkäynnistyksen jälkeen.
+- Työkalut tiedoston salaamiseen tai salauksen purkamiseen AES-256:lla sekä Brotlin pakkaamiseen tai purkamiseen.
 
-Tallentamasi salasanat salataan laitteessa. Tiliä, mainontaa eikä telemetriaa ole.
+Tuetut tallennustilat
 
-BUtil on avointa lähdekoodia. Sen oma koodi on omistettu vapaaseen käyttöön. Kolmansien osapuolten osat säilyttävät omat lisenssinsä.
+Lähetä varmuuskopio, lähetys tai kansion synkronointi paikkaan, jota jo hallitset. Jokaisella tehtävällä on oma kohde. BUtil ei vaadi omaa palvelinta.
+
+- Kansio laitteessa, SD-kortti tai muu asema, jonka valitset.
+- NAS SMB/CIFS-yhteydellä koti- tai toimistojakoon.
+- WebDAV, mukaan lukien Nextcloud, ownCloud, Synology ja Yandex Disk.
+- S3-yhteensopiva objektitallennus, mukaan lukien AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO ja Huawei OBS.
+- NFS, Azure Blob Storage, SFTP ja FTPS.
+
+Tietoturva
+
+Tallentamasi salasanat salataan laitteessa. Varmuuskopio voi salata tiedostot AES-256:lla ennen kuin ne lähtevät puhelimesta. Tiliä ei tarvitse rekisteröidä, mainontaa ei ole eikä telemetriaa ole. BUtil ei pyydä kirjautumista eikä myy pilvipakettia. Käytät levyä, NAS-laitetta tai bucketia, johon jo luotat.
+
+Aikataulu
+
+Valitse päivät ja kellonaika. Tehtävän voi käynnistää myös listasta. Android voi viivästyttää ajoa, kunnes sallit hälytykset ja muistutukset BUtilille. Kiintiö voi rajoittaa yhden ajon tietomäärää. Kun raja täyttyy, loput tiedostot odottavat seuraavaa ajoa. Luettelo näyttää, päättyikö viimeisin ajo, pysähtyikö se vai epäonnistuiko se, ja lokin voi avata.
+
+Palautus ja versiot
+
+Lisäävä varmuuskopio säilyttää versiot kyseisen tehtävän tallennustilassa. Älä käytä sitä toiseen tehtävään tai asiaan kuulumattomiin tiedostoihin. Palautukseen valitse sama tallennustila ja sama salasana, lataa versiot ja valitse. Synkronointi voi säilyttää aiemmat versiot. Jos sama tiedosto muuttui kahdessa paikassa, myöhempi muutos säilyy ja vanhempi on yhä palautettavissa.
+
+Avoin lähdekoodi
+
+BUtil on avointa lähdekoodia. Sen oma koodi on omistettu public domainille. Kolmansien osapuolten osat säilyttävät lisenssinsä. Projektin voi lukea ja kääntää. Kohteet ja varmuuskopioiden tallennustila pysyvät sinun, jos lopetat sovelluksen käytön.
+
+Kenelle se on
+
+Käytä BUtilia valokuvien ja asiakirjojen varmuuskopioon, kansion NAS-varmuuskopioon tai synkronointiin ilman toimittajan tiliä. Se sopii sille, jolla on jo levy, NAS tai objektitallennuksen bucket ja joka haluaa puhelimen kopioivan tiedostot sinne aikataulun mukaan.

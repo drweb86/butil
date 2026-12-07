@@ -185,4 +185,18 @@
     <string name="trust_port_default">bunaiteach</string>
     <string name="trust_port_default_22">bunaiteach (22)</string>
     <string name="trust_cert_warning">Rabhadh parsaidh teisteanais: %1$s</string>
+    <string name="menu_help">Cobhair</string>
+    <string name="menu_rate">Thoir rangachadh dhan aplacaid seo</string>
+    <string name="menu_share">Co-roinn an aplacaid seo</string>
+    <string name="share_message">Bidh BUtil a\' dèanamh cùl-taic agus sioncronadh air faidhlichean. Gun chunntas agus gun sanasachd.\n%1$s</string>
+    <string name="exit_confirm">A bheil thu cinnteach gu bheil thu airson falbh?</string>
+    <string name="exit_app">Falbh</string>
+    <string name="rate_title">Thoir rangachadh do BUtil?</string>
+    <string name="rate_message">Ma bha an cùl-taic no an sioncronadh seo feumail, bidh rangachadh a\' cuideachadh dhaoine eile gus an aplacaid a lorg.</string>
+    <string name="rate_now">Rangachadh</string>
+    <string name="rate_later">Chan ann an-dràsta</string>
+    <string name="about_open_source">Tha BUtil na bhun-tùs fosgailte. Tha a chòd fhèin coisrigte don fhearann phoblach. Cumaidh co-phàirtean treas-phàrtaidh na ceadachdan aca fhèin.</string>
+    <string name="help_schedule">Clàr-ama</string>
+    <string name="help_privacy">Tha faclan-faire a shàbhalas tu air an crioptachadh air an inneal. Chan eil cunntas ann, chan eil sanasachd ann, agus chan eil telemeatraidh ann.</string>
+    <string name="help_more">Mura freagair an duilleag seo do cheist, tha an tùs agus liosta nan duilgheadasan air duilleag a\' phròiseict.</string>
 </resources>

@@ -1,13 +1,43 @@
-BUtil sekurkopias, sinkronigas kaj restarigas dosierojn. Pliigaj sekurkopioj konservas nur tion, kio ŝanĝiĝis. Dedupliko tenas unu kopion, kiam la sama dosiero aperas pli ol unu fojon.
+BUtil konservas kroman kopion de la dosierujoj, kiujn vi elektas, kaj helpas teni dosierojn ordigitaj sen krei konton. Pliiga sekurkopio konservas nur tion, kio ŝanĝiĝis post la antaŭa rulo, tiel ke postaj ruloj povas ŝpari tempon kaj sendi malpli da datenoj. Deduplikado tenas unu kopion, kiam la sama dosiero aperas en pli ol unu dosierujo. Kiam vi bezonas ion returne, restarigu version el konservejo, kiun vi mem mastrumas.
 
-Kien iras la dosieroj
+Dosieruja sinkronigo tenas unu dosierujon vicigita kun komuna loko. Uzu ĝin por porti dokumentojn inter telefono kaj komputilo, aŭ por teni la saman dosierujon sur du telefonoj. Dosieruja sinkronigo rerulu post kiam dosieroj ŝanĝiĝas sur alia aparato. Pli malnovaj versioj restas en la konservejo, kiam dosiero estas anstataŭigita, tiel ke vi povas repreni pli fruan kopion.
 
-Sendu sekurkopiojn al dosierujo, al NAS (SMB/CIFS), aŭ al WebDAV, S3-kongrua konservejo, NFS, Azure Blob, SFTP aŭ FTPS.
+Ĉefaj ebloj
 
-- Sinkronigu dosierujon per konservejo, kiun vi regas, kaj konservu pli malnovajn versiojn, kiam dosieroj ŝanĝiĝas.
-- Importu bildojn, videon kaj sonon el SD-karto aŭ fotilo.
-- Lanĉu taskojn laŭ horaro, ankaŭ el la konzolo.
+- Pliiga sekurkopio de elektitaj dosierujoj, kun restarigo de pli frua versio.
+- Vicigo de dosierujo tra konservejo, kiun vi mastrumas, en legado, skribado aŭ dudirekta reĝimo.
+- Importo de bildoj, video kaj sono el SD-karto, kameraa dosierujo aŭ alia telefono.
+- Kunhavigo de elektita dosierujo en la loka reto per FTPS dum tasko rulas.
+- AES-256-ĉifrado por la sekurkopia enhavo, kaj ĉifrado de pasvortoj konservitaj sur la aparato.
+- Horaro por elektitaj tagoj kaj horloĝa horo, plus rulo post reŝalto de la aparato.
+- Iloj por ĉifri aŭ malĉifri dosieron per AES-256, kaj por kunpremi aŭ malkunpremi Brotli.
 
-Pasvortoj, kiujn vi konservas, estas ĉifritaj sur la aparato. Ne estas konto, reklamo nek telemetrio.
+Subtenata konservejo
 
-BUtil estas malfermitkoda. Ĝia propra kodo estas dediĉita al la publika havaĵo. Komponantoj de triaj partioj konservas siajn permesilojn.
+Sendu sekurkopion, alŝuton aŭ dosieruja sinkronigo al loko, kiun vi jam mastrumas. Ĉiu tasko havas sian propran celon. BUtil ne bezonas propran servilon.
+
+- Dosierujo sur la aparato, SD-karto aŭ alia disko, kiun vi elektas.
+- NAS per SMB/CIFS, por dosiera kunhavigo hejme aŭ en oficejo.
+- WebDAV, inkluzive de Nextcloud, ownCloud, Synology kaj Yandex Disk.
+- S3-kongrua objekta konservejo, inkluzive de AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO kaj Huawei OBS.
+- NFS, Azure Blob Storage, SFTP kaj FTPS.
+
+Sekureco
+
+Pasvortoj, kiujn vi konservas, estas ĉifritaj sur la aparato. Sekurkopia tasko povas ĉifri dosieran enhavon per AES-256 antaŭ ol ĝi forlasas la telefonon. Ne estas konto por registriĝi, ne estas reklamoj, kaj ne estas telemetrio. BUtil ne petas vin ensaluti, kaj ĝi ne vendas nuban planon. Vi uzas diskon, NAS aŭ sitelon, kiun vi jam fidas.
+
+Horaro
+
+Elektu la tagojn kaj la horon de la tago. Vi povas ankaŭ mem startigi taskon el la tasklisto. Android povas prokrasti planitan rulon ĝis vi permesas alarmojn kaj memorigojn por BUtil. Kvoto povas limigi kiom da datenoj unu rulo sendas. Kiam la limo estas atingita, la restantaj dosieroj atendas la sekvan rulon. La tasklisto montras ĉu la lasta rulo finiĝis, haltis aŭ malsukcesis, kaj vi povas malfermi la protokolon.
+
+Restarigo kaj versioj
+
+Pliiga sekurkopio tenas versiojn en la konservejo de tiu tasko. Ne reuzu tiun konservejon por alia tasko aŭ por nerilataj dosieroj. Por restarigi, elektu la saman konservejon kaj la saman pasvorton, ŝargu la versiojn kaj elektu la deziratan. Sinkronigo povas teni ankaŭ antaŭajn versiojn. Se la sama dosiero ŝanĝiĝis en du lokoj, la kopio kun la pli posta modiftempo estas konservata, kaj la pli malnova kopio restas havebla por restarigo.
+
+Malfermita kodo
+
+BUtil estas malfermita kodo. Ĝia propra kodo estas dediĉita al la publika domeno. Triapartaj komponantoj konservas siajn proprajn permesilojn. Vi povas legi la projekton kaj konstrui ĝin. La celoj kaj la sekurkopia konservejo restas viaj, se vi ĉesas uzi la aplikaĵon.
+
+Por kiu ĝi estas
+
+Uzu BUtil por sekurkopio de fotoj kaj dokumentoj, NAS-sekurkopio, aŭ vicigo sen vendista konto. Taŭgas por homoj kun disko, NAS aŭ sitelo, kiuj volas kopiadon laŭ horaro.

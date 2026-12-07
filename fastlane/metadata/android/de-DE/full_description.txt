@@ -1,10 +1,31 @@
-<p>BUtil sichert, synchronisiert und stellt Dateien wieder her. Inkrementelle Sicherungen speichern nur, was sich geändert hat. Deduplizierung behält eine einzige Kopie, wenn dieselbe Datei mehr als einmal vorkommt.</p>
-<p><b>Wohin die Dateien gehen</b></p>
-<p>Senden Sie Sicherungen in einen Ordner, auf ein NAS (SMB/CIFS) oder zu WebDAV, S3-kompatiblem Speicher, NFS, Azure Blob, SFTP oder FTPS.</p>
+<p>BUtil behält eine Kopie der Ordner, die Sie auswählen, und hilft Ihnen, Dateien geordnet zu halten, ohne ein Konto anzulegen. Eine inkrementelle Sicherung speichert nur, was sich seit dem letzten Lauf geändert hat, damit spätere Läufe Zeit sparen. Deduplizierung behält eine Kopie, wenn dieselbe Datei in mehr als einem Ordner liegt. Zum Zurückholen stellen Sie eine Version aus Speicher wieder her, den Sie selbst verwalten.</p>
+<p>Eine Ordnersynchronisierung hält einen Ordner mit einem gemeinsamen Speicherort auf demselben Stand. Damit lassen sich Dokumente zwischen Telefon und Computer mitnehmen. Starten Sie sie erneut, nachdem sich Dateien auf einem anderen Gerät geändert haben. Ältere Versionen bleiben im Speicher, wenn eine Datei ersetzt wurde.</p>
+<p><b>Wichtige Funktionen</b></p>
 <ul>
-<li>Synchronisieren Sie einen Ordner über Speicher, den Sie kontrollieren, und behalten Sie ältere Versionen, wenn sich Dateien ändern.</li>
-<li>Importieren Sie Bilder, Video und Audio von einer SD-Karte oder einer Kamera.</li>
-<li>Führen Sie Aufgaben nach Zeitplan aus, auch von der Konsole.</li>
+<li>Inkrementelle Sicherung ausgewählter Ordner, mit Wiederherstellung einer früheren Version.</li>
+<li>Synchronisierung eines Ordners über Speicher, den Sie verwalten, im Lese-, Schreib- oder Zwei-Wege-Modus.</li>
+<li>Import von Bildern, Video und Audio von einer SD-Karte, aus einem Kameraordner oder von einem anderen Telefon.</li>
+<li>Freigabe eines ausgewählten Ordners im lokalen Netz per FTPS, solange eine Aufgabe läuft.</li>
+<li>AES-256-Verschlüsselung für Sicherungsinhalte und Verschlüsselung der auf dem Gerät gespeicherten Passwörter.</li>
+<li>Ein Zeitplan für ausgewählte Tage und eine Uhrzeit, sowie ein Lauf nach dem Neustart des Geräts.</li>
+<li>Werkzeuge, um eine Datei mit AES-256 zu ver- oder entschlüsseln und um Brotli zu komprimieren oder zu entpacken.</li>
 </ul>
-<p>Passwörter, die Sie speichern, werden auf dem Gerät verschlüsselt. Es gibt kein Konto, keine Werbung und keine Telemetrie.</p>
-<p>BUtil ist Open Source. Der eigene Code ist der Gemeinfreiheit gewidmet. Komponenten Dritter behalten ihre eigenen Lizenzen.</p>
+<p><b>Unterstützter Speicher</b></p>
+<p>Senden Sie eine Sicherung, einen Upload oder eine Ordnersynchronisierung an einen Ort, den Sie bereits nutzen. Jede Aufgabe hat ein eigenes Ziel. BUtil braucht keinen eigenen Server.</p>
+<ul>
+<li>Ein Ordner auf dem Gerät, eine SD-Karte oder ein anderes Laufwerk, das Sie auswählen.</li>
+<li>Ein NAS über SMB/CIFS, für eine Dateifreigabe zu Hause oder im Büro.</li>
+<li>WebDAV, einschließlich Nextcloud, ownCloud, Synology und Yandex Disk.</li>
+<li>S3-kompatibler Objektspeicher, einschließlich AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO und Huawei OBS.</li>
+<li>NFS, Azure Blob Storage, SFTP und FTPS.</li>
+</ul>
+<p><b>Sicherheit</b></p>
+<p>Passwörter, die Sie speichern, werden auf dem Gerät verschlüsselt. Eine Sicherungsaufgabe kann Dateiinhalte mit AES-256 verschlüsseln, bevor sie das Telefon verlassen. Es gibt kein Konto, keine Werbung und keine Telemetrie. BUtil verlangt keine Anmeldung und verkauft keinen eigenen Cloud-Tarif.</p>
+<p><b>Zeitplan</b></p>
+<p>Wählen Sie die Tage und die Uhrzeit. Eine Aufgabe lässt sich auch aus der Aufgabenliste starten. Android kann einen geplanten Lauf verzögern, bis Sie Wecker und Erinnerungen für BUtil erlauben. Ein Kontingent begrenzt, wie viele Daten ein Lauf sendet. Danach warten die übrigen Dateien auf den nächsten Lauf. Die Liste zeigt, ob der letzte Lauf fertig wurde, angehalten wurde oder fehlgeschlagen ist.</p>
+<p><b>Wiederherstellung und Versionen</b></p>
+<p>Eine inkrementelle Sicherung behält Versionen in dem Speicher dieser Aufgabe. Nutzen Sie ihn nicht für eine andere Aufgabe. Zum Wiederherstellen wählen Sie denselben Speicher und dasselbe Passwort, laden die Versionen und suchen die gewünschte aus. Auch eine Synchronisierung kann frühere Versionen behalten. Bei einer Änderung an zwei Orten bleibt die spätere Kopie, und die ältere lässt sich wiederherstellen.</p>
+<p><b>Quelloffen</b></p>
+<p>BUtil ist quelloffen. Der eigene Code ist der Gemeinfreiheit gewidmet. Komponenten Dritter behalten ihre Lizenzen. Ziele und Sicherungsspeicher bleiben bei Ihnen.</p>
+<p><b>Für wen die App ist</b></p>
+<p>Nutzen Sie BUtil für eine Sicherung von Fotos und Dokumenten, eine NAS-Sicherung eines Ordners oder eine Synchronisierung ohne Anbieterkonto. Die App passt zu Menschen, die bereits eine Festplatte, ein NAS oder einen Bucket haben und Dateien nach einem Zeitplan kopieren möchten.</p>

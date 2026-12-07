@@ -1,10 +1,31 @@
-<p>BUtil backs up, syncs, and restores files. Incremental backups store only what changed. Deduplication keeps a single copy when the same file appears more than once.</p>
-<p><b>Where the files go</b></p>
-<p>Send backups to a folder, a NAS (SMB/CIFS), or to WebDAV, S3-compatible storage, NFS, Azure Blob, SFTP, or FTPS.</p>
+<p>BUtil keeps a spare copy of the folders you choose, and it helps you stay organized without creating an account. An incremental backup stores only what changed since the previous run, so later runs can save time and send less data. Deduplication keeps one copy when the same file shows up in more than one folder. When you need something back, restore a version from storage you control.</p>
+<p>A folder sync keeps one folder lined up with a shared location. Use it to carry documents between a phone and a computer, or to keep the same folder on two phones. Run folder sync again after files change on another device. Older versions remain in storage when a file is replaced, so you can recover an earlier copy.</p>
+<p><b>Key features</b></p>
 <ul>
-<li>Sync a folder through storage you control, and keep older versions when files change.</li>
-<li>Import pictures, video, and audio from an SD card or a camera.</li>
-<li>Run tasks on a schedule, including from the console.</li>
+<li>Incremental backup of selected folders, with restore of an earlier version.</li>
+<li>Synchronization of a folder through storage you control, in read, write, or two-way mode.</li>
+<li>Import of pictures, video, and audio from an SD card, a camera folder, or another phone.</li>
+<li>Sharing of a chosen folder on the local network with FTPS while a task is running.</li>
+<li>AES-256 encryption for backup contents, and encryption of passwords saved on the device.</li>
+<li>A schedule for selected days and a clock time, plus a run after the device restarts.</li>
+<li>Tools to encrypt or decrypt a file with AES-256, and to compress or decompress Brotli.</li>
 </ul>
-<p>Passwords you save are encrypted on the device. There is no account, no advertising, and no telemetry.</p>
-<p>BUtil is open source. Its own code is dedicated to the public domain. Third-party components keep their own licenses.</p>
+<p><b>Supported storage</b></p>
+<p>Send a backup, an upload, or a folder sync to a place you already manage. Each task has its own destination. BUtil does not require a server of its own.</p>
+<ul>
+<li>A folder on the device, an SD card, or another drive you select.</li>
+<li>A NAS over SMB/CIFS, for a home or office file share.</li>
+<li>WebDAV, including Nextcloud, ownCloud, Synology, and Yandex Disk.</li>
+<li>S3-compatible object storage, including AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO, and Huawei OBS.</li>
+<li>NFS, Azure Blob Storage, SFTP, and FTPS.</li>
+</ul>
+<p><b>Security</b></p>
+<p>Passwords you save are encrypted on the device. A backup task can encrypt file contents with AES-256 before they leave the phone. There is no account to register, no advertising, and no telemetry. BUtil does not ask you to sign in, and it does not sell a cloud plan. You use a disk, a NAS, or a bucket you already trust.</p>
+<p><b>Scheduling</b></p>
+<p>Pick the days and the time of day. You can also start a task yourself from the task list. Android may delay a scheduled run until you allow alarms and reminders for BUtil. A quota can limit how much data one run sends. When the limit is reached, the remaining files wait for the next run. The task list shows whether the last run finished, stopped, or failed, and you can open the log.</p>
+<p><b>Restore and versions</b></p>
+<p>An incremental backup keeps versions in the storage that belongs to that task. Do not reuse that storage for another task or for unrelated files. To restore, choose the same storage and the same password, load the versions, and pick the one you want. Synchronization can keep previous versions as well. If the same file changed in two places, the copy with the later modification time is kept, and the older copy stays available to restore.</p>
+<p><b>Open source</b></p>
+<p>BUtil is open source. Its own code is dedicated to the public domain. Third-party components keep their own licenses. You can read the project and build it. The destinations and the backup storage stay yours if you stop using the app.</p>
+<p><b>Who it is for</b></p>
+<p>Use BUtil for a file backup of photos and documents, a NAS backup of a chosen folder, or synchronization that does not depend on a vendor account. It fits people who already have a disk, a NAS, or an object-storage bucket and want the phone to copy files there on a schedule.</p>

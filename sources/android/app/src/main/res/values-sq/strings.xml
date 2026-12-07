@@ -190,4 +190,18 @@
     <string name="trust_port_default">parazgjedhje</string>
     <string name="trust_port_default_22">parazgjedhje (22)</string>
     <string name="trust_cert_warning">Paralajmërim i analizës së certifikatës: %1$s</string>
+    <string name="menu_help">Ndihmë</string>
+    <string name="menu_rate">Vlerësoni aplikacionin</string>
+    <string name="menu_share">Ndani aplikacionin</string>
+    <string name="share_message">BUtil bën kopje rezervë dhe sinkronizon skedarë. Pa llogari dhe pa reklama.\n%1$s</string>
+    <string name="exit_confirm">Jeni i sigurt që doni të dilni?</string>
+    <string name="exit_app">Dilni</string>
+    <string name="rate_title">Ta vlerësoni BUtil?</string>
+    <string name="rate_message">Nëse kjo kopje ose ky sinkronizim ishte i dobishëm, një vlerësim i ndihmon të tjerët të gjejnë aplikacionin.</string>
+    <string name="rate_now">Vlerësoni</string>
+    <string name="rate_later">Jo tani</string>
+    <string name="about_open_source">BUtil është me kod të hapur. Kodi i vet i është dhënë domenit publik. Përbërësit e palëve të treta mbajnë licencat e tyre.</string>
+    <string name="help_schedule">Orari</string>
+    <string name="help_privacy">Fjalëkalimet që ruani shifrohen në pajisje. Nuk ka llogari, reklamë dhe telemetri.</string>
+    <string name="help_more">Nëse kjo faqe nuk i përgjigjet pyetjes, faqja e projektit ka burimin dhe listën e çështjeve.</string>
 </resources>

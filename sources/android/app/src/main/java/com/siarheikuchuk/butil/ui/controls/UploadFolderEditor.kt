@@ -31,6 +31,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TimePicker
 import androidx.compose.material3.rememberTimePickerState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -235,9 +236,21 @@ fun UploadFolderEditor(
 private fun UploadRunView(
     name: String,
     onClose: () -> Unit,
+    onSucceeded: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val lines = com.siarheikuchuk.butil.core.tasks.UploadRunLog.lines
+    val active = com.siarheikuchuk.butil.core.tasks.UploadRunLog.active
+    val succeeded = com.siarheikuchuk.butil.core.tasks.UploadRunLog.succeeded
+    var sawActive by remember(name) { mutableStateOf(false) }
+    var reportedSuccess by remember(name) { mutableStateOf(false) }
+    LaunchedEffect(active, succeeded) {
+        if (active) sawActive = true
+        if (sawActive && !active && succeeded && !reportedSuccess) {
+            reportedSuccess = true
+            onSucceeded()
+        }
+    }
     Column(modifier.padding(20.dp).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Text(name, style = MaterialTheme.typography.headlineSmall)
         if (com.siarheikuchuk.butil.core.tasks.UploadRunLog.active) {
@@ -572,6 +585,11 @@ private class UploadFolderForm(store: UploadFolderStore, existingName: String?) 
 private data class TestOutcome(val settings: StorageSettings, val trust: String?, val error: String?)
 
 @Composable
-fun UploadRunPage(name: String, onClose: () -> Unit, modifier: Modifier = Modifier) {
-    UploadRunView(name, onClose, modifier.fillMaxSize())
+fun UploadRunPage(
+    name: String,
+    onClose: () -> Unit,
+    onSucceeded: () -> Unit = {},
+    modifier: Modifier = Modifier,
+) {
+    UploadRunView(name, onClose, onSucceeded, modifier.fillMaxSize())
 }

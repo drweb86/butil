@@ -1,13 +1,43 @@
-Déanann BUtil cúltaca, sioncrónaíonn agus athchóiríonn sé comhaid. Ní choinníonn cúltacaí incrimintacha ach an méid a d'athraigh. Fágann dí-dhúbláil cóip amháin nuair a thagann an comhad céanna aníos níos mó ná uair amháin.
+Coinníonn BUtil cóip bhreise de na fillteáin a roghnaíonn tú, agus cabhraíonn sé leat comhaid a choinneáil in eagar gan cuntas a chruthú. Ní shábhálann cúltaca incriminteach ach an méid a d'athraigh ó rith an uair dheireanach, ionas gur féidir le rith eile am a shábháil agus níos lú sonraí a sheoladh. Coinníonn dí-dhúbláil cóip amháin nuair a bhíonn an comhad céanna i níos mó ná fillteán amháin. Nuair a theastaíonn rud ar ais uait, athchóirigh leagan ó stóras a bhainistíonn tú féin.
 
-Cá dtéann na comhaid
+Coinníonn sioncrónú fillteán fillteán amháin ar aon dul le háit roinnte. Bain úsáid as chun doiciméid a iompar idir fón agus ríomhaire, nó chun an fillteán céanna a choinneáil ar dhá fhón. Rith sioncrónú fillteán arís tar éis do chomhaid athrú ar ghléas eile. Fanann leaganacha níos sine sa stóras nuair a chuirtear comhad in ionad comhaid eile, ionas gur féidir cóip níos luaithe a fháil ar ais.
 
-Seol cúltacaí chuig fillteán, NAS (SMB/CIFS), nó chuig WebDAV, stóras atá comhoiriúnach le S3, NFS, Azure Blob, SFTP nó FTPS.
+Gnéithe tábhachtacha
 
-- Sioncrónaigh fillteán trí stóras atá faoi do smacht, agus coinnigh leaganacha níos sine nuair a athraíonn comhaid.
-- Iompórtáil pictiúir, físeán agus fuaim ó chárta SD nó ó cheamara.
-- Rith tascanna de réir sceidil, ón gconsól freisin.
+- Cúltaca incriminteach de na fillteáin roghnaithe, le hathchóiriú leagain níos luaithe.
+- Ailíniú fillteáin trí stóras a bhainistíonn tú, i mód léite, scríofa nó dhá threo.
+- Iompórtáil pictiúr, físe agus fuaime ó chárta SD, fillteán ceamara nó fón eile.
+- Comhroinnt fillteáin roghnaithe ar an líonra logánta le FTPS agus tasc ar siúl.
+- Criptiú AES-256 ar ábhar an chúltaca, agus criptiú pasfhocal atá sábháilte ar an ngléas.
+- Sceideal do laethanta roghnaithe agus am cloig, móide rith tar éis atosú an ghléis.
+- Uirlisí chun comhad a chriptiú nó a dhíchriptiú le AES-256, agus chun Brotli a chomhbhrú nó a dhíchomhbhrú.
 
-Criptítear na pasfhocail a shábhálann tú ar an ngléas. Níl cuntas, fógra ná teiliméadracht ann.
+Stóras a dtacaítear leis
 
-Is foinse oscailte é BUtil. Tá a chód féin tiomnaithe don fhearann poiblí. Coimeádann comhpháirteanna tríú páirtí a gceadúnais féin.
+Seol cúltaca, uaslódáil nó sioncrónú fillteán chuig áit a bhainistíonn tú cheana. Tá ceann scríbe dá chuid féin ag gach tasc. Níl freastalaí dá chuid féin de dhíth ar BUtil.
+
+- Fillteán ar an ngléas, cárta SD nó tiomántán eile a roghnaíonn tú.
+- NAS thar SMB/CIFS, le haghaidh comhroinnt comhad sa bhaile nó san oifig.
+- WebDAV, lena n-áirítear Nextcloud, ownCloud, Synology agus Yandex Disk.
+- Stóras oibiachta atá comhoiriúnach le S3, lena n-áirítear AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO agus Huawei OBS.
+- NFS, Azure Blob Storage, SFTP agus FTPS.
+
+Slándáil
+
+Criptítear na pasfhocail a shábhálann tú ar an ngléas. Is féidir le tasc cúltaca ábhar comhaid a chriptiú le AES-256 sula bhfágann sé an fón. Níl aon chuntas le clárú, níl aon fhógraíocht, agus níl aon teiliméadracht. Ní iarrann BUtil ort síniú isteach, agus ní dhíolann sé plean néil. Úsáideann tú diosca, NAS nó buicéad a bhfuil muinín agat as cheana.
+
+Sceidealú
+
+Roghnaigh laethanta agus am. Is féidir tasc a thosú ón liosta. D'fhéadfadh Android rith a chur ar athló go dtí go gceadóidh tú aláraim agus meabhrúcháin do BUtil. Is féidir le cuóta teorainn a chur le sonraí rith amháin. Ag an teorainn fanann an chuid eile leis an gcéad rith eile. Taispeánann an liosta críoch, stop nó teip, agus is féidir an log a oscailt.
+
+Athchóiriú agus leaganacha
+
+Coinníonn cúltaca incriminteach leaganacha i stóras an taisc sin. Ná húsáid é arís do thasc eile ná do chomhaid eile. Chun athchóiriú, roghnaigh an stóras céanna agus an pasfhocal céanna, lódáil na leaganacha agus roghnaigh ceann. Is féidir le sioncrónú seanleaganacha a choinneáil. Má d'athraigh an comhad céanna in dhá áit, coinnítear an chóip is déanaí, agus fanann an tseancheann lena hathchóiriú.
+
+Foinse oscailte
+
+Is foinse oscailte é BUtil. Tá a chód féin tiomnaithe don fhearann poiblí. Coinníonn comhpháirteanna tríú páirtí a gceadúnais. Léigh agus tóg an tionscadal. Fanann cinn scríbe agus stóras leat má stopann tú an aip.
+
+Cé dó é
+
+Bain úsáid as BUtil le haghaidh cúltaca grianghraf, doiciméad, NAS, nó ailíniú gan chuntas díoltóra. Oireann sé do dhaoine le diosca, NAS nó buicéad agus sceideal.

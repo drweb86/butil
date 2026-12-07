@@ -191,4 +191,18 @@
     <string name="trust_port_default">па змаўчанні</string>
     <string name="trust_port_default_22">па змаўчанні (22)</string>
     <string name="trust_cert_warning">Папярэджанне разбору сертыфіката: %1$s</string>
+    <string name="menu_help">Даведка</string>
+    <string name="menu_rate">Ацаніць праграму</string>
+    <string name="menu_share">Падзяліцца праграмай</string>
+    <string name="share_message">BUtil стварае рэзервовыя копіі і сінхранізуе файлы. Без уліковага запісу і без рэкламы.\n%1$s</string>
+    <string name="exit_confirm">Вы ўпэўненыя, што хочаце выйсці?</string>
+    <string name="exit_app">Выйсці</string>
+    <string name="rate_title">Ацаніць BUtil?</string>
+    <string name="rate_message">Калі гэтая копія або сінхранізацыя была карыснай, адзнака дапамагае іншым людзям знайсці праграму.</string>
+    <string name="rate_now">Ацаніць</string>
+    <string name="rate_later">Не зараз</string>
+    <string name="about_open_source">BUtil — праграма з адкрытым кодам. Уласны код перададзены ў грамадскі набытак. Староннія кампаненты захоўваюць свае ліцэнзіі.</string>
+    <string name="help_schedule">Расклад</string>
+    <string name="help_privacy">Захаваныя паролі шыфруюцца на прыладзе. Няма ўліковага запісу, рэкламы і тэлеметрыі.</string>
+    <string name="help_more">Калі на гэтай старонцы няма адказу, на старонцы праекта ёсць зыходны код і спіс пытанняў.</string>
 </resources>

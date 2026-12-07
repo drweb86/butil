@@ -1,13 +1,43 @@
-BUtil dosyaları yedekler, eşitler ve geri yükler. Artımlı yedekler yalnızca değişeni saklar. Aynı dosya birden fazla kez geçtiğinde tekilleştirme tek bir kopya bırakır.
+BUtil, seçtiğiniz klasörlerin yedek bir kopyasını tutar ve hesap açmadan düzenli kalmanıza yardım eder. Artımlı yedek, yalnızca bir önceki çalıştırmadan beri değişeni saklar; sonraki çalıştırmalar zaman kazandırabilir ve daha az veri gönderebilir. Tekilleştirme, aynı dosya birden fazla klasörde göründüğünde tek kopya bırakır. Bir şeye yeniden ihtiyaç duyduğunuzda, denetlediğiniz depolamadan bir sürümü geri yükleyin.
 
-Dosyalar nereye gider
+Klasör eşitleme, bir klasörü paylaşılan bir konumla aynı hizada tutar. Belgeleri telefon ile bilgisayar arasında taşımak veya aynı klasörü iki telefonda tutmak için kullanın. Dosyalar başka bir cihazda değişince klasör eşitlemeyi yeniden çalıştırın. Bir dosya değiştirildiğinde eski sürümler depolamada kalır, böylece daha erken bir kopyayı kurtarabilirsiniz.
 
-Yedekleri bir klasöre, bir NAS'a (SMB/CIFS) veya WebDAV, S3 uyumlu depolama, NFS, Azure Blob, SFTP ya da FTPS'ye gönderin.
+Temel özellikler
 
-- Denetlediğiniz bir depolama üzerinden klasör eşitleyin ve dosyalar değişince eski sürümleri saklayın.
-- Bir SD karttan veya fotoğraf makinesinden resim, video ve ses alın.
-- Görevleri bir zamanlamayla çalıştırın, konsoldan da.
+- Seçilen klasörlerin artımlı yedeği ve daha eski bir sürümün geri yüklenmesi.
+- Denetlediğiniz depolama üzerinden bir klasörün okuma, yazma veya iki yönlü eşitlenmesi.
+- SD karttan, kamera klasöründen veya başka bir telefondan resim, video ve ses içe aktarma.
+- Bir görev çalışırken seçilen klasörün yerel ağda FTPS ile paylaşılması.
+- Yedek içeriği için AES-256 şifreleme ve aygıtta kayıtlı parolaların şifrelenmesi.
+- Seçilen günler ve bir saat için zamanlama, ayrıca cihaz yeniden başladıktan sonra çalıştırma.
+- Bir dosyayı AES-256 ile şifreleme veya şifresini çözme ve Brotli sıkıştırma veya açma araçları.
 
-Kaydettiğiniz parolalar aygıtta şifrelenir. Hesap, reklam ve telemetri yoktur.
+Desteklenen depolama
 
-BUtil açık kaynaktır. Kendi kodu kamu malına adanmıştır. Üçüncü taraf bileşenler kendi lisanslarını korur.
+Bir yedeği, bir yüklemeyi veya klasör eşitlemeyi zaten yönettiğiniz bir yere gönderin. Her görevin kendi hedefi vardır. BUtil kendi sunucusunu gerektirmez.
+
+- Cihazda bir klasör, bir SD kart veya seçtiğiniz başka bir sürücü.
+- Ev veya ofis dosya paylaşımı için SMB/CIFS üzerinden bir NAS.
+- Nextcloud, ownCloud, Synology ve Yandex Disk dahil WebDAV.
+- AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO ve Huawei OBS dahil S3 uyumlu nesne depolama.
+- NFS, Azure Blob Storage, SFTP ve FTPS.
+
+Güvenlik
+
+Kaydettiğiniz parolalar aygıtta şifrelenir. Bir yedek görevi, dosya içeriğini telefondan çıkmadan önce AES-256 ile şifreleyebilir. Kaydedilecek bir hesap yoktur, reklam yoktur ve telemetri yoktur. BUtil oturum açmanızı istemez ve bir bulut planı satmaz. Zaten güvendiğiniz bir diski, bir NAS'ı veya bir kovayı kullanırsınız.
+
+Zamanlama
+
+Günleri ve günün saatini seçin. Bir görevi görev listesinden kendiniz de başlatabilirsiniz. Android, BUtil için alarmlara ve anımsatıcılara izin verene kadar zamanlanmış bir çalıştırmayı geciktirebilir. Bir kota, bir çalıştırmanın ne kadar veri gönderdiğini sınırlayabilir. Sınıra ulaşılınca kalan dosyalar sonraki çalıştırmayı bekler. Görev listesi son çalıştırmanın bittiğini, durduğunu veya başarısız olduğunu gösterir ve günlüğü açabilirsiniz.
+
+Geri yükleme ve sürümler
+
+Artımlı yedek, sürümleri o göreve ait depolamada tutar. Bu depolamayı başka bir görev veya ilgisiz dosyalar için yeniden kullanmayın. Geri yüklemek için aynı depolamayı ve aynı parolayı seçin, sürümleri yükleyin ve istediğinizi seçin. Eşitleme de önceki sürümleri tutabilir. Aynı dosya iki yerde değiştiyse, değişiklik zamanı daha geç olan kopya kalır ve daha eski kopya geri yüklemek için durur.
+
+Açık kaynak
+
+BUtil açık kaynaktır. Kendi kodu kamu malına adanmıştır. Üçüncü taraf bileşenler kendi lisanslarını korur. Projeyi okuyabilir ve derleyebilirsiniz. Uygulamayı kullanmayı bırakırsanız hedefler ve yedek depolama sizin kalır.
+
+Kimler için
+
+BUtil ile fotoğraf ve belgelerin dosya yedeğini, seçilen bir klasörün NAS yedeğini veya bir sağlayıcı hesabına bağlı olmayan eşitlemeyi yapabilirsiniz. Zaten bir diski, bir NAS'ı veya bir nesne depolama kovası olan ve telefonun dosyaları zamanlamayla oraya kopyalamasını isteyen kişilere uyar.

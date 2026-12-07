@@ -1,10 +1,31 @@
-<p>BUtil fa còpies, sincronitza i restaura fitxers. Les còpies incrementals desen només el que ha canviat. La deduplicació en guarda una de sola quan el mateix fitxer apareix més d'una vegada.</p>
-<p><b>On van els fitxers</b></p>
-<p>Envieu les còpies a una carpeta, a un NAS (SMB/CIFS) o a WebDAV, emmagatzematge compatible amb S3, NFS, Azure Blob, SFTP o FTPS.</p>
+<p>BUtil conserva una còpia de les carpetes que trieu i us ajuda a mantenir l'ordre sense compte. Una còpia incremental desa només el que ha canviat des de l'execució anterior, així les següents estalvien temps i envien menys dades. La deduplicació en guarda una de sola quan el mateix fitxer apareix en més d'una carpeta. Quan necessiteu alguna cosa, restaureu una versió des de l'emmagatzematge que controleu.</p>
+<p>La sincronització de carpetes manté una carpeta alineada amb un lloc compartit. Feu-la servir per dur documents entre un telèfon i un ordinador, o per tenir la mateixa carpeta en dos telèfons. Torneu a executar la sincronització de carpetes quan els fitxers canviïn en un altre dispositiu. Les versions antigues romanen a l'emmagatzematge quan un fitxer se substitueix, i podeu recuperar una còpia anterior.</p>
+<p><b>Funcions principals</b></p>
 <ul>
-<li>Sincronitzeu una carpeta mitjançant un emmagatzematge que controleu i conserveu versions antigues quan els fitxers canviïn.</li>
-<li>Importeu imatges, vídeo i àudio des d'una targeta SD o d'una càmera.</li>
-<li>Executeu tasques segons una programació, també des de la consola.</li>
+<li>Còpia incremental de les carpetes seleccionades, amb restauració d'una versió anterior.</li>
+<li>Sincronització d'una carpeta mitjançant l'emmagatzematge que controleu, en mode de lectura, escriptura o bidireccional.</li>
+<li>Importació d'imatges, vídeo i àudio des d'una targeta SD, una carpeta de càmera o un altre telèfon.</li>
+<li>Ús compartit d'una carpeta triada a la xarxa local amb FTPS mentre una tasca s'executa.</li>
+<li>Xifratge AES-256 del contingut de la còpia i xifratge de les contrasenyes desades al dispositiu.</li>
+<li>Una programació per als dies triats i una hora, i una execució després de reiniciar el dispositiu.</li>
+<li>Eines per xifrar o desxifrar un fitxer amb AES-256 i per comprimir o descomprimir Brotli.</li>
 </ul>
-<p>Les contrasenyes que deseu es xifren al dispositiu. No hi ha compte, ni publicitat, ni telemetria.</p>
-<p>BUtil és de codi obert. El codi propi està dedicat al domini públic. Els components de tercers conserven les seves llicències.</p>
+<p><b>Emmagatzematge admès</b></p>
+<p>Envieu una còpia, una pujada o una sincronització de carpetes a un lloc que gestioneu. Cada tasca té destinació. BUtil no necessita un servidor propi.</p>
+<ul>
+<li>Una carpeta al dispositiu, una targeta SD o una altra unitat que seleccioneu.</li>
+<li>Un NAS per SMB/CIFS, per a un recurs de fitxers a casa o a l'oficina.</li>
+<li>WebDAV, incloent-hi Nextcloud, ownCloud, Synology i Yandex Disk.</li>
+<li>Emmagatzematge d'objectes compatible amb S3, incloent-hi AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO i Huawei OBS.</li>
+<li>NFS, Azure Blob Storage, SFTP i FTPS.</li>
+</ul>
+<p><b>Seguretat</b></p>
+<p>Les contrasenyes que deseu es xifren al dispositiu. Una tasca de còpia pot xifrar els fitxers amb AES-256 abans que surtin del telèfon. No hi ha compte per registrar, ni publicitat, ni telemetria. BUtil no demana que inicieu la sessió i no ven un pla al núvol. Feu servir un disc, un NAS o un bucket en què confieu.</p>
+<p><b>Programació</b></p>
+<p>Trieu els dies i l'hora. També podeu iniciar una tasca des de la llista. Android pot ajornar l'execució fins que permeteu alarmes i recordatoris per a BUtil. Una quota limita quantes dades envia una execució. Al límit, els fitxers restants esperen l'execució següent. La llista mostra si l'última ha acabat, s'ha aturat o ha fallat, i podeu obrir el registre.</p>
+<p><b>Restauració i versions</b></p>
+<p>La còpia incremental conserva les versions a l'emmagatzematge d'aquella tasca. No el reutilitzeu per a una altra tasca ni per a fitxers sense relació. Per restaurar, trieu el mateix emmagatzematge i la mateixa contrasenya, carregueu les versions i seleccioneu la que voleu. La sincronització també pot conservar versions anteriors. Si el mateix fitxer ha canviat en dos llocs, es conserva la còpia més tardana i l'antiga es pot restaurar.</p>
+<p><b>Codi obert</b></p>
+<p>BUtil és de codi obert. El codi propi està dedicat al domini públic. Els components de tercers conserven les llicències. Podeu llegir el projecte i compilar-lo. Les destinacions i l'emmagatzematge continuen sent vostres si deixeu l'aplicació.</p>
+<p><b>Per a qui és</b></p>
+<p>Feu servir BUtil per a fotos i documents, una còpia NAS d'una carpeta o una sincronització sense compte de proveïdor. Encaixa amb qui té un disc, un NAS o un bucket.</p>

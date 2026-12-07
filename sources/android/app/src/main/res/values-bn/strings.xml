@@ -189,4 +189,18 @@
     <string name="trust_port_default">ডিফল্ট</string>
     <string name="trust_port_default_22">ডিফল্ট (22)</string>
     <string name="trust_cert_warning">সার্টিফিকেট পার্স সতর্কতা: %1$s</string>
+    <string name="menu_help">সহায়তা</string>
+    <string name="menu_rate">এই অ্যাপকে রেট দিন</string>
+    <string name="menu_share">এই অ্যাপ ভাগ করুন</string>
+    <string name="share_message">BUtil ফাইলের ব্যাকআপ রাখে এবং সমন্বয় করে. কোনো অ্যাকাউন্ট নয় এবং কোনো বিজ্ঞাপন নয়.\n%1$s</string>
+    <string name="exit_confirm">আপনি কি নিশ্চিত যে বেরোতে চান?</string>
+    <string name="exit_app">বেরোন</string>
+    <string name="rate_title">BUtil-কে রেট দেবেন?</string>
+    <string name="rate_message">এই ব্যাকআপ বা সমন্বয় কাজে লাগলে, রেটিং অন্যদের অ্যাপ খুঁজে পেতে সাহায্য করে.</string>
+    <string name="rate_now">রেট</string>
+    <string name="rate_later">এখন নয়</string>
+    <string name="about_open_source">BUtil ওপেন সোর্স. এর নিজের কোড পাবলিক ডোমেইনে উৎসর্গ করা. তৃতীয় পক্ষের উপাদান নিজের লাইসেন্স রাখে.</string>
+    <string name="help_schedule">সময়সূচি</string>
+    <string name="help_privacy">আপনি যে পাসওয়ার্ড রাখেন সেগুলো ডিভাইসে এনক্রিপ্ট হয়. কোনো অ্যাকাউন্ট নেই, কোনো বিজ্ঞাপন নেই, এবং কোনো টেলিমেট্রি নেই.</string>
+    <string name="help_more">এই পৃষ্ঠা প্রশ্নের উত্তর না দিলে, প্রকল্পের পৃষ্ঠায় উৎস এবং সমস্যার তালিকা আছে.</string>
 </resources>

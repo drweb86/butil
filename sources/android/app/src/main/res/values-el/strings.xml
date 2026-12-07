@@ -187,4 +187,18 @@
     <string name="trust_port_default">προεπιλογή</string>
     <string name="trust_port_default_22">προεπιλογή (22)</string>
     <string name="trust_cert_warning">Προειδοποίηση ανάλυσης πιστοποιητικού: %1$s</string>
+    <string name="menu_help">Βοήθεια</string>
+    <string name="menu_rate">Αξιολογήστε την εφαρμογή</string>
+    <string name="menu_share">Κοινοποιήστε την εφαρμογή</string>
+    <string name="share_message">Το BUtil δημιουργεί αντίγραφα και συγχρονίζει αρχεία. Χωρίς λογαριασμό και χωρίς διαφημίσεις.\n%1$s</string>
+    <string name="exit_confirm">Είστε βέβαιοι ότι θέλετε να εξέλθετε;</string>
+    <string name="exit_app">Έξοδος</string>
+    <string name="rate_title">Αξιολόγηση του BUtil;</string>
+    <string name="rate_message">Αν αυτό το αντίγραφο ή ο συγχρονισμός ήταν χρήσιμος, μια αξιολόγηση βοηθά άλλους ανθρώπους να βρουν την εφαρμογή.</string>
+    <string name="rate_now">Αξιολόγηση</string>
+    <string name="rate_later">Όχι τώρα</string>
+    <string name="about_open_source">Το BUtil είναι ανοιχτού κώδικα. Ο δικός του κώδικας είναι αφιερωμένος στο δημόσιο τομέα. Τα στοιχεία τρίτων κρατούν τις δικές τους άδειες.</string>
+    <string name="help_schedule">Πρόγραμμα</string>
+    <string name="help_privacy">Οι κωδικοί που αποθηκεύετε κρυπτογραφούνται στη συσκευή. Δεν υπάρχει λογαριασμός, διαφήμιση και τηλεμετρία.</string>
+    <string name="help_more">Αν αυτή η σελίδα δεν απαντά στην ερώτηση, η σελίδα του έργου έχει τον πηγαίο κώδικα και τη λίστα θεμάτων.</string>
 </resources>

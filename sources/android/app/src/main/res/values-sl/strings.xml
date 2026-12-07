@@ -191,4 +191,18 @@
     <string name="trust_port_default">privzeto</string>
     <string name="trust_port_default_22">privzeto (22)</string>
     <string name="trust_cert_warning">Opozorilo pri razčlenjevanju certifikata: %1$s</string>
+    <string name="menu_help">Pomoč</string>
+    <string name="menu_rate">Ocenite aplikacijo</string>
+    <string name="menu_share">Delite aplikacijo</string>
+    <string name="share_message">BUtil varnostno kopira in sinhronizira datoteke. Ni računa in ni oglasov.\n%1$s</string>
+    <string name="exit_confirm">Ali ste prepričani, da želite izstopiti?</string>
+    <string name="exit_app">Izhod</string>
+    <string name="rate_title">Ocenite BUtil?</string>
+    <string name="rate_message">Če je bila ta kopija ali sinhronizacija koristna, ocena pomaga drugim ljudem najti aplikacijo.</string>
+    <string name="rate_now">Ocenite</string>
+    <string name="rate_later">Ne zdaj</string>
+    <string name="about_open_source">BUtil je odprta koda. Lastna koda je namenjena javni domeni. Komponente tretjih oseb obdržijo lastne licence.</string>
+    <string name="help_schedule">Urnik</string>
+    <string name="help_privacy">Gesla, ki jih shranite, se v napravi šifrirajo. Ni računa, oglasov in telemetrije.</string>
+    <string name="help_more">Če ta stran ne odgovori na vprašanje, so na strani projekta izvorna koda in seznam težav.</string>
 </resources>

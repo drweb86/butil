@@ -1,10 +1,31 @@
-<p>BUtil varundab, sünkroonib ja taastab faile. Järkjärgulised varukoopiad salvestavad ainult selle, mis muutus. Deduplitseerimine jätab ühe koopia, kui sama fail esineb rohkem kui üks kord.</p>
-<p><b>Kuhu failid lähevad</b></p>
-<p>Saatke varukoopiad kausta, NAS-i (SMB/CIFS) või WebDAV-i, S3-ühilduvasse salvestusruumi, NFS-i, Azure Blobisse, SFTP-sse või FTPS-i.</p>
+<p>BUtil hoiab varukoopiat kaustadest, mille valite, ja aitab püsida korras ilma kontot loomata. Järkjärguline varukoopia salvestab ainult selle, mis muutus eelmise käivituse järel, nii et hilisemad käivitused võivad säästa aega ja saata vähem andmeid. Deduplitseerimine jätab ühe koopia, kui sama fail esineb rohkem kui ühes kaustas. Kui midagi on vaja tagasi, taastage versioon salvestusruumist, mida kontrollite.</p>
+<p>Kaustade sünkroonimine hoiab ühe kausta ühisel asukohal samas seisus. Kasutage seda dokumentide viimiseks telefoni ja arvuti vahel või sama kausta hoidmiseks kahes telefonis. Käivitage kaustade sünkroonimine uuesti, kui failid teises seadmes muutuvad. Vanemad versioonid jäävad salvestusruumi, kui fail asendatakse, nii et saate varasema koopia taastada.</p>
+<p><b>Põhivõimalused</b></p>
 <ul>
-<li>Sünkroonige kaust teie hallatava salvestusruumi kaudu ja hoidke vanemaid versioone, kui failid muutuvad.</li>
-<li>Importige pilte, videot ja heli SD-kaardilt või kaamerast.</li>
-<li>Käivitage ülesandeid ajakava järgi, sealhulgas konsoolist.</li>
+<li>Valitud kaustade järkjärguline varukoopia ja varasema versiooni taastamine.</li>
+<li>Kausta sünkroonimine teie hallatava salvestusruumi kaudu lugemise, kirjutamise või kahesuunalises režiimis.</li>
+<li>Piltide, video ja heli import SD-kaardilt, kaamerakaustast või teisest telefonist.</li>
+<li>Valitud kausta jagamine kohalikus võrgus FTPS-iga, kuni ülesanne töötab.</li>
+<li>AES-256 krüpteering varukoopia sisule ja seadmesse salvestatud paroolide krüpteering.</li>
+<li>Ajakava valitud päevadele ja kellaajale ning käivitus pärast seadme taaskäivitust.</li>
+<li>Tööriistad faili krüpteerimiseks või dekrüpteerimiseks AES-256-ga ning Brotli tihendamiseks või lahtipakkimiseks.</li>
 </ul>
-<p>Salvestatud paroolid krüptitakse seadmes. Kontot, reklaami ega telemeetriat ei ole.</p>
-<p>BUtil on avatud lähtekoodiga. Oma kood on pühendatud avalikule omandile. Kolmandate osapoolte komponendid säilitavad oma litsentsid.</p>
+<p><b>Toetatud salvestusruum</b></p>
+<p>Saatke varukoopia, üleslaadimine või kaustade sünkroonimine kohta, mida juba haldate. Igal ülesandel on oma sihtkoht. BUtil ei vaja oma serverit.</p>
+<ul>
+<li>Kaust seadmes, SD-kaart või muu ketas, mille valite.</li>
+<li>NAS üle SMB/CIFS, kodu või kontori failijagamiseks.</li>
+<li>WebDAV, sealhulgas Nextcloud, ownCloud, Synology ja Yandex Disk.</li>
+<li>S3-ühilduv objektisalvestus, sealhulgas AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO ja Huawei OBS.</li>
+<li>NFS, Azure Blob Storage, SFTP ja FTPS.</li>
+</ul>
+<p><b>Turvalisus</b></p>
+<p>Salvestatud paroolid krüptitakse seadmes. Varundusülesanne saab failide sisu AES-256-ga krüpteerida enne, kui need telefonist lahkuvad. Registreeritavat kontot ei ole, reklaami ei ole ja telemeetriat ei ole. BUtil ei palu sisse logida ega müü pilveplaani. Kasutate ketast, NAS-i või bucketit, mida juba usaldate.</p>
+<p><b>Ajakava</b></p>
+<p>Valige päevad ja kellaaeg. Ülesande saate käivitada ka ise ülesannete loendist. Android võib ajastatud käivitust edasi lükata, kuni lubate BUtilile äratused ja meeldetuletused. Kvoot võib piirata, kui palju andmeid üks käivitus saadab. Kui piir on täis, ootavad ülejäänud failid järgmist käivitust. Ülesannete loend näitab, kas viimane käivitus lõppes, peatus või ebaõnnestus, ja logi saab avada.</p>
+<p><b>Taastamine ja versioonid</b></p>
+<p>Järkjärguline varukoopia hoiab versioone selle ülesande salvestusruumis. Ärge kasutage seda salvestusruumi teise ülesande ega kõrvaliste failide jaoks. Taastamiseks valige sama salvestusruum ja sama parool, laadige versioonid ja valige soovitu. Ka sünkroonimine võib varasemaid versioone hoida. Kui sama fail muutus kahes kohas, jääb alles hilisema muutmisajaga koopia ja vanem jääb taastamiseks kättesaadavaks.</p>
+<p><b>Avatud lähtekood</b></p>
+<p>BUtil on avatud lähtekoodiga. Oma kood on pühendatud avalikule omandile. Kolmandate osapoolte komponendid säilitavad oma litsentsid. Projekti saab lugeda ja ehitada. Sihtkohad ja varukoopia salvestusruum jäävad teile, kui lõpetate rakenduse kasutamise.</p>
+<p><b>Kellele see on</b></p>
+<p>Kasutage BUtilit fotode ja dokumentide failivarukoopiaks, valitud kausta NAS-varukoopiaks või sünkroonimiseks, mis ei sõltu teenusepakkuja kontost. See sobib inimestele, kellel on juba ketas, NAS või objektisalvestuse bucket ja kes tahavad, et telefon kopeeriks failid sinna ajakava järgi.</p>

@@ -190,4 +190,18 @@
     <string name="trust_port_default">verstek</string>
     <string name="trust_port_default_22">verstek (22)</string>
     <string name="trust_cert_warning">Waarskuwing vir ontleding van sertifikaat: %1$s</string>
+    <string name="menu_help">Hulp</string>
+    <string name="menu_rate">Beoordeel hierdie app</string>
+    <string name="menu_share">Deel hierdie app</string>
+    <string name="share_message">BUtil rugsteun en sinkroniseer lêers. Geen rekening en geen advertensies nie.\n%1$s</string>
+    <string name="exit_confirm">Is jy seker jy wil uitgaan?</string>
+    <string name="exit_app">Gaan uit</string>
+    <string name="rate_title">Beoordeel BUtil?</string>
+    <string name="rate_message">As hierdie rugsteun of sinkronisering nuttig was, help ’n beoordeling ander mense om die app te vind.</string>
+    <string name="rate_now">Beoordeel</string>
+    <string name="rate_later">Nie nou nie</string>
+    <string name="about_open_source">BUtil is oopbron. Sy eie kode is aan die openbare domein toegewy. Derdeparty-komponente hou hul eie lisensies.</string>
+    <string name="help_schedule">Skedule</string>
+    <string name="help_privacy">Wagwoorde wat jy stoor, word op die toestel geënkripteer. Daar is geen rekening, geen advertensies en geen telemetrie nie.</string>
+    <string name="help_more">As hierdie bladsy nie jou vraag beantwoord nie, het die projekbladsy die bron en die lys kwessies.</string>
 </resources>

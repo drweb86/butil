@@ -188,4 +188,18 @@
     <string name="trust_port_default">ค่าเริ่มต้น</string>
     <string name="trust_port_default_22">ค่าเริ่มต้น (22)</string>
     <string name="trust_cert_warning">คำเตือนการแยกวิเคราะห์ใบรับรอง: %1$s</string>
+    <string name="menu_help">ความช่วยเหลือ</string>
+    <string name="menu_rate">ให้คะแนนแอปนี้</string>
+    <string name="menu_share">แชร์แอปนี้</string>
+    <string name="share_message">BUtil สำรองและซิงค์ไฟล์ ไม่มีบัญชีและไม่มีโฆษณา.\n%1$s</string>
+    <string name="exit_confirm">คุณแน่ใจหรือไม่ว่าต้องการออก?</string>
+    <string name="exit_app">ออก</string>
+    <string name="rate_title">ให้คะแนน BUtil?</string>
+    <string name="rate_message">หากการสำรองหรือการซิงค์นี้มีประโยชน์ การให้คะแนนช่วยให้คนอื่นพบแอป</string>
+    <string name="rate_now">ให้คะแนน</string>
+    <string name="rate_later">ยังไม่ใช่ตอนนี้</string>
+    <string name="about_open_source">BUtil เป็นโอเพนซอร์ส โค้ดของตัวเองอุทิศให้สาธารณสมบัติ ส่วนประกอบของบุคคลที่สามคงสัญญาอนุญาตของตน</string>
+    <string name="help_schedule">กำหนดการ</string>
+    <string name="help_privacy">รหัสผ่านที่คุณบันทึกถูกเข้ารหัสบนอุปกรณ์ ไม่มีบัญชี ไม่มีโฆษณา และไม่มีการวัดทางไกล</string>
+    <string name="help_more">หากหน้านี้ยังไม่ตอบคำถามของคุณ หน้าโครงการมีซอร์สและรายการปัญหา</string>
 </resources>

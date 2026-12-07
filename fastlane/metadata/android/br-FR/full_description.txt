@@ -1,10 +1,31 @@
-<p>BUtil a sav savete, a sinkronela ha da zistreiñ restroù. Ar saveteoù inkrementel ne viront nemet ar pezh zo cheñchet. An didoublañ a vir un eilad pa zeu an hevelep restr war wel ouzhpenn ur wech.</p>
-<p><b>Pelec'h ez a ar restroù</b></p>
-<p>Kasit ar saveteoù d'un teuliad, d'un NAS (SMB/CIFS), pe da WebDAV, mirva kenglotus gant S3, NFS, Azure Blob, SFTP pe FTPS.</p>
+<p>BUtil a zalc'h un eilskrid eus an teuliadoù a zibabot, hag e sikour ac'hanoc'h da zerc'hel ar restroù en urzh hep krouiñ ur gont. Ur wared dre zamm a zalc'h nemet ar pezh a zo kemmet abaoe al lañsadenn gent, evit ma c'hallo al lañsadennoù war-lerc'h espern amzer ha kas nebeutoc'h a roadennoù. Pa zeu ar memes restr e meur a deuliad e vez miret un eilskrid hepken. Pa vez ezhomm un dra en-dro, adtapit ur stumm diwar ar mirva a verit.</p>
+<p>Kempredañ teuliadoù a zalc'h un teuliad a-liv gant ul lec'h rannet. Grit gantañ evit dougen teulioù etre ur pellgomz hag un urzhiataer, pe evit derc'hel an hevelep teuliad war daou bellgomz. Lañsit kempredañ teuliadoù en-dro goude ma vo kemmet restroù war un trevnad all. Ar stummoù koshoc'h a chom er mirva pa vez erlec'hiet ur restr, evit ma c'hallot adtapout un eilskrid kent.</p>
+<p><b>Arc'hwelioù pennañ</b></p>
 <ul>
-<li>Sinkronelaat un teuliad dre ur mirva a gontrollit, ha mirit stummoù koshoc'h pa cheñch ar restroù.</li>
-<li>Enporzhit skeudennoù, video hag aodio adalek ur gartenn SD pe ur c'hamera.</li>
-<li>Lañsit trevelloù hervez un eurier, adalek ar gonsol ivez.</li>
+<li>Gwared dre zamm eus teuliadoù dibabet, gant adtap ur stumm kent.</li>
+<li>Kempredañ un teuliad dre ur mirva a verit, e mod lenn, skrivañ pe div tu.</li>
+<li>Enporzhiañ skeudennoù, video hag aodio diwar ur gartenn SD, un teuliad benveg-luc'hskeudennañ pe ur pellgomz all.</li>
+<li>Rannañ un teuliad dibabet war ar rouedad lec'hel gant FTPS e-keit ma labour un trevell.</li>
+<li>Enrinegañ AES-256 evit endalc'had ar wared, hag enrinegañ ar gerioù-kuzh enrollet war an trevnad.</li>
+<li>Ur steuñv evit devezhioù dibabet hag un eur, gant ul lañsadenn goude adloc'hañ an trevnad.</li>
+<li>Ostilhoù evit enrinegañ pe ezrinegañ ur restr gant AES-256, ha gwaskañ pe ziwaskañ Brotli.</li>
 </ul>
-<p>Ar gerioù-tremen a enrollit a zo sifret war an trevnad. N'eus ket a gont, a vruderezh nag a delemetriezh.</p>
-<p>BUtil zo digor e darzh. E god dezhañ e-unan zo roet d'an domani foran. Ar parzhioù trede a vir o aotreoù.</p>
+<p><b>Mirva skoret</b></p>
+<p>Kasit ur wared, ur gargadenn pe kempredañ teuliadoù d'ul lec'h a verit dija. Pep trevell en deus e bal dezhañ. BUtil n'en deus ket ezhomm eus un dafariad dezhañ e-unan.</p>
+<ul>
+<li>Un teuliad war an trevnad, ur gartenn SD pe un draez all a zibabot.</li>
+<li>Un NAS dre SMB/CIFS, evit rannañ restroù er gêr pe en ur burev.</li>
+<li>WebDAV, en o zouez Nextcloud, ownCloud, Synology ha Yandex Disk.</li>
+<li>Mirva objedoù kenglotus gant S3, en o zouez AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO ha Huawei OBS.</li>
+<li>NFS, Azure Blob Storage, SFTP ha FTPS.</li>
+</ul>
+<p><b>Diogelroez</b></p>
+<p>Ar gerioù-kuzh a enrollit a vez enrineget war an trevnad. Un trevell wared a c'hall enrinegañ endalc'had ar restroù gant AES-256 a-raok ma kuitint ar pellgomz. N'eus kont ebet da enrollañ, bruderezh ebet ha telemetriezh ebet. BUtil ne c'houlenn ket kennaskañ, ha ne werzh ket ur steuñv koumoulenn. Ober a rit gant ur bladenn, un NAS pe ur c'helorn ennañ ho peus fiziañs dija.</p>
+<p><b>Steuñv</b></p>
+<p>Dibabit an devezhioù hag eur an deiz. Gallout a rit ivez lañsañ un trevell hoc'h-unan diwar roll an trevelloù. Android a c'hall daleañ ul lañsadenn steuñvet ken na vo aotreet alarmoù hag eñvorennoù evit BUtil. Ur c'hota a c'hall bevenniñ pet roadenn a gas ul lañsadenn. Pa vez tizhet ar vevenn e c'hortoz ar restroù a chom al lañsadenn war-lerc'h. Roll an trevelloù a ziskouez hag al lañsadenn ziwezhañ a zo echu, paouezet pe c'hwitet, ha gallout a rit digeriñ an deizlevr.</p>
+<p><b>Adtap ha stummoù</b></p>
+<p>Ur wared dre zamm a zalc'h ar stummoù er mirva a zo d'an trevell-se. Na implijit ket ar mirva-se evit un trevell all pe evit restroù distag. Evit adtapout, dibabit ar memes mirva hag ar memes ger-kuzh, kargit ar stummoù ha dibabit an hini a fell deoc'h. Kempredañ a c'hall derc'hel stummoù kent ivez. Ma'z eo kemmet ar memes restr e daou lec'h e vez miret an eilskrid gant an eur kemmadur diwezhatoc'h, hag an hini kozh a chom da adtapout.</p>
+<p><b>Tarzh digor</b></p>
+<p>BUtil a zo tarzh digor. E god zo gouestlet d'an domani foran. Ar parzhioù trede a zalc'h o lañvazoù. Lennit ha savit. Ar palioù hag ar mirva a chom deoc'h ma paouezit gant an arload.</p>
+<p><b>Evit piv eo</b></p>
+<p>BUtil evit gwared luc'hskeudennoù, teulioù, NAS, pe liamm hep kont gwerzher. Evit tud bladenn, NAS pe kelorn a fell dezho eilañ diouzh steuñv.</p>

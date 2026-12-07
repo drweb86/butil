@@ -187,4 +187,18 @@
     <string name="trust_port_default">پیش‌فرض</string>
     <string name="trust_port_default_22">پیش‌فرض (22)</string>
     <string name="trust_cert_warning">هشدار تجزیه گواهی: %1$s</string>
+    <string name="menu_help">راهنما</string>
+    <string name="menu_rate">به این برنامه امتیاز دهید</string>
+    <string name="menu_share">این برنامه را هم‌رسانی کنید</string>
+    <string name="share_message">BUtil از فایل‌ها پشتیبان می‌گیرد و آن‌ها را همگام می‌کند. بدون حساب و بدون تبلیغ.\n%1$s</string>
+    <string name="exit_confirm">مطمئنید که می‌خواهید خارج شوید؟</string>
+    <string name="exit_app">خروج</string>
+    <string name="rate_title">به BUtil امتیاز می‌دهید؟</string>
+    <string name="rate_message">اگر این پشتیبان یا همگام‌سازی مفید بود، امتیاز به دیگران کمک می‌کند برنامه را پیدا کنند.</string>
+    <string name="rate_now">امتیاز</string>
+    <string name="rate_later">اکنون نه</string>
+    <string name="about_open_source">BUtil متن‌باز است. کد خودش به مالکیت عمومی اهدا شده است. اجزای شخص ثالث مجوز خود را نگه می‌دارند.</string>
+    <string name="help_schedule">زمان‌بندی</string>
+    <string name="help_privacy">گذرواژه‌هایی که ذخیره می‌کنید روی دستگاه رمزگذاری می‌شوند. حسابی نیست، تبلیغی نیست و تله‌متری نیست.</string>
+    <string name="help_more">اگر این صفحه به پرسش شما پاسخ نداد، صفحه پروژه منبع و فهرست مسئله‌ها را دارد.</string>
 </resources>

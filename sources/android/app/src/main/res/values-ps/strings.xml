@@ -188,4 +188,18 @@
     <string name="trust_port_default">ډیفالټ</string>
     <string name="trust_port_default_22">ډیفالټ (22)</string>
     <string name="trust_cert_warning">د سند پارس خبرداری: %1$s</string>
+    <string name="menu_help">لارښود</string>
+    <string name="menu_rate">دې اپ ته نمره ورکړئ</string>
+    <string name="menu_share">دا اپ شریک کړئ</string>
+    <string name="share_message">BUtil د فایلونو بیک اپ اخلي او همغږي کوي. حساب نشته او اعلان نشته.\n%1$s</string>
+    <string name="exit_confirm">ایا تاسو ډاډه یاست چې وتل غواړئ؟</string>
+    <string name="exit_app">وتل</string>
+    <string name="rate_title">BUtil ته نمره ورکړئ؟</string>
+    <string name="rate_message">که دا بیک اپ یا همغږي ګټوره وه، نمره نورو خلکو سره مرسته کوي چې اپ ومومي.</string>
+    <string name="rate_now">نمره</string>
+    <string name="rate_later">اوس نه</string>
+    <string name="about_open_source">BUtil خلاص سرچینه ده. د هغه خپل کوډ عامه ډومین ته ډالۍ شوی دی. د درېیم لوري برخې خپل جوازونه ساتي.</string>
+    <string name="help_schedule">مهالویش</string>
+    <string name="help_privacy">هغه پاسورډونه چې خوندي کوئ په وسیله کې کوډ کېږي. حساب نشته، اعلان نشته، او ټلیمیټري نشته.</string>
+    <string name="help_more">که دا پاڼه ستاسو پوښتنې ته ځواب نه ورکوي، د پروژې پاڼه سرچینه او د ستونزو لست لري.</string>
 </resources>

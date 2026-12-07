@@ -191,4 +191,18 @@
     <string name="trust_port_default">ნაგულისხმევი</string>
     <string name="trust_port_default_22">ნაგულისხმევი (22)</string>
     <string name="trust_cert_warning">სერტიფიკატის ანალიზის გაფრთხილება: %1$s</string>
+    <string name="menu_help">დახმარება</string>
+    <string name="menu_rate">შეაფასეთ ეს აპი</string>
+    <string name="menu_share">გააზიარეთ ეს აპი</string>
+    <string name="share_message">BUtil ფაილების სარეზერვო ასლს ინახავს და სინქრონიზებს. ანგარიში არ არის და რეკლამა არ არის.\n%1$s</string>
+    <string name="exit_confirm">დარწმუნებული ხართ, რომ გასვლა გსურთ?</string>
+    <string name="exit_app">გასვლა</string>
+    <string name="rate_title">შეაფასებთ BUtil-ს?</string>
+    <string name="rate_message">თუ ეს სარეზერვო ასლი ან სინქრონიზაცია სასარგებლო იყო, შეფასება სხვებს ეხმარება აპის პოვნაში.</string>
+    <string name="rate_now">შეფასება</string>
+    <string name="rate_later">ახლა არა</string>
+    <string name="about_open_source">BUtil ღია კოდია. მისი საკუთარი კოდი საჯარო საკუთრებას ეძღვნება. მესამე მხარის კომპონენტები საკუთარ ლიცენზიებს ინარჩუნებენ.</string>
+    <string name="help_schedule">განრიგი</string>
+    <string name="help_privacy">პაროლები, რომლებსაც ინახავთ, მოწყობილობაზე იშიფრება. ანგარიში არ არის, რეკლამა არ არის და ტელემეტრია არ არის.</string>
+    <string name="help_more">თუ ეს გვერდი კითხვაზე არ პასუხობს, პროექტის გვერდზეა წყარო და საკითხების სია.</string>
 </resources>

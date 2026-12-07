@@ -191,4 +191,18 @@
     <string name="trust_port_default">по подразбиране</string>
     <string name="trust_port_default_22">по подразбиране (22)</string>
     <string name="trust_cert_warning">Предупреждение при анализ на сертификат: %1$s</string>
+    <string name="menu_help">Помощ</string>
+    <string name="menu_rate">Оценете приложението</string>
+    <string name="menu_share">Споделете приложението</string>
+    <string name="share_message">BUtil прави резервни копия и синхронизира файлове. Без профил и без реклами.\n%1$s</string>
+    <string name="exit_confirm">Сигурни ли сте, че искате да излезете?</string>
+    <string name="exit_app">Изход</string>
+    <string name="rate_title">Оценете BUtil?</string>
+    <string name="rate_message">Ако това копие или тази синхронизация е била полезна, оценката помага на други хора да намерят приложението.</string>
+    <string name="rate_now">Оценете</string>
+    <string name="rate_later">Не сега</string>
+    <string name="about_open_source">BUtil е с отворен код. Собственият код е отдаден на обществено достояние. Компонентите на трети страни запазват своите лицензи.</string>
+    <string name="help_schedule">График</string>
+    <string name="help_privacy">Паролите, които записвате, се шифроват на устройството. Няма профил, реклама и телеметрия.</string>
+    <string name="help_more">Ако тази страница не отговаря на въпроса, страницата на проекта има изходния код и списъка с проблеми.</string>
 </resources>

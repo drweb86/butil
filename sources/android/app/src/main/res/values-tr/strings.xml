@@ -186,4 +186,18 @@
     <string name="trust_port_default">varsayılan</string>
     <string name="trust_port_default_22">varsayılan (22)</string>
     <string name="trust_cert_warning">Sertifika ayrıştırma uyarısı: %1$s</string>
+    <string name="menu_help">Yardım</string>
+    <string name="menu_rate">Bu uygulamayı puanlayın</string>
+    <string name="menu_share">Bu uygulamayı paylaşın</string>
+    <string name="share_message">BUtil dosyaları yedekler ve eşitler. Hesap ve reklam yoktur.\n%1$s</string>
+    <string name="exit_confirm">Çıkmak istediğinizden emin misiniz?</string>
+    <string name="exit_app">Çık</string>
+    <string name="rate_title">BUtil puanlansın mı?</string>
+    <string name="rate_message">Bu yedek veya eşitleme yararlı olduysa, bir puan başkalarının uygulamayı bulmasına yardım eder.</string>
+    <string name="rate_now">Puanlayın</string>
+    <string name="rate_later">Şimdi değil</string>
+    <string name="about_open_source">BUtil açık kaynaktır. Kendi kodu kamu malına adanmıştır. Üçüncü taraf bileşenler kendi lisanslarını korur.</string>
+    <string name="help_schedule">Zamanlama</string>
+    <string name="help_privacy">Kaydettiğiniz parolalar aygıtta şifrelenir. Hesap, reklam ve telemetri yoktur.</string>
+    <string name="help_more">Bu sayfa sorunuzu yanıtlamıyorsa, proje sayfasında kaynak ve sorun listesi vardır.</string>
 </resources>

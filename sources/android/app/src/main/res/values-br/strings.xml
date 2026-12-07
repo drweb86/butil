@@ -72,4 +72,18 @@
     <string name="trust_ftps_self_signed">E-pad arnod ar gevreadenn e voe kavet un testeni emsinet.</string>
     <string name="trust_ftps_next">Enrollet eo bet e maezienn c\'hwezekvedennel an testeni. Ar gevreadenn war-lerc\'h a asanto anezhañ.</string>
     <string name="trust_ftps_compare">Keñverit ar roudoù-biz-mañ gant ar re a c\'hortozit. Ma klotont, stokit OK en-dro. Ma ne glotont ket, e c\'hall bezañ un tagadenn den-en-kreiz, pe ur meziant enepviruz pe MDM oc\'h ereañ ouzh ar gevreadenn.</string>
+    <string name="menu_help">Skoazell</string>
+    <string name="menu_rate">Prit ur varn war an arload-mañ</string>
+    <string name="menu_share">Rannit an arload-mañ</string>
+    <string name="share_message">BUtil a wared restroù hag a gempred anezho. Kont ebet ha bruderezh ebet.\n%1$s</string>
+    <string name="exit_confirm">Ha sur oc\'h e fell deoc\'h kuitaat?</string>
+    <string name="exit_app">Kuitaat</string>
+    <string name="rate_title">Prizañ BUtil?</string>
+    <string name="rate_message">Ma \'z eo bet talvoudus ar wared pe ar c\'hempredañ-mañ, ur priz a sikour tud all da gavout an arload.</string>
+    <string name="rate_now">Prizañ</string>
+    <string name="rate_later">Ket bremañ</string>
+    <string name="about_open_source">BUtil a zo tarzh digor. E god dezhañ e-unan zo gouestlet d\'an domani foran. Ar parzhioù trede a zalc\'h o lañvazoù.</string>
+    <string name="help_schedule">Steuñv</string>
+    <string name="help_privacy">Ar gerioù-kuzh a enrollit a vez enrineget war an trevnad. Kont ebet, bruderezh ebet ha telemetriezh ebet.</string>
+    <string name="help_more">Ma ne respont ket ar bajenn-mañ d\'ho koulenn, ez eus war bajenn ar raktres ar mammenn hag ar roll kudennnoù.</string>
 </resources>

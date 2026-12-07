@@ -1,1 +1,1 @@
-Incremental backup, folder sync, and photo import. No account and no ads.
+Back up changed files, run folder sync, and import photos. No account or ads.

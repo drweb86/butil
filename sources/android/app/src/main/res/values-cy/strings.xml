@@ -189,4 +189,18 @@
     <string name="trust_port_default">rhagosodedig</string>
     <string name="trust_port_default_22">rhagosodedig (22)</string>
     <string name="trust_cert_warning">Rhybudd dosrannu tystysgrif: %1$s</string>
+    <string name="menu_help">Cymorth</string>
+    <string name="menu_rate">Graddiwch yr ap hon</string>
+    <string name="menu_share">Rhannwch yr ap hon</string>
+    <string name="share_message">Mae BUtil yn gwneud copi wrth gefn ac yn cydamseru ffeiliau. Dim cyfrif a dim hysbysebion.\n%1$s</string>
+    <string name="exit_confirm">Ydych chi\'n siŵr eich bod am adael?</string>
+    <string name="exit_app">Gadael</string>
+    <string name="rate_title">Graddio BUtil?</string>
+    <string name="rate_message">Os oedd y copi wrth gefn neu\'r cydamseru hwn yn ddefnyddiol, mae gradd yn helpu pobl eraill i ddod o hyd i\'r ap.</string>
+    <string name="rate_now">Graddio</string>
+    <string name="rate_later">Nid nawr</string>
+    <string name="about_open_source">Mae BUtil yn god agored. Mae ei god ei hun wedi\'i gyflwyno i\'r parth cyhoeddus. Mae cydrannau trydydd parti yn cadw eu trwyddedau eu hunain.</string>
+    <string name="help_schedule">Amserlen</string>
+    <string name="help_privacy">Mae cyfrineiriau a gadwch yn cael eu hamgryptio ar y ddyfais. Nid oes cyfrif, nid oes hysbysebion, ac nid oes telemetreg.</string>
+    <string name="help_more">Os nad yw\'r dudalen hon yn ateb eich cwestiwn, mae gan dudalen y prosiect y ffynhonnell a\'r rhestr problemau.</string>
 </resources>

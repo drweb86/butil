@@ -45,4 +45,18 @@
     <string name="trust_ftps_self_signed">Ke ini edomode udiana, ema okut certificate se enye ikpọhọde onyụn̄ sin.</string>
     <string name="trust_ftps_next">Ema nim enye ke field hex ke certificate. Udiana enwen eyeyime enye.</string>
     <string name="trust_ftps_compare">Domo mme fingerprint emi ye mme eke afo oyomde. Edieke ema sana, tuk OK ini kiet eken. Edieke mmisana, ekeme ndidi attack man-in-the-middle, midighe software antivirus midighe MDM ke biọkọ udiana emi.</string>
+    <string name="menu_help">N̄wam</string>
+    <string name="menu_rate">Nọ rate app emi</string>
+    <string name="menu_share">Buana app emi</string>
+    <string name="share_message">BUtil backup onyụn̄ sync mme file. Account iduhe ye advertisement iduhe.\n%1$s</string>
+    <string name="exit_confirm">Afo emen ke afo oyom ndiwọrọ?</string>
+    <string name="exit_app">Wọrọ</string>
+    <string name="rate_title">Nọ rate BUtil?</string>
+    <string name="rate_message">Edieke backup emi midighe sync emi okutde ufọn, rate eyewam mbon enwen ndikut app.</string>
+    <string name="rate_now">Rate</string>
+    <string name="rate_later">Idoho idahaemi</string>
+    <string name="about_open_source">BUtil edi open source. Code esie eye enọ public domain. Mme n̄kpọ mbon enwen enim license mmọ.</string>
+    <string name="help_schedule">Schedule</string>
+    <string name="help_privacy">Mme password se afo enimde eye encrypt ke defais. Account iduhe, advertisement iduhe, ndien telemetry iduhe.</string>
+    <string name="help_more">Edieke page emi mibọrọde mbume fo, page project enyene source ye list issue.</string>
 </resources>

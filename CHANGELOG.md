@@ -1,4 +1,4 @@
-# 2026.12.03
+# 2026.12.07
 (unpublished)
 
 ## Bug Fixes
@@ -6,6 +6,7 @@
 
 ## Changes
 - Desktop uses Avalonia 12.2.1 and the Fluent2 theme. The AWS S3 SDK is 4.1.3.1.
+- Android: Fix ASO findings.
 
 # 2026.11.22
 

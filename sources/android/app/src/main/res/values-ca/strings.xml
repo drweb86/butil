@@ -190,4 +190,18 @@
     <string name="trust_port_default">per defecte</string>
     <string name="trust_port_default_22">per defecte (22)</string>
     <string name="trust_cert_warning">Advertiment d\'anàlisi de certificats: %1$s</string>
+    <string name="menu_help">Ajuda</string>
+    <string name="menu_rate">Valoreu aquesta aplicació</string>
+    <string name="menu_share">Compartiu aquesta aplicació</string>
+    <string name="share_message">El BUtil fa còpies i sincronitza fitxers. Sense compte i sense anuncis.\n%1$s</string>
+    <string name="exit_confirm">Segur que voleu sortir?</string>
+    <string name="exit_app">Sortiu</string>
+    <string name="rate_title">Voleu valorar el BUtil?</string>
+    <string name="rate_message">Si aquesta còpia o sincronització ha estat útil, una valoració ajuda altres persones a trobar l\'aplicació.</string>
+    <string name="rate_now">Valoreu</string>
+    <string name="rate_later">Ara no</string>
+    <string name="about_open_source">El BUtil és de codi obert. El codi propi està dedicat al domini públic. Els components de tercers conserven les seves llicències.</string>
+    <string name="help_schedule">Programació</string>
+    <string name="help_privacy">Les contrasenyes que deseu es xifren al dispositiu. No hi ha compte, ni publicitat, ni telemetria.</string>
+    <string name="help_more">Si aquesta pàgina no respon la pregunta, la pàgina del projecte té el codi font i la llista d\'incidències.</string>
 </resources>

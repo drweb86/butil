@@ -1,13 +1,43 @@
-BUtil face copie, sincronizeghja è ristura i schedarii. E copie incrementali tenenu solu ciò chì hà cambiatu. A deduplicazione tene una copia sola quandu u listessu schedariu apparisce più d'una volta.
+BUtil tene una copia di i cartulari chì sceglite, è vi aiuta à tene i schedari in ordine senza creà un contu. Una salvezza incrementale guarda solu ciò chì hè cambiatu dapoi l'esecuzione precedente, cusì e esecuzione dopu ponu risparmià tempu è mandà menu dati. A deduplicazione tene una copia sola quandu u listessu schedariu si trova in più di un cartulare. Quandu vi serve qualcosa in daretu, risturate una versione da un almacenamentu chì gestite voi.
 
-Induve vanu i schedarii
+A sincronizazione di i cartulari tene un cartulare alliniatu cù un locu spartutu. Adupratela per purtà documenti trà un telefunu è un urdinatore, o per tene u listessu cartulare nantu à dui telefuni. Eseguite torna a sincronizazione di i cartulari dopu chì i schedari cambianu nantu à un altru dispusitivu. E versioni più vechje restanu in l'almacenamentu quandu un schedariu hè rimpiazzatu, cusì pudete ricuperà una copia precedente.
 
-Mandate e copie in un cartulare, nant'à un NAS (SMB/CIFS), o versu WebDAV, almacenamentu cumpatibile cù S3, NFS, Azure Blob, SFTP o FTPS.
+Funzioni principali
 
-- Sincronizate un cartulare à traversu un almacenamentu chì cuntrullate, è tenite e versioni più vechje quandu i schedarii cambianu.
-- Impurtate imagine, video è audio da una carta SD o da una camera.
-- Eseguite attività secondu un calendariu, ancu da a cunsola.
+- Salvezza incrementale di cartulari scelti, cù a risturazione di una versione precedente.
+- Alliniamentu di un cartulare attraversu un almacenamentu chì gestite, in modu lettura, scrittura o à dui sensi.
+- Impurtazione di fiure, video è audio da una carta SD, un cartulare di camera o un altru telefunu.
+- Spartimentu di un cartulare sceltu nantu à a reta lucale cù FTPS mentre una tarea hè in corsu.
+- Cifratura AES-256 di u cuntenutu di a salvezza, è cifratura di e password salvate nantu à u dispusitivu.
+- Un orariu per ghjorni scelti è un'ora, più un'esecuzione dopu à u riavviu di u dispusitivu.
+- Attrezzi per cifrà o decifrà un schedariu cù AES-256, è per cumprime o scumprime Brotli.
 
-E password chì salvate sò cifrate nant'à l'apparechju. Ùn ci hè contu, publicità nè telemetria.
+Almacenamentu suppurtatu
 
-BUtil hè open source. U so codice propiu hè dedicatu à u duminiu publicu. I cumpunenti di terze parti tenenu e so licenze.
+Mandate una salvezza, un caricamentu o a sincronizazione di i cartulari versu un locu chì gestite digià. Ogni tarea hà a so destinazione. BUtil ùn hà bisognu di un servitore soiu.
+
+- Un cartulare nantu à u dispusitivu, una carta SD o un altru discu chì sceglite.
+- Un NAS via SMB/CIFS, per una spartizione di schedari in casa o in uffiziu.
+- WebDAV, cumpresi Nextcloud, ownCloud, Synology è Yandex Disk.
+- Almacenamentu d'ogetti cumpatibile cù S3, cumpresi AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO è Huawei OBS.
+- NFS, Azure Blob Storage, SFTP è FTPS.
+
+Sicurità
+
+E password salvate sò cifrate nantu à u dispusitivu. Una tarea pò cifrà u cuntenutu cù AES-256 prima ch'ellu esci di u telefunu. Ùn ci hè contu, ùn ci hè publicità è ùn ci hè telemetria. BUtil ùn dumanda micca di cunnettassi è ùn vende micca un pianu nuvola. Aduprate un discu, un NAS o un bugliolu di fiducia.
+
+Orariu
+
+Sceglite i ghjorni è l'ora. Pudete principià una tarea da a lista. Android pò ritardà un'esecuzione finu à chì permettite sveglie è ricordi per BUtil. Una quota pò limità i dati d'una esecuzione. À u limitu, i schedari chì restanu aspettanu a prossima. A lista mostra se l'ultima hè finita, si hè firmata o hà fiascatu, è pudete apre u registru.
+
+Risturazione è versioni
+
+Una salvezza incrementale tene e versioni in l'almacenamentu di quella tarea. Ùn riutilizate micca quellu almacenamentu per un'altra tarea o per schedari senza ligame. Per risturà, sceglite u listessu almacenamentu è a listessa password, caricate e versioni è sceglite. A sincronizazione pò tene e versioni precedente. Se u listessu schedariu cambia in dui lochi, si tene a copia più recente, è a più vechja resta per risturà.
+
+Codice apertu
+
+BUtil hè codice apertu. U so codice hè dedicatu à u duminiu publicu. I cumpunenti di terzu tenenu e so licenze. Leghjite è custruite lu. Destinazioni è almacenamentu restanu vostri se smettite.
+
+Per quale hè
+
+BUtil per salvezza di fiure, documenti, NAS, o alliniamentu senza contu di furnitore. Per chì hà discu, NAS o bugliolu è vole una copia à l'orariu.

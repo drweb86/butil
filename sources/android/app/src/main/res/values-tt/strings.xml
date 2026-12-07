@@ -191,4 +191,18 @@
     <string name="trust_port_default">Килешү</string>
     <string name="trust_port_default_22">килешү (22)</string>
     <string name="trust_cert_warning">Сертификат анализы: %1$s</string>
+    <string name="menu_help">Ярдәм</string>
+    <string name="menu_rate">Бу кушымтаны бәяләгез</string>
+    <string name="menu_share">Бу кушымтаны бүлешегез</string>
+    <string name="share_message">BUtil файлларны резервлый һәм синхронлаштыра. Хисап язмасы юк һәм реклама юк.\n%1$s</string>
+    <string name="exit_confirm">Чыгарга телисез икәненә ышанасызмы?</string>
+    <string name="exit_app">Чыгу</string>
+    <string name="rate_title">BUtilны бәяләргәме?</string>
+    <string name="rate_message">Бу резерв яки синхронлаштыру файдалы булса, бәя башка кешеләргә кушымтаны табарга булыша.</string>
+    <string name="rate_now">Бәяләү</string>
+    <string name="rate_later">Хәзер түгел</string>
+    <string name="about_open_source">BUtil ачык чыганак. Аның үз коды җәмәгать милкенә багышланган. Өченче яктан кисәкләр үз лицензияләрен саклый.</string>
+    <string name="help_schedule">Тәртип</string>
+    <string name="help_privacy">Сез саклаган серсүзләр җайланмада шифрлана. Хисап язмасы юк, реклама юк һәм телеметрия юк.</string>
+    <string name="help_more">Бу бит сорауга җавап бирмәсә, проект битендә чыганак һәм мәсьәләләр исемлеге бар.</string>
 </resources>

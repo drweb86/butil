@@ -1,10 +1,31 @@
-<p>BUtil fayllarni zaxiralaydi, sinxronlaydi va tiklaydi. O‘suvchi zaxira faqat o‘zgarganini saqlaydi. Bir xil fayl bir necha marta chiqsa, takrorlarni olib tashlash bitta nusxa qoldiradi.</p>
-<p><b>Fayllar qayerga ketadi</b></p>
-<p>Zaxiralarni papka, NAS (SMB/CIFS) yoki WebDAV, S3 bilan mos saqlash, NFS, Azure Blob, SFTP yoki FTPS ga yuboring.</p>
+<p>BUtil siz tanlagan papkalarning qo‘shimcha nusxasini saqlaydi va hisob yaratmasdan fayllarni tartibli tutishga yordam beradi. Bosqichma-bosqich zaxiralash faqat oldingi ishga tushirishdan keyin o‘zgargan narsani saqlaydi, shu bois keyingi ishga tushirishlar vaqt tejashi va kamroq ma’lumot yuborishi mumkin. Bir xil fayl bir nechta papkada chiqsa, takrorni olib tashlash bitta nusxa qoldiradi. Biror narsa kerak bo‘lsa, o‘zingiz boshqaradigan saqlashdan versiyani tiklang.</p>
+<p>Papka sinxronizatsiyasi bitta papkani umumiy joy bilan moslab turadi. Hujjatlarni telefon va kompyuter o‘rtasida olib yurish yoki bir xil papkani ikki telefonda saqlash uchun undan foydalaning. Fayllar boshqa qurilmada o‘zgagach, papka sinxronizatsiyasini yana ishga tushiring. Fayl almashtirilsa, eski versiyalar saqlashda qoladi, shu bois avvalgi nusxani qaytarish mumkin.</p>
+<p><b>Asosiy imkoniyatlar</b></p>
 <ul>
-<li>O‘zingiz boshqaradigan saqlash orqali papkani sinxronlang va fayllar o‘zgaganda eski nusxalarni saqlang.</li>
-<li>SD karta yoki kameradan rasm, video va audio oling.</li>
-<li>Vazifalarni jadval bo‘yicha, konsoldan ham ishga tushiring.</li>
+<li>Tanlangan papkalarning bosqichma-bosqich zaxirasi, avvalgi versiyani tiklash bilan.</li>
+<li>Siz boshqaradigan saqlash orqali bitta papkani o‘qish, yozish yoki ikki tomonlama rejimda moslash.</li>
+<li>SD kartadan, kamera papkasidan yoki boshqa telefondan rasm, video va audio olib kirish.</li>
+<li>Vazifa ishlayotganda tanlangan papkani mahalliy tarmoqda FTPS orqali ulashish.</li>
+<li>Zaxira mazmuni uchun AES-256 shifrlash va qurilmada saqlangan parollarni shifrlash.</li>
+<li>Tanlangan kunlar va soat vaqti uchun jadval, shuningdek qurilma qayta ishga tushgach bir marta ishlash.</li>
+<li>Faylni AES-256 bilan shifrlash yoki ochish va Brotli ni siqish yoki ochish vositalari.</li>
 </ul>
-<p>Saqlagan parollaringiz qurilmada shifrlanadi. Hisob, reklama va telemetriya yo‘q.</p>
-<p>BUtil ochiq manbali. O‘z kodi ommaviy domenga bag‘ishlangan. Uchinchi tomon qismlari o‘z litsenziyalarini saqlaydi.</p>
+<p><b>Qo‘llab-quvvatlanadigan saqlash</b></p>
+<p>Zaxira, yuklash yoki papka sinxronizatsiyasini allaqachon o‘zingiz boshqaradigan joyga yuboring. Har bir vazifaning o‘z manzili bor. BUtil o‘z serverini talab qilmaydi.</p>
+<ul>
+<li>Qurilmadagi papka, SD karta yoki siz tanlagan boshqa disk.</li>
+<li>SMB/CIFS orqali NAS, uy yoki ofis fayl ulashuvi uchun.</li>
+<li>WebDAV, jumladan Nextcloud, ownCloud, Synology va Yandex Disk.</li>
+<li>S3 bilan mos obyekt saqlash, jumladan AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO va Huawei OBS.</li>
+<li>NFS, Azure Blob Storage, SFTP va FTPS.</li>
+</ul>
+<p><b>Xavfsizlik</b></p>
+<p>Siz saqlagan parollar qurilmada shifrlanadi. Zaxira vazifasi fayl mazmunini telefonni tark etishidan oldin AES-256 bilan shifrlashi mumkin. Ro‘yxatdan o‘tish uchun hisob yo‘q, reklama yo‘q va telemetriya yo‘q. BUtil kirishni so‘ramaydi va bulut rejasini sotmaydi. Siz allaqachon ishongan disk, NAS yoki chelakdan foydalanasiz.</p>
+<p><b>Jadval</b></p>
+<p>Kunlarni va kun vaqtini tanlang. Vazifalar ro‘yxatidan o‘zingiz ham vazifa boshlashingiz mumkin. Android rejalashtirilgan ishga tushirishni BUtil uchun signallar va eslatmalarga ruxsat berguningizcha kechiktirishi mumkin. Kvota bitta ishga tushirish qancha ma’lumot yuborishini cheklashi mumkin. Chegara to‘lganda qolgan fayllar keyingi ishga tushirishni kutadi. Vazifalar ro‘yxati oxirgi ishga tushirish tugaganini, to‘xtaganini yoki muvaffaqiyatsiz bo‘lganini ko‘rsatadi va siz jurnalni ochishingiz mumkin.</p>
+<p><b>Tiklash va versiyalar</b></p>
+<p>Bosqichma-bosqich zaxiralash versiyalarni shu vazifaning saqlashida qoldiradi. O‘sha saqlashni boshqa vazifa yoki bog‘liq bo‘lmagan fayllar uchun qayta ishlatmang. Tiklash uchun o‘sha saqlash va o‘sha parolni tanlang, versiyalarni yuklang va keraklisini oling. Sinxronizatsiya oldingi versiyalarni ham saqlashi mumkin. Agar bir xil fayl ikki joyda o‘zgarsa, keyinroq o‘zgartirilgan vaqtli nusxa qoladi, eskisi esa tiklash uchun turadi.</p>
+<p><b>Ochiq manba</b></p>
+<p>BUtil ochiq manba. O‘z kodi ommaviy mulkka bag‘ishlangan. Uchinchi tomon qismlari o‘z litsenziyalarini saqlaydi. O‘qing va yig‘ing. Manzillar va saqlash sizniki bo‘lib qoladi.</p>
+<p><b>Kimlar uchun</b></p>
+<p>BUtil surat, hujjat, NAS zaxirasi yoki hisobsiz moslash uchun. Disk, NAS yoki chelak borlarga, jadval bo‘yicha nusxa uchun.</p>

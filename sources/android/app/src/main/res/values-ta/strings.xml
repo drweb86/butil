@@ -187,4 +187,18 @@
     <string name="trust_port_default">இயல்பு</string>
     <string name="trust_port_default_22">இயல்பு (22)</string>
     <string name="trust_cert_warning">சான்றிதழ் பாகுபாடு எச்சரிக்கை: %1$s</string>
+    <string name="menu_help">உதவி</string>
+    <string name="menu_rate">இந்த பயன்பாட்டை மதிப்பிடுங்கள்</string>
+    <string name="menu_share">இந்த பயன்பாட்டைப் பகிருங்கள்</string>
+    <string name="share_message">BUtil கோப்புகளை காப்பு செய்து ஒத்திசைக்கிறது. கணக்கு இல்லை, விளம்பரம் இல்லை.\n%1$s</string>
+    <string name="exit_confirm">நிச்சயமாக வெளியேற வேண்டுமா?</string>
+    <string name="exit_app">வெளியேறு</string>
+    <string name="rate_title">BUtil-ஐ மதிப்பிடவா?</string>
+    <string name="rate_message">இந்த காப்பு அல்லது ஒத்திசைவு பயனாக இருந்தால், மதிப்பீடு மற்றவர்கள் பயன்பாட்டைக் கண்டுபிடிக்க உதவும்.</string>
+    <string name="rate_now">மதிப்பிடு</string>
+    <string name="rate_later">இப்போது வேண்டாம்</string>
+    <string name="about_open_source">BUtil திறந்த மூலம். அதன் சொந்த குறியீடு பொது உரிமைக்கு அர்ப்பணிக்கப்பட்டுள்ளது. மூன்றாம் தரப்பு கூறுகள் தம் உரிமங்களை வைத்திருக்கின்றன.</string>
+    <string name="help_schedule">அட்டவணை</string>
+    <string name="help_privacy">நீங்கள் சேமிக்கும் கடவுச்சொற்கள் சாதனத்தில் மறையாக்கப்படுகின்றன. கணக்கு இல்லை, விளம்பரம் இல்லை, தொலை அளவீடு இல்லை.</string>
+    <string name="help_more">இந்தப் பக்கம் கேள்விக்கு பதில் தரவில்லை என்றால், திட்டப் பக்கத்தில் மூலமும் சிக்கல் பட்டியலும் உள்ளன.</string>
 </resources>

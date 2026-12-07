@@ -181,4 +181,18 @@
     <string name="trust_port_default">standaard</string>
     <string name="trust_port_default_22">standaard (22)</string>
     <string name="trust_cert_warning">Certificaat parse-waarschuwing: %1$s</string>
+    <string name="menu_help">Help</string>
+    <string name="menu_rate">Beoordeel deze app</string>
+    <string name="menu_share">Deel deze app</string>
+    <string name="share_message">BUtil maakt back-ups en synchroniseert bestanden. Geen account en geen reclame.\n%1$s</string>
+    <string name="exit_confirm">Weet u zeker dat u wilt afsluiten?</string>
+    <string name="exit_app">Afsluiten</string>
+    <string name="rate_title">BUtil beoordelen?</string>
+    <string name="rate_message">Als deze back-up of synchronisatie nuttig was, helpt een beoordeling andere mensen de app te vinden.</string>
+    <string name="rate_now">Beoordelen</string>
+    <string name="rate_later">Niet nu</string>
+    <string name="about_open_source">BUtil is open source. De eigen code is aan het publieke domein gewijd. Onderdelen van derden houden hun eigen licenties.</string>
+    <string name="help_schedule">Planning</string>
+    <string name="help_privacy">Wachtwoorden die u opslaat, worden op het apparaat versleuteld. Er is geen account, geen reclame en geen telemetrie.</string>
+    <string name="help_more">Als deze pagina uw vraag niet beantwoordt, staan op de projectpagina de broncode en de lijst met problemen.</string>
 </resources>

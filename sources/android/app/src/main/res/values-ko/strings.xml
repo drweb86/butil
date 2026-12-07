@@ -187,4 +187,18 @@
     <string name="trust_port_default">기본값</string>
     <string name="trust_port_default_22">기본값 (22)</string>
     <string name="trust_cert_warning">인증서 구문 분석 경고: %1$s</string>
+    <string name="menu_help">도움말</string>
+    <string name="menu_rate">이 앱 평가</string>
+    <string name="menu_share">이 앱 공유</string>
+    <string name="share_message">BUtil은 파일을 백업하고 동기화합니다. 계정과 광고가 없습니다.\n%1$s</string>
+    <string name="exit_confirm">정말 종료할까요?</string>
+    <string name="exit_app">종료</string>
+    <string name="rate_title">BUtil을 평가할까요?</string>
+    <string name="rate_message">이 백업이나 동기화가 유용했다면, 평가는 다른 사람이 앱을 찾는 데 도움이 됩니다.</string>
+    <string name="rate_now">평가</string>
+    <string name="rate_later">지금은 안 함</string>
+    <string name="about_open_source">BUtil은 오픈 소스입니다. 자체 코드는 퍼블릭 도메인에 기증되어 있습니다. 타사 구성 요소는 자기 라이선스를 유지합니다.</string>
+    <string name="help_schedule">일정</string>
+    <string name="help_privacy">저장한 암호는 기기에서 암호화됩니다. 계정, 광고, 원격 측정이 없습니다.</string>
+    <string name="help_more">이 페이지에서 궁금한 점이 해결되지 않으면, 프로젝트 페이지에 소스와 문제 목록이 있습니다.</string>
 </resources>

@@ -1,13 +1,43 @@
-BUtil face copii de siguranță, sincronizează și restaurează fișiere. Copiile incrementale păstrează doar ce s-a schimbat. Deduplicarea păstrează o singură copie când același fișier apare de mai multe ori.
+BUtil păstrează o copie a folderelor pe care le alegeți și vă ajută să rămâneți organizat fără un cont. O copie incrementală stochează doar ce s-a schimbat de la rularea anterioară, așa că rulările ulterioare pot economisi timp și trimite mai puține date. Deduplicarea păstrează o singură copie când același fișier apare în mai multe foldere. Când aveți nevoie de ceva înapoi, restaurați o versiune din stocarea pe care o controlați.
 
-Unde ajung fișierele
+O sincronizare de foldere ține un folder aliniat cu o locație partajată. Folosiți-o pentru documente între un telefon și un computer sau pentru același folder pe două telefoane. Rulați din nou sincronizarea de foldere după ce fișierele se schimbă pe alt dispozitiv. Versiunile mai vechi rămân în stocare când un fișier este înlocuit, iar o copie anterioară se poate recupera.
 
-Trimiteți copiile într-un folder, pe un NAS (SMB/CIFS) sau către WebDAV, stocare compatibilă S3, NFS, Azure Blob, SFTP sau FTPS.
+Funcții principale
 
-- Sincronizați un folder printr-o stocare pe care o controlați și păstrați versiunile mai vechi când fișierele se schimbă.
-- Importați imagini, video și audio de pe un card SD sau dintr-un aparat foto.
-- Rulați sarcini după un program, inclusiv din consolă.
+- Copie incrementală a folderelor selectate, cu restaurarea unei versiuni anterioare.
+- Sincronizarea unui folder prin stocarea pe care o controlați, în mod citire, scriere sau bidirecțional.
+- Import de imagini, video și audio de pe un card SD, dintr-un folder de cameră sau de pe un alt telefon.
+- Partajarea unui folder ales în rețeaua locală prin FTPS cât timp o sarcină rulează.
+- Criptare AES-256 pentru conținutul copiei și criptarea parolelor salvate pe dispozitiv.
+- Un program pentru zilele alese și o oră, plus o rulare după repornirea dispozitivului.
+- Instrumente pentru a cripta sau decripta un fișier cu AES-256 și pentru a comprima sau decomprima Brotli.
 
-Parolele pe care le salvați sunt criptate pe dispozitiv. Nu există cont, reclame și telemetrie.
+Stocare acceptată
 
-BUtil este open source. Codul propriu este dedicat domeniului public. Componentele terțe își păstrează licențele.
+Trimiteți o copie, o încărcare sau o sincronizare de foldere către un loc pe care îl gestionați deja. Fiecare sarcină are propria destinație. BUtil nu cere un server propriu.
+
+- Un folder pe dispozitiv, un card SD sau o altă unitate pe care o selectați.
+- Un NAS prin SMB/CIFS, pentru o partajare de fișiere acasă sau la birou.
+- WebDAV, inclusiv Nextcloud, ownCloud, Synology și Yandex Disk.
+- Stocare de obiecte compatibilă cu S3, inclusiv AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO și Huawei OBS.
+- NFS, Azure Blob Storage, SFTP și FTPS.
+
+Securitate
+
+Parolele salvate sunt criptate pe dispozitiv. O sarcină de copie poate cripta fișierele cu AES-256 înainte să părăsească telefonul. Nu există cont de înregistrat, nu există publicitate și nu există telemetrie. BUtil nu cere autentificare și nu vinde un plan cloud. Folosiți un disc, un NAS sau un bucket în care aveți încredere.
+
+Programare
+
+Alegeți zilele și ora. Puteți porni sarcina și din lista de sarcini. Android poate întârzia rularea până permiteți alarmele și mementourile pentru BUtil. O cotă limitează datele trimise într-o rulare. La limită, restul fișierelor așteaptă rularea următoare. Lista arată dacă ultima rulare s-a terminat, s-a oprit sau a eșuat, și puteți deschide jurnalul.
+
+Restaurare și versiuni
+
+Copia incrementală păstrează versiunile în stocarea acelei sarcini. Nu o folosiți pentru altă sarcină sau pentru fișiere fără legătură. Pentru restaurare, alegeți aceeași stocare și aceeași parolă, încărcați versiunile și alegeți-o pe cea dorită. Sincronizarea poate păstra versiuni anterioare. Dacă același fișier s-a schimbat în două locuri, rămâne copia modificată mai recent, iar cea veche se poate restaura.
+
+Cod deschis
+
+BUtil este open source. Codul propriu este dedicat domeniului public. Componentele terțe își păstrează licențele. Puteți citi proiectul și îl puteți construi. Destinațiile și stocarea rămân ale dumneavoastră dacă încetați să folosiți aplicația.
+
+Pentru cine este
+
+Folosiți BUtil pentru o copie a fotografiilor și documentelor, o copie NAS a unui folder ales sau o sincronizare fără cont de furnizor. Se potrivește celor care au deja un disc, un NAS sau un bucket.

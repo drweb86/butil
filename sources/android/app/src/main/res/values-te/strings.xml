@@ -189,4 +189,18 @@
     <string name="trust_port_default">డిఫాల్ట్</string>
     <string name="trust_port_default_22">డిఫాల్ట్ (22)</string>
     <string name="trust_cert_warning">సర్టిఫికేట్ పార్స్ హెచ్చరిక: %1$s</string>
+    <string name="menu_help">సహాయం</string>
+    <string name="menu_rate">ఈ యాప్‌కు రేటింగ్ ఇవ్వండి</string>
+    <string name="menu_share">ఈ యాప్‌ను పంచుకోండి</string>
+    <string name="share_message">BUtil ఫైళ్లను బ్యాకప్ చేసి సమకాలీకరిస్తుంది. ఖాతా లేదు, ప్రకటనలు లేవు.\n%1$s</string>
+    <string name="exit_confirm">మీరు ఖచ్చితంగా నిష్క్రమించాలనుకుంటున్నారా?</string>
+    <string name="exit_app">నిష్క్రమించు</string>
+    <string name="rate_title">BUtil కు రేటింగ్ ఇవ్వాలా?</string>
+    <string name="rate_message">ఈ బ్యాకప్ లేదా సమకాలీకరణ ఉపయోగపడితే, రేటింగ్ ఇతరులు యాప్‌ను కనుగొనడంలో సహాయపడుతుంది.</string>
+    <string name="rate_now">రేటింగ్</string>
+    <string name="rate_later">ఇప్పుడు వద్దు</string>
+    <string name="about_open_source">BUtil ఓపెన్ సోర్స్. దాని సొంత కోడ్ పబ్లిక్ డొమైన్‌కు అంకితం. మూడో పక్ష భాగాలు తమ లైసెన్స్‌లను ఉంచుకుంటాయి.</string>
+    <string name="help_schedule">షెడ్యూల్</string>
+    <string name="help_privacy">మీరు సేవ్ చేసే పాస్‌వర్డ్‌లు పరికరంలో గుప్తీకరించబడతాయి. ఖాతా లేదు, ప్రకటనలు లేవు, టెలిమెట్రీ లేదు.</string>
+    <string name="help_more">ఈ పేజీ ప్రశ్నకు సమాధానం ఇవ్వకపోతే, ప్రాజెక్టు పేజీలో మూలం మరియు సమస్యల జాబితా ఉంటాయి.</string>
 </resources>

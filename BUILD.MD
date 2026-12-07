@@ -9,7 +9,7 @@ The `.github/workflows/workflow.yml` workflow runs when a GitHub Release is publ
 
 1. **Builds Linux packages** (x64 + arm64: .deb, .rpm, pacman, and a tarball), uploads them to the Release, and updates the APT repository on `gh-pages` from the .deb packages
 2. **Builds Windows installer** (NSIS .exe with x64 + arm64) and **7z archive**, uploads them to the Release
-3. **Builds the Android release** (APK and AAB from `sources/android`, a separate China PIPL-policy AAB, and a minified Google Play AAB `butil_<version>_android_google_play.aab` with its mapping file). The APK, the main AAB, and the China AAB are not minified. The packages are attached to the Release when the Android signing secrets are set. Without those secrets the workflow still builds and uploads unsigned packages as an Actions artifact. The China bundle asks for the privacy policy and then the license before the app can be used. Disagreeing, or withdrawing agreement later, deletes tasks and settings stored by the app and closes it. Files in folders the user selected are not deleted.
+3. **Builds the Android release** as one standalone APK, `butil_<version>_android.apk`, and one bundle per store: `android_google.aab`, `android_rustore.aab`, and `android_huawei.aab`. The APK is the direct download. The bundles are what get uploaded to Google Play, RuStore, and Huawei AppGallery. Each file contains only that edition's listing link. The APK uses the F-Droid link and has no rate button. The Huawei bundle uses the China PIPL consent flow. The Google Play bundle is minified and has a mapping file, `butil_<version>_android_google.mapping.txt`. The APK and the RuStore and Huawei bundles are not minified. The packages are attached to the Release when the Android signing secrets are set. Without those secrets the workflow still builds and uploads unsigned packages as an Actions artifact. The Huawei edition asks for the privacy policy and then the license before the app can be used. Disagreeing, or withdrawing agreement later, deletes tasks and settings stored by the app and closes it. Files in folders the user selected are not deleted.
 4. **Creates a branch** in the `drweb86/winget-pkgs` fork with the WinGet manifest for the new version
 
 ## One-time GitHub setup
@@ -23,7 +23,7 @@ Go to repository **Settings > Secrets and variables > Actions > Repository secre
 | `DEB_GPG_PRIVATE_KEY` | Full armored GPG private key (output of `gpg --armor --export-secret-keys YOUR_KEY_ID`) |
 | `DEB_GPG_PASSPHRASE` | Passphrase for the GPG key (empty string if none) |
 | `WINGET_FORK_PAT` | GitHub Personal Access Token with `repo` scope, for pushing to `drweb86/winget-pkgs` fork |
-| `ANDROID_KEYSTORE_BASE64` | Base64 of the Android release keystore. Omit all four Android secrets until you are ready to sign; the workflow then uploads an unsigned APK, AAB, China AAB, and Google Play AAB as an Actions artifact and does not attach them to the Release. |
+| `ANDROID_KEYSTORE_BASE64` | Base64 of the Android release keystore. Omit all four Android secrets until you are ready to sign; the workflow then uploads an unsigned APK and the store AABs as an Actions artifact and does not attach them to the Release. |
 | `ANDROID_KEYSTORE_PASSWORD` | Password for that keystore. Required when `ANDROID_KEYSTORE_BASE64` is set. |
 | `ANDROID_KEY_ALIAS` | Key alias inside the keystore. Required when `ANDROID_KEYSTORE_BASE64` is set. |
 | `ANDROID_KEY_PASSWORD` | Password for that key. Required when `ANDROID_KEYSTORE_BASE64` is set. |

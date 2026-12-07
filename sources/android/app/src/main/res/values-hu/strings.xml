@@ -183,4 +183,18 @@
     <string name="trust_port_default">alapértelmezett</string>
     <string name="trust_port_default_22">alapértelmezett (22)</string>
     <string name="trust_cert_warning">Tanúsítvány-elemzési figyelmeztetés: %1$s</string>
+    <string name="menu_help">Súgó</string>
+    <string name="menu_rate">Alkalmazás értékelése</string>
+    <string name="menu_share">Alkalmazás megosztása</string>
+    <string name="share_message">A BUtil fájlokat ment és szinkronizál. Nincs fiók és nincs reklám.\n%1$s</string>
+    <string name="exit_confirm">Biztosan ki szeretne lépni?</string>
+    <string name="exit_app">Kilépés</string>
+    <string name="rate_title">Értékeli a BUtilt?</string>
+    <string name="rate_message">Ha ez a mentés vagy szinkronizálás hasznos volt, egy értékelés segít másoknak megtalálni az alkalmazást.</string>
+    <string name="rate_now">Értékelés</string>
+    <string name="rate_later">Most nem</string>
+    <string name="about_open_source">A BUtil nyílt forráskódú. Saját kódja közkincs. A harmadik felek összetevői megtartják a saját licenceiket.</string>
+    <string name="help_schedule">Ütemezés</string>
+    <string name="help_privacy">A mentett jelszavak a készüléken titkosítva vannak. Nincs fiók, nincs reklám és nincs telemetria.</string>
+    <string name="help_more">Ha ez az oldal nem válaszolja meg a kérdést, a projektoldalon van a forrás és a hibajegyzék.</string>
 </resources>

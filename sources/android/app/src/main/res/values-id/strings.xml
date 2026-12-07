@@ -177,4 +177,18 @@
     <string name="trust_port_default">bawaan</string>
     <string name="trust_port_default_22">bawaan (22)</string>
     <string name="trust_cert_warning">Peringatan penguraian sertifikat: %1$s</string>
+    <string name="menu_help">Bantuan</string>
+    <string name="menu_rate">Nilai aplikasi ini</string>
+    <string name="menu_share">Bagikan aplikasi ini</string>
+    <string name="share_message">BUtil mencadangkan dan menyinkronkan berkas. Tanpa akun dan tanpa iklan.\n%1$s</string>
+    <string name="exit_confirm">Yakin ingin keluar?</string>
+    <string name="exit_app">Keluar</string>
+    <string name="rate_title">Nilai BUtil?</string>
+    <string name="rate_message">Jika cadangan atau sinkronisasi ini berguna, penilaian membantu orang lain menemukan aplikasi.</string>
+    <string name="rate_now">Nilai</string>
+    <string name="rate_later">Tidak sekarang</string>
+    <string name="about_open_source">BUtil adalah sumber terbuka. Kodenya sendiri dipersembahkan ke domain publik. Komponen pihak ketiga tetap memakai lisensinya.</string>
+    <string name="help_schedule">Jadwal</string>
+    <string name="help_privacy">Kata sandi yang Anda simpan dienkripsi di perangkat. Tidak ada akun, tidak ada iklan, dan tidak ada telemetri.</string>
+    <string name="help_more">Jika halaman ini tidak menjawab pertanyaan Anda, halaman proyek memuat sumber dan daftar masalah.</string>
 </resources>

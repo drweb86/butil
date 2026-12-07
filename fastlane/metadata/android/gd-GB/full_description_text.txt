@@ -1,13 +1,43 @@
-Nì BUtil lethbhreacan, sioncronachadh agus ath-stèidheachadh air faidhlichean. Cha chùm lethbhreacan mean air mhean ach na dh'atharraich. Fàgaidh toirt air falbh dhùblaichean aon lethbhreac nuair a nochdas an aon fhaidhle barrachd air aon turas.
+Bidh BUtil a' cumail lethbhreac de na pasganan a thaghas tu, agus a' cumail fhaidhlichean rianail gun chunntas. Cha chùm cùl-taic mean air mhean ach na dh'atharraich bhon ruith mu dheireadh, gus am bi nas lugha de thìde agus de dhàta a dhìth. Ma nochdas an aon fhaidhle ann am barrachd air aon phasgan, thèid aon lethbhreac a chumail. Nuair a tha feum air rud air ais, ath-bheothaich tionndadh à stòras a tha thu a' stiùireadh.
 
-Càite an tèid na faidhlichean
+Cumaidh sioncronadh phasganan aon phasgan ri àite co-roinnte. Cleachd e eadar fòn is coimpiutair, no air dà fhòn. Ruith sioncronadh phasganan a-rithist às dèidh atharrachadh air inneal eile. Fuirichidh tionndaidhean nas sine san stòras nuair a thèid faidhle a chur na àite, gus an urrainn dhut lethbhreac nas tràithe fhaighinn air ais.
 
-Cuir lethbhreacan gu pasgan, NAS (SMB/CIFS), no gu WebDAV, stòras co-chòrdail ri S3, NFS, Azure Blob, SFTP no FTPS.
+Prìomh fheartan
 
-- Sioncronaich pasgan tro stòras a tha fo do smachd, agus cùm seann tionndaidhean nuair a dh'atharraicheas faidhlichean.
-- Thoir a-steach dealbhan, video agus fuaim o chairt SD no camara.
-- Ruith obraichean a rèir clàr-ama, on chonsail cuideachd.
+- Cùl-taic mean air mhean de phasganan taghte, le ath-bheòthachadh tionndaidh nas tràithe.
+- Co-thaobhadh pasgain tro stòras a tha thu a' stiùireadh, ann an leughadh, sgrìobhadh no dà rathad.
+- Ion-phortadh dhealbhan, video is fuaim à cairt SD, pasgan camara no fòn eile.
+- Co-roinneadh pasgain air an lìonra ionadail le FTPS fhad 's a tha gnìomh a' ruith.
+- Crioptachadh AES-256 air susbaint a' chùl-taic agus air faclan-faire san inneal.
+- Clàr-ama airson làithean is àm, agus ruith às dèidh ath-thòiseachadh.
+- Innealan airson faidhle a chrioptachadh no a dhì-chrioptachadh le AES-256, agus airson Brotli a dhlùthadh no fhosgladh.
 
-Tha faclan-faire a shàbhalas tu air an crioptachadh air an uidheam. Chan eil cunntas, sanas no telemeatraidh ann.
+Stòras ris a bheil taic
 
-Tha BUtil le còd fosgailte. Tha a chòd fhèin air a thoirt don raon phoblach. Cumaidh pàirtean treas-phàrtaidh na ceadachdan aca fhèin.
+Cuir cùl-taic, luchdadh suas no sioncronadh phasganan gu àite a tha thu a' stiùireadh mu thràth. Tha ceann-uidhe fhèin aig gach gnìomh. Chan fheum BUtil frithealaiche dha fhèin.
+
+- Pasgan air an inneal, cairt SD no draibh eile a thaghas tu.
+- NAS tro SMB/CIFS, airson co-roinneadh fhaidhlichean aig an taigh no san oifis.
+- WebDAV, a' gabhail a-steach Nextcloud, ownCloud, Synology agus Yandex Disk.
+- Stòras nithean a tha co-chòrdail ri S3, a' gabhail a-steach AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO agus Huawei OBS.
+- NFS, Azure Blob Storage, SFTP agus FTPS.
+
+Tèarainteachd
+
+Tha faclan-faire a shàbhalas tu air an crioptachadh air an inneal. Faodaidh gnìomh cùl-taic susbaint a chrioptachadh le AES-256 mus fàg i am fòn. Chan eil cunntas ann, chan eil sanasachd ann, agus chan eil telemeatraidh ann. Cha bhith BUtil ag iarraidh clàradh a-steach agus cha reic e plana neòil. Cleachdaidh tu diosg, NAS no bucaid anns a bheil earbsa agad.
+
+Clàradh
+
+Tagh làithean is àm. Faodaidh tu gnìomh a thòiseachadh bhon liosta. Dh'fhaodadh Android dàil a chur air ruith gus an leig thu le caismeachdan is cuimhneachain airson BUtil. Faodaidh cuota casg a chur air na dh'fhàgas aon ruith de dhàta. Nuair a ruigear a' chrìoch, fuirichidh an còrr ris an ath ruith. Seallaidh an liosta an do chrìochnaich, an do stad no an do dh'fhàillig an ruith mu dheireadh, agus faodaidh tu an log fhosgladh.
+
+Ath-bheòthachadh agus tionndaidhean
+
+Cumaidh cùl-taic mean air mhean tionndaidhean ann an stòras na gnìomh sin. Na cleachd an stòras sin airson gnìomh eile no faidhlichean eile. Gus ath-bheòthachadh, tagh an aon stòras agus an aon fhacal-faire, luchdaich na tionndaidhean agus tagh fear. Faodaidh sioncronadh seann tionndaidhean a chumail. Ma dh'atharraich an aon fhaidhle ann an dà àite, thèid an lethbhreac as ùire a chumail, agus fuirichidh an seann fhear ri ath-bheòthachadh.
+
+Bun-tùs fosgailte
+
+Tha BUtil na bhun-tùs fosgailte. Tha a chòd don fhearann phoblach. Cumaidh co-phàirtean treas-phàrtaidh na ceadachdan aca. Leugh is tog e. Fuirichidh cinn-uidhe is stòras agad ma sguireas tu den aplacaid.
+
+Cò dha a tha e
+
+Cleachd BUtil airson dealbhan, sgrìobhainnean, NAS, no co-thaobhadh gun chunntas. Freagairidh e daoine le diosg, NAS no bucaid agus clàr-ama.

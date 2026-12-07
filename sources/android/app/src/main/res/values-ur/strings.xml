@@ -189,4 +189,18 @@
     <string name="trust_port_default">ڈیفالٹ</string>
     <string name="trust_port_default_22">ڈیفالٹ (22)</string>
     <string name="trust_cert_warning">سرٹیفکیٹ پارس وارننگ: %1$s</string>
+    <string name="menu_help">مدد</string>
+    <string name="menu_rate">اس ایپ کو ریٹ کریں</string>
+    <string name="menu_share">یہ ایپ شیئر کریں</string>
+    <string name="share_message">BUtil فائلوں کا بیک اپ لیتا ہے اور انہیں ہم وقت کرتا ہے. کوئی اکاؤنٹ نہیں اور کوئی اشتہار نہیں.\n%1$s</string>
+    <string name="exit_confirm">کیا آپ واقعی باہر نکلنا چاہتے ہیں؟</string>
+    <string name="exit_app">باہر نکلیں</string>
+    <string name="rate_title">BUtil کو ریٹ کریں؟</string>
+    <string name="rate_message">اگر یہ بیک اپ یا ہم وقت سازی مفید رہی تو ریٹنگ دوسروں کو ایپ ڈھونڈنے میں مدد دیتی ہے.</string>
+    <string name="rate_now">ریٹ</string>
+    <string name="rate_later">ابھی نہیں</string>
+    <string name="about_open_source">BUtil اوپن سورس ہے. اس کا اپنا کوڈ پبلک ڈومین کے لیے وقف ہے. فریق ثالث کے اجزا اپنے لائسنس رکھتے ہیں.</string>
+    <string name="help_schedule">شیڈول</string>
+    <string name="help_privacy">جو پاس ورڈ آپ محفوظ کرتے ہیں وہ آلے پر خفیہ ہوتے ہیں. کوئی اکاؤنٹ نہیں، کوئی اشتہار نہیں، اور کوئی ٹیلی میٹری نہیں.</string>
+    <string name="help_more">اگر یہ صفحہ آپ کے سوال کا جواب نہیں دیتا تو منصوبے کے صفحے پر ماخذ اور مسائل کی فہرست ہے.</string>
 </resources>

@@ -1,13 +1,43 @@
-BUtil säkerhetskopierar, synkroniserar och återställer filer. Inkrementella säkerhetskopior sparar bara det som ändrats. Deduplicering behåller en enda kopia när samma fil förekommer mer än en gång.
+BUtil behåller en kopia av de mappar du väljer och hjälper dig att hålla ordning utan ett konto. En inkrementell säkerhetskopia sparar bara ändringar sedan föregående körning, så senare körningar tar mindre tid och skickar mindre data. Deduplicering behåller en kopia när samma fil finns i mer än en mapp. När du behöver något tillbaka återställer du en version från lagring du styr.
 
-Vart filerna tar vägen
+En mappsynkronisering håller en mapp i linje med en delad plats. Den för dokument mellan en telefon och en dator, eller håller samma mapp på två telefoner. Kör mappsynkroniseringen igen när filer ändras på en annan enhet. Äldre versioner finns kvar när en fil ersätts, så att du kan hämta en tidigare kopia.
 
-Skicka säkerhetskopior till en mapp, en NAS (SMB/CIFS) eller till WebDAV, S3-kompatibel lagring, NFS, Azure Blob, SFTP eller FTPS.
+Viktiga funktioner
 
-- Synkronisera en mapp via lagring du styr, och behåll äldre versioner när filer ändras.
-- Importera bilder, video och ljud från ett SD-kort eller en kamera.
-- Kör uppgifter enligt ett schema, även från konsolen.
+- Inkrementell säkerhetskopia av valda mappar, med återställning av en tidigare version.
+- Synkronisering av en mapp via lagring du styr, i läs-, skriv- eller tvåvägsläge.
+- Import av bilder, video och ljud från ett SD-kort, en kameramapp eller en annan telefon.
+- Delning av en vald mapp i det lokala nätverket med FTPS medan en uppgift körs.
+- AES-256-kryptering av säkerhetskopior och av lösenord som sparas på enheten.
+- Valda dagar och en klocktid, plus en körning efter att enheten startar om.
+- Verktyg för att kryptera eller dekryptera en fil med AES-256 och för att komprimera eller dekomprimera Brotli.
 
-Lösenord du sparar krypteras på enheten. Det finns inget konto, ingen reklam och ingen telemetri.
+Lagring som stöds
 
-BUtil är öppen källkod. Den egna koden är tillägnad public domain. Tredjepartskomponenter behåller sina egna licenser.
+Skicka en säkerhetskopia, en uppladdning eller en mappsynkronisering till en plats du redan hanterar. Varje uppgift har ett eget mål. BUtil kräver ingen egen server.
+
+- En mapp på enheten, ett SD-kort eller en annan enhet du väljer.
+- En NAS via SMB/CIFS, för en fildelning hemma eller på kontoret.
+- WebDAV, inklusive Nextcloud, ownCloud, Synology och Yandex Disk.
+- S3-kompatibel objektlagring, inklusive AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO och Huawei OBS.
+- NFS, Azure Blob Storage, SFTP och FTPS.
+
+Säkerhet
+
+Lösenord du sparar krypteras på enheten. En säkerhetskopia kan kryptera filer med AES-256 innan de lämnar telefonen. Inget konto att registrera, ingen reklam och ingen telemetri. BUtil ber dig inte logga in och säljer ingen molnplan. Du använder en disk, en NAS eller en bucket som du redan litar på.
+
+Schemaläggning
+
+Välj dagar och klockslag. Du kan också starta en uppgift från listan. Android kan fördröja en körning tills du tillåter alarm och påminnelser för BUtil. En kvot kan begränsa datamängden i en körning. När gränsen är nådd väntar de återstående filerna på nästa körning. Listan visar om den senaste körningen slutfördes, stoppades eller misslyckades, och du kan öppna loggen.
+
+Återställning och versioner
+
+En inkrementell säkerhetskopia behåller versioner i lagringen för den uppgiften. Återanvänd den inte för en annan uppgift eller för orelaterade filer. För att återställa väljer du samma lagring och samma lösenord, läser in versionerna och väljer. Synkronisering kan också behålla tidigare versioner. Om samma fil ändrades på två ställen behålls den senare ändringen, och den äldre går att återställa.
+
+Öppen källkod
+
+BUtil är öppen källkod. Den egna koden är tillägnad allmän egendom. Tredjepartskomponenter behåller sina licenser. Du kan läsa projektet och bygga det. Mål och lagring för säkerhetskopior förblir dina om du slutar använda appen.
+
+Vem den är till för
+
+Använd BUtil för en säkerhetskopia av foton och dokument, en NAS-säkerhetskopia av en mapp eller synkronisering utan leverantörskonto. Den passar den som redan har en disk, en NAS eller en objektlagringsbucket och vill att telefonen kopierar filer dit enligt ett schema.

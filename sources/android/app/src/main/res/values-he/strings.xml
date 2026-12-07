@@ -187,4 +187,18 @@
     <string name="trust_port_default">ברירת מחדל</string>
     <string name="trust_port_default_22">ברירת מחדל (22)</string>
     <string name="trust_cert_warning">אזהרת ניתוח אישור: %1$s</string>
+    <string name="menu_help">עזרה</string>
+    <string name="menu_rate">דרגו את היישום</string>
+    <string name="menu_share">שתפו את היישום</string>
+    <string name="share_message">BUtil מגבה ומסנכרן קבצים. בלי חשבון ובלי פרסומות.\n%1$s</string>
+    <string name="exit_confirm">בטוחים שברצונכם לצאת?</string>
+    <string name="exit_app">יציאה</string>
+    <string name="rate_title">לדרג את BUtil?</string>
+    <string name="rate_message">אם הגיבוי או הסנכרון הזה היה מועיל, דירוג עוזר לאנשים אחרים למצוא את היישום.</string>
+    <string name="rate_now">דרגו</string>
+    <string name="rate_later">לא עכשיו</string>
+    <string name="about_open_source">BUtil הוא קוד פתוח. הקוד שלו עצמו מוקדש לנחלת הכלל. רכיבים של צד שלישי שומרים על הרישיונות שלהם.</string>
+    <string name="help_schedule">לוח זמנים</string>
+    <string name="help_privacy">סיסמאות שאתם שומרים מוצפנות במכשיר. אין חשבון, אין פרסום ואין טלמטריה.</string>
+    <string name="help_more">אם הדף הזה לא עונה על השאלה, בדף הפרויקט נמצאים המקור ורשימת הנושאים.</string>
 </resources>

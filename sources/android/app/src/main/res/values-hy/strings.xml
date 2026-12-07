@@ -191,4 +191,18 @@
     <string name="trust_port_default">լռելյայն</string>
     <string name="trust_port_default_22">լռելյայն (22)</string>
     <string name="trust_cert_warning">Վկայագրի վերլուծության նախազգուշացում՝ %1$s</string>
+    <string name="menu_help">Օգնություն</string>
+    <string name="menu_rate">Գնահատեք այս հավելվածը</string>
+    <string name="menu_share">Կիսվեք այս հավելվածով</string>
+    <string name="share_message">BUtil պահուստավորում և համաժամեցնում է ֆայլերը. Հաշիվ չկա և գովազդ չկա.\n%1$s</string>
+    <string name="exit_confirm">Վստահ եք, որ ուզում եք դուրս գալ?</string>
+    <string name="exit_app">Դուրս գալ</string>
+    <string name="rate_title">Գնահատել BUtil-ը?</string>
+    <string name="rate_message">Եթե այս պահուստը կամ համաժամեցումը օգտակար էր, գնահատականը օգնում է ուրիշներին գտնել հավելվածը.</string>
+    <string name="rate_now">Գնահատել</string>
+    <string name="rate_later">Ոչ հիմա</string>
+    <string name="about_open_source">BUtil-ը բաց կոդ է. Սեփական կոդը նվիրված է հանրային սեփականությանը. Երրորդ կողմի բաղադրիչները պահում են իրենց արտոնագրերը.</string>
+    <string name="help_schedule">Ժամանակացույց</string>
+    <string name="help_privacy">Գաղտնաբառերը, որոնք պահում եք, գաղտնագրվում են սարքում. Հաշիվ չկա, գովազդ չկա և հեռաչափություն չկա.</string>
+    <string name="help_more">Եթե այս էջը չի պատասխանում հարցին, նախագծի էջում կան սկզբնաղբյուրը և խնդիրների ցանկը.</string>
 </resources>

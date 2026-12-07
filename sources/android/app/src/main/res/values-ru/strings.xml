@@ -188,4 +188,18 @@
     <string name="trust_port_default">по умолчанию</string>
     <string name="trust_port_default_22">по умолчанию (22)</string>
     <string name="trust_cert_warning">Предупреждение об ошибке разбора сертификата: %1$s</string>
+    <string name="menu_help">Справка</string>
+    <string name="menu_rate">Оценить приложение</string>
+    <string name="menu_share">Поделиться приложением</string>
+    <string name="share_message">BUtil создаёт резервные копии и синхронизирует файлы. Без учётной записи и без рекламы.\n%1$s</string>
+    <string name="exit_confirm">Вы уверены, что хотите выйти?</string>
+    <string name="exit_app">Выйти</string>
+    <string name="rate_title">Оценить BUtil?</string>
+    <string name="rate_message">Если эта копия или синхронизация была полезна, оценка помогает другим людям найти приложение.</string>
+    <string name="rate_now">Оценить</string>
+    <string name="rate_later">Не сейчас</string>
+    <string name="about_open_source">BUtil — программа с открытым кодом. Собственный код передан в общественное достояние. Сторонние компоненты сохраняют свои лицензии.</string>
+    <string name="help_schedule">Расписание</string>
+    <string name="help_privacy">Сохранённые пароли шифруются на устройстве. Нет учётной записи, рекламы и телеметрии.</string>
+    <string name="help_more">Если на этой странице нет ответа, на странице проекта есть исходный код и список вопросов.</string>
 </resources>

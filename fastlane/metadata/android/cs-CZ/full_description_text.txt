@@ -1,13 +1,43 @@
-BUtil zálohuje, synchronizuje a obnovuje soubory. Přírůstkové zálohy ukládají jen to, co se změnilo. Deduplikace ponechá jednu kopii, když se stejný soubor objeví víckrát.
+BUtil uchovává kopii složek, které vyberete, a pomáhá udržet pořádek bez založení účtu. Přírůstková záloha ukládá jen to, co se od předchozího běhu změnilo, takže pozdější běhy mohou zabrat méně času a odeslat méně dat. Deduplikace ponechá jednu kopii, když se stejný soubor objeví ve více složkách. Když něco potřebujete zpět, obnovte verzi z úložiště, které ovládáte.
 
-Kam soubory míří
+Synchronizace složek drží jednu složku v souladu se sdíleným umístěním. Použijte ji k přenosu dokumentů mezi telefonem a počítačem nebo ke stejné složce na dvou telefonech. Spusťte synchronizaci složek znovu, až se soubory změní na jiném zařízení. Starší verze zůstávají v úložišti, když je soubor nahrazen, takže lze obnovit dřívější kopii.
 
-Posílejte zálohy do složky, na NAS (SMB/CIFS) nebo na WebDAV, úložiště kompatibilní s S3, NFS, Azure Blob, SFTP nebo FTPS.
+Hlavní funkce
 
-- Synchronizujte složku přes úložiště, které ovládáte, a uchovávejte starší verze, když se soubory změní.
-- Importujte obrázky, video a zvuk z karty SD nebo z fotoaparátu.
-- Spouštějte úlohy podle plánu, a to i z konzole.
+- Přírůstková záloha vybraných složek s obnovením dřívější verze.
+- Synchronizace složky přes úložiště, které ovládáte, v režimu čtení, zápisu nebo oběma směry.
+- Import obrázků, videa a zvuku z karty SD, ze složky fotoaparátu nebo z jiného telefonu.
+- Sdílení vybrané složky v místní síti přes FTPS, dokud úloha běží.
+- Šifrování AES-256 obsahu záloh a šifrování hesel uložených v zařízení.
+- Plán pro vybrané dny a čas plus běh po restartu zařízení.
+- Nástroje k zašifrování nebo dešifrování souboru pomocí AES-256 a ke kompresi nebo dekompresi Brotli.
 
-Hesla, která uložíte, se na zařízení šifrují. Není tu účet, reklama ani telemetrie.
+Podporované úložiště
 
-BUtil je open source. Vlastní kód je věnován public domain. Komponenty třetích stran si ponechávají vlastní licence.
+Odešlete zálohu, nahrání nebo synchronizaci složek na místo, které už spravujete. Každá úloha má vlastní cíl. BUtil nevyžaduje vlastní server.
+
+- Složka v zařízení, karta SD nebo jiný disk, který vyberete.
+- NAS přes SMB/CIFS pro sdílení souborů doma nebo v kanceláři.
+- WebDAV, včetně Nextcloud, ownCloud, Synology a Yandex Disk.
+- Objektové úložiště kompatibilní s S3, včetně AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO a Huawei OBS.
+- NFS, Azure Blob Storage, SFTP a FTPS.
+
+Zabezpečení
+
+Hesla, která uložíte, se v zařízení šifrují. Úloha zálohy může obsah souborů zašifrovat pomocí AES-256, než opustí telefon. Není tu účet k registraci, reklama ani telemetrie. BUtil nevyžaduje přihlášení a neprodává cloudový tarif. Používáte disk, NAS nebo bucket, kterému už důvěřujete.
+
+Plánování
+
+Vyberte dny a denní dobu. Úlohu můžete spustit i ze seznamu úloh. Android může odložit naplánovaný běh, dokud nepovolíte budíky a připomenutí pro BUtil. Kvóta může omezit, kolik dat jeden běh odešle. Po dosažení limitu zbývající soubory čekají na další běh. Seznam úloh ukazuje, zda poslední běh skončil, zastavil se nebo selhal, a můžete otevřít protokol.
+
+Obnova a verze
+
+Přírůstková záloha uchovává verze v úložišti, které patří k dané úloze. Toto úložiště nepoužívejte pro jinou úlohu ani pro nesouvisející soubory. Pro obnovu zvolte stejné úložiště a stejné heslo, načtěte verze a vyberte tu, kterou chcete. Synchronizace může uchovat i předchozí verze. Pokud se stejný soubor změnil na dvou místech, zůstane kopie s pozdějším časem změny a starší zůstane k dispozici pro obnovu.
+
+Open source
+
+BUtil je open source. Vlastní kód je věnován veřejné doméně. Komponenty třetích stran si ponechávají vlastní licence. Projekt můžete číst a sestavit. Cíle a úložiště záloh zůstanou vaše, pokud aplikaci přestanete používat.
+
+Pro koho je
+
+Používejte BUtil pro zálohu fotek a dokumentů, zálohu vybrané složky na NAS nebo synchronizaci, která nezávisí na účtu dodavatele. Hodí se lidem, kteří už mají disk, NAS nebo bucket objektového úložiště a chtějí, aby telefon kopíroval soubory tam podle plánu.

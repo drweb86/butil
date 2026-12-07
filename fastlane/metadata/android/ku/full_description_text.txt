@@ -1,13 +1,43 @@
-BUtil pelan hiltîne, hevdem dike û vedigerîne. Hilanîna zêdeyî tenê ya guherî tomar dike. Dema heman pel ji carekê zêdetir derkeve, jêbirina dubareyan kopiyekê dihêle.
+BUtil kopiyeke zêde ya peldankên ku hûn hilbijêrin digire, û bêyî vekirina hesabê alîkariyê dide ku pelan bi rêk û pêk bihêlin. Hilanîna zêdeyî tenê tiştê ku piştî xebitandina berê guherî tomar dike, ji ber vê yekê xebitandinên paşê dikarin demê biparêzin û daneya kêmtir bişînin. Dema heman pel di zêdetirî peldankekê de xuya dibe, jêbirina dubarebûnê kopiyeke tenê dihêle. Gava hûn tiştekî dixwazin vegerînin, guhertoyekê ji tomarkirinê ku hûn bi xwe birêve dibin vegerînin.
 
-Pel diçin ku
+Hevdemkirina peldankan peldankekê bi cîhekî hevpar re li hev dixe. Wê bi kar bînin da ku belgeyan di navbera têlefon û komputerê de bibin, an jî heman peldankê li ser du têlefonan bihêlin. Piştî ku pel li ser amûrekî din diguherin, hevdemkirina peldankan dîsa bixebitînin. Dema pelek tê guhertin, guhertoyên kevn di tomarkirinê de dimînin, da ku hûn kopiyeke berê vegerînin.
 
-Hilanînan bişînin peldankekê, NAS (SMB/CIFS) an WebDAV, embarê lihevhatî bi S3, NFS, Azure Blob, SFTP an FTPS.
+Taybetiyên sereke
 
-- Peldankekê bi embarekê ku hûn kontrol dikin hevdem bikin û dema pel biguherin guhertoyên kevn biparêzin.
-- Wêne, vîdyo û deng ji karta SD an ji kamerayekê bînin.
-- Erkan li gorî bernameyekê bimeşînin, ji konsolê jî.
+- Hilanîna zêdeyî ya peldankên hilbijartî, bi vegerandina guhertoyeke berê.
+- Lihevanîna peldankekê bi tomarkirina ku hûn birêve dibin, di moda xwendinê, nivîsandinê an du alî de.
+- Anîna wêne, vîdyo û deng ji karta SD, ji peldanka kamerayê an ji têlefoneke din.
+- Parvekirina peldankeke hilbijartî li ser tora herêmî bi FTPS, dema ku peywirek dixebite.
+- Şîfrekirina AES-256 ji bo naveroka hilanînê, û şîfrekirina şîfreyên ku li ser amûrê tên tomarkirin.
+- Bernameyek ji bo rojên hilbijartî û saetekê, û xebitandinek piştî ku amûr dîsa dest pê dike.
+- Amûr ji bo şîfrekirin an vekirina pelekî bi AES-256, û ji bo pêçandin an vekirina Brotli.
 
-Şîfreyên ku hûn tomar dikin li ser amûrê tên şîfrekirin. Hesab, reklam û telemetrî tune ne.
+Tomarkirina piştgirîkirî
 
-BUtil çavkaniya vekirî ye. Koda xwe ya qada giştî ye. Pêkhateyên aliyên din lîsansên xwe diparêzin.
+Hilanîn, barkirin, an hevdemkirina peldankan bişînin cihekî ku hûn jixwe birêve dibin. Her peywir xwedî cîhê xwe ye. BUtil pêdivî bi servereke xwe nîne.
+
+- Peldankek li ser amûrê, karteke SD, an ajokereke din a ku hûn hilbijêrin.
+- NAS bi SMB/CIFS, ji bo parvekirina pelan li malê an li ofîsê.
+- WebDAV, di nav de Nextcloud, ownCloud, Synology û Yandex Disk.
+- Tomarkirina tiştan a lihevhatî bi S3, di nav de AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO û Huawei OBS.
+- NFS, Azure Blob Storage, SFTP û FTPS.
+
+Ewlehî
+
+Şîfreyên ku hûn tomar dikin li ser amûrê tên şîfrekirin. Peywireke hilanînê dikare naveroka pelan bi AES-256 şîfre bike berî ku ew ji têlefonê derkevin. Hesabek ji bo tomarkirinê tune ye, reklam tune ye, û telemetrî tune ye. BUtil ji we têketinê naxwaze, û plana ewrê nafiroşe. Hûn dîsk, NAS an selikekê bi kar tînin ku hûn jixwe baweriyê pê dikin.
+
+Plankirin
+
+Rojan û saeta rojê hilbijêrin. Hûn dikarin peywirekê bi xwe jî ji lîsteya peywiran dest pê bikin. Android dikare xebitandineke plankirî dereng bixe heta ku hûn ji bo BUtil alarm û bîranînan destûr bidin. Kotayek dikare sînordar bike ku xebitandinek çiqas dane dişîne. Gava sînor tê gihîştin, pelên mayî li benda xebitandina pêş de dimînin. Lîsteya peywiran nîşan dide ka xebitandina dawî qediya, sekinî an têk çû, û hûn dikarin rojnameyê vekin.
+
+Vegerandin û guherto
+
+Hilanîna zêdeyî guhertoyan di tomarkirina wê peywirê de dihêle. Wê tomarkirinê ji bo peywireke din an ji bo pelên ne girêdayî dîsa bi kar neynin. Ji bo vegerandinê heman tomarkirin û heman şîfre hilbijêrin, guhertoyan bar bikin, û ya ku hûn dixwazin hilbijêrin. Hevdemkirin dikare guhertoyên berê jî bihêle. Heke heman pel li du cihan guherî, kopiya ku dema guhertina wê paştir e tê hilanîn, û kopiya kevn ji bo vegerandinê dimîne.
+
+Çavkaniya vekirî
+
+BUtil çavkaniya vekirî ye. Koda wê ji qada giştî re ye. Parçeyên aliyê sêyem lîsansên xwe diparêzin. Hûn dikarin projeyê bixwînin û ava bikin. Cîh û tomarkirin dimînin yên we.
+
+Ev ji bo kê ye
+
+BUtil ji bo hilanîna wêne, NAS an lihevanîna bê hesabê firoşkar e. Ji bo kesên bi dîsk, NAS an selikê ye ku pelan bi plankirinê kopî dikin.

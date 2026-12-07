@@ -1,10 +1,31 @@
-<p>A BUtil biztonsági mentést készít, szinkronizál és visszaállít fájlokat. A növekményes mentés csak a változást tárolja. A deduplikáció egy példányt tart meg, ha ugyanaz a fájl többször szerepel.</p>
-<p><b>Hová kerülnek a fájlok</b></p>
-<p>A mentéseket mappába, NAS-ra (SMB/CIFS) vagy WebDAV-ra, S3-kompatibilis tárhelyre, NFS-re, Azure Blobba, SFTP-re vagy FTPS-re küldheti.</p>
+<p>A BUtil megőrzi a kiválasztott mappák tartalék másolatát, és fiók létrehozása nélkül segít rendben tartani a fájlokat. A növekményes mentés csak azt tárolja, ami az előző futás óta változott, így a későbbi futások időt takaríthatnak meg és kevesebb adatot küldhetnek. A deduplikáció egy példányt tart meg, ha ugyanaz a fájl egynél több mappában jelenik meg. Ha valamit vissza szeretne kapni, állítson vissza egy verziót az Ön által kezelt tárhelyről.</p>
+<p>A mappaszinkronizálás egy mappát egy közös hellyel tart egy vonalban. Használja dokumentumok vitelére telefon és számítógép között, vagy ugyanannak a mappának a megőrzésére két telefonon. Futtassa újra a mappaszinkronizálást, miután a fájlok egy másik eszközön megváltoztak. A régebbi verziók a tárhelyen maradnak, ha egy fájlt lecserélnek, így egy korábbi példány visszaállítható.</p>
+<p><b>Főbb funkciók</b></p>
 <ul>
-<li>Szinkronizáljon egy mappát az Ön által kezelt tárhelyen, és őrizze meg a régebbi változatokat, ha a fájlok megváltoznak.</li>
-<li>Importáljon képeket, videót és hangot SD-kártyáról vagy fényképezőgépről.</li>
-<li>Futtasson feladatokat ütemezés szerint, a konzolról is.</li>
+<li>A kiválasztott mappák növekményes mentése, egy korábbi verzió visszaállításával.</li>
+<li>Egy mappa szinkronizálása az Ön által kezelt tárhelyen, olvasási, írási vagy kétirányú módban.</li>
+<li>Képek, videó és hang importálása SD-kártyáról, egy kameramappából vagy egy másik telefonról.</li>
+<li>Egy kiválasztott mappa megosztása a helyi hálózaton FTPS-sel, amíg egy feladat fut.</li>
+<li>AES-256 titkosítás a mentés tartalmához, és a készüléken mentett jelszavak titkosítása.</li>
+<li>Ütemezés a kiválasztott napokra és egy órára, valamint futás az eszköz újraindítása után.</li>
+<li>Eszközök egy fájl AES-256 titkosításához vagy visszafejtéséhez, és Brotli tömörítéséhez vagy kibontásához.</li>
 </ul>
-<p>A mentett jelszavak a készüléken titkosítva vannak. Nincs fiók, reklám és telemetria.</p>
-<p>A BUtil nyílt forráskódú. Saját kódja közkincs. A harmadik felek összetevői megtartják a saját licenceiket.</p>
+<p><b>Támogatott tárhely</b></p>
+<p>Küldjön mentést, feltöltést vagy mappaszinkronizálást egy helyre, amelyet már kezel. Minden feladatnak saját célja van. A BUtil nem igényel saját kiszolgálót.</p>
+<ul>
+<li>Egy mappa az eszközön, egy SD-kártya vagy egy másik meghajtó, amelyet kiválaszt.</li>
+<li>NAS SMB/CIFS-en, otthoni vagy irodai fájlmegosztáshoz.</li>
+<li>WebDAV, beleértve a Nextcloudot, az ownCloudot, a Synologyt és a Yandex Disket.</li>
+<li>S3-kompatibilis objektumtár, beleértve az AWS S3-at, a Backblaze B2-t, a Wasabit, a Cloudflare R2-t, a MinIO-t és a Huawei OBS-t.</li>
+<li>NFS, Azure Blob Storage, SFTP és FTPS.</li>
+</ul>
+<p><b>Biztonság</b></p>
+<p>A mentett jelszavak a készüléken titkosítva vannak. Egy mentési feladat a fájlok tartalmát AES-256-tal titkosíthatja, mielőtt elhagynák a telefont. Nincs regisztrálandó fiók, nincs reklám és nincs telemetria. A BUtil nem kér bejelentkezést, és nem árul felhőcsomagot. Egy lemezt, egy NAS-t vagy egy bucketet használ, amelyben már megbízik.</p>
+<p><b>Ütemezés</b></p>
+<p>Válassza ki a napokat és az órát. A feladatot a listából is elindíthatja. Az Android késleltetheti a futást, amíg nem engedélyezi a BUtil számára az ébresztéseket és az emlékeztetőket. A kvóta korlátozza, mennyi adatot küld egy futás. A határnál a többi fájl a következő futásra vár. A lista mutatja, hogy az utolsó futás kész, leállt vagy sikertelen lett, és a napló megnyitható.</p>
+<p><b>Visszaállítás és verziók</b></p>
+<p>A növekményes mentés a verziókat a feladat tárhelyén tartja. Ne használja másik feladathoz vagy idegen fájlokhoz. Visszaállításkor válassza ugyanazt a tárhelyet és jelszót, töltse be a verziókat, és válassza ki a kívántat. A szinkronizálás is megőrizhet korábbi verziókat. Ha ugyanaz a fájl két helyen változott, a későbbi példány marad meg, a régebbi pedig visszaállítható.</p>
+<p><b>Nyílt forráskód</b></p>
+<p>A BUtil nyílt forráskódú. Saját kódja közkincs. A harmadik felek összetevői megtartják a saját licenceiket. A projekt olvasható és lefordítható. A célhelyek és a mentési tárhely az Öné marad, ha abbahagyja az alkalmazás használatát.</p>
+<p><b>Kiknek való</b></p>
+<p>Használja a BUtilt fényképek és dokumentumok mentésére, egy mappa NAS-mentésére vagy szolgáltatói fiók nélküli szinkronizálásra. Olyanoknak illik, akiknek már van lemezük, NAS-uk vagy bucketjük.</p>

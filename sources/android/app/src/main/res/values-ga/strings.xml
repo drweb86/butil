@@ -188,4 +188,18 @@
     <string name="trust_port_default">réamhshocraithe</string>
     <string name="trust_port_default_22">réamhshocraithe (22)</string>
     <string name="trust_cert_warning">Rabhadh parsála teastais: %1$s</string>
+    <string name="menu_help">Cabhair</string>
+    <string name="menu_rate">Rátáil an aip seo</string>
+    <string name="menu_share">Comhroinn an aip seo</string>
+    <string name="share_message">Déanann BUtil cúltaca agus sioncrónú ar chomhaid. Gan chuntas agus gan fhógraíocht.\n%1$s</string>
+    <string name="exit_confirm">An bhfuil tú cinnte gur mian leat imeacht?</string>
+    <string name="exit_app">Imigh</string>
+    <string name="rate_title">Rátáil BUtil?</string>
+    <string name="rate_message">Má bhí an cúltaca nó an sioncrónú seo úsáideach, cabhraíonn rátáil le daoine eile an aip a aimsiú.</string>
+    <string name="rate_now">Rátáil</string>
+    <string name="rate_later">Ní anois</string>
+    <string name="about_open_source">Is foinse oscailte é BUtil. Tá a chód féin tiomnaithe don fhearann poiblí. Coinníonn comhpháirteanna tríú páirtí a gceadúnais féin.</string>
+    <string name="help_schedule">Sceideal</string>
+    <string name="help_privacy">Criptítear na pasfhocail a shábhálann tú ar an ngléas. Níl aon chuntas ann, níl aon fhógraíocht ann, agus níl aon teiliméadracht ann.</string>
+    <string name="help_more">Mura dtugann an leathanach seo freagra ar do cheist, tá an fhoinse agus liosta na bhfadhbanna ar leathanach an tionscadail.</string>
 </resources>

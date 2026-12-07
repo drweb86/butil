@@ -1,13 +1,43 @@
-BUtil sauvegarde, synchronise et restaure des fichiers. Les sauvegardes incrémentales ne conservent que ce qui a changé. La déduplication garde une seule copie lorsque le même fichier apparaît plus d'une fois.
+BUtil conserve une copie des dossiers que vous choisissez et vous aide à rester organisé sans compte. Une sauvegarde incrémentale ne garde que les changements depuis l'exécution précédente, donc les suivantes prennent moins de temps et envoient moins de données. La déduplication ne garde qu'une copie si le même fichier est dans plusieurs dossiers. Pour récupérer un élément, restaurez une version depuis un stockage que vous contrôlez.
 
-Où vont les fichiers
+Une synchronisation de dossiers aligne un dossier sur un emplacement partagé. Elle porte des documents entre un téléphone et un ordinateur, ou garde le même dossier sur deux téléphones. Relancez la synchronisation de dossiers après un changement sur un autre appareil. D'anciennes versions restent si un fichier est remplacé, pour en retrouver une.
 
-Envoyez les sauvegardes vers un dossier, un NAS (SMB/CIFS), ou vers WebDAV, un stockage compatible S3, NFS, Azure Blob, SFTP ou FTPS.
+Fonctions principales
 
-- Synchronisez un dossier via un stockage que vous contrôlez, et conservez les anciennes versions quand les fichiers changent.
-- Importez des images, de la vidéo et de l'audio depuis une carte SD ou un appareil photo.
-- Lancez des tâches selon un calendrier, y compris depuis la console.
+- Sauvegarde incrémentale des dossiers choisis, avec restauration d'une version antérieure.
+- Synchronisation d'un dossier via un stockage que vous contrôlez, en lecture, en écriture ou dans les deux sens.
+- Import d'images, de vidéos et d'audio depuis une carte SD, un dossier photo ou un autre téléphone.
+- Partage d'un dossier choisi en FTPS sur le réseau local, pendant une tâche.
+- Chiffrement AES-256 des sauvegardes et des mots de passe enregistrés sur l'appareil.
+- Jours et heure au choix, plus une exécution après redémarrage.
+- Outils pour chiffrer ou déchiffrer un fichier avec AES-256, et pour compresser ou décompresser du Brotli.
 
-Les mots de passe que vous enregistrez sont chiffrés sur l'appareil. Il n'y a pas de compte, pas de publicité et pas de télémétrie.
+Stockages pris en charge
 
-BUtil est open source. Son propre code est versé dans le domaine public. Les composants tiers conservent leurs licences.
+Envoyez une sauvegarde, un téléversement ou une synchronisation de dossiers vers un lieu que vous gérez. Chaque tâche a sa destination. BUtil n'a pas de serveur propre.
+
+- Un dossier sur l'appareil, une carte SD ou un autre lecteur que vous sélectionnez.
+- Un NAS via SMB/CIFS, pour un partage de fichiers à la maison ou au bureau.
+- WebDAV, y compris Nextcloud, ownCloud, Synology et Yandex Disk.
+- Stockage objet compatible S3, y compris AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO et Huawei OBS.
+- NFS, Azure Blob Storage, SFTP et FTPS.
+
+Sécurité
+
+Les mots de passe enregistrés sont chiffrés sur l'appareil. Une sauvegarde peut chiffrer les fichiers en AES-256 avant qu'ils quittent le téléphone. Pas de compte, pas de publicité, pas de télémétrie. BUtil ne demande pas de connexion et ne vend pas d'offre cloud. Vous utilisez un disque, un NAS ou un bucket de confiance.
+
+Planification
+
+Choisissez les jours et l'heure. Lancez aussi une tâche depuis la liste. Android peut retarder l'exécution tant que les alarmes et rappels de BUtil ne sont pas autorisés. Un quota limite les données envoyées. Au-delà, les fichiers restants attendent la fois suivante. La liste indique si la dernière exécution s'est terminée, s'est arrêtée ou a échoué, et vous pouvez ouvrir le journal.
+
+Restauration et versions
+
+La sauvegarde incrémentale garde les versions dans son stockage. Ne le réutilisez pas pour une autre tâche ni pour d'autres fichiers. Pour restaurer, reprenez le même stockage et le même mot de passe, chargez les versions et choisissez. La synchronisation peut garder d'anciennes versions. Si un fichier change à deux endroits, la plus récente reste et l'ancienne se restaure.
+
+Open source
+
+BUtil est open source. Son code est versé dans le domaine public. Les composants tiers gardent leurs licences. Vous pouvez lire le projet et le compiler. Les destinations et le stockage restent à vous si vous cessez d'utiliser l'application.
+
+À qui elle s'adresse
+
+BUtil sauvegarde photos et documents, copie un dossier vers un NAS, ou synchronise sans compte fournisseur. Il convient si vous avez un disque, un NAS ou un bucket de stockage objet et voulez une copie planifiée depuis le téléphone.

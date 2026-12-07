@@ -1,13 +1,43 @@
-BUtil menyandarkan, menyegerak dan memulihkan fail. Sandaran tokokan hanya menyimpan yang berubah. Penyahduplikasi meninggalkan satu salinan apabila fail yang sama muncul lebih daripada sekali.
+BUtil menyimpan salinan tambahan bagi folder yang anda pilih, dan ia membantu anda menyusun fail tanpa membuat akaun. Sandaran inkremental hanya menyimpan apa yang berubah sejak larian sebelumnya, jadi larian kemudian boleh menjimatkan masa dan menghantar kurang data. Penyahduplikasian menyimpan satu salinan apabila fail yang sama muncul dalam lebih daripada satu folder. Apabila anda perlukan sesuatu kembali, pulihkan versi daripada storan yang anda urus sendiri.
 
-Ke mana fail pergi
+Penyegerakan folder mengekalkan satu folder selaras dengan lokasi kongsi. Gunakannya untuk membawa dokumen antara telefon dan komputer, atau untuk menyimpan folder yang sama pada dua telefon. Jalankan penyegerakan folder sekali lagi selepas fail berubah pada peranti lain. Versi lama kekal dalam storan apabila fail diganti, supaya anda boleh mendapatkan salinan yang lebih awal.
 
-Hantar sandaran ke folder, NAS (SMB/CIFS), atau ke WebDAV, storan serasi S3, NFS, Azure Blob, SFTP atau FTPS.
+Ciri utama
 
-- Segerakkan folder melalui storan yang anda kawal, dan simpan versi lama apabila fail berubah.
-- Import imej, video dan audio daripada kad SD atau kamera.
-- Jalankan tugas mengikut jadual, termasuk dari konsol.
+- Sandaran inkremental folder terpilih, dengan pemulihan versi yang lebih awal.
+- Penjajaran satu folder melalui storan yang anda urus, dalam mod baca, tulis atau dua hala.
+- Import gambar, video dan audio daripada kad SD, folder kamera atau telefon lain.
+- Perkongsian folder terpilih pada rangkaian tempatan dengan FTPS semasa tugas berjalan.
+- Penyulitan AES-256 untuk kandungan sandaran, dan penyulitan kata laluan yang disimpan pada peranti.
+- Jadual untuk hari terpilih dan satu waktu jam, serta larian selepas peranti dimulakan semula.
+- Alat untuk menyulitkan atau menyahsulit fail dengan AES-256, dan untuk memampatkan atau membuka Brotli.
 
-Kata laluan yang anda simpan disulitkan pada peranti. Tiada akaun, iklan dan telemetri.
+Storan yang disokong
 
-BUtil ialah sumber terbuka. Kodnya sendiri diserahkan kepada domain awam. Komponen pihak ketiga kekal dengan lesen masing-masing.
+Hantar sandaran, muat naik atau penyegerakan folder ke tempat yang anda sudah urus. Setiap tugas mempunyai destinasi sendiri. BUtil tidak memerlukan pelayan sendiri.
+
+- Folder pada peranti, kad SD atau pemacu lain yang anda pilih.
+- NAS melalui SMB/CIFS, untuk perkongsian fail di rumah atau pejabat.
+- WebDAV, termasuk Nextcloud, ownCloud, Synology dan Yandex Disk.
+- Storan objek serasi S3, termasuk AWS S3, Backblaze B2, Wasabi, Cloudflare R2, MinIO dan Huawei OBS.
+- NFS, Azure Blob Storage, SFTP dan FTPS.
+
+Keselamatan
+
+Kata laluan yang anda simpan disulitkan pada peranti. Tugas sandaran boleh menyulitkan kandungan fail dengan AES-256 sebelum fail meninggalkan telefon. Tiada akaun untuk didaftarkan, tiada iklan dan tiada telemetri. BUtil tidak meminta anda log masuk, dan ia tidak menjual pelan awan. Anda menggunakan cakera, NAS atau baldi yang anda sudah percayai.
+
+Penjadualan
+
+Pilih hari dan waktu hari. Anda juga boleh memulakan tugas sendiri daripada senarai tugas. Android mungkin melewatkan larian berjadual sehingga anda membenarkan penggera dan peringatan untuk BUtil. Kuota boleh mengehadkan berapa banyak data yang dihantar oleh satu larian. Apabila had dicapai, fail yang tinggal menunggu larian seterusnya. Senarai tugas menunjukkan sama ada larian terakhir selesai, berhenti atau gagal, dan anda boleh membuka log.
+
+Pemulihan dan versi
+
+Sandaran inkremental menyimpan versi dalam storan yang dimiliki tugas itu. Jangan guna semula storan itu untuk tugas lain atau untuk fail yang tidak berkaitan. Untuk memulihkan, pilih storan yang sama dan kata laluan yang sama, muatkan versi dan pilih yang anda mahu. Penyegerakan boleh menyimpan versi terdahulu juga. Jika fail yang sama berubah di dua tempat, salinan dengan masa ubah suai yang kemudian disimpan, dan salinan lama kekal tersedia untuk dipulihkan.
+
+Sumber terbuka
+
+BUtil sumber terbuka. Kodnya domain awam. Komponen pihak ketiga kekalkan lesen mereka. Baca dan bina. Destinasi dan storan kekal milik anda jika anda berhenti guna apl.
+
+Untuk siapa
+
+BUtil untuk sandaran foto, dokumen, NAS, atau penjajaran tanpa akaun vendor. Untuk yang ada cakera, NAS atau baldi, mahu salinan berjadual.

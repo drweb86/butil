@@ -182,4 +182,18 @@
     <string name="trust_port_default">lalai</string>
     <string name="trust_port_default_22">lalai (22)</string>
     <string name="trust_cert_warning">Amaran penghuraian sijil: %1$s</string>
+    <string name="menu_help">Bantuan</string>
+    <string name="menu_rate">Nilaikan apl ini</string>
+    <string name="menu_share">Kongsi apl ini</string>
+    <string name="share_message">BUtil menyandarkan dan menyegerakkan fail. Tiada akaun dan tiada iklan.\n%1$s</string>
+    <string name="exit_confirm">Adakah anda pasti mahu keluar?</string>
+    <string name="exit_app">Keluar</string>
+    <string name="rate_title">Nilaikan BUtil?</string>
+    <string name="rate_message">Jika sandaran atau penyegerakan ini berguna, penilaian membantu orang lain mencari apl.</string>
+    <string name="rate_now">Nilai</string>
+    <string name="rate_later">Bukan sekarang</string>
+    <string name="about_open_source">BUtil ialah sumber terbuka. Kodnya sendiri didedikasikan kepada domain awam. Komponen pihak ketiga mengekalkan lesen mereka sendiri.</string>
+    <string name="help_schedule">Jadual</string>
+    <string name="help_privacy">Kata laluan yang anda simpan disulitkan pada peranti. Tiada akaun, tiada iklan dan tiada telemetri.</string>
+    <string name="help_more">Jika halaman ini tidak menjawab soalan anda, halaman projek ada sumber dan senarai isu.</string>
 </resources>

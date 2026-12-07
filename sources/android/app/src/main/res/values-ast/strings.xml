@@ -72,4 +72,18 @@
     <string name="trust_ftps_self_signed">Al probar la conexón, atopóse un certificáu autofirmáu.</string>
     <string name="trust_ftps_next">Guardóse nel campu hexadecimal del certificáu. La próxima conexón va aceutalu.</string>
     <string name="trust_ftps_compare">Compara estes buelgues coles qu\'esperes. Si coinciden, toca OK otra vez. Si nun coinciden, pue ser un ataque de home nel mediu, o un antivirus o un software MDM pue tar interceptando la conexón.</string>
+    <string name="menu_help">Ayuda</string>
+    <string name="menu_rate">Valora esta aplicación</string>
+    <string name="menu_share">Comparte esta aplicación</string>
+    <string name="share_message">BUtil fai copies y sincroniza ficheros. Ensin cuenta y ensin anuncios.\n%1$s</string>
+    <string name="exit_confirm">Tas seguru de que quies salir?</string>
+    <string name="exit_app">Salir</string>
+    <string name="rate_title">Valorar BUtil?</string>
+    <string name="rate_message">Si esta copia o sincronización foi útil, una valoración ayuda a otres persones a atopar l\'aplicación.</string>
+    <string name="rate_now">Valorar</string>
+    <string name="rate_later">Nun agora</string>
+    <string name="about_open_source">BUtil ye de códigu abiertu. El so propiu códigu ta dedicáu al dominiu públicu. Los componentes de terceros caltienen les sos llicencies.</string>
+    <string name="help_schedule">Programación</string>
+    <string name="help_privacy">Les contraseñes que guardes cífrense nel preséu. Nun hai cuenta, nun hai anuncios y nun hai telemetría.</string>
+    <string name="help_more">Si esta páxina nun respuende a la pregunta, la páxina del proyeutu tien la fonte y la llista de temes.</string>
 </resources>

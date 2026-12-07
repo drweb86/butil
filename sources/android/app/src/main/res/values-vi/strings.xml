@@ -186,4 +186,18 @@
     <string name="trust_port_default">mặc định</string>
     <string name="trust_port_default_22">mặc định (22)</string>
     <string name="trust_cert_warning">Cảnh báo phân tích chứng chỉ: %1$s</string>
+    <string name="menu_help">Trợ giúp</string>
+    <string name="menu_rate">Đánh giá ứng dụng này</string>
+    <string name="menu_share">Chia sẻ ứng dụng này</string>
+    <string name="share_message">BUtil sao lưu và đồng bộ tệp. Không có tài khoản và không có quảng cáo.\n%1$s</string>
+    <string name="exit_confirm">Bạn có chắc muốn thoát không?</string>
+    <string name="exit_app">Thoát</string>
+    <string name="rate_title">Đánh giá BUtil?</string>
+    <string name="rate_message">Nếu bản sao lưu hoặc lần đồng bộ này hữu ích, một lượt đánh giá giúp người khác tìm thấy ứng dụng.</string>
+    <string name="rate_now">Đánh giá</string>
+    <string name="rate_later">Để sau</string>
+    <string name="about_open_source">BUtil là mã nguồn mở. Mã của chính nó được dành cho phạm vi công cộng. Thành phần của bên thứ ba giữ giấy phép riêng.</string>
+    <string name="help_schedule">Lịch</string>
+    <string name="help_privacy">Mật khẩu bạn lưu được mã hóa trên thiết bị. Không có tài khoản, không có quảng cáo và không có đo từ xa.</string>
+    <string name="help_more">Nếu trang này không trả lời câu hỏi của bạn, trang dự án có mã nguồn và danh sách vấn đề.</string>
 </resources>

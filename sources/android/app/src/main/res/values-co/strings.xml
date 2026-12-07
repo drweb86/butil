@@ -179,4 +179,18 @@
     <string name="trust_valid_until">Valide finu à (UTC): %1$s</string>
     <string name="trust_port_default">predeterminatu</string>
     <string name="trust_cert_warning">Avvisu di analisi di certificatu: %1$s</string>
+    <string name="menu_help">Aiutu</string>
+    <string name="menu_rate">Valutate st\'appiecazione</string>
+    <string name="menu_share">Spartite st\'appiecazione</string>
+    <string name="share_message">BUtil face salvezze è sincronizeghja i schedari. Senza contu è senza publicità.\n%1$s</string>
+    <string name="exit_confirm">Site sicuri di vulè esce?</string>
+    <string name="exit_app">Esce</string>
+    <string name="rate_title">Valutà BUtil?</string>
+    <string name="rate_message">S\'è sta salvezza o sincronizazione hè stata utile, una valuta aiuta à altri à truvà l\'appiecazione.</string>
+    <string name="rate_now">Valutà</string>
+    <string name="rate_later">Micca avà</string>
+    <string name="about_open_source">BUtil hè codice apertu. U so codice propiu hè dedicatu à u duminiu publicu. I cumpunenti di terzu tenenu e so licenze.</string>
+    <string name="help_schedule">Orariu</string>
+    <string name="help_privacy">E password chì salvate sò cifrate nantu à u dispusitivu. Ùn ci hè contu, ùn ci hè publicità è ùn ci hè telemetria.</string>
+    <string name="help_more">S\'è sta pagina ùn risponde micca à a vostra dumanda, a pagina di u prughjettu hà a fonte è a lista di i prublemi.</string>
 </resources>

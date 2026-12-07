@@ -190,4 +190,18 @@
     <string name="trust_port_default">sjálfgefið</string>
     <string name="trust_port_default_22">sjálfgefið (22)</string>
     <string name="trust_cert_warning">Viðvörun við greiningu vottorðs: %1$s</string>
+    <string name="menu_help">Hjálp</string>
+    <string name="menu_rate">Gefðu þessu forriti einkunn</string>
+    <string name="menu_share">Deildu þessu forriti</string>
+    <string name="share_message">BUtil tekur öryggisafrit og samstillir skrár. Enginn reikningur og engar auglýsingar.\n%1$s</string>
+    <string name="exit_confirm">Ertu viss um að þú viljir hætta?</string>
+    <string name="exit_app">Hætta</string>
+    <string name="rate_title">Gefa BUtil einkunn?</string>
+    <string name="rate_message">Ef þetta öryggisafrit eða þessi samstilling var gagnleg hjálpar einkunn öðru fólki að finna forritið.</string>
+    <string name="rate_now">Einkunn</string>
+    <string name="rate_later">Ekki núna</string>
+    <string name="about_open_source">BUtil er opinn hugbúnaður. Eigin kóði hans er tileinkaður almenningi. Íhlutir þriðja aðila halda eigin leyfum.</string>
+    <string name="help_schedule">Áætlun</string>
+    <string name="help_privacy">Lykilorð sem þú vistar eru dulrituð á tækinu. Það er enginn reikningur, engar auglýsingar og engin fjarmæling.</string>
+    <string name="help_more">Ef þessi síða svarar ekki spurningunni eru frumkóðinn og listi yfir mál á síðu verkefnisins.</string>
 </resources>
