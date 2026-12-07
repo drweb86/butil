@@ -7,6 +7,7 @@
 ## Changes
 - Desktop uses Avalonia 12.2.1 and the Fluent2 theme. The AWS S3 SDK is 4.1.3.1.
 - Android: Fix ASO findings.
+- Italian language was updated by https://github.com/bovirus .
 
 # 2026.11.22
 
