@@ -314,7 +314,7 @@ kotlin {
 
 dependencies {
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.5")
-    val composeBom = platform("androidx.compose:compose-bom:2026.11.01")
+    val composeBom = platform("androidx.compose:compose-bom:2026.12.00")
     implementation(composeBom)
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.ui:ui-tooling-preview")
@@ -326,10 +326,10 @@ dependencies {
     implementation("org.bouncycastle:bcprov-jdk18on:1.87")
     implementation("org.bouncycastle:bcpkix-jdk18on:1.87")
     implementation("androidx.documentfile:documentfile:1.1.0")
-    implementation("androidx.core:core-ktx:1.19.1")
+    implementation("androidx.core:core-ktx:1.20.0")
     implementation("commons-net:commons-net:3.13.0")
-    implementation("org.conscrypt:conscrypt-android:2.9.0")
-    implementation("com.hierynomus:sshj:0.41.2")
+    implementation("org.conscrypt:conscrypt-android:2.10.0")
+    implementation("com.hierynomus:sshj:0.50.0")
     implementation("org.slf4j:slf4j-nop:2.0.20")
     implementation("com.hierynomus:smbj:0.15.0")
     debugImplementation("androidx.compose.ui:ui-tooling")

@@ -6,9 +6,9 @@ The Windows builds include the .NET runtime. It is listed with the MIT component
 
 ## Apache-2.0
 
-- **AWSSDK.Core** 4.1.1.3. Authors: Amazon Web Services. [https://github.com/aws/aws-sdk-net/](https://github.com/aws/aws-sdk-net/)
-- **AWSSDK.Extensions.Numerics** 4.1.0. Authors: Amazon Web Services. [https://github.com/aws/aws-sdk-net/](https://github.com/aws/aws-sdk-net/)
-- **AWSSDK.S3** 4.1.3.1. Authors: Amazon Web Services. [https://github.com/aws/aws-sdk-net/](https://github.com/aws/aws-sdk-net/)
+- **AWSSDK.Core** 4.1.100. Authors: Amazon Web Services. [https://github.com/aws/aws-sdk-net/](https://github.com/aws/aws-sdk-net/)
+- **AWSSDK.Extensions.Numerics** 4.1.100. Authors: Amazon Web Services. [https://github.com/aws/aws-sdk-net/](https://github.com/aws/aws-sdk-net/)
+- **AWSSDK.S3** 4.1.100. Authors: Amazon Web Services. [https://github.com/aws/aws-sdk-net/](https://github.com/aws/aws-sdk-net/)
 
 ## CC0-1.0
 
@@ -25,19 +25,19 @@ The Windows builds include the .NET runtime. It is listed with the MIT component
 ## MIT
 
 - **.NET Runtime** 11. Copyright (c) .NET Foundation and Contributors. [https://dot.net/](https://dot.net/)
-- **Avalonia** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
 - **Avalonia.Controls.ItemsRepeater** 12.0.0. Copyright 2022-2026 © The AvaloniaUI Project.
-- **Avalonia.Desktop** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.Fonts.Inter** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.FreeDesktop** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.FreeDesktop.AtSpi** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.HarfBuzz** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.Native** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.Remote.Protocol** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.Skia** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.Themes.Fluent2** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.Win32** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.X11** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.Desktop** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.Fonts.Inter** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.FreeDesktop** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.FreeDesktop.AtSpi** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.HarfBuzz** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.Native** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.Remote.Protocol** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.Skia** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.Themes.Fluent2** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.Win32** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.X11** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
 - **Azure.Core** 1.60.0. © Microsoft Corporation. All rights reserved. [https://github.com/Azure/azure-sdk-for-net/blob/Azure.Core_1.60.0/sdk/core/Azure.Core/README.md](https://github.com/Azure/azure-sdk-for-net/blob/Azure.Core_1.60.0/sdk/core/Azure.Core/README.md)
 - **Azure.Storage.Blobs** 12.30.2. © Microsoft Corporation. All rights reserved. [https://github.com/Azure/azure-sdk-for-net/blob/Azure.Storage.Blobs_12.30.2/sdk/storage/Azure.Storage.Blobs/README.md](https://github.com/Azure/azure-sdk-for-net/blob/Azure.Storage.Blobs_12.30.2/sdk/storage/Azure.Storage.Blobs/README.md)
 - **Azure.Storage.Common** 12.29.1. © Microsoft Corporation. All rights reserved. [https://github.com/Azure/azure-sdk-for-net/blob/Azure.Storage.Common_12.29.1/sdk/storage/Azure.Storage.Common/README.md](https://github.com/Azure/azure-sdk-for-net/blob/Azure.Storage.Common_12.29.1/sdk/storage/Azure.Storage.Common/README.md)
@@ -51,7 +51,7 @@ The Windows builds include the .NET runtime. It is listed with the MIT component
 - **HarfBuzzSharp.NativeAssets.Win32** 8.3.1.3. © Microsoft Corporation. All rights reserved. [https://go.microsoft.com/fwlink/](https://go.microsoft.com/fwlink/)
 - **MicroCom.Runtime** 0.11.7. Copyright 2021 © Nikita Tsukanov.
 - **Microsoft.Bcl.AsyncInterfaces** 10.0.9. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
-- **Microsoft.Extensions.FileSystemGlobbing** 11.0.0. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
+- **Microsoft.Extensions.FileSystemGlobbing** 11.0.1. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
 - **Microsoft.Identity.Client** 4.84.2. © Microsoft Corporation. All rights reserved. [https://go.microsoft.com/fwlink/](https://go.microsoft.com/fwlink/)
 - **Microsoft.Identity.Client.Extensions.Msal** 4.84.2. © Microsoft Corporation. All rights reserved. [https://go.microsoft.com/fwlink/](https://go.microsoft.com/fwlink/)
 - **Microsoft.IdentityModel.Abstractions** 8.14.0. © Microsoft Corporation. All rights reserved. [https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet](https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet)
@@ -65,7 +65,7 @@ The Windows builds include the .NET runtime. It is listed with the MIT component
 - **System.Diagnostics.EventLog** 9.0.2. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
 - **System.IO.Hashing** 11.0.0. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
 - **System.Memory.Data** 10.0.9. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
-- **System.Security.Cryptography.ProtectedData** 11.0.0. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
+- **System.Security.Cryptography.ProtectedData** 11.0.1. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
 - **TaskScheduler** 2.12.2. Copyright © 2002-2025. [https://github.com/dahall/taskscheduler](https://github.com/dahall/taskscheduler)
 - **Tmds.DBus.Protocol** 0.94.1. Tom Deseyn.
 - **WebDav.Client** 2.9.0. Copyright © 2022 skazantsev. [https://github.com/skazantsev/WebDavClient](https://github.com/skazantsev/WebDavClient)

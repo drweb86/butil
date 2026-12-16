@@ -1,11 +1,12 @@
-# 2026.12.07
+# 2026.12.17
 (unpublished)
 
 ## Bug Fixes
 - Desktop: a rejected FTPS certificate shows the trust message instead of the raw certificate callback error.
 
 ## Changes
-- Desktop uses Avalonia 12.2.1 and the Fluent2 theme. The AWS S3 SDK is 4.1.3.1.
+- Desktop uses Avalonia 12.2.2 and the Fluent2 theme. SkiaSharp stays on 3.119.4, which is the version Avalonia 12.2.2 is built against. The AWS S3 SDK is 4.1.100. Microsoft.Extensions.FileSystemGlobbing and System.Security.Cryptography.ProtectedData are 11.0.1. Tests use Microsoft.NET.Test.Sdk 18.13.0.
+- Android: Kotlin 2.5.0, Android Gradle Plugin 9.5.3, Gradle 9.9.4, Compose BOM 2026.12.00, AndroidX Core KTX 1.20.0, Conscrypt 2.10.0, and sshj 0.50.0. asn-one, pulled in by sshj, is 0.8.0.
 - Android: Fix ASO findings.
 - Italian language was updated by https://github.com/bovirus .
 
