@@ -1,0 +1,4 @@
+(unpublished)
+Desktop: a rejected FTPS certificate shows the trust message instead of the raw certificate callback error.
+Desktop uses Avalonia 12.2.2 and the Fluent2 theme. SkiaSharp stays on 3.119.4, which is the version Avalonia 12.2.2 is built against. The AWS S3 SDK is 4.1.100. Microsoft.Extensions.FileSystemGlobbing and System.Security.Cryptography.ProtectedData are 11.0.1. Tests use Microsoft.NET.Test.Sdk 18.13.0.
+Android: Kotlin 2.5.0, Android Gradle Plugin 9.5.3, Gradle 9.9.4,...

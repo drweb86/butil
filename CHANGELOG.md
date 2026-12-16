@@ -1,5 +1,4 @@
-# 2026.12.17
-(unpublished)
+# 2026.12.18
 
 ## Bug Fixes
 - Desktop: a rejected FTPS certificate shows the trust message instead of the raw certificate callback error.
