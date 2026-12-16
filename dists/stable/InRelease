@@ -1,0 +1,51 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Wed, 16 Dec 2026 23:24:30 +0000
+Description: BUtil APT Repository
+Label: BUtil
+Origin: BUtil
+Suite: stable
+MD5Sum:
+ aa5f1d88c6aeb2894ada0c5cef2e39b0              174 Release
+ d532b4e00db3e30cfa3e7ca99b3c6abd              623 main/binary-amd64/Packages
+ 8992c99c81b826880d34a1111d73ba33              457 main/binary-amd64/Packages.gz
+ a0d88277e3266fb2af2d337e9438ce6e              623 main/binary-arm64/Packages
+ fff432942d8f59852426a92865788a4d              457 main/binary-arm64/Packages.gz
+SHA1:
+ 682bb54692a7117f28563b927f9a5a47bd9610bd              174 Release
+ f0ab80f621aacbeb3951931c42241a6b053b95b7              623 main/binary-amd64/Packages
+ 79258322a573816d73e629a344364726b4e22b37              457 main/binary-amd64/Packages.gz
+ 196d708a9a86be35f9b8097967f6f0d3cefa2a80              623 main/binary-arm64/Packages
+ cabedb6e3a7c7cc2abe2b8433b5cd8a1922f0e24              457 main/binary-arm64/Packages.gz
+SHA256:
+ 4076e219cb014a9379a86cba236d25b80c17769f2fcef921dae94965fb9fb127              174 Release
+ f338f6c74bdcbe1269704c050068d68c0d6fd426a3f9117213c33abd84eff87e              623 main/binary-amd64/Packages
+ 7e25edf83cb7ecac94c75fe1f2de7e170873b329feb292626e0f9c904e8809c3              457 main/binary-amd64/Packages.gz
+ ee8750a979693920ecb6b68cc1b112b146cec1b6c939b2ec3dfc55fda048cbfc              623 main/binary-arm64/Packages
+ e20a30f5e65d777ccbca72e28d14eeaac6ccbdc88bc11b8b54cb602aac3363f7              457 main/binary-arm64/Packages.gz
+SHA512:
+ ae4edeedaf69ac52746a2bf0ab93bacbc4a59eded27d7ef8c44b15b12bb8679f4d844701bf0ed99cef8f3e78375b73bf68db4b285d2982236f8b875550b8523d              174 Release
+ d724f71c769f2e27441691586921f3d6032db721b9d3ca0644151289dd4cba84068207ba1b6ca032cd9fb31bbc84cc758d2948abd45695368a04bb68f1efd2d1              623 main/binary-amd64/Packages
+ 3b026aa32f25c686f79460cba33037810c55d8eb32bb2dd39c79f91e0dddfc38acdc83137a1bffce322e5957e2ee3d32ef3640560b8dca56f5f3429f565b65b6              457 main/binary-amd64/Packages.gz
+ a0de2e53b69cffd94fd63b4503127b11ce20417e602da8418e705dcb28ef12c4d6c925cfc8bad0a4d20144e23cf0cffd466e433c046ff1d3663e9d98e2be12c5              623 main/binary-arm64/Packages
+ aef9879a8ba6d06e58859d2c067baec6397f93e49711a26c2951df788a1b4c72dce3c528bc1daa33525b3ad26da501096f67ddc8c45f2597457089b96470ed11              457 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE327DYqOKv7n60hK2FDKdU16DZukFAmsjHa8ACgkQFDKdU16D
+Zuk4ng/8DhIJq+Or7qSx3Ry3a5gJ7oLhtgdGBArTfQRUJGXAn/D/Fa6s7gZpZwiW
+ujWmbzucUjfF3hNKs129RAdOJmILzGoFmqa8vuK+2wwRy298wCvjqUCD0PbFeTWg
+fTBwZRAOOdWda/ImC/ZpA38tiWAA+cRtLhvtFkmJslqdJMayPsBl+OIf3bartNhU
+PwYP9CX8mPDNd9aShbRPf2si/76455kywRxF8EVxh+GGiznFw3xqu61VtP4CIiG8
++0e9M6Fg477bWTsfItBwhRvq5uge67QmnFGOGGXXUYu7DMSwsDBNst9nFQh57xz7
+VfVpw92ecYpSLkqh4VQCWlD6EVpuUx/+gc9fqMk6TpvRivyWfwm6ZlAhJIz9IMtE
+HeCl+KISXbt+tSq/QAqbcBCZB5JT/7SD5BtwCuhSLOAeGL6dFsWg03kHClUWc9Y1
+QVwJuwk6J3GOzKtlpjdgmaNqS7qtbccAlXZ2JcLA0XVrNUDiNiZi6piJ/5OXIQ1Z
+N/nLVeKKBMKZGmzj/L3ZgawJvzJty9DOO7RUo/3X4T+RJibjBVO4rU79SJqahYZB
+H00XGX96kK2xPC1XmabIsbidYl0cyCEL8XAHdzkyhs6I6Tcp3q5OhssFm+CXfDcs
+h7rMg0rqyLACEUDbyn6L9EWa7S1onPWiOWtHeAFlfrfsSHquMBs=
+=7WQX
+-----END PGP SIGNATURE-----
