@@ -149,6 +149,7 @@
     <string name="storage_mount_options">Vebijarkên Siwarkirinê:</string>
     <string name="storage_trusted_certificate">Sertîfîkaya pêbawer (hex):</string>
     <string name="error_name_invalid">Nav vala ye an tîpên rêyê yên nepiştgirî dihewîne.</string>
+    <string name="error_path_prefix_invalid">Pêşgira rêyê tîpên rêyê yên nepiştgirî dihewîne.</string>
     <string name="error_name_duplicate">Erke bi vî navî jixwe heye.</string>
     <string name="error_password_not_specified">Şîfre nehatiye diyarkirin.</string>
     <string name="error_user_not_specified">Bikarhêner nehatiye diyarkirin.</string>

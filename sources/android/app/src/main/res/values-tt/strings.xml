@@ -152,6 +152,7 @@
     <string name="storage_mount_options">Монтирлау параметрлары:</string>
     <string name="storage_trusted_certificate">Ышанычлы сертификат (алты):</string>
     <string name="error_name_invalid">Исем буш яки юл символы булмаган.</string>
+    <string name="error_path_prefix_invalid">Юл алгаламасы яраксыз юл символларын үз эченә ала.</string>
     <string name="error_name_duplicate">Бу исемле бирем инде бар.</string>
     <string name="error_password_not_specified">Серсүз күрсәтелмәгән.</string>
     <string name="error_user_not_specified">Кулланучы күрсәтелмәгән.</string>

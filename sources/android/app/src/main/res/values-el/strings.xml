@@ -147,6 +147,7 @@
     <string name="storage_mount_options">Επιλογές ανάρτησης:</string>
     <string name="storage_trusted_certificate">Αξιόπιστο πιστοποιητικό (hex):</string>
     <string name="error_name_invalid">Το όνομα είναι κενό ή περιέχει μη υποστηριζόμενους χαρακτήρες διαδρομής.</string>
+    <string name="error_path_prefix_invalid">Το πρόθεμα διαδρομής περιέχει μη υποστηριζόμενους χαρακτήρες διαδρομής.</string>
     <string name="error_name_duplicate">Υπάρχει ήδη μια εργασία με αυτό το όνομα.</string>
     <string name="error_password_not_specified">Ο κωδικός πρόσβασης δεν έχει καθοριστεί.</string>
     <string name="error_user_not_specified">Ο χρήστης δεν έχει καθοριστεί.</string>

@@ -150,6 +150,7 @@
     <string name="storage_mount_options">Surmontig-eblecoj:</string>
     <string name="storage_trusted_certificate">Fidinda atestilo (hexs):</string>
     <string name="error_name_invalid">Nomo estas malplena aŭ enhavas ne subtenatajn padosignojn.</string>
+    <string name="error_path_prefix_invalid">La voja antaŭaĵo enhavas ne subtenatajn padosignojn.</string>
     <string name="error_name_duplicate">Tasko kun ĉi tiu nomo jam ekzistas.</string>
     <string name="error_password_not_specified">Pasvorto ne estas specifita.</string>
     <string name="error_user_not_specified">Uzanto ne estas specifita.</string>

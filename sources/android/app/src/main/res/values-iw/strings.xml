@@ -147,6 +147,7 @@
     <string name="storage_mount_options">אפשרויות עיגון:</string>
     <string name="storage_trusted_certificate">אישור מהימן (hex):</string>
     <string name="error_name_invalid">השם ריק או מכיל תווי נתיב לא נתמכים.</string>
+    <string name="error_path_prefix_invalid">קידומת הנתיב מכילה תווי נתיב לא נתמכים.</string>
     <string name="error_name_duplicate">כבר קיימת משימה בשם זה.</string>
     <string name="error_password_not_specified">הסיסמה לא צוינה.</string>
     <string name="error_user_not_specified">המשתמש לא צוין.</string>

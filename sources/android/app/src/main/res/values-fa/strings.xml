@@ -147,6 +147,7 @@
     <string name="storage_mount_options">گزینه‌های نصب:</string>
     <string name="storage_trusted_certificate">گواهی مورد اعتماد (hex):</string>
     <string name="error_name_invalid">نام خالی است یا شامل نویسه‌های مسیر پشتیبانی‌نشده است.</string>
+    <string name="error_path_prefix_invalid">پیشوند مسیر شامل نویسه‌های مسیر پشتیبانی‌نشده است.</string>
     <string name="error_name_duplicate">یک وظیفه با این نام از قبل وجود دارد.</string>
     <string name="error_password_not_specified">رمز عبور مشخص نشده است.</string>
     <string name="error_user_not_specified">کاربر مشخص نشده است.</string>

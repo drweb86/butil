@@ -151,6 +151,7 @@
     <string name="storage_mount_options">Опции за монтиране:</string>
     <string name="storage_trusted_certificate">Доверен сертификат (hex):</string>
     <string name="error_name_invalid">Името е празно или съдържа неподдържани символи за път.</string>
+    <string name="error_path_prefix_invalid">Префиксът на пътя съдържа неподдържани символи за път.</string>
     <string name="error_name_duplicate">Задача с това име вече съществува.</string>
     <string name="error_password_not_specified">Паролата не е указана.</string>
     <string name="error_user_not_specified">Потребителят не е указан.</string>

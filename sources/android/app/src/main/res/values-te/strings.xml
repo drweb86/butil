@@ -149,6 +149,7 @@
     <string name="storage_mount_options">మౌంట్ ఎంపికలు:</string>
     <string name="storage_trusted_certificate">విశ్వసనీయ సర్టిఫికేట్ (hex):</string>
     <string name="error_name_invalid">పేరు ఖాళీగా ఉంది లేదా మద్దతు పొందని మార్గం అక్షరాలు కలిగి ఉంది.</string>
+    <string name="error_path_prefix_invalid">మార్గం ఉపసర్గలో మద్దతు పొందని మార్గం అక్షరాలు ఉన్నాయి.</string>
     <string name="error_name_duplicate">ఈ పేరుతో ఒక పని ఇప్పటికే ఉంది.</string>
     <string name="error_password_not_specified">పాస్వర్డ్‌ను సూచించలేదు.</string>
     <string name="error_user_not_specified">యూజర్ ఉదహరించவில்லை.</string>

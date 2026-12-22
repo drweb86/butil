@@ -149,6 +149,7 @@
     <string name="storage_mount_options">挂载选项:</string>
     <string name="storage_trusted_certificate">受信任证书（hex）：</string>
     <string name="error_name_invalid">名称为空或包含不支持的路径字符。</string>
+    <string name="error_path_prefix_invalid">路径前缀包含不支持的路径字符。</string>
     <string name="error_name_duplicate">已存在同名任务。</string>
     <string name="error_password_not_specified">未指定密码。</string>
     <string name="error_user_not_specified">未指定用户。</string>

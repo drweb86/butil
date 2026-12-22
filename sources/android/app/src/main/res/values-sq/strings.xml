@@ -150,6 +150,7 @@
     <string name="storage_mount_options">Opsionet e montimit:</string>
     <string name="storage_trusted_certificate">Certifikatë e besuar (hex):</string>
     <string name="error_name_invalid">Emri është bosh ose përmban karaktere shtegu të pambështetura.</string>
+    <string name="error_path_prefix_invalid">Prefiksi i shtegut përmban karaktere shtegu të pambështetura.</string>
     <string name="error_name_duplicate">Një detyrë me këtë emër ekziston tashmë.</string>
     <string name="error_password_not_specified">Fjalëkalimi nuk është specifikuar.</string>
     <string name="error_user_not_specified">Përdoruesi nuk është specifikuar.</string>

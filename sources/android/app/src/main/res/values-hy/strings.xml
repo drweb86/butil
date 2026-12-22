@@ -151,6 +151,7 @@
     <string name="storage_mount_options">Միացման պարամետրեր:</string>
     <string name="storage_trusted_certificate">Վստահելի վկայագիր (վեցանկյուն).</string>
     <string name="error_name_invalid">Անունը դատարկ է կամ պարունակում է չաջակցվող ուղու նիշեր:</string>
+    <string name="error_path_prefix_invalid">Ուղու նախածանցը պարունակում է չաջակցվող ուղու նիշեր:</string>
     <string name="error_name_duplicate">Այս անունով առաջադրանք արդեն գոյություն ունի։</string>
     <string name="error_password_not_specified">Գաղտնաբառը նշված չէ:</string>
     <string name="error_user_not_specified">Օգտագործողը նշված չէ:</string>

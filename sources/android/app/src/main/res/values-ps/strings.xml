@@ -149,6 +149,7 @@
     <string name="storage_mount_options">د نصبولو اختیارونه:</string>
     <string name="storage_trusted_certificate">د باور وړ سند (هیکس):</string>
     <string name="error_name_invalid">نوم خالي دی یا د ملاتړ شوي لارې حروف نه لري.</string>
+    <string name="error_path_prefix_invalid">د لارې مخپاڼه د ملاتړ شوي لارې حروف نه لري.</string>
     <string name="error_name_duplicate">د دې نوم سره دنده لا دمخه شتون لري.</string>
     <string name="error_password_not_specified">پټنوم نه دی مشخص شوی.</string>
     <string name="error_user_not_specified">کارن ندی مشخص شوی.</string>

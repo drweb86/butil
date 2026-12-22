@@ -147,6 +147,7 @@
     <string name="storage_mount_options">ஏற்றல் விருப்பங்கள்:</string>
     <string name="storage_trusted_certificate">நம்பகமான சான்றிதழ் (hex):</string>
     <string name="error_name_invalid">பெயர் காலியாக அல்லது ஆதரிக்கப்படாத பாதை எழுத்துக்களை உள்ளடக்கியது.</string>
+    <string name="error_path_prefix_invalid">பாதை முன்னொட்டில் ஆதரிக்கப்படாத பாதை எழுத்துக்கள் உள்ளன.</string>
     <string name="error_name_duplicate">இந்த பெயருடன் ஒரு பணி ஏற்கனவே உள்ளது.</string>
     <string name="error_password_not_specified">கடவுச்சொல் குறிப்பிடப்படவில்லை.</string>
     <string name="error_user_not_specified">பயனர் குறிப்பிடப்படவில்லை.</string>

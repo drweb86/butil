@@ -149,6 +149,7 @@
     <string name="storage_mount_options">Liitäntävaihtoehdot:</string>
     <string name="storage_trusted_certificate">Luotettu varmenne (hex):</string>
     <string name="error_name_invalid">Nimi on tyhjä tai sisältää ei-tuettuja polkumerkkejä.</string>
+    <string name="error_path_prefix_invalid">Polun etuliite sisältää ei-tuettuja polkumerkkejä.</string>
     <string name="error_name_duplicate">Tämän niminen tehtävä on jo olemassa.</string>
     <string name="error_password_not_specified">Salasanaa ei ole määritetty.</string>
     <string name="error_user_not_specified">Käyttäjää ei ole määritetty.</string>

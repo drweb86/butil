@@ -152,6 +152,7 @@
     <string name="storage_mount_options">Opciones de montaje:</string>
     <string name="storage_trusted_certificate">Certificado de confianza (hexadecimal):</string>
     <string name="error_name_invalid">El nombre está vacío o contiene caracteres de ruta no admitidos.</string>
+    <string name="error_path_prefix_invalid">El prefijo de ruta contiene caracteres de ruta no admitidos.</string>
     <string name="error_name_duplicate">Ya existe una tarea con este nombre.</string>
     <string name="error_password_not_specified">La contraseña no está especificada.</string>
     <string name="error_user_not_specified">El usuario no está especificado.</string>

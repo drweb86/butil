@@ -150,6 +150,7 @@
     <string name="storage_mount_options">Холбох тохиргоо:</string>
     <string name="storage_trusted_certificate">Итгэмжлэгдсэн гэрчилгээ (hex):</string>
     <string name="error_name_invalid">Нэр хоосон эсвэл дэмжигддэггүй замын тэмдэгтүүд агуулж байна.</string>
+    <string name="error_path_prefix_invalid">Замын угтвар дэмжигддэггүй замын тэмдэгтүүд агуулж байна.</string>
     <string name="error_name_duplicate">Энэ нэртэй даалгавар аль хэдийн байна.</string>
     <string name="error_password_not_specified">Нууц үг заагдаагүй байна.</string>
     <string name="error_user_not_specified">Хэрэглэгч заагдаагүй байна.</string>

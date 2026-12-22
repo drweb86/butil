@@ -147,6 +147,7 @@
     <string name="storage_mount_options">マウントオプション:</string>
     <string name="storage_trusted_certificate">信頼された証明書 (hex):</string>
     <string name="error_name_invalid">名前が空またはサポートされていないパス文字を含んでいます。</string>
+    <string name="error_path_prefix_invalid">パスプレフィックスにサポートされていないパス文字が含まれています。</string>
     <string name="error_name_duplicate">この名前のタスクは既に存在します。</string>
     <string name="error_password_not_specified">パスワードが指定されていません。</string>
     <string name="error_user_not_specified">ユーザーが指定されていません。</string>

@@ -149,6 +149,7 @@
     <string name="storage_mount_options">خيارات التحميل:</string>
     <string name="storage_trusted_certificate">الشهادة الموثوقة (hex):</string>
     <string name="error_name_invalid">الاسم إما فارغ أو يحتوي على أحرف مسار غير مدعومة.</string>
+    <string name="error_path_prefix_invalid">بادئة المسار تحتوي على أحرف مسار غير مدعومة.</string>
     <string name="error_name_duplicate">توجد مهمة بهذا الاسم بالفعل.</string>
     <string name="error_password_not_specified">لم يتم تحديد كلمة المرور.</string>
     <string name="error_user_not_specified">لم يتم تحديد المستخدم.</string>

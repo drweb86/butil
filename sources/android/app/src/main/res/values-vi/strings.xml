@@ -146,6 +146,7 @@
     <string name="storage_mount_options">Tùy chọn gắn kết:</string>
     <string name="storage_trusted_certificate">Chứng chỉ đáng tin cậy (hex):</string>
     <string name="error_name_invalid">Tên để trống hoặc chứa các ký tự đường dẫn không được hỗ trợ.</string>
+    <string name="error_path_prefix_invalid">Tiền tố đường dẫn chứa các ký tự đường dẫn không được hỗ trợ.</string>
     <string name="error_name_duplicate">Tác vụ có tên này đã tồn tại.</string>
     <string name="error_password_not_specified">Mật khẩu chưa được chỉ định.</string>
     <string name="error_user_not_specified">Người dùng không được chỉ định.</string>

@@ -147,6 +147,7 @@
     <string name="storage_mount_options">Параметри монтування:</string>
     <string name="storage_trusted_certificate">Довірений сертифікат (hex):</string>
     <string name="error_name_invalid">Назву не вказано або назва містить символи шляху.</string>
+    <string name="error_path_prefix_invalid">Префікс шляху містить непідтримувані символи шляху.</string>
     <string name="error_name_duplicate">Завдання з такою назвою вже існує.</string>
     <string name="error_password_not_specified">Пароль не вказано.</string>
     <string name="error_user_not_specified">Користувача не вказано.</string>

@@ -49,8 +49,11 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import com.siarheikuchuk.butil.R
+import com.siarheikuchuk.butil.core.storage.AzureBlobSettings
 import com.siarheikuchuk.butil.core.storage.FolderSettings
 import com.siarheikuchuk.butil.core.storage.FtpsSettings
+import com.siarheikuchuk.butil.core.storage.RemotePaths
+import com.siarheikuchuk.butil.core.storage.S3Settings
 import com.siarheikuchuk.butil.core.storage.SftpSettings
 import com.siarheikuchuk.butil.core.storage.StorageCatalog
 import com.siarheikuchuk.butil.core.storage.StorageFactory
@@ -509,6 +512,8 @@ private class TaskDraft(store: UploadFolderStore, private val kind: String, exis
     fun validate(store: UploadFolderStore): String? {
         nameError = store.validateName(name, original)
         if (nameError != null) return nameError
+        pathPrefixError(store, where.settings())?.let { return it }
+        if (kind == "ImportMedia") pathPrefixError(store, source.settings())?.let { return it }
         return when (kind) {
             "Incremental" -> when {
                 folders.none { it.value.isNotBlank() } -> "Add at least one folder."
@@ -534,6 +539,18 @@ private class TaskDraft(store: UploadFolderStore, private val kind: String, exis
                 else -> null
             }
         }
+    }
+
+    private fun pathPrefixError(store: UploadFolderStore, settings: StorageSettings): String? {
+        val prefix = when (settings) {
+            is S3Settings -> settings.pathPrefix
+            is AzureBlobSettings -> settings.pathPrefix
+            else -> return null
+        }
+        if (prefix.isNotBlank() && !RemotePaths.isValidRelative(prefix)) {
+            return store.text(R.string.error_path_prefix_invalid)
+        }
+        return null
     }
 
     fun storageDraft(): StorageDraft = if (kind == "ImportMedia") source else where

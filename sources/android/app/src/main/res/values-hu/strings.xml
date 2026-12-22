@@ -144,6 +144,7 @@
     <string name="storage_mount_options">Csatolási beállítások:</string>
     <string name="storage_trusted_certificate">Megbízható tanúsítvány (hex):</string>
     <string name="error_name_invalid">A név üres vagy nem támogatott elérési út karaktereket tartalmaz.</string>
+    <string name="error_path_prefix_invalid">Az útvonal előtag nem támogatott elérési út karaktereket tartalmaz.</string>
     <string name="error_name_duplicate">Már létezik ilyen nevű feladat.</string>
     <string name="error_password_not_specified">A jelszó nincs megadva.</string>
     <string name="error_user_not_specified">A felhasználó nincs megadva.</string>

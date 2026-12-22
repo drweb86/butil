@@ -150,6 +150,7 @@
     <string name="storage_mount_options">Opsiynau Mynnu:</string>
     <string name="storage_trusted_certificate">Tystysgrif y gellir ymddiried ynddi (hecs):</string>
     <string name="error_name_invalid">Mae\'r enw yn wag neu\'n cynnwys nodau llwybr heb eu cefnogi.</string>
+    <string name="error_path_prefix_invalid">Mae\'r rhagddodiad llwybr yn cynnwys nodau llwybr heb eu cefnogi.</string>
     <string name="error_name_duplicate">Mae tasg gyda\'r enw hwn eisoes yn bodoli.</string>
     <string name="error_password_not_specified">Nid yw cyfrinair wedi\'i nodi.</string>
     <string name="error_user_not_specified">Nid yw defnyddiwr wedi\'i nodi.</string>

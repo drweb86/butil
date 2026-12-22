@@ -143,6 +143,7 @@
     <string name="storage_mount_options">Opzioni mount:</string>
     <string name="storage_trusted_certificate">Certificato attendibile (hex):</string>
     <string name="error_name_invalid">Il nome è vuoto o contiene nel percorso caratteri non supportati.</string>
+    <string name="error_path_prefix_invalid">Il prefisso percorso contiene caratteri non supportati.</string>
     <string name="error_name_duplicate">Esiste già un\'attività con questo nome.</string>
     <string name="error_password_not_specified">Non è stata specificata la password.</string>
     <string name="error_user_not_specified">Non è stato specificato l\'utente.</string>

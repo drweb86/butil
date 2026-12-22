@@ -54,6 +54,7 @@
     <string name="storage_fingerprint">Fingaprint SHA-256:</string>
     <string name="storage_encryption">SSL/TLS encryption:</string>
     <string name="error_name_invalid">Name dey empty or e get unsupported path characters.</string>
+    <string name="error_path_prefix_invalid">Path prefix get unsupported path characters.</string>
     <string name="error_name_duplicate">Task wey get dis name don already dey.</string>
     <string name="error_password_not_specified">Password no dey specified.</string>
     <string name="error_user_not_specified">User no dey specified.</string>

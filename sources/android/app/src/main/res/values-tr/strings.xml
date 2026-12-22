@@ -147,6 +147,7 @@
     <string name="storage_mount_options">Bağlama Seçenekleri:</string>
     <string name="storage_trusted_certificate">Güvenilen sertifika (hex):</string>
     <string name="error_name_invalid">Ad boş veya desteklenmeyen yol karakterlerini içeriyor.</string>
+    <string name="error_path_prefix_invalid">Yol ön eki desteklenmeyen yol karakterleri içeriyor.</string>
     <string name="error_name_duplicate">Bu ada sahip bir görev zaten var.</string>
     <string name="error_password_not_specified">Şifre belirtilmemiş.</string>
     <string name="error_user_not_specified">Kullanıcı belirtilmemiş.</string>

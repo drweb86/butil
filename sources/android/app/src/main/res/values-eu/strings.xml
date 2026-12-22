@@ -152,6 +152,7 @@
     <string name="storage_mount_options">Muntaketa-aukerak:</string>
     <string name="storage_trusted_certificate">Ziurtagiri fidagarria (hex):</string>
     <string name="error_name_invalid">Izena hutsik dago edo ez ditu onartzen bide-karaktereak.</string>
+    <string name="error_path_prefix_invalid">Bide-aurrizkiak onartzen ez diren bide-karaktereak ditu.</string>
     <string name="error_name_duplicate">Izen hau duen zeregin bat badago lehendik.</string>
     <string name="error_password_not_specified">Pasahitza ez dago zehaztuta.</string>
     <string name="error_user_not_specified">Erabiltzailea ez dago zehaztuta.</string>

@@ -149,6 +149,7 @@
     <string name="storage_mount_options">माउंट पर्याय:</string>
     <string name="storage_trusted_certificate">विश्वसनीय प्रमाणपत्र (hex):</string>
     <string name="error_name_invalid">नाव रिक्त आहे किंवा समर्थित पथ वर्ण नाही.</string>
+    <string name="error_path_prefix_invalid">मार्ग उपसर्गात समर्थित पथ वर्ण नाहीत.</string>
     <string name="error_name_duplicate">या नावाचे कार्य आधीच अस्तित्वात आहे.</string>
     <string name="error_password_not_specified">पारणांक निर्दिष्ट केलेला नाही.</string>
     <string name="error_user_not_specified">वापरकर्ता निर्दिष्ट केलेला नाही.</string>

@@ -147,6 +147,7 @@
     <string name="storage_mount_options">Roghainnean Ceangail:</string>
     <string name="storage_trusted_certificate">Teisteanas earbsach (hex):</string>
     <string name="error_name_invalid">Tha an t-ainm falamh no tha caractaran slighe nach eil taic ann.</string>
+    <string name="error_path_prefix_invalid">Tha caractaran slighe nach eil taic anns an ro-leasachan slighe.</string>
     <string name="error_name_duplicate">Tha gnìomh leis an ainm seo ann mu thràth.</string>
     <string name="error_password_not_specified">Chan eil facal-faire air a shònrachadh.</string>
     <string name="error_user_not_specified">Chan eil an cleachdaiche air a shònrachadh.</string>

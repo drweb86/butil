@@ -145,6 +145,7 @@
     <string name="storage_mount_options">Mount-Optiounen:</string>
     <string name="storage_trusted_certificate">Vertraulech Zertifikat (Hex):</string>
     <string name="error_name_invalid">Numm ass eidel oder enthält net ënnerstëtzte Wee Zeechen.</string>
+    <string name="error_path_prefix_invalid">De Pad-Prefix enthält net ënnerstëtzte Wee Zeechen.</string>
     <string name="error_name_duplicate">Eng Aufgab mat dësem Numm existéiert schonn.</string>
     <string name="error_password_not_specified">Passwuert ass net uginn.</string>
     <string name="error_user_not_specified">Benotzer gëtt net uginn.</string>

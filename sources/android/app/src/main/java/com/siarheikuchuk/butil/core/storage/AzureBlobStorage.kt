@@ -12,6 +12,7 @@ internal class AzureBlobStorage(private val settings: AzureBlobSettings) : Stora
         if (!ACCOUNT_NAME.matches(settings.accountName)) throw IllegalArgumentException("Account name is invalid.")
         if (settings.accountKey.isBlank()) throw IllegalArgumentException("Account key is not specified.")
         if (settings.containerName.isBlank()) throw IllegalArgumentException("Container name is not specified.")
+        if (settings.pathPrefix.isNotBlank()) RemotePaths.normalizeRelative(settings.pathPrefix)
     }
 
     override fun test(): String? {
@@ -164,8 +165,8 @@ internal class AzureBlobStorage(private val settings: AzureBlobSettings) : Stora
     }
 
     private fun key(relative: String?): String {
-        val normalized = relative?.replace('\\', '/')?.trim('/') ?: ""
-        val prefix = settings.pathPrefix.trim('/')
+        val normalized = if (relative.isNullOrEmpty()) "" else RemotePaths.normalizeRelative(relative)
+        val prefix = if (settings.pathPrefix.isBlank()) "" else RemotePaths.normalizeRelative(settings.pathPrefix)
         if (prefix.isEmpty()) return normalized
         return if (normalized.isEmpty()) prefix else "$prefix/$normalized"
     }

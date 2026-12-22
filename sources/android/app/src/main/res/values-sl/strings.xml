@@ -151,6 +151,7 @@
     <string name="storage_mount_options">Možnosti priklopa:</string>
     <string name="storage_trusted_certificate">Zaupanja vreden certifikat (hex):</string>
     <string name="error_name_invalid">Ime je prazno ali vsebuje nepodprte znake poti.</string>
+    <string name="error_path_prefix_invalid">Predpona poti vsebuje nepodprte znake poti.</string>
     <string name="error_name_duplicate">Opravilo s tem imenom že obstaja.</string>
     <string name="error_password_not_specified">Geslo ni navedeno.</string>
     <string name="error_user_not_specified">Uporabnik ni naveden.</string>

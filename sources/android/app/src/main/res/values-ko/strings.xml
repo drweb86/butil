@@ -147,6 +147,7 @@
     <string name="storage_mount_options">마운트 옵션:</string>
     <string name="storage_trusted_certificate">신뢰할 수 있는 인증서 (16진수):</string>
     <string name="error_name_invalid">이름이 비어 있거나 지원되지 않는 경로 문자를 포함합니다.</string>
+    <string name="error_path_prefix_invalid">경로 접두사에 지원되지 않는 경로 문자가 포함되어 있습니다.</string>
     <string name="error_name_duplicate">이 이름의 작업이 이미 있습니다.</string>
     <string name="error_password_not_specified">암호가 지정되지 않았습니다.</string>
     <string name="error_user_not_specified">사용자가 지정되지 않았습니다.</string>

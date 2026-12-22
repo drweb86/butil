@@ -145,6 +145,7 @@
     <string name="storage_mount_options">Ulash parametrlari:</string>
     <string name="storage_trusted_certificate">Ishonchli sertifikat (hex):</string>
     <string name="error_name_invalid">Nom bo\'sh yoki qo\'llab-quvvatlanmaydigan yo\'l belgilarini o\'z ichiga oladi.</string>
+    <string name="error_path_prefix_invalid">Yo\'l prefiksi qo\'llab-quvvatlanmaydigan yo\'l belgilarini o\'z ichiga oladi.</string>
     <string name="error_name_duplicate">Bu nomdagi vazifa allaqachon mavjud.</string>
     <string name="error_password_not_specified">Parol ko\'rsatilmagan.</string>
     <string name="error_user_not_specified">Foydalanuvchi ko\'rsatilmagan.</string>

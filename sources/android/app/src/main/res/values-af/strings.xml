@@ -150,6 +150,7 @@
     <string name="storage_mount_options">Koppelingsopsies:</string>
     <string name="storage_trusted_certificate">Vertroude sertifikaat (hex):</string>
     <string name="error_name_invalid">Naam is leeg of bevat nie-gesteunde padkarakters nie.</string>
+    <string name="error_path_prefix_invalid">Die padprefiks bevat nie-gesteunde padkarakters nie.</string>
     <string name="error_name_duplicate">\'n Taak met hierdie naam bestaan reeds.</string>
     <string name="error_password_not_specified">Wagwoord is nie gespesifiseer nie.</string>
     <string name="error_user_not_specified">Gebruiker is nie gespesifiseer nie.</string>

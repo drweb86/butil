@@ -49,6 +49,7 @@ import com.siarheikuchuk.butil.R
 import com.siarheikuchuk.butil.core.storage.FolderSettings
 import com.siarheikuchuk.butil.core.storage.FtpsSettings
 import com.siarheikuchuk.butil.core.storage.SftpSettings
+import com.siarheikuchuk.butil.core.storage.RemotePaths
 import com.siarheikuchuk.butil.core.storage.StorageCatalog
 import com.siarheikuchuk.butil.core.storage.StorageFactory
 import com.siarheikuchuk.butil.core.storage.StorageFieldKind
@@ -576,6 +577,9 @@ private class UploadFolderForm(store: UploadFolderStore, existingName: String?) 
             if (field.value == "/") return store.text(R.string.error_sftp_folder_root)
             if (!field.value.startsWith("/")) return store.text(R.string.error_sftp_folder_prefix)
             if (field.value.endsWith("/")) return store.text(R.string.error_sftp_folder_suffix)
+        }
+        if (field.spec.key == "pathPrefix" && field.value.isNotBlank() && !RemotePaths.isValidRelative(field.value)) {
+            return store.text(R.string.error_path_prefix_invalid)
         }
         return null
     }

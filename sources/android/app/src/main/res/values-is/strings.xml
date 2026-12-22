@@ -150,6 +150,7 @@
     <string name="storage_mount_options">Tengimöguleikar:</string>
     <string name="storage_trusted_certificate">Treyst vottorð (hex):</string>
     <string name="error_name_invalid">Heiti er autt eða inniheldur óstudd slóðarmerki.</string>
+    <string name="error_path_prefix_invalid">Slóðarforskeytið inniheldur óstudd slóðarmerki.</string>
     <string name="error_name_duplicate">Verk með þessu heiti er þegar til.</string>
     <string name="error_password_not_specified">Lykilorð er ekki tilgreint.</string>
     <string name="error_user_not_specified">Notandi er ekki tilgreindur.</string>

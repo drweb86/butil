@@ -146,6 +146,7 @@
     <string name="storage_mount_options">Options de montage:</string>
     <string name="storage_trusted_certificate">Certificat de confiance (hex) :</string>
     <string name="error_name_invalid">Le nom est vide ou contient des caractères path non pris en charge.</string>
+    <string name="error_path_prefix_invalid">Le préfixe de chemin contient des caractères de chemin non pris en charge.</string>
     <string name="error_name_duplicate">Une tâche portant ce nom existe déjà.</string>
     <string name="error_password_not_specified">Le mot de passe n\'est pas spécifié.</string>
     <string name="error_user_not_specified">L\'utilisateur n\'est pas spécifié.</string>

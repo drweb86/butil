@@ -151,6 +151,7 @@
     <string name="storage_mount_options">მიმაგრების პარამეტრები:</string>
     <string name="storage_trusted_certificate">სანდო სერტიფიკატი (hex):</string>
     <string name="error_name_invalid">სახელი ცარიელია ან შეიცავს მხარდაუჭერელ გზის სიმბოლოებს.</string>
+    <string name="error_path_prefix_invalid">გზის პრეფიქსი შეიცავს მხარდაუჭერელ გზის სიმბოლოებს.</string>
     <string name="error_name_duplicate">ამ სახელით დავალება უკვე არსებობს.</string>
     <string name="error_password_not_specified">პაროლი მითითებული არ არის.</string>
     <string name="error_user_not_specified">მომხმარებელი მითითებული არ არის.</string>

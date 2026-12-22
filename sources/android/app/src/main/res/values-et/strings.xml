@@ -150,6 +150,7 @@
     <string name="storage_mount_options">Ühendamise valikud:</string>
     <string name="storage_trusted_certificate">Usaldusväärne sertifikaat (hex):</string>
     <string name="error_name_invalid">Nimi on tühi või sisaldab toetamata teekonnatähemärke.</string>
+    <string name="error_path_prefix_invalid">Tee eesliide sisaldab toetamata teekonnatähemärke.</string>
     <string name="error_name_duplicate">Sellise nimega ülesanne on juba olemas.</string>
     <string name="error_password_not_specified">Parool pole määratud.</string>
     <string name="error_user_not_specified">Kasutaja pole määratud.</string>

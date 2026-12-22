@@ -151,6 +151,7 @@
     <string name="storage_mount_options">Prijungimo parinktys:</string>
     <string name="storage_trusted_certificate">Patikimas sertifikatas (hex):</string>
     <string name="error_name_invalid">Pavadinimas tuščias arba turi nepalaikomų kelio simbolių.</string>
+    <string name="error_path_prefix_invalid">Kelio prefiksas turi nepalaikomų kelio simbolių.</string>
     <string name="error_name_duplicate">Užduotis tokiu pavadinimu jau yra.</string>
     <string name="error_password_not_specified">Slaptažodis nenurodytas.</string>
     <string name="error_user_not_specified">Naudotojas nenurodytas.</string>

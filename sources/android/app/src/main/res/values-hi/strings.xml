@@ -149,6 +149,7 @@
     <string name="storage_mount_options">माउंट विकल्प:</string>
     <string name="storage_trusted_certificate">विश्वसनीय प्रमाणपत्र (hex):</string>
     <string name="error_name_invalid">नाम खाली है या उसमें असमर्थित पथ वर्ण शामिल हैं।</string>
+    <string name="error_path_prefix_invalid">पथ उपसर्ग में असमर्थित पथ वर्ण हैं।</string>
     <string name="error_name_duplicate">इस नाम का कार्य पहले से मौजूद है।</string>
     <string name="error_password_not_specified">पासवर्ड निर्दिष्ट नहीं किया गया है।</string>
     <string name="error_user_not_specified">उपयोगकर्ता निर्दिष्ट नहीं है।</string>

@@ -140,6 +140,7 @@
     <string name="storage_mount_options">Monteringsalternativ:</string>
     <string name="storage_trusted_certificate">Betrott certifikat (hex):</string>
     <string name="error_name_invalid">Namnet är tomt eller innehåller otillåtna sökvägstecken.</string>
+    <string name="error_path_prefix_invalid">Sökvägsprefixet innehåller otillåtna sökvägstecken.</string>
     <string name="error_name_duplicate">En uppgift med det här namnet finns redan.</string>
     <string name="error_password_not_specified">Lösenord är inte angivet.</string>
     <string name="error_user_not_specified">Användare är inte angiven.</string>

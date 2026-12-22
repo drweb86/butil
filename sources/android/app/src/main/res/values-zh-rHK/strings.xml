@@ -148,6 +148,7 @@
     <string name="storage_mount_options">掛載選項:</string>
     <string name="storage_trusted_certificate">受信任證書（hex）：</string>
     <string name="error_name_invalid">名稱為空或包含不支持的路徑字符。</string>
+    <string name="error_path_prefix_invalid">路徑前綴包含不支持的路徑字符。</string>
     <string name="error_name_duplicate">已經有一個同名工作。</string>
     <string name="error_password_not_specified">未指定密碼。</string>
     <string name="error_user_not_specified">用戶未指定。</string>

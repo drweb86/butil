@@ -148,6 +148,7 @@
     <string name="storage_mount_options">ตัวเลือกการเมาท์:</string>
     <string name="storage_trusted_certificate">ใบรับรองที่เชื่อถือ (hex):</string>
     <string name="error_name_invalid">ชื่อว่างเปล่าหรือมีอักขระเส้นทางที่ไม่รองรับ</string>
+    <string name="error_path_prefix_invalid">คำนำหน้าพาธมีอักขระเส้นทางที่ไม่รองรับ</string>
     <string name="error_name_duplicate">มีงานชื่อนี้อยู่แล้ว</string>
     <string name="error_password_not_specified">ไม่ได้ระบุรหัสผ่าน</string>
     <string name="error_user_not_specified">ไม่ได้ระบุผู้ใช้</string>

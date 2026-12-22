@@ -143,6 +143,7 @@
     <string name="storage_mount_options">Opzione di montatura:</string>
     <string name="storage_trusted_certificate">Certificatu di fiducia (hex):</string>
     <string name="error_name_invalid">U nome hè viotu o cuntene caratteri di caminu micca supportati.</string>
+    <string name="error_path_prefix_invalid">U prefissu di percorsu cuntene caratteri di caminu micca supportati.</string>
     <string name="error_name_duplicate">Un compitu cù stu nome esiste dighjà.</string>
     <string name="error_password_not_specified">A password ùn hè micca specificatu.</string>
     <string name="error_user_not_specified">L\'utilizatore ùn hè micca specificatu.</string>

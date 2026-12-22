@@ -140,6 +140,7 @@
     <string name="storage_mount_options">Opsi Pemasangan:</string>
     <string name="storage_trusted_certificate">Sertifikat tepercaya (hex):</string>
     <string name="error_name_invalid">Nama kosong atau mengandung karakter jalur yang tidak didukung.</string>
+    <string name="error_path_prefix_invalid">Awalan jalur mengandung karakter jalur yang tidak didukung.</string>
     <string name="error_name_duplicate">Tugas dengan nama ini sudah ada.</string>
     <string name="error_password_not_specified">Kata sandi tidak ditentukan.</string>
     <string name="error_user_not_specified">Pengguna tidak ditentukan.</string>

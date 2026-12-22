@@ -67,6 +67,7 @@
     <string name="storage_share_path">Hent rannañ:</string>
     <string name="storage_mount_point">Pik staj:</string>
     <string name="storage_mount_options">Dibarzhioù staj:</string>
+    <string name="error_path_prefix_invalid">Ar rakger hent en deus arouezennoù hent ansikouret.</string>
     <string name="error_name_duplicate">Ur gefridi gant an anv-mañ a zo anezhañ c\'hoazh.</string>
     <string name="error_import_too_broad">Le dossier sélectionné semble être la racine d\'un appareil ou d\'un répertoire personnel, car il contient plusieurs dossiers multimédias connus (%1$s). Veuillez choisir un dossier plus précis, par exemple \"%2$s\".</string>
     <string name="trust_ftps_self_signed">E-pad arnod ar gevreadenn e voe kavet un testeni emsinet.</string>

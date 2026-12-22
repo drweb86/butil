@@ -151,6 +151,7 @@
     <string name="storage_mount_options">Параметры мантавання:</string>
     <string name="storage_trusted_certificate">Давераны сертыфікат (hex):</string>
     <string name="error_name_invalid">Імя пустое або змяшчае непадтрымліваемыя сімвалы шляху.</string>
+    <string name="error_path_prefix_invalid">Прэфікс шляху змяшчае непадтрымліваемыя сімвалы шляху.</string>
     <string name="error_name_duplicate">Задача з такой назвай ужо існуе.</string>
     <string name="error_password_not_specified">Пароль не ўказаны.</string>
     <string name="error_user_not_specified">Карыстальнік не ўказаны.</string>

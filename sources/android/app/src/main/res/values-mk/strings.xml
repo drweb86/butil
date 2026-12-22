@@ -151,6 +151,7 @@
     <string name="storage_mount_options">Опции за монтирање:</string>
     <string name="storage_trusted_certificate">Доверлив сертификат (hex):</string>
     <string name="error_name_invalid">Името е празно или содржи неподдржани знаци за патека.</string>
+    <string name="error_path_prefix_invalid">Префиксот на патеката содржи неподдржани знаци за патека.</string>
     <string name="error_name_duplicate">Задача со ова име веќе постои.</string>
     <string name="error_password_not_specified">Лозинката не е наведена.</string>
     <string name="error_user_not_specified">Корисникот не е наведен.</string>

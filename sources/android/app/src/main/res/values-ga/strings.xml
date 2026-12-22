@@ -150,6 +150,7 @@
     <string name="storage_mount_options">Roghanna Suiteála:</string>
     <string name="storage_trusted_certificate">Teastas iontaofa (hex):</string>
     <string name="error_name_invalid">Tá an t-ainm folamh nó níl carachtair chosáin ann.</string>
+    <string name="error_path_prefix_invalid">Tá carachtair chosáin nach dtacaítear leo sa réimír cosáin.</string>
     <string name="error_name_duplicate">Tá tasc leis an ainm seo ann cheana.</string>
     <string name="error_password_not_specified">Níl pasfhocal sonraithe.</string>
     <string name="error_user_not_specified">Níl an t-úsáideoir sonraithe.</string>

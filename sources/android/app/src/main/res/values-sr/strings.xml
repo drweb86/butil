@@ -148,6 +148,7 @@
     <string name="storage_mount_options">Опције монтирања:</string>
     <string name="storage_trusted_certificate">Поуздани сертификат (hex):</string>
     <string name="error_name_invalid">Назив је празан или садржи неподржане знакове путање.</string>
+    <string name="error_path_prefix_invalid">Префикс путање садржи неподржане знакове путање.</string>
     <string name="error_name_duplicate">Задатак са овим именом већ постоји.</string>
     <string name="error_password_not_specified">Лозинка није наведена.</string>
     <string name="error_user_not_specified">Корисник није наведен.</string>

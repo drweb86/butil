@@ -148,6 +148,7 @@
     <string name="storage_mount_options">Opções de montagem:</string>
     <string name="storage_trusted_certificate">Certificado confiável (hex):</string>
     <string name="error_name_invalid">O nome está vazio ou contém caracteres de caminho não suportados.</string>
+    <string name="error_path_prefix_invalid">O prefixo de caminho contém caracteres de caminho não suportados.</string>
     <string name="error_name_duplicate">Já existe uma tarefa com este nome.</string>
     <string name="error_password_not_specified">A senha não foi especificada.</string>
     <string name="error_user_not_specified">Usuário não especificado.</string>

@@ -149,6 +149,7 @@
     <string name="storage_mount_options">মাউন্ট বিকল্পসমূহ:</string>
     <string name="storage_trusted_certificate">বিশ্বস্ত সার্টিফিকেট (hex):</string>
     <string name="error_name_invalid">নাম খালি অথবা সমর্থিত পাথ অক্ষরগুলি নেই।</string>
+    <string name="error_path_prefix_invalid">পথ উপসর্গে সমর্থিত পাথ অক্ষর নেই।</string>
     <string name="error_name_duplicate">এই নামে একটি কাজ ইতিমধ্যেই বিদ্যমান।</string>
     <string name="error_password_not_specified">পাসওয়ার্ড উল্লেখ করা হয়নি।</string>
     <string name="error_user_not_specified">ব্যবহারকারী নির্দিষ্ট করা হয়নি।</string>

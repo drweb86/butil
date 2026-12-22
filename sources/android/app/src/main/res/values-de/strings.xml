@@ -141,6 +141,7 @@
     <string name="storage_mount_options">Mount-Optionen:</string>
     <string name="storage_trusted_certificate">Vertrauenswürdiges Zertifikat (Hex):</string>
     <string name="error_name_invalid">Der Name ist leer oder enthält nicht unterstützte Pfadzeichen.</string>
+    <string name="error_path_prefix_invalid">Das Pfadpräfix enthält nicht unterstützte Pfadzeichen.</string>
     <string name="error_name_duplicate">Eine Aufgabe mit diesem Namen existiert bereits.</string>
     <string name="error_password_not_specified">Passwort ist nicht angegeben.</string>
     <string name="error_user_not_specified">Benutzer ist nicht angegeben.</string>

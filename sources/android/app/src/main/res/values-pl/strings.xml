@@ -142,6 +142,7 @@
     <string name="storage_mount_options">Opcje montowania:</string>
     <string name="storage_trusted_certificate">Zaufany certyfikat (hex):</string>
     <string name="error_name_invalid">Nazwa jest pusta lub zawiera nieobsługiwane znaki ścieżki.</string>
+    <string name="error_path_prefix_invalid">Prefiks ścieżki zawiera nieobsługiwane znaki ścieżki.</string>
     <string name="error_name_duplicate">Zadanie o tej nazwie już istnieje.</string>
     <string name="error_password_not_specified">Hasło nie zostało określone.</string>
     <string name="error_user_not_specified">Użytkownik nie został określony.</string>

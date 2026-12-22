@@ -151,6 +151,7 @@
     <string name="storage_mount_options">Opcions de muntatge:</string>
     <string name="storage_trusted_certificate">Certificat de confiança (hexadecimal):</string>
     <string name="error_name_invalid">El nom és buit o conté caràcters de camí no admesos.</string>
+    <string name="error_path_prefix_invalid">El prefix de camí conté caràcters de camí no admesos.</string>
     <string name="error_name_duplicate">Ja existeix una tasca amb aquest nom.</string>
     <string name="error_password_not_specified">La contrasenya no està especificada.</string>
     <string name="error_user_not_specified">No s\'especifica l\'usuari.</string>

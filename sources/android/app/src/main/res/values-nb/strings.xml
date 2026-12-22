@@ -147,6 +147,7 @@
     <string name="storage_mount_options">Monteringsalternativer:</string>
     <string name="storage_trusted_certificate">Klarert sertifikat (hex):</string>
     <string name="error_name_invalid">Navnet er tomt eller inneholder ugyldige stitegn.</string>
+    <string name="error_path_prefix_invalid">Stiprefikset inneholder ugyldige stitegn.</string>
     <string name="error_name_duplicate">En oppgave med dette navnet finnes allerede.</string>
     <string name="error_password_not_specified">Passord er ikke angitt.</string>
     <string name="error_user_not_specified">Bruker er ikke angitt.</string>

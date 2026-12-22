@@ -144,6 +144,7 @@
     <string name="storage_mount_options">Pilihan Pemasangan:</string>
     <string name="storage_trusted_certificate">Sijil dipercayai (hex):</string>
     <string name="error_name_invalid">Nama kosong atau mengandungi aksara laluan yang tidak disokong.</string>
+    <string name="error_path_prefix_invalid">Awalan laluan mengandungi aksara laluan yang tidak disokong.</string>
     <string name="error_name_duplicate">Tugas dengan nama ini sudah wujud.</string>
     <string name="error_password_not_specified">Kata laluan tidak dinyatakan.</string>
     <string name="error_user_not_specified">Pengguna tidak dinyatakan.</string>

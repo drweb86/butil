@@ -151,6 +151,7 @@
     <string name="storage_mount_options">Montēšanas opcijas:</string>
     <string name="storage_trusted_certificate">Uzticams sertifikāts (hex):</string>
     <string name="error_name_invalid">Nosaukums ir tukšs vai satur neatbalstītas ceļa rakstzīmes.</string>
+    <string name="error_path_prefix_invalid">Ceļa prefikss satur neatbalstītas ceļa rakstzīmes.</string>
     <string name="error_name_duplicate">Uzdevums ar šādu nosaukumu jau pastāv.</string>
     <string name="error_password_not_specified">Parole nav norādīta.</string>
     <string name="error_user_not_specified">Lietotājs nav norādīts.</string>

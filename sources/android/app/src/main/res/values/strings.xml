@@ -164,6 +164,7 @@
     <string name="storage_mount_options">Mount Options:</string>
     <string name="storage_trusted_certificate">Trusted certificate (hex):</string>
     <string name="error_name_invalid">Name is empty or contains not supported path characters.</string>
+    <string name="error_path_prefix_invalid">Path prefix contains not supported path characters.</string>
     <string name="error_name_duplicate">A task with this name already exists.</string>
     <string name="error_password_not_specified">Password is not specified.</string>
     <string name="error_user_not_specified">User is not specified.</string>

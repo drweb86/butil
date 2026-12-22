@@ -140,6 +140,7 @@
     <string name="storage_mount_options">Opțiuni montare:</string>
     <string name="storage_trusted_certificate">Certificat de încredere (hex):</string>
     <string name="error_name_invalid">Numele este gol sau conține caractere de cale neacceptate.</string>
+    <string name="error_path_prefix_invalid">Prefixul de cale conține caractere de cale neacceptate.</string>
     <string name="error_name_duplicate">Există deja o activitate cu acest nume.</string>
     <string name="error_password_not_specified">Parola nu este specificată.</string>
     <string name="error_user_not_specified">Utilizatorul nu este specificat.</string>

@@ -59,4 +59,5 @@
     <string name="help_schedule">Schedule</string>
     <string name="help_privacy">Mme password se afo enimde eye encrypt ke defais. Account iduhe, advertisement iduhe, ndien telemetry iduhe.</string>
     <string name="help_more">Edieke page emi mibọrọde mbume fo, page project enyene source ye list issue.</string>
+    <string name="error_path_prefix_invalid">Path prefix enyene unsupported path characters.</string>
 </resources>

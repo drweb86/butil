@@ -149,6 +149,7 @@
     <string name="storage_mount_options">ماؤنٹ اختیارات:</string>
     <string name="storage_trusted_certificate">قابل اعتماد سرٹیفکیٹ (hex):</string>
     <string name="error_name_invalid">نام خالی ہے یا غیر حمایت یافتہ راستے کے کردار پر مشتمل ہے۔</string>
+    <string name="error_path_prefix_invalid">پاتھ سابقہ میں غیر حمایت یافتہ راستے کے کردار ہیں۔</string>
     <string name="error_name_duplicate">اس نام کا ایک کام پہلے سے موجود ہے۔</string>
     <string name="error_password_not_specified">پاس ورڈ کی وضاحت نہیں کی گئی۔</string>
     <string name="error_user_not_specified">صارف کی وضاحت نہیں کی گئی۔</string>

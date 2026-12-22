@@ -148,6 +148,7 @@
     <string name="storage_mount_options">Параметры монтирования:</string>
     <string name="storage_trusted_certificate">Доверенный сертификат (hex):</string>
     <string name="error_name_invalid">Название не указано или содержит символы пути.</string>
+    <string name="error_path_prefix_invalid">Префикс пути содержит неподдерживаемые символы пути.</string>
     <string name="error_name_duplicate">Задача с таким именем уже существует.</string>
     <string name="error_password_not_specified">Пароль не указан.</string>
     <string name="error_user_not_specified">Пользователь не указан.</string>

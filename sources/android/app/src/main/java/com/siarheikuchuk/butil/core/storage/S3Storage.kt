@@ -12,6 +12,7 @@ internal class S3Storage(private val settings: S3Settings) : Storage {
         if (settings.accessKey.isBlank()) throw IllegalArgumentException("Access key is not specified.")
         if (settings.secretKey.isBlank()) throw IllegalArgumentException("Secret key is not specified.")
         if (settings.bucketName.isBlank()) throw IllegalArgumentException("Bucket name is not specified.")
+        if (settings.pathPrefix.isNotBlank()) RemotePaths.normalizeRelative(settings.pathPrefix)
         endpoint = endpoint(settings)
     }
 
@@ -169,8 +170,8 @@ internal class S3Storage(private val settings: S3Settings) : Storage {
     }
 
     private fun key(relative: String?): String {
-        val normalized = relative?.replace('\\', '/')?.trim('/') ?: ""
-        val prefix = settings.pathPrefix.trim('/')
+        val normalized = if (relative.isNullOrEmpty()) "" else RemotePaths.normalizeRelative(relative)
+        val prefix = if (settings.pathPrefix.isBlank()) "" else RemotePaths.normalizeRelative(settings.pathPrefix)
         if (prefix.isEmpty()) return normalized
         return if (normalized.isEmpty()) prefix else "$prefix/$normalized"
     }

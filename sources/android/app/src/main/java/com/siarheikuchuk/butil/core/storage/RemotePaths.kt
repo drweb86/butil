@@ -19,6 +19,15 @@ object RemotePaths {
         return parts.joinToString("/")
     }
 
+    fun isValidRelative(path: String, allowEmpty: Boolean = false): Boolean {
+        return try {
+            normalizeRelative(path, allowEmpty)
+            true
+        } catch (_: IllegalArgumentException) {
+            false
+        }
+    }
+
     fun parent(relative: String): String? {
         val normalized = normalizeRelative(relative)
         val slash = normalized.lastIndexOf('/')

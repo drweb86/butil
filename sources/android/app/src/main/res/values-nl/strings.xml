@@ -142,6 +142,7 @@
     <string name="storage_mount_options">Koppelingsopties:</string>
     <string name="storage_trusted_certificate">Vertrouwd certificaat (hex):</string>
     <string name="error_name_invalid">Naam is leeg of bevat niet-ondersteunde padtekens.</string>
+    <string name="error_path_prefix_invalid">Padprefix bevat niet-ondersteunde padtekens.</string>
     <string name="error_name_duplicate">Er bestaat al een taak met deze naam.</string>
     <string name="error_password_not_specified">Wachtwoord is niet opgegeven.</string>
     <string name="error_user_not_specified">Gebruiker is niet opgegeven.</string>

@@ -151,6 +151,7 @@
     <string name="storage_mount_options">Opcións de montaxe:</string>
     <string name="storage_trusted_certificate">Certificado de confianza (hexadecimal):</string>
     <string name="error_name_invalid">O nome está baleiro ou contén caracteres de camiño non admitidos.</string>
+    <string name="error_path_prefix_invalid">O prefixo de ruta contén caracteres de camiño non admitidos.</string>
     <string name="error_name_duplicate">Xa existe unha tarefa con este nome.</string>
     <string name="error_password_not_specified">Non se especifica o contrasinal.</string>
     <string name="error_user_not_specified">Non se especifica o usuario.</string>

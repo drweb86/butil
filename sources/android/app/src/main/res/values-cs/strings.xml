@@ -144,6 +144,7 @@
     <string name="storage_mount_options">Možnosti připojení:</string>
     <string name="storage_trusted_certificate">Důvěryhodný certifikát (hex):</string>
     <string name="error_name_invalid">Název je prázdný nebo obsahuje nepodporované znaky cesty.</string>
+    <string name="error_path_prefix_invalid">Předpona cesty obsahuje nepodporované znaky cesty.</string>
     <string name="error_name_duplicate">Úloha s tímto názvem již existuje.</string>
     <string name="error_password_not_specified">Heslo není zadáno.</string>
     <string name="error_user_not_specified">Uživatel není zadán.</string>

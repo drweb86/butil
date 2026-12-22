@@ -143,6 +143,7 @@
     <string name="storage_mount_options">Monteringsindstillinger:</string>
     <string name="storage_trusted_certificate">Betroet certifikat (hex):</string>
     <string name="error_name_invalid">Navnet er tomt eller indeholder ikke-understøttede stitegn.</string>
+    <string name="error_path_prefix_invalid">Stipræfikset indeholder ikke-understøttede stitegn.</string>
     <string name="error_name_duplicate">Der findes allerede en opgave med dette navn.</string>
     <string name="error_password_not_specified">Adgangskode er ikke angivet.</string>
     <string name="error_user_not_specified">Bruger er ikke angivet.</string>
