@@ -119,7 +119,7 @@ public class SupportManager : ISupportManager
 
         log.WriteLine(LoggingEvent.Debug, $"Set permissions to script");
 
-        ProcessHelper.Execute("chmod", $"-v +x \"{scriptFile}\"",
+        ProcessHelper.Execute("chmod", ["+x", scriptFile],
             null,
             false,
             ProcessPriorityClass.Idle,
@@ -137,8 +137,7 @@ public class SupportManager : ISupportManager
 
         log.WriteLine(LoggingEvent.Debug, $"Executing script");
 
-        ProcessHelper.Execute("bash",
-            $"-c \"{scriptFile}\"",
+        ProcessHelper.Execute("bash", [scriptFile],
             null,
             false,
             ProcessPriorityClass.Idle,

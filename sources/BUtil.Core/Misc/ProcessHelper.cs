@@ -1,4 +1,6 @@
 ﻿
+using System;
+using System.Collections.Generic;
 using System.Diagnostics;
 using System.Text;
 
@@ -18,6 +20,38 @@ public static class ProcessHelper
         out string stdError,
         out int returnCode)
     {
+        Execute(executable, workingDirectory, sendNewLine, processPriority, startInfo => startInfo.Arguments = args, out stdOutput, out stdError, out returnCode);
+    }
+
+    public static void Execute(
+        string executable,
+        IReadOnlyList<string> arguments,
+        string? workingDirectory,
+
+        bool sendNewLine,
+        ProcessPriorityClass processPriority,
+
+        out string stdOutput,
+        out string stdError,
+        out int returnCode)
+    {
+        Execute(executable, workingDirectory, sendNewLine, processPriority, startInfo =>
+        {
+            foreach (var argument in arguments)
+                startInfo.ArgumentList.Add(argument);
+        }, out stdOutput, out stdError, out returnCode);
+    }
+
+    private static void Execute(
+        string executable,
+        string? workingDirectory,
+        bool sendNewLine,
+        ProcessPriorityClass processPriority,
+        Action<ProcessStartInfo> configureArguments,
+        out string stdOutput,
+        out string stdError,
+        out int returnCode)
+    {
         var stdOutputBuilder = new StringBuilder();
         var stdErrorBuilder = new StringBuilder();
 
@@ -26,7 +60,7 @@ public static class ProcessHelper
         process.StartInfo.FileName = executable;
         if (workingDirectory != null)
             process.StartInfo.WorkingDirectory = workingDirectory;
-        process.StartInfo.Arguments = args;
+        configureArguments(process.StartInfo);
         process.StartInfo.UseShellExecute = false;
         process.StartInfo.CreateNoWindow = true;
 
