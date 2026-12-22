@@ -9,6 +9,7 @@ import java.util.Base64
 internal class AzureBlobStorage(private val settings: AzureBlobSettings) : Storage {
     init {
         if (settings.accountName.isBlank()) throw IllegalArgumentException("Account name is not specified.")
+        if (!ACCOUNT_NAME.matches(settings.accountName)) throw IllegalArgumentException("Account name is invalid.")
         if (settings.accountKey.isBlank()) throw IllegalArgumentException("Account key is not specified.")
         if (settings.containerName.isBlank()) throw IllegalArgumentException("Container name is not specified.")
     }
@@ -228,5 +229,6 @@ internal class AzureBlobStorage(private val settings: AzureBlobSettings) : Stora
     companion object {
         private const val BLOCK_SIZE = 8 * 1024 * 1024
         private const val SINGLE_PUT_LIMIT = 64L * 1024 * 1024
+        private val ACCOUNT_NAME = Regex("^[a-z0-9]{3,24}$")
     }
 }

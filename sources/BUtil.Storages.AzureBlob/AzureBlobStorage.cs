@@ -21,6 +21,8 @@ class AzureBlobStorage : StorageBase<AzureBlobStorageSettingsV2>
     {
         if (string.IsNullOrWhiteSpace(Settings.AccountName))
             throw new InvalidDataException("Account name is not specified.");
+        if (!IsValidAccountName(Settings.AccountName))
+            throw new InvalidDataException("Account name is invalid.");
         if (string.IsNullOrWhiteSpace(Settings.AccountKey))
             throw new InvalidDataException("Account key is not specified.");
         if (string.IsNullOrWhiteSpace(Settings.ContainerName))
@@ -174,5 +176,19 @@ class AzureBlobStorage : StorageBase<AzureBlobStorageSettingsV2>
 
     public override void Dispose()
     {
+    }
+
+    private static bool IsValidAccountName(string accountName)
+    {
+        if (accountName.Length is < 3 or > 24)
+            return false;
+
+        foreach (var c in accountName)
+        {
+            if (c is not (>= 'a' and <= 'z') and not (>= '0' and <= '9'))
+                return false;
+        }
+
+        return true;
     }
 }

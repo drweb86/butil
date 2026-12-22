@@ -8,6 +8,7 @@
 - Linux: opening a folder or file passes the path as one process argument, so quotes in the path are not parsed as extra arguments.
 - Linux: mount and unmount scripts are launched with separate process arguments, and the temp script file is executed directly.
 - Android: S3 folder delete removes only keys that start with the requested prefix.
+- Desktop and Android: Azure account names must be 3 to 24 lowercase letters or digits before the service URL is built.
 
 ## Changes
 - Desktop uses Avalonia 12.2.2 and the Fluent2 theme. SkiaSharp stays on 3.119.4, which is the version Avalonia 12.2.2 is built against. The AWS S3 SDK is 4.1.100. Microsoft.Extensions.FileSystemGlobbing and System.Security.Cryptography.ProtectedData are 11.0.1. Tests use Microsoft.NET.Test.Sdk 18.13.0.
