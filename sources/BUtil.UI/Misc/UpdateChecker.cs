@@ -2,8 +2,8 @@ using BUtil.Core;
 using BUtil.Core.Misc;
 using System;
 using System.IO;
-using System.IO.Compression;
 using System.Linq;
+using System.Net;
 using System.Net.Http;
 using System.Text.Json;
 using System.Text.Json.Serialization;
@@ -13,20 +13,45 @@ namespace BUtil.UI.Misc;
 
 public static class UpdateChecker
 {
+    private const int MaxResponseBytes = 1024 * 1024;
+
     private static async Task<string> GetResponse(string url)
     {
-        using HttpClient client = new();
+        using var handler = new HttpClientHandler
+        {
+            AutomaticDecompression = DecompressionMethods.GZip | DecompressionMethods.Deflate,
+        };
+        using HttpClient client = new(handler)
+        {
+            Timeout = TimeSpan.FromSeconds(30),
+        };
         using var request = new HttpRequestMessage(HttpMethod.Get, new Uri(url));
         request.Headers.TryAddWithoutValidation("Accept", "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*");
-        request.Headers.TryAddWithoutValidation("Accept-Encoding", "gzip, deflate");
-        request.Headers.TryAddWithoutValidation("User-Agent", "Mozilla/5.0 (Windows NT 6.2; WOW64; rv:19.0) Gecko/20100101 Firefox/19.0");
+        request.Headers.TryAddWithoutValidation("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0");
         request.Headers.TryAddWithoutValidation("Accept-Charset", "ISO-8859-1");
 
-        using var response = await client.SendAsync(request).ConfigureAwait(false);
+        using var response = await client.SendAsync(request, HttpCompletionOption.ResponseHeadersRead).ConfigureAwait(false);
         response.EnsureSuccessStatusCode();
+        if (response.Content.Headers.ContentLength is long contentLength && contentLength > MaxResponseBytes)
+            throw new InvalidDataException("Update response is too large.");
+
         await using var responseStream = await response.Content.ReadAsStreamAsync().ConfigureAwait(false);
-        await using var decompressedStream = new GZipStream(responseStream, CompressionMode.Decompress);
-        using var streamReader = new StreamReader(decompressedStream);
+        using var limited = new MemoryStream();
+        var buffer = new byte[8192];
+        var total = 0;
+        while (true)
+        {
+            var read = await responseStream.ReadAsync(buffer).ConfigureAwait(false);
+            if (read == 0)
+                break;
+            total += read;
+            if (total > MaxResponseBytes)
+                throw new InvalidDataException("Update response is too large.");
+            limited.Write(buffer, 0, read);
+        }
+
+        limited.Position = 0;
+        using var streamReader = new StreamReader(limited);
         return await streamReader.ReadToEndAsync().ConfigureAwait(false);
     }
 
