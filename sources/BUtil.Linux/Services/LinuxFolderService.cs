@@ -29,11 +29,24 @@ internal class LinuxFolderService : IFolderService
 
     public void OpenFolderInShell(string folder)
     {
-        Process.Start("xdg-open", $"\"{folder}\"");
+        var startInfo = new ProcessStartInfo
+        {
+            FileName = "xdg-open",
+            UseShellExecute = false,
+        };
+        startInfo.ArgumentList.Add(folder);
+        Process.Start(startInfo);
     }
     public void OpenFileInShell(string file)
     {
-        Process.Start("nautilus", $"--select \"{file}\"");
+        var startInfo = new ProcessStartInfo
+        {
+            FileName = "nautilus",
+            UseShellExecute = false,
+        };
+        startInfo.ArgumentList.Add("--select");
+        startInfo.ArgumentList.Add(file);
+        Process.Start(startInfo);
     }
 
     public string GetStorageItemExcludePatternHelp()
