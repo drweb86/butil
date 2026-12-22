@@ -73,6 +73,12 @@ class S3Storage : StorageBase<S3StorageSettingsV2>
         return key;
     }
 
+    private static bool IsUnderPrefix(string? key, string prefix)
+    {
+        return !string.IsNullOrEmpty(key) &&
+            (string.IsNullOrEmpty(prefix) || key.StartsWith(prefix, StringComparison.Ordinal));
+    }
+
     public override string? Test()
     {
         try
@@ -161,7 +167,8 @@ class S3Storage : StorageBase<S3StorageSettingsV2>
 
     public override void DeleteFolder(string relativeFolderName)
     {
-        var prefix = GetKey(relativeFolderName) + "/";
+        var prefix = GetKey(relativeFolderName);
+        if (!string.IsNullOrEmpty(prefix)) prefix += "/";
         string? token = null;
         do
         {
@@ -172,12 +179,17 @@ class S3Storage : StorageBase<S3StorageSettingsV2>
                 ContinuationToken = token,
             }, CancellationToken.None).GetAwaiter().GetResult();
 
-            if (list.S3Objects.Count > 0)
+            var objects = list.S3Objects
+                .Where(o => IsUnderPrefix(o.Key, prefix))
+                .Select(o => new KeyVersion { Key = o.Key })
+                .ToList();
+
+            if (objects.Count > 0)
             {
                 _client.DeleteObjectsAsync(new DeleteObjectsRequest
                 {
                     BucketName = Settings.BucketName,
-                    Objects = list.S3Objects.Select(o => new KeyVersion { Key = o.Key }).ToList(),
+                    Objects = objects,
                 }, CancellationToken.None).GetAwaiter().GetResult();
             }
 
@@ -229,14 +241,17 @@ class S3Storage : StorageBase<S3StorageSettingsV2>
 
             foreach (var obj in response.S3Objects)
             {
-                if (!obj.Key.EndsWith('/'))
-                    files.Add(GetRelativePath(obj.Key));
+                if (!IsUnderPrefix(obj.Key, prefix) || obj.Key.EndsWith('/'))
+                    continue;
+                files.Add(GetRelativePath(obj.Key));
             }
 
             if (option == SearchOption.AllDirectories)
             {
                 foreach (var cp in response.CommonPrefixes)
                 {
+                    if (!IsUnderPrefix(cp, prefix))
+                        continue;
                     var subFiles = GetFiles(GetRelativePath(cp.TrimEnd('/')), option);
                     files.AddRange(subFiles);
                 }
@@ -269,6 +284,8 @@ class S3Storage : StorageBase<S3StorageSettingsV2>
 
             foreach (var cp in response.CommonPrefixes)
             {
+                if (!IsUnderPrefix(cp, prefix))
+                    continue;
                 var name = GetRelativePath(cp.TrimEnd('/'));
                 if (mask == null || LinuxFileHelper.FitsMask(System.IO.Path.GetFileName(name), mask))
                     folders.Add(name);

@@ -53,6 +53,12 @@ class AzureBlobStorage : StorageBase<AzureBlobStorageSettingsV2>
         return key;
     }
 
+    private static bool IsUnderPrefix(string? key, string prefix)
+    {
+        return !string.IsNullOrEmpty(key) &&
+            (string.IsNullOrEmpty(prefix) || key.StartsWith(prefix, StringComparison.Ordinal));
+    }
+
     public override string? Test()
     {
         try
@@ -114,9 +120,14 @@ class AzureBlobStorage : StorageBase<AzureBlobStorageSettingsV2>
 
     public override void DeleteFolder(string relativeFolderName)
     {
-        var prefix = GetKey(relativeFolderName) + "/";
+        var prefix = GetKey(relativeFolderName);
+        if (!string.IsNullOrEmpty(prefix)) prefix += "/";
         foreach (var item in _container.GetBlobs(BlobTraits.None, BlobStates.None, prefix, CancellationToken.None))
+        {
+            if (!IsUnderPrefix(item.Name, prefix))
+                continue;
             _container.GetBlobClient(item.Name).DeleteIfExists();
+        }
     }
 
     public override void Move(string fromRelativeFileName, string toRelativeFileName)
@@ -152,13 +163,13 @@ class AzureBlobStorage : StorageBase<AzureBlobStorageSettingsV2>
         {
             return [.. _container
                 .GetBlobs(BlobTraits.None, BlobStates.None, prefix, CancellationToken.None)
-                .Where(b => !b.Name.EndsWith('/'))
+                .Where(b => IsUnderPrefix(b.Name, prefix) && !b.Name.EndsWith('/'))
                 .Select(b => GetRelativePath(b.Name))];
         }
 
         return [.. _container
             .GetBlobsByHierarchy(BlobTraits.None, BlobStates.None, "/", prefix)
-            .Where(item => item.IsBlob && !item.Blob.Name.EndsWith('/'))
+            .Where(item => item.IsBlob && IsUnderPrefix(item.Blob.Name, prefix) && !item.Blob.Name.EndsWith('/'))
             .Select(item => GetRelativePath(item.Blob.Name))];
     }
 
@@ -169,7 +180,7 @@ class AzureBlobStorage : StorageBase<AzureBlobStorageSettingsV2>
 
         return [.. _container
             .GetBlobsByHierarchy(BlobTraits.None, BlobStates.None, "/", prefix)
-            .Where(item => item.IsPrefix)
+            .Where(item => item.IsPrefix && IsUnderPrefix(item.Prefix, prefix))
             .Select(item => GetRelativePath(item.Prefix.TrimEnd('/')))
             .Where(name => mask == null || LinuxFileHelper.FitsMask(Path.GetFileName(name), mask))];
     }
