@@ -42,7 +42,6 @@ object TaskCodec {
     fun toTaskJson(task: UploadFolderTask): String {
         val root = JSONObject()
         root.put("Model", modelJson(task))
-        root.put("Name", task.name)
         return root.toString(2)
     }
 
@@ -54,7 +53,7 @@ object TaskCodec {
             throw IllegalArgumentException("This file is not an upload-folder task.")
         }
         return UploadFolderTask(
-            name = root.optString("Name"),
+            name = "",
             folder = model.optString("Folder"),
             skipExistingFiles = model.optBoolean("SkipExistingFiles", false),
             storage = storageFromJson(model.getJSONObject("To")),
@@ -233,25 +232,23 @@ object TaskCodec {
     fun toJson(task: AppTask): String {
         val root = JSONObject()
         root.put("Model", modelJson(task))
-        root.put("Name", task.name)
         return root.toString(2)
     }
 
     fun fromJson(json: String): AppTask {
         val root = JSONObject(json)
         val model = root.getJSONObject("Model")
-        val name = root.optString("Name")
         return when (val type = model.optString("\$type")) {
             TASK_TYPE -> fromTaskJson(json)
             "Incremental" -> IncrementalBackupTask(
-                name = name,
+                name = "",
                 items = sourceFolders(model.optJSONArray("Items")),
                 fileExcludePatterns = stringList(model.optJSONArray("FileExcludePatterns")),
                 password = model.optString("Password"),
                 storage = storageFromJson(model.getJSONObject("To")),
             )
             "ImportMedia" -> ImportMediaTask(
-                name = name,
+                name = "",
                 transformFileName = model.optString("TransformFileName"),
                 from = storageFromJson(model.getJSONObject("From")),
                 destinationFolder = model.optString("DestinationFolder"),
@@ -266,7 +263,7 @@ object TaskCodec {
                     ?.let(BackupClock::parse),
             )
             "Synchronization" -> SynchronizationTask(
-                name = name,
+                name = "",
                 localFolder = model.optString("LocalFolder"),
                 repositorySubfolder = model.nullableString("RepositorySubfolder"),
                 synchronizationMode = enumNumber(model.opt("SynchronizationMode"), SynchronizationTask.MODE_READ),
@@ -274,7 +271,7 @@ object TaskCodec {
                 storage = storageFromJson(model.getJSONObject("To")),
             )
             "BUtilServer" -> FtpsServerTask(
-                name = name,
+                name = "",
                 port = model.optInt("Port", 10999),
                 username = model.optString("Username", "user"),
                 password = model.optString("Password"),

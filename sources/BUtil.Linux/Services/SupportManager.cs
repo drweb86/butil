@@ -45,7 +45,7 @@ public class SupportManager : ISupportManager
         $"\"{ConsoleBackupTool}\" \"Task={taskName}\"";
 
     internal static string GetLoginAutostartPath(string taskName) =>
-        Path.Combine(AutostartFolder, $"butil-login-{Files.GetSafeFileName(taskName)}.desktop");
+        Path.Combine(AutostartFolder, $"butil-login-{taskName}.desktop");
 
     internal static string CreateLoginAutostartEntry(string taskName)
     {

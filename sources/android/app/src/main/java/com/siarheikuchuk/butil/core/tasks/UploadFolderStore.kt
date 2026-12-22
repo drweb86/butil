@@ -118,7 +118,7 @@ class UploadFolderStore(context: Context) {
 
     fun validateName(name: String, originalName: String?): String? {
         val trimmed = name.trimEnd()
-        if (trimmed.isBlank() || ILLEGAL.any { trimmed.contains(it) } || trimmed.contains("..")) {
+        if (!FileNameValidator.isValid(trimmed)) {
             return text(R.string.error_name_invalid)
         }
         val taken = names().any { existing ->
@@ -144,6 +144,5 @@ class UploadFolderStore(context: Context) {
 
     companion object {
         private const val TASK_EXTENSION = ".v3.json"
-        private const val ILLEGAL = "\\/:*?\"<>|"
     }
 }

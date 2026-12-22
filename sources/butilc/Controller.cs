@@ -110,6 +110,14 @@ class Controller
             Environment.Exit(-1);
         }
 
+        if (!FileNameValidator.IsValid(_taskName))
+        {
+            var log = new ConsoleLog();
+            log.WriteLine(LoggingEvent.Error, Resources.Name_Field_Validation);
+            log.Close(false);
+            Environment.Exit(-1);
+        }
+
         return this;
     }
 

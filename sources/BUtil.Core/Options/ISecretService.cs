@@ -30,6 +30,7 @@ public abstract class SecretServiceBase : ISecretService
     {
         var serialized = JsonSerializer.Serialize(task, JsonOptions.TaskSerialization);
         var clone = JsonSerializer.Deserialize<TaskV2>(serialized, JsonOptions.TaskSerialization) ?? throw new InvalidDataException("Unable to clone task.");
+        clone.Name = task.Name;
         TransformInPlace(clone, ProtectString);
         return clone;
     }

@@ -19,7 +19,7 @@ public sealed class MigrationService(ILocalFileSystem fileSystem)
     {
         fileSystem.EnsureFolderCreated(_folder);
 
-        var markerFile = Path.Combine(_folder, Files.GetSafeFileName(migrationName));
+        var markerFile = Path.Combine(_folder, migrationName);
         if (fileSystem.FileExists(markerFile))
             return;
 

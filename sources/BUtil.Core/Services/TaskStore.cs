@@ -67,7 +67,10 @@ public class TaskStore: ITaskStore
         var result = JsonSerializer.Deserialize<TaskV2>(json, _jsonSerializerOptions);
         isNotSupported = result == null;
         if (result != null)
+        {
+            result.Name = name;
             PlatformSpecificExperience.Instance.SecretService.UnprotectInPlace(result);
+        }
         return result;
     }
 
@@ -114,7 +117,7 @@ public class TaskStore: ITaskStore
 
     public bool TryValidate(string name, string? originalTaskName, [NotNullWhen(false)] out string? error)
     {
-        if (string.IsNullOrWhiteSpace(name) || ContainsIllegalChars(name))
+        if (!FileNameValidator.IsValid(name))
         {
             error = Resources.Name_Field_Validation;
             return false;
@@ -171,6 +174,7 @@ public class TaskStore: ITaskStore
                 if (task == null || !MigrateToV3IsSupportedModel(task))
                     continue;
 
+                task.Name = name;
                 PlatformSpecificExperience.Instance.SecretService.UnprotectInPlace(task);
                 var protectedTask = PlatformSpecificExperience.Instance.SecretService.CreateProtectedClone(task);
                 var v3Json = JsonSerializer.Serialize(protectedTask, _jsonSerializerOptions);
@@ -186,13 +190,6 @@ public class TaskStore: ITaskStore
     private static bool MigrateToV3IsSupportedModel(TaskV2 task)
         => TaskProviderRegistry.FindJsonType(task.Model.GetType()) != null;
 
-    private static bool ContainsIllegalChars(string text)
-    {
-        var invalidChars = new string(Path.GetInvalidFileNameChars()) + new string(Path.GetInvalidPathChars());
-        return invalidChars.Any(ch => text.Contains(ch))
-            || text.Contains("..");
-    }
-
     public IEnumerable<string> GetNames()
     {
         MigrateAllToV3();
@@ -206,9 +203,6 @@ public class TaskStore: ITaskStore
 
     private string GetFileName(string name)
     {
-        if (name.Contains("..") || name.Contains('/') || name.Contains('\\'))
-            throw new ArgumentException("No .. / and \\");
-
         return Path.Combine(_folder, $"{name}{_extensionV3}");
     }
 }

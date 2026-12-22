@@ -9,6 +9,7 @@
 - Linux: mount and unmount scripts are launched with separate process arguments, and the temp script file is executed directly.
 - Android: S3 folder delete removes only keys that start with the requested prefix.
 - Desktop and Android: Azure account names must be 3 to 24 lowercase letters or digits before the service URL is built.
+- Desktop and Android: task files no longer store the task name. The file name is the task name. Task names are validated in the UI, and desktop command-line task names are validated as well.
 
 ## Changes
 - Desktop uses Avalonia 12.2.2 and the Fluent2 theme. SkiaSharp stays on 3.119.4, which is the version Avalonia 12.2.2 is built against. The AWS S3 SDK is 4.1.100. Microsoft.Extensions.FileSystemGlobbing and System.Security.Cryptography.ProtectedData are 11.0.1. Tests use Microsoft.NET.Test.Sdk 18.13.0.

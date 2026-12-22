@@ -27,7 +27,7 @@ public class WindowsSupportManager : ISupportManager
         ApplicationName);
 
     internal static string GetTaskShortcutPath(string taskName) =>
-        Path.Combine(TaskShortcutsFolder, $"{Files.GetSafeFileName(Files.GetTaskShortcutName(ApplicationName, taskName))}.lnk");
+        Path.Combine(TaskShortcutsFolder, $"{Files.GetTaskShortcutName(ApplicationName, taskName)}.lnk");
 
     internal static string GetTaskShortcutArguments(string taskName) =>
         $"{TasksAppArguments.LaunchTask} {QuoteArgument($"{TasksAppArguments.RunTask}={taskName}")}";

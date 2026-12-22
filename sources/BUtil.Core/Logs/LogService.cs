@@ -12,7 +12,7 @@ public class LogService
     private const string _dateMask = "yyyy-MM-dd HH-mm-ss";
 
     public static string GetTaskLogsFolder(string taskName) =>
-        Path.Combine(Directories.LogsFolder, Files.GetSafeFileName(taskName));
+        Path.Combine(Directories.LogsFolder, taskName);
 
     public static string GetFileName(string taskName, DateTime _dateTime, bool? isSuccess)
     {

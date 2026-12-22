@@ -1,6 +1,5 @@
 using System;
 using System.IO;
-using System.Text;
 
 namespace BUtil.Core.FileSystem;
 
@@ -17,17 +16,6 @@ public static class Files
 
     public static string GetTaskShortcutName(string applicationName, string taskName) =>
         GetDeveloperPrefix() + applicationName + " - " + taskName;
-
-    public static string GetSafeFileName(string name)
-    {
-        var invalid = Path.GetInvalidFileNameChars();
-        var result = new StringBuilder(name.Length);
-
-        foreach (var ch in name)
-            result.Append(Array.IndexOf(invalid, ch) >= 0 || char.IsControl(ch) ? '_' : ch);
-
-        return result.ToString().Trim();
-    }
 
     private static string GetDeveloperPrefix()
     {
