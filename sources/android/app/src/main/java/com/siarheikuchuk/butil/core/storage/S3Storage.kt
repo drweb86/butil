@@ -157,8 +157,10 @@ internal class S3Storage(private val settings: S3Settings) : Storage {
         if (!listed.successful()) {
             throw IllegalStateException("S3 list failed (HTTP ${listed.code}): ${listed.text()}")
         }
-        val keys = Regex("<Key>(.*?)</Key>").findAll(listed.text()).map { it.groupValues[1] }.toList()
+        val keys = Regex("<Key>(.*?)</Key>").findAll(listed.text()).map { xmlUnescape(it.groupValues[1]) }
         for (item in keys) {
+            // The list response is not trusted to stay inside the requested prefix.
+            if (!item.startsWith(prefix)) continue
             val deleted = call("DELETE", item, "", HttpStreams.sha256(ByteArray(0)), null, -1)
             if (!deleted.successful() && deleted.code != 404) {
                 throw IllegalStateException("S3 delete failed (HTTP ${deleted.code}): ${deleted.text()}")
