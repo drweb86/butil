@@ -4,6 +4,7 @@
 ## Bug Fixes
 - Desktop: a rejected FTPS certificate shows the trust message instead of the raw certificate callback error.
 - Desktop: the update check decompresses the GitHub response only when it is compressed, and rejects a response larger than 1 MB.
+- Windows installer: the uninstall registry value stores the uninstaller path in quotes.
 
 ## Changes
 - Desktop uses Avalonia 12.2.2 and the Fluent2 theme. SkiaSharp stays on 3.119.4, which is the version Avalonia 12.2.2 is built against. The AWS S3 SDK is 4.1.100. Microsoft.Extensions.FileSystemGlobbing and System.Security.Cryptography.ProtectedData are 11.0.1. Tests use Microsoft.NET.Test.Sdk 18.13.0.
