@@ -1,5 +1,4 @@
 using BUtil.Interop.Logs;
-using BUtil.Core.Misc;
 using System.Diagnostics;
 using System.Text;
 
@@ -7,32 +6,6 @@ namespace BUtil.Windows.Util;
 
 public static class WindowsCmdProcessHelper
 {
-    public static bool Execute(ILog log, string command)
-    {
-        log.WriteLine(LoggingEvent.Debug, $"Executing cmd script");
-
-        ProcessHelper.Execute("cmd.exe",
-            $"/C {command}",
-            null,
-            false,
-            ProcessPriorityClass.Idle,
-
-            out var stdOutput,
-            out var stdError,
-            out var returnCode);
-
-        var isSuccess = returnCode == 0;
-        if (!string.IsNullOrWhiteSpace(stdOutput))
-            log.LogProcessOutput(stdOutput, isSuccess);
-        if (!string.IsNullOrWhiteSpace(stdError))
-            log.LogProcessOutput(stdError, isSuccess);
-        if (isSuccess)
-            log.WriteLine(LoggingEvent.Debug, "Executing successfull.");
-        if (!isSuccess)
-            log.WriteLine(LoggingEvent.Error, "Executing failed.");
-        return isSuccess;
-    }
-
     public static bool ExecuteProcess(ILog log, string executable, params string[] arguments)
     {
         log.WriteLine(LoggingEvent.Debug, $"Executing process: {executable}");
