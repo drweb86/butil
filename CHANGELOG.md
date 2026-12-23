@@ -3,6 +3,8 @@
 
 ## Bug Fixes
 - Desktop: a rejected FTPS certificate shows the trust message instead of the raw certificate callback error.
+
+## Security Audit Fixes
 - Desktop: the update check decompresses the GitHub response only when it is compressed, and rejects a response larger than 1 MB.
 - Windows installer: the uninstall registry value stores the uninstaller path in quotes.
 - Linux: opening a folder or file passes the path as one process argument, so quotes in the path are not parsed as extra arguments.
@@ -13,6 +15,7 @@
 - Windows: removed the unused `cmd.exe` helper that ran a caller-supplied command string.
 - Android: S3 and Azure path prefixes and relative names are rejected when they contain `..`. The storage form shows a validation error, and a bad prefix already stored in a task file stops the storage from opening.
 - Desktop: S3 and Azure listing and folder delete use only keys that start with the requested prefix.
+- Desktop and Android: S3 bucket names, regions and service URLs are validated before the endpoint is built, so a crafted task file cannot change the host that receives signed requests.
 
 ## Changes
 - Desktop uses Avalonia 12.2.2 and the Fluent2 theme. SkiaSharp stays on 3.119.4, which is the version Avalonia 12.2.2 is built against. The AWS S3 SDK is 4.1.100. Microsoft.Extensions.FileSystemGlobbing and System.Security.Cryptography.ProtectedData are 11.0.1. Tests use Microsoft.NET.Test.Sdk 18.13.0.

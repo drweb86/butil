@@ -1,9 +1,12 @@
 package com.siarheikuchuk.butil.core.storage
 
 import java.io.InputStream
+import java.net.URI
 import java.time.Instant
 import java.time.ZoneOffset
 import java.time.format.DateTimeFormatter
+
+private val ENDPOINT_HOST = Regex("^[A-Za-z0-9.\\[\\]:-]+$")
 
 internal class S3Storage(private val settings: S3Settings) : Storage {
     private val endpoint: Endpoint
@@ -203,7 +206,7 @@ internal class S3Storage(private val settings: S3Settings) : Storage {
         return HttpStreams.open(method, url, headers, streamBody = body, streamLength = length)
     }
 
-    private data class Endpoint(
+    internal data class Endpoint(
         val hostHeader: String,
         val region: String,
         val baseUrl: String,
@@ -211,6 +214,10 @@ internal class S3Storage(private val settings: S3Settings) : Storage {
         val bucket: String,
         val scheme: String,
     ) {
+        init {
+            require(ENDPOINT_HOST.matches(hostHeader) && !hostHeader.contains("..")) { "Invalid S3 endpoint host." }
+        }
+
         fun canonicalUri(objectKey: String): String {
             val encodedKey = if (objectKey.isEmpty()) "" else AwsSigV4.encodePath(objectKey)
             return if (pathStyle) {
@@ -228,13 +235,21 @@ internal class S3Storage(private val settings: S3Settings) : Storage {
     }
 
     companion object {
-        private fun endpoint(settings: S3Settings): Endpoint {
+        private val BUCKET_NAME = Regex("^[a-z0-9][a-z0-9.-]{1,61}[a-z0-9]$")
+        private val REGION = Regex("^[a-z0-9][a-z0-9-]{0,62}$")
+        private val HOST_NAME = Regex("^[A-Za-z0-9](?:[A-Za-z0-9.-]*[A-Za-z0-9])?$")
+        private val IPV6_HOST = Regex("^\\[[0-9A-Fa-f:.]+\\]$")
+
+        internal fun endpoint(settings: S3Settings): Endpoint {
+            val bucket = settings.bucketName
+            if (!isValidBucketName(bucket)) throw IllegalArgumentException("Bucket name is invalid.")
             val region = when {
                 settings.region.isNotBlank() -> settings.region
                 settings.provider == "YandexObjectStorage" -> "ru-central1"
                 settings.provider == "AWSS3" -> "us-east-1"
                 else -> "us-east-1"
             }
+            if (region.isNotBlank() && !REGION.matches(region)) throw IllegalArgumentException("Region is invalid.")
             val serviceUrl = settings.serviceUrl.ifBlank {
                 when (settings.provider) {
                     "Wasabi" -> "https://s3.wasabisys.com"
@@ -251,12 +266,41 @@ internal class S3Storage(private val settings: S3Settings) : Storage {
                 throw IllegalArgumentException("Service URL is not specified.")
             }
             val actualUrl = serviceUrl.ifBlank { awsUrl(region) }.trimEnd('/')
-            val scheme = if (actualUrl.startsWith("http://")) "http" else "https"
-            val host = actualUrl.removePrefix("https://").removePrefix("http://").substringBefore('/')
+            val (scheme, authority) = parseServiceUrl(actualUrl)
             val pathStyle = settings.provider !in setOf("AWSS3", "AlibabaCloudOSS", "TencentCloudCOS") ||
                 (settings.provider == "AWSS3" && settings.serviceUrl.isNotBlank())
-            val virtualHost = if (pathStyle) host else "${settings.bucketName}.$host"
-            return Endpoint(virtualHost, region, actualUrl, pathStyle, settings.bucketName, scheme)
+            val virtualHost = if (pathStyle) authority else "$bucket.$authority"
+            return Endpoint(virtualHost, region, actualUrl, pathStyle, bucket, scheme)
+        }
+
+        private fun isValidBucketName(bucket: String): Boolean =
+            BUCKET_NAME.matches(bucket) && !bucket.contains("..") &&
+                bucket.split('.').none { it.startsWith('-') || it.endsWith('-') }
+
+        private fun parseServiceUrl(url: String): Pair<String, String> {
+            val uri = try {
+                URI(url)
+            } catch (_: Exception) {
+                throw IllegalArgumentException("Service URL is invalid.")
+            }
+            val scheme = uri.scheme?.lowercase()
+            if (scheme != "https" && scheme != "http") {
+                throw IllegalArgumentException("Service URL must use https or http.")
+            }
+            if (uri.userInfo != null || uri.query != null || uri.fragment != null ||
+                (uri.path != null && uri.path.trim('/').isNotEmpty())
+            ) {
+                throw IllegalArgumentException("Service URL must contain only a host and an optional port.")
+            }
+            val host = uri.host ?: throw IllegalArgumentException("Service URL has no valid host.")
+            if (!IPV6_HOST.matches(host) && (!HOST_NAME.matches(host) || host.contains(".."))) {
+                throw IllegalArgumentException("Service URL has no valid host.")
+            }
+            if (uri.port !in -1..65535 || uri.port == 0) {
+                throw IllegalArgumentException("Service URL has an invalid port.")
+            }
+            val authority = uri.authority ?: throw IllegalArgumentException("Service URL is invalid.")
+            return scheme to authority
         }
 
         private fun awsUrl(region: String): String = when (region) {

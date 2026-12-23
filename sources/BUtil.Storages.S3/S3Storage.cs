@@ -27,6 +27,8 @@ class S3Storage : StorageBase<S3StorageSettingsV2>
         if (string.IsNullOrWhiteSpace(Settings.BucketName))
             throw new InvalidDataException("Bucket name is not specified.");
 
+        S3EndpointValidator.Validate(Settings);
+
         _client = CreateClient();
     }
 
