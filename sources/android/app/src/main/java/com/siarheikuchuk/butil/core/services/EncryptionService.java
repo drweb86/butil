@@ -30,8 +30,10 @@ public final class EncryptionService implements IEncryptionService {
     private static final int VERSION = 1;
     private static final int KEY_SIZE_BITS = 256;
     private static final int BLOCK_SIZE_BITS = 128;
+    private static final int MIN_CREATE_KEY_ITERATIONS = 1;
     private static final int CREATE_KEY_ITERATIONS = 1000;
     private static final String HASH_ALGORITHM = "SHA512";
+    private static final int MAX_HASH_ALGORITHM_LENGTH = 16;
 
     @Override
     public byte[] encryptAes256(byte[] data, String password) throws IOException {
@@ -100,13 +102,19 @@ public final class EncryptionService implements IEncryptionService {
         int blockSizeBits = readInt32Le(inputStream);
         int iterations = readInt32Le(inputStream);
         String hashAlgorithm = readAsciiString(inputStream);
-        if (keySizeBits % 8 != 0 || blockSizeBits % 8 != 0 || keySizeBits <= 0 || blockSizeBits <= 0) {
+        if (keySizeBits != KEY_SIZE_BITS || blockSizeBits != BLOCK_SIZE_BITS) {
+            throw new IllegalArgumentException("Unsupported encrypted file header");
+        }
+        if (iterations < MIN_CREATE_KEY_ITERATIONS || iterations > CREATE_KEY_ITERATIONS) {
+            throw new IllegalArgumentException("iterations");
+        }
+        if (!HASH_ALGORITHM.equals(hashAlgorithm)) {
             throw new IllegalArgumentException("hashAlgorithm");
         }
 
-        byte[] keySalt = readExactly(inputStream, keySizeBits / 8);
+        byte[] keySalt = readExactly(inputStream, KEY_SIZE_BITS / 8);
         byte[] key = createKey(password, keySalt, iterations, hashAlgorithm);
-        byte[] iv = readExactly(inputStream, blockSizeBits / 8);
+        byte[] iv = readExactly(inputStream, BLOCK_SIZE_BITS / 8);
         transform(inputStream, outputStream, key, iv, Cipher.DECRYPT_MODE);
     }
 
@@ -153,7 +161,7 @@ public final class EncryptionService implements IEncryptionService {
         if (!HASH_ALGORITHM.equals(hashAlgorithm)) {
             throw new IllegalArgumentException("hashAlgorithm");
         }
-        if (iterations <= 0) {
+        if (iterations < MIN_CREATE_KEY_ITERATIONS || iterations > CREATE_KEY_ITERATIONS) {
             throw new IllegalArgumentException("iterations");
         }
         byte[] passwordBytes = password.getBytes(StandardCharsets.UTF_8);
@@ -221,6 +229,9 @@ public final class EncryptionService implements IEncryptionService {
 
     private static String readAsciiString(InputStream input) throws IOException {
         int length = read7BitEncodedInt(input);
+        if (length < 0 || length > MAX_HASH_ALGORITHM_LENGTH) {
+            throw new IllegalArgumentException("hashAlgorithm");
+        }
         return new String(readExactly(input, length), StandardCharsets.US_ASCII);
     }
 

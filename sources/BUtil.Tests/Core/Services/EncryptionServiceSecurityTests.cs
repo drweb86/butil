@@ -34,24 +34,102 @@ public class EncryptionServiceSecurityTests
     }
 
     [TestMethod]
-    public void DecryptV2_TooLargeIterations_Throws()
+    [Timeout(5000)]
+    public void DecryptV1_TooLargeIterations_Throws()
     {
-        var service = new EncryptionService();
+        var payload = CreateV1Header(iterations: 1_000_000_000);
+        DecryptAndExpectInvalidHeader(payload);
+    }
+
+    [TestMethod]
+    [Timeout(5000)]
+    public void DecryptV1_ZeroIterations_Throws()
+    {
+        var payload = CreateV1Header(iterations: 0);
+        DecryptAndExpectInvalidHeader(payload);
+    }
+
+    [TestMethod]
+    [Timeout(5000)]
+    public void DecryptV1_UnsupportedKeySize_Throws()
+    {
+        var payload = CreateV1Header(keySizeBits: 0x7FFFFFF0);
+        DecryptAndExpectInvalidHeader(payload);
+    }
+
+    [TestMethod]
+    [Timeout(5000)]
+    public void DecryptV1_UnsupportedBlockSize_Throws()
+    {
+        var payload = CreateV1Header(blockSizeBits: 192);
+        DecryptAndExpectInvalidHeader(payload);
+    }
+
+    [TestMethod]
+    [Timeout(5000)]
+    public void DecryptV1_OversizedHashAlgorithmName_Throws()
+    {
         using var stream = new MemoryStream();
         using (var writer = new BinaryWriter(stream, Encoding.ASCII, true))
         {
-            writer.Write(2); // v2
-            writer.Write(1_000_001); // unsupported iterations
+            writer.Write(1);
+            writer.Write(256);
+            writer.Write(128);
+            writer.Write(1000);
+            Write7BitEncodedInt(writer, int.MaxValue);
         }
 
-        stream.Write(new byte[32], 0, 32); // key salt
-        stream.Write(new byte[32], 0, 32); // mac salt
-        stream.Write(new byte[16], 0, 16); // iv
-        stream.Write(new byte[32], 0, 32); // mac
-        stream.Position = 0;
+        DecryptAndExpectInvalidHeader(stream.ToArray());
+    }
 
+    [TestMethod]
+    [Timeout(5000)]
+    public void DecryptV1_UnknownHashAlgorithm_Throws()
+    {
+        var payload = CreateV1Header(hashAlgorithm: "SHA256");
+        DecryptAndExpectInvalidHeader(payload);
+    }
+
+    private static void DecryptAndExpectInvalidHeader(byte[] payload)
+    {
+        var service = new EncryptionService();
+        using var input = new MemoryStream(payload);
         using var output = new MemoryStream();
-        _ = ExpectThrows<InvalidOperationException>(() => service.DecryptAes256(stream, output, "pw"));
+        _ = ExpectThrows<InvalidOperationException>(() => service.DecryptAes256(input, output, "pw"));
+    }
+
+    private static byte[] CreateV1Header(
+        int version = 1,
+        int keySizeBits = 256,
+        int blockSizeBits = 128,
+        int iterations = 1000,
+        string hashAlgorithm = "SHA512")
+    {
+        using var stream = new MemoryStream();
+        using (var writer = new BinaryWriter(stream, Encoding.ASCII, true))
+        {
+            writer.Write(version);
+            writer.Write(keySizeBits);
+            writer.Write(blockSizeBits);
+            writer.Write(iterations);
+            writer.Write(hashAlgorithm);
+        }
+
+        stream.Write(new byte[32], 0, 32);
+        stream.Write(new byte[16], 0, 16);
+        return stream.ToArray();
+    }
+
+    private static void Write7BitEncodedInt(BinaryWriter writer, int value)
+    {
+        var remaining = (uint)value;
+        while (remaining > 0x7F)
+        {
+            writer.Write((byte)((remaining & 0x7F) | 0x80));
+            remaining >>= 7;
+        }
+
+        writer.Write((byte)remaining);
     }
 
     private static byte[] EncryptLegacyV1(byte[] plain, string password)

@@ -22,6 +22,14 @@ public interface IEncryptionService
 
 class EncryptionService: IEncryptionService
 {
+    private const int Version = 1;
+    private const int KeySizeBits = 256;
+    private const int BlockSizeBits = 128;
+    private const int MinCreateKeyIterations = 1;
+    private const int CreateKeyIterations = 1000;
+    private const string HashAlgorithm = "SHA512";
+    private const int MaxHashAlgorithmNameLength = 16;
+
     public byte[] EncryptAes256(byte[] data, string password)
     {
         using var inputStream = new MemoryStream(data);
@@ -48,26 +56,22 @@ class EncryptionService: IEncryptionService
 
     public void EncryptAes256(Stream inputStream, Stream outputStream, string password)
     {
-        const int version = 1;
-        const int keySize = 256;
-        const int createKeyIterations = 1000;
-        const string hashAlgorithm = "SHA512";
-
         using var aes = Aes.Create();
-        aes.KeySize = keySize;
+        aes.KeySize = KeySizeBits;
+        aes.BlockSize = BlockSizeBits;
         var keySalt = CreateRandomBytes(aes.KeySize / 8);
         var iv = CreateRandomBytes(aes.BlockSize / 8);
 
         using (var binaryWriter = new BinaryWriter(outputStream, Encoding.ASCII, true))
         {
-            aes.Key = CreateKey(password, keySalt, createKeyIterations, hashAlgorithm);
+            aes.Key = CreateKey(password, keySalt, CreateKeyIterations, HashAlgorithm);
             aes.IV = iv;
 
-            binaryWriter.Write(version);
+            binaryWriter.Write(Version);
             binaryWriter.Write(aes.KeySize);
             binaryWriter.Write(aes.BlockSize);
-            binaryWriter.Write(createKeyIterations);
-            binaryWriter.Write(hashAlgorithm);
+            binaryWriter.Write(CreateKeyIterations);
+            binaryWriter.Write(HashAlgorithm);
         }
 
         outputStream.Write(keySalt);
@@ -100,20 +104,30 @@ class EncryptionService: IEncryptionService
         using var binaryReader = new BinaryReader(inputStream, Encoding.ASCII, true);
         var version = binaryReader.ReadInt32();
 
-        if (version != 1)
+        if (version != Version)
             throw new InvalidOperationException("Unsupported version");
 
-        using var aes = Aes.Create();
-        aes.KeySize = binaryReader.ReadInt32();
-        aes.BlockSize = binaryReader.ReadInt32();
-        int iterations = binaryReader.ReadInt32();
-        var hashAlgorithm = binaryReader.ReadString();
+        var keySizeBits = binaryReader.ReadInt32();
+        var blockSizeBits = binaryReader.ReadInt32();
+        var iterations = binaryReader.ReadInt32();
+        var hashAlgorithm = ReadHashAlgorithmName(binaryReader);
 
-        var keySalt = new byte[aes.KeySize / 8];
+        if (keySizeBits != KeySizeBits || blockSizeBits != BlockSizeBits)
+            throw new InvalidOperationException("Unsupported encrypted file header");
+        if (iterations < MinCreateKeyIterations || iterations > CreateKeyIterations)
+            throw new InvalidOperationException("Unsupported encrypted file header");
+        if (hashAlgorithm != HashAlgorithm)
+            throw new InvalidOperationException("Unsupported encrypted file header");
+
+        using var aes = Aes.Create();
+        aes.KeySize = KeySizeBits;
+        aes.BlockSize = BlockSizeBits;
+
+        var keySalt = new byte[KeySizeBits / 8];
         inputStream.ReadExactly(keySalt);
         aes.Key = CreateKey(password, keySalt, iterations, hashAlgorithm);
 
-        var iv = new byte[aes.BlockSize / 8];
+        var iv = new byte[BlockSizeBits / 8];
         inputStream.ReadExactly(iv);
         aes.IV = iv;
 
@@ -134,11 +148,27 @@ class EncryptionService: IEncryptionService
         return RandomNumberGenerator.GetBytes(bytesLength);
     }
 
+    private static string ReadHashAlgorithmName(BinaryReader binaryReader)
+    {
+        var length = binaryReader.Read7BitEncodedInt();
+        if (length < 0 || length > MaxHashAlgorithmNameLength)
+            throw new InvalidOperationException("Unsupported encrypted file header");
+
+        var bytes = binaryReader.ReadBytes(length);
+        if (bytes.Length != length)
+            throw new EndOfStreamException();
+
+        return Encoding.ASCII.GetString(bytes);
+    }
+
     private static byte[] CreateKey(string password, byte[] salt, int iterations, string hashAlgorithm)
     {
+        if (iterations < MinCreateKeyIterations || iterations > CreateKeyIterations)
+            throw new ArgumentOutOfRangeException(nameof(iterations));
+
         var algorithm = hashAlgorithm switch
         {
-            "SHA512" => HashAlgorithmName.SHA512,
+            HashAlgorithm => HashAlgorithmName.SHA512,
             // Compatibility: https://learn.microsoft.com/en-us/dotnet/standard/security/cross-platform-cryptography#sha-3
             _ => throw new ArgumentOutOfRangeException(nameof(hashAlgorithm)),
         };

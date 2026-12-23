@@ -5,6 +5,7 @@
 - Desktop: a rejected FTPS certificate shows the trust message instead of the raw certificate callback error.
 
 ## Security Audit Fixes
+- Desktop and Android: restore rejects an encrypted file whose header asks for an unexpected key size, block size, iteration count, or hash name, so a tampered file cannot hang the process or exhaust memory.
 - Desktop: the update check decompresses the GitHub response only when it is compressed, and rejects a response larger than 1 MB.
 - Windows installer: the uninstall registry value stores the uninstaller path in quotes.
 - Linux: opening a folder or file passes the path as one process argument, so quotes in the path are not parsed as extra arguments.
