@@ -156,6 +156,8 @@ public class TaskStore: ITaskStore
         {
             var fileName = Path.GetFileName(v2File);
             var name = fileName[..^_extensionV2.Length];
+            if (!FileNameValidator.IsValid(name))
+                continue;
 
             var v3Path = Path.Combine(_folder, $"{name}{_extensionV3}");
             if (_fileSystem.FileExists(v3Path))
@@ -198,6 +200,7 @@ public class TaskStore: ITaskStore
             .GetFiles(_folder, "*" + _extensionV3)
             .Select(x => Path.GetFileName(x) ?? throw new InvalidDataException(x))
             .Select(x => x.Replace(_extensionV3, string.Empty))
+            .Where(FileNameValidator.IsValid)
             .OrderBy(x => x, StringComparer.OrdinalIgnoreCase)];
     }
 

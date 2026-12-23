@@ -57,11 +57,26 @@ public class TaskStoreNameTests
     }
 
     [TestMethod]
-    public void Load_RejectsUnsafeName()
+    public void TryValidate_RejectsUnsafeName()
     {
         var store = new TaskStore(new InMemoryFileSystem());
 
-        Assert.ThrowsExactly<ArgumentException>(() => store.Load("../evil"));
+        Assert.IsFalse(store.TryValidate("../evil", null, out _));
+        Assert.IsFalse(store.TryValidate("backup$(id)", null, out _));
+        Assert.IsFalse(store.TryValidate("backup`id`", null, out _));
+    }
+
+    [TestMethod]
+    public void GetNames_SkipsUnsafeFileNames()
+    {
+        var fs = new InMemoryFileSystem();
+        var store = new TaskStore(fs);
+        store.Save(MakeTask("safe-task"));
+        fs.Files["backup$(id)" + ExtV3] = "{}";
+
+        var names = store.GetNames().ToList();
+
+        CollectionAssert.AreEqual(new[] { "safe-task" }, names);
     }
 
     private static TaskV2 MakeTask(string name) => new()

@@ -16,6 +16,7 @@
 - Android: S3 and Azure path prefixes and relative names are rejected when they contain `..`. The storage form shows a validation error, and a bad prefix already stored in a task file stops the storage from opening.
 - Desktop: S3 and Azure listing and folder delete use only keys that start with the requested prefix.
 - Desktop and Android: S3 bucket names, regions and service URLs are validated before the endpoint is built, so a crafted task file cannot change the host that receives signed requests.
+- Desktop and Android: task names allow letters, digits, spaces and `. _ - ( )` only, so a crafted name cannot run extra shell commands from a Linux cron job.
 
 ## Changes
 - Desktop uses Avalonia 12.2.2 and the Fluent2 theme. SkiaSharp stays on 3.119.4, which is the version Avalonia 12.2.2 is built against. The AWS S3 SDK is 4.1.100. Microsoft.Extensions.FileSystemGlobbing and System.Security.Cryptography.ProtectedData are 11.0.1. Tests use Microsoft.NET.Test.Sdk 18.13.0.

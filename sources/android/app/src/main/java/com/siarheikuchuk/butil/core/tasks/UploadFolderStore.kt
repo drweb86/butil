@@ -20,6 +20,7 @@ class UploadFolderStore(context: Context) {
             .orEmpty()
             .filter { it.isFile && it.name.endsWith(TASK_EXTENSION) }
             .map { it.name.removeSuffix(TASK_EXTENSION) }
+            .filter { FileNameValidator.isValid(it) }
             .sortedWith(String.CASE_INSENSITIVE_ORDER)
     }
 
