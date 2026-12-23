@@ -1,4 +1,5 @@
 using BUtil.Core;
+using BUtil.Core.FileSystem;
 using BUtil.Core.ConfigurationFileModels.V2;
 using BUtil.Core.Localization;
 using BUtil.Core.Options;
@@ -25,6 +26,12 @@ public class LinuxExperience : CrossPlatformExperience
     private readonly IOsSleepPreventionService _osSleepPreventionService = new LinuxOsSleepPreventionService();
 
     public override ISecretService SecretService => new LinuxSecretService();
+
+    // TEMPORARY UNTIL 2027-06. DELETE THIS METHOD AFTER 2027-06.
+    public override void MigrateSecrets(ILocalFileSystem fileSystem)
+    {
+        LinuxSecretService.MigrateFromMachineId(fileSystem);
+    }
 
     public override int MinimumListenerPort => 1025;
     public override ISessionService SessionService => new LinuxSessionService();

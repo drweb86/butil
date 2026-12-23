@@ -1,86 +1,115 @@
+using BUtil.Core.FileSystem;
 using BUtil.Core.Options;
 using System.Security.Cryptography;
-using System.Text;
 
 namespace BUtil.Linux.Services;
 
 /// <summary>
-/// Linux secret service using AES encryption with a machine-derived key.
-/// Similar to Windows DPAPI - secrets are tied to this machine.
+/// Linux secret service using AES-GCM with a per-user key file readable only by the owner.
+/// Cron jobs run as that user, so scheduled tasks can decrypt without a desktop keyring.
 /// </summary>
-internal sealed class LinuxSecretService : SecretServiceBase
+internal sealed partial class LinuxSecretService : SecretServiceBase
 {
-    private static readonly byte[] _encryptionKey = DeriveKeyFromMachine();
+    private const int KeySize = 32;
+    private const int NonceSize = 12;
+    private const int TagSize = 16;
+    internal const byte FormatV2 = 2;
+
+    internal static string KeyFilePath =>
+        Path.Combine(Directories.UserDataFolder, "Secrets", "linux-user.key");
 
     protected override byte[] ProtectBytes(byte[] plainBytes)
     {
-        using var aes = Aes.Create();
-        aes.Key = _encryptionKey;
-        aes.GenerateIV();
+        var key = GetOrCreateUserKey();
+        var nonce = RandomNumberGenerator.GetBytes(NonceSize);
+        var cipher = new byte[plainBytes.Length];
+        var tag = new byte[TagSize];
+        using var gcm = new AesGcm(key, TagSize);
+        gcm.Encrypt(nonce, plainBytes, cipher, tag);
 
-        using var encryptor = aes.CreateEncryptor();
-        var encrypted = encryptor.TransformFinalBlock(plainBytes, 0, plainBytes.Length);
-
-        // Prepend IV to encrypted data
-        var result = new byte[aes.IV.Length + encrypted.Length];
-        Buffer.BlockCopy(aes.IV, 0, result, 0, aes.IV.Length);
-        Buffer.BlockCopy(encrypted, 0, result, aes.IV.Length, encrypted.Length);
-
+        var result = new byte[1 + NonceSize + TagSize + cipher.Length];
+        result[0] = FormatV2;
+        Buffer.BlockCopy(nonce, 0, result, 1, NonceSize);
+        Buffer.BlockCopy(tag, 0, result, 1 + NonceSize, TagSize);
+        Buffer.BlockCopy(cipher, 0, result, 1 + NonceSize + TagSize, cipher.Length);
         return result;
     }
 
     protected override byte[] UnprotectBytes(byte[] encryptedBytes)
     {
-        using var aes = Aes.Create();
-        aes.Key = _encryptionKey;
-
-        // Extract IV from the beginning
-        var iv = new byte[aes.BlockSize / 8];
-        Buffer.BlockCopy(encryptedBytes, 0, iv, 0, iv.Length);
-        aes.IV = iv;
-
-        var ciphertext = new byte[encryptedBytes.Length - iv.Length];
-        Buffer.BlockCopy(encryptedBytes, iv.Length, ciphertext, 0, ciphertext.Length);
-
-        using var decryptor = aes.CreateDecryptor();
-        return decryptor.TransformFinalBlock(ciphertext, 0, ciphertext.Length);
-    }
-
-    private static byte[] DeriveKeyFromMachine()
-    {
-        // Use machine-id as the basis for key derivation (like DPAPI uses machine key)
-        // /etc/machine-id is a unique identifier created at OS install time
-        var machineId = GetMachineId();
-        var salt = Encoding.UTF8.GetBytes("BUtil.Linux.SecretService.v1");
-
-        // Derive a 256-bit key using PBKDF2
-#pragma warning disable SYSLIB0060 // Type or member is obsolete
-        using var pbkdf2 = new Rfc2898DeriveBytes(machineId, salt, 100000, HashAlgorithmName.SHA256);
-#pragma warning restore SYSLIB0060 // Type or member is obsolete
-        return pbkdf2.GetBytes(32);
-    }
-
-    private static byte[] GetMachineId()
-    {
-        // Try /etc/machine-id first (systemd)
-        const string machineIdPath = "/etc/machine-id";
-        if (File.Exists(machineIdPath))
+        if (encryptedBytes.Length > 0 && encryptedBytes[0] == FormatV2)
         {
-            var content = File.ReadAllText(machineIdPath).Trim();
-            if (!string.IsNullOrEmpty(content))
-                return Encoding.UTF8.GetBytes(content);
+            try
+            {
+                return UnprotectGcm(encryptedBytes);
+            }
+            catch (CryptographicException)
+            {
+                // TEMPORARY until 2027-06: a v1 machine-id blob can start with 0x02.
+                // After 2027-06 delete LinuxSecretService.MachineIdMigration.cs and
+                // replace this catch with a rethrow.
+            }
         }
 
-        // Fallback to /var/lib/dbus/machine-id
-        const string dbusIdPath = "/var/lib/dbus/machine-id";
-        if (File.Exists(dbusIdPath))
+        // TEMPORARY until 2027-06: delete this call with LinuxSecretService.MachineIdMigration.cs.
+        return MachineIdMigration.UnprotectLegacyCbc(encryptedBytes);
+    }
+
+    private static byte[] UnprotectGcm(byte[] encryptedBytes)
+    {
+        if (encryptedBytes.Length < 1 + NonceSize + TagSize)
+            throw new CryptographicException("Secret blob is truncated.");
+
+        var nonce = encryptedBytes.AsSpan(1, NonceSize);
+        var tag = encryptedBytes.AsSpan(1 + NonceSize, TagSize);
+        var cipher = encryptedBytes.AsSpan(1 + NonceSize + TagSize);
+        var plain = new byte[cipher.Length];
+        using var gcm = new AesGcm(ReadUserKey(), TagSize);
+        gcm.Decrypt(nonce, cipher, tag, plain);
+        return plain;
+    }
+
+    private static byte[] ReadUserKey()
+    {
+        var path = KeyFilePath;
+        if (!File.Exists(path))
+            throw new InvalidOperationException("Linux secret key file is missing.");
+
+        RestrictOwnerOnly(path, UnixFileMode.UserRead | UnixFileMode.UserWrite);
+        var existing = File.ReadAllBytes(path);
+        if (existing.Length != KeySize)
+            throw new InvalidOperationException("Linux secret key file is invalid.");
+        return existing;
+    }
+
+    internal static byte[] GetOrCreateUserKey()
+    {
+        var path = KeyFilePath;
+        if (File.Exists(path))
+            return ReadUserKey();
+
+        var folder = Path.GetDirectoryName(path)!;
+        Directory.CreateDirectory(folder);
+        RestrictOwnerOnly(folder, UnixFileMode.UserRead | UnixFileMode.UserWrite | UnixFileMode.UserExecute);
+
+        var key = RandomNumberGenerator.GetBytes(KeySize);
+        try
         {
-            var content = File.ReadAllText(dbusIdPath).Trim();
-            if (!string.IsNullOrEmpty(content))
-                return Encoding.UTF8.GetBytes(content);
+            using var stream = new FileStream(path, FileMode.CreateNew, FileAccess.Write, FileShare.None);
+            stream.Write(key, 0, key.Length);
+        }
+        catch (IOException) when (File.Exists(path))
+        {
+            return ReadUserKey();
         }
 
-        throw new InvalidOperationException(
-            "Cannot find machine-id. Ensure /etc/machine-id or /var/lib/dbus/machine-id exists.");
+        RestrictOwnerOnly(path, UnixFileMode.UserRead | UnixFileMode.UserWrite);
+        return key;
+    }
+
+    private static void RestrictOwnerOnly(string path, UnixFileMode mode)
+    {
+        if (OperatingSystem.IsLinux())
+            File.SetUnixFileMode(path, mode);
     }
 }

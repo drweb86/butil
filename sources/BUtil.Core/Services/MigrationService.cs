@@ -12,6 +12,8 @@ public sealed class MigrationService(ILocalFileSystem fileSystem)
     public void RunAll()
     {
         RunOnce("CreateTaskShortcuts", CreateTaskShortcuts);
+        // TEMPORARY UNTIL 2027-06. DELETE THIS CALL AND MigrateLinuxUserSecretKey AFTER 2027-06.
+        RunOnce("LinuxUserSecretKey", MigrateLinuxUserSecretKey);
         PlatformSpecificExperience.Instance.SupportManager.UpdateInstallationFolder();
     }
 
@@ -32,5 +34,11 @@ public sealed class MigrationService(ILocalFileSystem fileSystem)
         var taskShortcutService = PlatformSpecificExperience.Instance.GetTaskShortcutService();
         foreach (var taskName in new TaskStore(fileSystem).GetNames())
             taskShortcutService.CreateOrUpdate(taskName);
+    }
+
+    // TEMPORARY UNTIL 2027-06. DELETE THIS METHOD AFTER 2027-06.
+    private void MigrateLinuxUserSecretKey()
+    {
+        PlatformSpecificExperience.Instance.MigrateSecrets(fileSystem);
     }
 }

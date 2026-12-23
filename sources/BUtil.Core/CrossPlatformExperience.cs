@@ -1,3 +1,4 @@
+using BUtil.Core.FileSystem;
 using BUtil.Core.Options;
 using BUtil.Core.Services;
 
@@ -26,4 +27,9 @@ public abstract class CrossPlatformExperience
 
     public virtual bool IsSandboxed => false;
     public virtual string UnsandboxPath(string path) => path;
+
+    // TEMPORARY UNTIL 2027-06. DELETE THIS METHOD AFTER 2027-06.
+    public virtual void MigrateSecrets(ILocalFileSystem fileSystem)
+    {
+    }
 }
