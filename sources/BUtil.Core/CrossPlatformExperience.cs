@@ -11,6 +11,7 @@ public abstract class CrossPlatformExperience
     public abstract ISessionService SessionService { get; }
     public abstract ISupportManager SupportManager { get; }
     public abstract IFolderService GetFolderService();
+    public abstract IFilePermissionsService FilePermissionsService { get; }
     public abstract void RegisterPlatformStorages();
     public abstract void RegisterPlatformTasks();
 

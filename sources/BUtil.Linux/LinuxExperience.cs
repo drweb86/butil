@@ -60,6 +60,8 @@ public class LinuxExperience : CrossPlatformExperience
         return new LinuxFolderService();
     }
 
+    public override IFilePermissionsService FilePermissionsService { get; } = new LinuxFilePermissionsService();
+
     public override ISupportManager SupportManager => new SupportManager();
 
     public override void RegisterPlatformStorages()

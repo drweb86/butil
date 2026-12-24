@@ -1,3 +1,4 @@
+using BUtil.Core;
 using BUtil.Core.FileSystem;
 using BUtil.Interop.Logs;
 using BUtil.Core.Misc;
@@ -115,11 +116,13 @@ public class SupportManager : ISupportManager
 
         using var tempDir = new TempFolder();
         var scriptFile = Path.Combine(tempDir.Folder, "script.sh");
-        File.WriteAllText(scriptFile, "#!/bin/bash" + Environment.NewLine + script);
+        PlatformSpecificExperience.Instance.FilePermissionsService.WriteAllTextOwnerOnly(
+            scriptFile,
+            "#!/bin/bash" + Environment.NewLine + script);
 
         log.WriteLine(LoggingEvent.Debug, $"Set permissions to script");
 
-        ProcessHelper.Execute("chmod", ["+x", scriptFile],
+        ProcessHelper.Execute("chmod", ["u+x", scriptFile],
             null,
             false,
             ProcessPriorityClass.Idle,

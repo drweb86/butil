@@ -29,6 +29,8 @@ internal sealed class FakeCrossPlatformExperience : CrossPlatformExperience
 
     public override IFolderService GetFolderService() => FakeFolderService.Instance;
 
+    public override IFilePermissionsService FilePermissionsService { get; } = new FakeFilePermissionsService();
+
     public override void RegisterPlatformStorages() { /* SMB/CIFS not supported in tests */ }
 
     public override void RegisterPlatformTasks() { /* tasks run via direct project references in tests */ }
@@ -98,6 +100,50 @@ internal sealed class FakeCrossPlatformExperience : CrossPlatformExperience
 
         private static string QuoteArgument(string value) =>
             "\"" + value.Replace("\"", "\\\"") + "\"";
+    }
+
+    private sealed class FakeFilePermissionsService : IFilePermissionsService
+    {
+        public bool TryCreateExclusiveDirectory(string path)
+        {
+            if (Directory.Exists(path) || File.Exists(path))
+                return false;
+
+            Directory.CreateDirectory(path);
+            return true;
+        }
+
+        public void RestrictDirectoryOwnerOnly(string path)
+        {
+            if (OperatingSystem.IsWindows())
+                return;
+
+            File.SetUnixFileMode(
+                path,
+                UnixFileMode.UserRead | UnixFileMode.UserWrite | UnixFileMode.UserExecute);
+        }
+
+        public void WriteAllTextOwnerOnly(string path, string content)
+        {
+            var options = new FileStreamOptions
+            {
+                Mode = FileMode.CreateNew,
+                Access = FileAccess.Write,
+                Share = FileShare.None,
+            };
+
+            if (!OperatingSystem.IsWindows())
+                options.UnixCreateMode = UnixFileMode.UserRead | UnixFileMode.UserWrite;
+
+            using (var stream = new FileStream(path, options))
+            using (var writer = new StreamWriter(stream))
+            {
+                writer.Write(content);
+            }
+
+            if (!OperatingSystem.IsWindows())
+                File.SetUnixFileMode(path, UnixFileMode.UserRead | UnixFileMode.UserWrite);
+        }
     }
 
     private sealed class FakeFolderService : IFolderService

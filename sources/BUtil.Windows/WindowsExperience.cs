@@ -1,4 +1,5 @@
 using BUtil.Core;
+using BUtil.Core.FileSystem;
 using BUtil.Core.ConfigurationFileModels.V2;
 using BUtil.Core.Localization;
 using BUtil.Core.Options;
@@ -38,6 +39,8 @@ public class WindowsExperience : CrossPlatformExperience
     {
         return new WindowsFolderService();
     }
+
+    public override IFilePermissionsService FilePermissionsService { get; } = new WindowsFilePermissionsService();
 
     public override ITaskSchedulerService GetTaskSchedulerService()
     {

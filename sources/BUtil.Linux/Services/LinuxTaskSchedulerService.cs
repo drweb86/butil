@@ -1,4 +1,5 @@
 using System.Text.RegularExpressions;
+using BUtil.Core;
 using BUtil.Core.Misc;
 using BUtil.Core.Options;
 
@@ -64,7 +65,7 @@ public class LinuxTaskSchedulerService : ITaskSchedulerService
         var tempPath = Path.Combine(Path.GetTempPath(), $"butil-crontab-{Guid.NewGuid():N}.tmp");
         try
         {
-            File.WriteAllText(tempPath, content);
+            PlatformSpecificExperience.Instance.FilePermissionsService.WriteAllTextOwnerOnly(tempPath, content);
             ProcessHelper.Execute("crontab", tempPath, null, false, System.Diagnostics.ProcessPriorityClass.Normal,
                 out _, out _, out _);
         }

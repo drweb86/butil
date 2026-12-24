@@ -1,3 +1,4 @@
+using BUtil.Core;
 using BUtil.Core.ConfigurationFileModels.V2;
 using BUtil.Core.FileSystem;
 using BUtil.Interop.Logs;
@@ -76,7 +77,7 @@ public class WindowsSupportManager : ISupportManager
     {
         using var tempDir = new TempFolder();
         var scriptFile = Path.Combine(tempDir.Folder, "script.ps1");
-        File.WriteAllText(scriptFile, script);
+        PlatformSpecificExperience.Instance.FilePermissionsService.WriteAllTextOwnerOnly(scriptFile, script);
 
         log.WriteLine(LoggingEvent.Debug, $"Executing powershell script");
 
