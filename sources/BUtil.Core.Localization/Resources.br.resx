@@ -643,6 +643,9 @@ Please either:
   <data name="Password_Help" xml:space="preserve">
     <value>Recommended minimum password length is 50 characters and more.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Eilit ar ger-tremen-mañ ha miririt anezhañ en ul lec'h all. Ma c'hwit an trevnad-mañ pe ma vez kollet, ho po ezhomm eus an eiladenn-se evit mont d'ho roadennoù pe o assenziñ.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Use</value>
   </data>

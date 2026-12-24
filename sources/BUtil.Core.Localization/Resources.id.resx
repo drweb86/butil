@@ -640,6 +640,9 @@ Silakan:
   <data name="Password_Help" xml:space="preserve">
     <value>Panjang kata sandi minimum yang direkomendasikan adalah 50 karakter atau lebih.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Salin kata sandi ini dan simpan di tempat lain. Jika perangkat ini rusak atau hilang, Anda memerlukan salinan itu untuk mengakses atau memulihkan data Anda.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Gunakan</value>
   </data>

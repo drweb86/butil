@@ -636,6 +636,9 @@
   <data name="Password_Help" xml:space="preserve">
     <value>సిఫార్సు చేసిన కనిష్ట పాస్వర్డ్ నిడివి 50 అక్షరాలు మరియు ఎక్కువ.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>ఈ పాస్‌వర్డ్‌ను కాపీ చేసి మరెక్కడైనా సేవ్ చేయండి. ఈ పరికరం విఫలమైతే లేదా పోతే, మీ డేటాను యాక్సెస్ చేయడానికి లేదా పునరుద్ధరించడానికి ఆ కాపీ అవసరం.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>ఉపయోగించు</value>
   </data>

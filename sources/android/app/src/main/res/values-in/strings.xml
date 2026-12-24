@@ -79,6 +79,8 @@
     <string name="incremental_help">Cadangan bertahap menyimpan setiap berkas yang berubah sejak jalan sebelumnya. Penyimpanan dikelola aplikasi: jangan memakainya untuk hal lain dan jangan membaginya antar tugas.</string>
     <string name="incremental_storage_help">Tentukan penyimpanan tersendiri tempat versi cadangan disimpan.</string>
     <string name="field_password">Kata sandi:</string>
+    <string name="button_copy">Salin</string>
+    <string name="password_save_copy_help">Salin kata sandi ini dan simpan di tempat lain. Jika perangkat ini rusak atau hilang, Anda memerlukan salinan itu untuk mengakses atau memulihkan data Anda.</string>
     <string name="field_exclude">Pola pengecualian file:</string>
     <string name="exclude_help">Satu pola tiap baris. Nama seperti bin melewati folder itu. *.tmp melewati berkas yang cocok.</string>
     <string name="source_folders">Folder yang akan dicadangkan:</string>

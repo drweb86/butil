@@ -85,6 +85,8 @@
     <string name="incremental_help">Ein trinnvis tryggingskopi tek vare på kvar fil som er endra sidan førre køyring. Appen styrer lageret, så ikkje bruk det til noko anna og ikkje del det mellom oppgåver.</string>
     <string name="incremental_storage_help">Oppgi eit eige lager der versjonane av tryggingskopien blir lagra.</string>
     <string name="field_password">Passord:</string>
+    <string name="button_copy">Kopier</string>
+    <string name="password_save_copy_help">Kopier dette passordet og lagre det ein annan stad. Viss denne eininga sviktar eller blir borte, treng du den kopien for å få tilgang til eller gjenopprette dataa dine.</string>
     <string name="field_exclude">Filekskluderingsmønster:</string>
     <string name="exclude_help">Eitt mønster per linje. Eit namn som bin hoppar over den mappa. *.tmp hoppar over samsvarande filer.</string>
     <string name="source_folders">Mapper som skal tryggingskopierast:</string>

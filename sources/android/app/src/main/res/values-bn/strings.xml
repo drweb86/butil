@@ -83,6 +83,8 @@
     <string name="incremental_help">ক্রমবর্ধমান ব্যাকআপ আগের বারের পর বদলানো প্রতিটি ফাইল রাখে। ভাণ্ডার অ্যাপ চালায়: অন্য কাজে ব্যবহার করবেন না এবং কাজের মধ্যে ভাগ করবেন না।</string>
     <string name="incremental_storage_help">একটি আলাদা ভাণ্ডার দিন যেখানে ব্যাকআপের সংস্করণ থাকবে।</string>
     <string name="field_password">পাসওয়ার্ড:</string>
+    <string name="button_copy">কপি করুন</string>
+    <string name="password_save_copy_help">এই পাসওয়ার্ডটি কপি করে অন্য কোথাও সংরক্ষণ করুন। এই ডিভাইসটি নষ্ট হলে বা হারিয়ে গেলে, আপনার ডেটা অ্যাক্সেস বা পুনরুদ্ধার করতে সেই কপির প্রয়োজন হবে।</string>
     <string name="field_exclude">ফাইল বাদ দেওয়ার প্যাটার্ন:</string>
     <string name="exclude_help">প্রতি লাইনে একটি প্যাটার্ন। bin-এর মতো নাম সেই ফোল্ডার বাদ দেয়। *.tmp মিলে যাওয়া ফাইল বাদ দেয়।</string>
     <string name="source_folders">যে ফোল্ডারগুলোর ব্যাকআপ নেবেন:</string>

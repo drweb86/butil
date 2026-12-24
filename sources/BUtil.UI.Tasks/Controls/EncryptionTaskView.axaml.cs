@@ -8,6 +8,6 @@ public partial class EncryptionTaskView : UserControl
     {
         InitializeComponent();
 
-        DataContext = new EncryptionTaskViewModel("password");
+        DataContext = new EncryptionTaskViewModel("password", canCopyPassword: true);
     }
 }

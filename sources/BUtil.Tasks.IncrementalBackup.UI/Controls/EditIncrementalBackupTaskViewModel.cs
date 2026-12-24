@@ -36,7 +36,7 @@ public class EditIncrementalBackupTaskViewModel : BUtil.UI.Controls.ViewModelBas
         };
         SetWindowTitleForEdit(taskName, isNew);
         var model = (IncrementalBackupModelOptionsV2)task.Model;
-        EncryptionTaskViewModel = new BUtil.UI.Controls.EncryptionTaskViewModel(model.Password, isNew, !isNew, isNew);
+        EncryptionTaskViewModel = new BUtil.UI.Controls.EncryptionTaskViewModel(model.Password, isNew, !isNew, isNew, canCopyPassword: true);
         EncryptionTaskViewModel.PropertyChanged += (_, e) =>
         {
             if (e.PropertyName == nameof(BUtil.UI.Controls.EncryptionTaskViewModel.Password))

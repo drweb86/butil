@@ -81,6 +81,8 @@
     <string name="incremental_help">Oʻsuvchi zaxira avvalgi ishga tushirishdan beri oʻzgargan har bir faylni saqlaydi. Omborni ilova boshqaradi: uni boshqa ishga ishlatmang va vazifalar orasida ulashmang.</string>
     <string name="incremental_storage_help">Zaxira versiyalari saqlanadigan alohida omborni koʻrsating.</string>
     <string name="field_password">Parol:</string>
+    <string name="button_copy">Nusxalash</string>
+    <string name="password_save_copy_help">Ushbu parolni nusxalang va boshqa joyda saqlang. Agar bu qurilma ishdan chiqsa yoki yo‘qolsa, ma’lumotlarga kirish yoki ularni tiklash uchun o‘sha nusxa kerak bo‘ladi.</string>
     <string name="field_exclude">Fayl istisno shabloni:</string>
     <string name="exclude_help">Har satrda bitta andoza. bin kabi nom oʻsha jildni tashlab ketadi. *.tmp mos fayllarni tashlab ketadi.</string>
     <string name="source_folders">Zaxiralanadigan jildlar:</string>

@@ -79,6 +79,8 @@
     <string name="incremental_help">A copia incrementale cunserva ogni schedariu cambiatu da l\'esecuzione precedente. L\'applicazione gestisce u depositu: ùn l\'aduprate per altru è ùn u spartite trà attività.</string>
     <string name="incremental_storage_help">Indicate un depositu riservatu induve seranu arregistrate e versioni di a copia.</string>
     <string name="field_password">Codice:</string>
+    <string name="button_copy">Copia</string>
+    <string name="password_save_copy_help">Copia stu codice è salvallu in un altru locu. S\'ellu stu dispusitivu falla o si perde, vi hà da bisognu di quella copia per accede à i vostri dati o risturà li.</string>
     <string name="field_exclude">U mudellu d\'esclusione di u schedariu:</string>
     <string name="exclude_help">Un mudellu per riga. Un nome cum\'è bin salta quellu cartulare. *.tmp salta i schedarii currispundenti.</string>
     <string name="source_folders">Cartulari da salvà:</string>

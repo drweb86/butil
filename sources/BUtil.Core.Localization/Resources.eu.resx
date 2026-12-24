@@ -643,6 +643,9 @@ Mesedez, bai:
   <data name="Password_Help" xml:space="preserve">
     <value>Gomendatutako pasahitzaren gutxieneko luzera 50 karaktere edo gehiagokoa da.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Kopiatu pasahitz hau eta gorde beste nonbait. Gailu honek huts egiten badu edo galtzen bada, kopia hori beharko duzu datuak atzitzeko edo leheneratzeko.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Erabili</value>
   </data>

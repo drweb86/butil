@@ -85,6 +85,8 @@
     <string name="incremental_help">Өсөлттэй нөөц өмнөх ажиллагаанаас хойш өөрчлөгдсөн файл бүрийг хадгална. Агуулахуудыг апп удирдана: өөр зүйлд бүү ашигла, даалгавруудын хооронд бүү хуваалц.</string>
     <string name="incremental_storage_help">Нөөцийн хувилбарууд хадгалагдах тусдаа агуулах заана уу.</string>
     <string name="field_password">Нууц үг:</string>
+    <string name="button_copy">Хуулах</string>
+    <string name="password_save_copy_help">Энэ нууц үгийг хуулж өөр газар хадгална уу. Хэрэв энэ төхөөрөмж эвдэрвэл эсвэл алдагдвал өгөгдөлд хандах эсвэл сэргээхийн тулд тэр хуулбар хэрэгтэй болно.</string>
     <string name="field_exclude">Файл хасах загвар:</string>
     <string name="exclude_help">Мөр бүрд нэг загвар. bin гэх мэт нэр тэр хавтсыг алгасна. *.tmp таарсан файлыг алгасна.</string>
     <string name="source_folders">Нөөцлөх хавтас:</string>

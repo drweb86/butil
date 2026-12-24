@@ -643,6 +643,9 @@ Ver venleg og gjer eitt av følgjande:
   <data name="Password_Help" xml:space="preserve">
     <value>Tilrådd minimum passordlengd er 50 teikn eller meir.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Kopier dette passordet og lagre det ein annan stad. Viss denne eininga sviktar eller blir borte, treng du den kopien for å få tilgang til eller gjenopprette dataa dine.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Bruk</value>
   </data>

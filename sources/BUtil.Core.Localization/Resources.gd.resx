@@ -643,6 +643,9 @@ Feuch an dàrna cuid:
   <data name="Password_Help" xml:space="preserve">
     <value>Is e an fhad facal-faire as ìsle a thathar a’ moladh 50 caractar agus barrachd.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Dèan lethbhreac den fhacal-faire seo agus glèidh e an àite eile. Ma dh’fhailicheas an t-uidheam seo no ma thèid a chall, bidh feum agad air an lethbhreac sin gus faighinn chun an dàta agad no a thoirt air ais.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Cleachd</value>
   </data>

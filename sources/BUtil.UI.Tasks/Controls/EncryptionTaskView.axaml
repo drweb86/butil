@@ -15,6 +15,7 @@
 			<decor:TextFieldWithAction
 				IsVisible="{Binding IsPasswordCreateMode}"
 				Label="{Binding Password_Field}"
+				PasswordChar="*"
 				Text="{Binding Password}"
 				IsReadOnly="{Binding IsReadonly}"
 				ActionText="{Binding Password_Generate}"
@@ -24,8 +25,19 @@
 			<decor:TextField
 				IsVisible="{Binding !IsPasswordCreateMode}"
 				Label="{Binding Password_Field}"
+				PasswordChar="*"
 				Text="{Binding Password}"
 				Error="{Binding PasswordError}" />
+			<decor:IconButton
+				IsVisible="{Binding CanCopyPassword}"
+				Icon="📋"
+				Text="{Binding Password_Copy}"
+				Command="{Binding PasswordCopyCommand}" />
+			<TextBlock
+				IsVisible="{Binding CanCopyPassword}"
+				Text="{Binding Password_SaveCopy_Help}"
+				TextWrapping="Wrap"
+				Margin="0 0 0 8" />
 		</StackPanel>
 	</Expander>
 </UserControl>

@@ -84,6 +84,8 @@
     <string name="incremental_help">Postepena kopija čuva svaku datoteku izmenjenu od prethodnog pokretanja. Spremištem upravlja aplikacija: ne koristite ga ni za šta drugo i ne delite ga među zadacima.</string>
     <string name="incremental_storage_help">Navedite zasebno spremište u koje se čuvaju verzije kopije.</string>
     <string name="field_password">Lozinka:</string>
+    <string name="button_copy">Kopiraj</string>
+    <string name="password_save_copy_help">Kopirajte ovu lozinku i sačuvajte je na drugom mestu. Ako ovaj uređaj otkaže ili se izgubi, ta kopija će vam trebati da pristupite podacima ili ih vratite.</string>
     <string name="field_exclude">Obrazac za isključivanje datoteka:</string>
     <string name="exclude_help">Jedan obrazac po redu. Ime poput bin preskače tu fasciklu. *.tmp preskače podudarne datoteke.</string>
     <string name="source_folders">Fascikle za rezervnu kopiju:</string>

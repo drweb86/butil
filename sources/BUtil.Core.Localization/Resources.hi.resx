@@ -643,6 +643,9 @@
   <data name="Password_Help" xml:space="preserve">
     <value>अनुशंसित न्यूनतम पासवर्ड लंबाई 50 वर्णों और अधिक है।</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>इस पासवर्ड को कॉपी करें और कहीं और सहेजें। यदि यह डिवाइस खराब हो जाए या खो जाए, तो अपने डेटा तक पहुँचने या उसे पुनर्स्थापित करने के लिए आपको उस प्रति की आवश्यकता होगी।</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>उपयोग करें</value>
   </data>

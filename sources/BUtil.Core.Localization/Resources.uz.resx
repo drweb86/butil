@@ -644,6 +644,9 @@ Iltimos:
   <data name="Password_Help" xml:space="preserve">
     <value>Tavsiya etilgan minimal parol uzunligi 50 belgi va undan ko'p.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Ushbu parolni nusxalang va boshqa joyda saqlang. Agar bu qurilma ishdan chiqsa yoki yo‘qolsa, ma’lumotlarga kirish yoki ularni tiklash uchun o‘sha nusxa kerak bo‘ladi.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Foydalanish</value>
   </data>

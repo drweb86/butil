@@ -643,6 +643,9 @@ Vennligst gjør ett av følgende:
   <data name="Password_Help" xml:space="preserve">
     <value>Anbefalt minimum passordlengde er 50 tegn eller mer.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Kopier dette passordet og lagre det et annet sted. Hvis denne enheten svikter eller blir borte, trenger du den kopien for å få tilgang til eller gjenopprette dataene dine.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Bruk</value>
   </data>

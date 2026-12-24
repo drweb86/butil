@@ -20,6 +20,9 @@ public partial class TextFieldWithAction : UserControl
     public static readonly StyledProperty<string?> PlaceholderProperty =
         AvaloniaProperty.Register<TextFieldWithAction, string?>(nameof(Placeholder));
 
+    public static readonly StyledProperty<char> PasswordCharProperty =
+        AvaloniaProperty.Register<TextFieldWithAction, char>(nameof(PasswordChar));
+
     public static readonly StyledProperty<string?> ActionTextProperty =
         AvaloniaProperty.Register<TextFieldWithAction, string?>(nameof(ActionText));
 
@@ -66,6 +69,12 @@ public partial class TextFieldWithAction : UserControl
     {
         get => GetValue(PlaceholderProperty);
         set => SetValue(PlaceholderProperty, value);
+    }
+
+    public char PasswordChar
+    {
+        get => GetValue(PasswordCharProperty);
+        set => SetValue(PasswordCharProperty, value);
     }
 
     public string? ActionText

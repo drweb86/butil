@@ -87,6 +87,8 @@
     <string name="incremental_help">Coinníonn cúltaca incrimintíoch gach comhad a athraíodh ó ritheadh deireanach. Bainistíonn an aip an stóras: ná húsáid é le haghaidh aon ní eile agus ná roinn é idir tascanna.</string>
     <string name="incremental_storage_help">Luaigh stóras ar leith ina sábhálfar leaganacha an chúltaca.</string>
     <string name="field_password">Pasfhocal:</string>
+    <string name="button_copy">Cóip</string>
+    <string name="password_save_copy_help">Cóipeáil an pasfhocal seo agus sábháil in áit eile é. Má theipeann ar an ngléas seo nó má chailltear é, beidh an chóip sin uait chun do chuid sonraí a rochtain nó a aischur.</string>
     <string name="field_exclude">Patrún eisiatachta comhaid:</string>
     <string name="exclude_help">Patrún amháin in aghaidh na líne. Fágann ainm mar bin an fillteán sin. Fágann *.tmp comhaid a mheaitseálann.</string>
     <string name="source_folders">Fillteáin le cúltaca a dhéanamh díobh:</string>

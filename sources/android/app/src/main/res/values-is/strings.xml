@@ -85,6 +85,8 @@
     <string name="incremental_help">Stighækkandi afrit geymir hverja skrá sem breyttist frá síðustu keyrslu. Forritið stjórnar geymslunni: ekki nota hana í annað og ekki deila henni milli verka.</string>
     <string name="incremental_storage_help">Tilgreindu sérstaka geymslu þar sem útgáfur afritsins eru vistaðar.</string>
     <string name="field_password">Lykilorð:</string>
+    <string name="button_copy">Afrita</string>
+    <string name="password_save_copy_help">Afritaðu þetta lykilorð og vistaðu það annars staðar. Ef þetta tæki bilar eða týnist þarftu þetta afrit til að fá aðgang að gögnunum eða endurheimta þau.</string>
     <string name="field_exclude">Útilokunarmynstur skráa:</string>
     <string name="exclude_help">Eitt mynstur í línu. Nafn eins og bin sleppir þeirri möppu. *.tmp sleppir skrám sem passa.</string>
     <string name="source_folders">Möppur til að afrita:</string>

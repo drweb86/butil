@@ -643,6 +643,9 @@
   <data name="Password_Help" xml:space="preserve">
     <value>אורך סיסמה מינימלי מומלץ הוא 50 תווים ומעלה.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>העתיקו סיסמה זו ושמרו אותה במקום אחר. אם המכשיר הזה יתקלקל או יאבד, תזדקקו לעותק הזה כדי לגשת לנתונים או לשחזר אותם.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>השתמש</value>
   </data>

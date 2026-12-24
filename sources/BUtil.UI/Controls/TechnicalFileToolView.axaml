@@ -30,6 +30,7 @@
 			<decor:TextField
 					IsVisible="{Binding IsPasswordVisible}"
 					Label="{Binding Password_Field}"
+					PasswordChar="*"
 					Text="{Binding Password}"
 					Error="{Binding PasswordError}" />
 			<decor:DialogButtons

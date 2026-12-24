@@ -643,6 +643,9 @@ Prosimo, izberite eno od možnosti:
   <data name="Password_Help" xml:space="preserve">
     <value>Priporočena minimalna dolžina gesla je 50 znakov ali več.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Kopirajte to geslo in ga shranite drugam. Če ta naprava odpove ali se izgubi, boste to kopijo potrebovali za dostop do podatkov ali njihovo obnovitev.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Uporabi</value>
   </data>

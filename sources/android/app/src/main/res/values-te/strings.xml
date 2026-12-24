@@ -83,6 +83,8 @@
     <string name="incremental_help">పెరుగుతున్న బ్యాకప్ గత నడుపు తర్వాత మారిన ప్రతి ఫైలును ఉంచుతుంది. నిల్వను యాప్ నిర్వహిస్తుంది: వేరే పనికి వాడకండి, పనుల మధ్య పంచుకోకండి.</string>
     <string name="incremental_storage_help">బ్యాకప్ వెర్షన్లు ఉంచే ప్రత్యేక నిల్వను పేర్కొనండి.</string>
     <string name="field_password">పాస్వర్డ్:</string>
+    <string name="button_copy">నకలు చేయండి</string>
+    <string name="password_save_copy_help">ఈ పాస్‌వర్డ్‌ను కాపీ చేసి మరెక్కడైనా సేవ్ చేయండి. ఈ పరికరం విఫలమైతే లేదా పోతే, మీ డేటాను యాక్సెస్ చేయడానికి లేదా పునరుద్ధరించడానికి ఆ కాపీ అవసరం.</string>
     <string name="field_exclude">ఫైల్ వదిలి పెట్టు నియమావళి:</string>
     <string name="exclude_help">ఒక్కో పంక్తికి ఒక నమూనా. bin వంటి పేరు ఆ ఫోల్డర్‌ను దాటవేస్తుంది. *.tmp సరిపోయే ఫైళ్లను దాటవేస్తుంది.</string>
     <string name="source_folders">బ్యాకప్ చేయాల్సిన ఫోల్డర్లు:</string>

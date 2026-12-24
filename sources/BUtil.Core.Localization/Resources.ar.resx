@@ -643,6 +643,9 @@
   <data name="Password_Help" xml:space="preserve">
     <value>الحد الأدنى الموصى به لطول كلمة المرور هو 50 حرفاً أو أكثر.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>انسخ كلمة المرور هذه واحفظها في مكان آخر. إذا تعطل هذا الجهاز أو فُقد، فستحتاج إلى تلك النسخة للوصول إلى بياناتك أو استعادتها.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>استخدام</value>
   </data>

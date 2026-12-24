@@ -643,6 +643,9 @@
   <data name="Password_Help" xml:space="preserve">
     <value>Препорачана минимална должина на лозинката е 50 знаци или повеќе.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Копирајте ја оваа лозинка и зачувајте ја на друго место. Ако овој уред откаже или се изгуби, ќе ви треба таа копија за да пристапите до податоците или да ги вратите.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Употреби</value>
   </data>

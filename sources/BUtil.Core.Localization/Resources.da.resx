@@ -643,6 +643,9 @@ Vælg venligst:
   <data name="Password_Help" xml:space="preserve">
     <value>Anbefalet minimumlængde for adgangskode er 50 tegn eller mere.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Kopiér denne adgangskode, og gem den et andet sted. Hvis denne enhed går i stykker eller bliver væk, skal du bruge den kopi til at få adgang til eller gendanne dine data.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Brug</value>
   </data>

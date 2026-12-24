@@ -643,6 +643,9 @@ Kies een van de volgende opties:
   <data name="Password_Help" xml:space="preserve">
     <value>Aanbevolen minimale wachtwoordlengte is 50 tekens of meer.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Kopieer dit wachtwoord en bewaar het ergens anders. Als dit apparaat defect raakt of zoekraakt, hebt u die kopie nodig om toegang te krijgen tot uw gegevens of deze te herstellen.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Gebruiken</value>
   </data>

@@ -643,6 +643,9 @@ Vinsamlegast annaðhvort:
   <data name="Password_Help" xml:space="preserve">
     <value>Ráðlögð lágmarkslengd lykilorðs er 50 stafir eða fleiri.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Afritaðu þetta lykilorð og vistaðu það annars staðar. Ef þetta tæki bilar eða týnist þarftu þetta afrit til að fá aðgang að gögnunum eða endurheimta þau.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Nota</value>
   </data>

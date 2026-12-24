@@ -85,6 +85,8 @@
     <string name="incremental_help">Papildu kopija glabā katru failu, kas mainīts kopš iepriekšējās palaišanas. Krātuvi pārvalda lietotne: nelietojiet to nekam citam un nedaliet to starp uzdevumiem.</string>
     <string name="incremental_storage_help">Norādiet atsevišķu krātuvi, kurā glabāt kopijas versijas.</string>
     <string name="field_password">Parole:</string>
+    <string name="button_copy">Kopēt</string>
+    <string name="password_save_copy_help">Nokopējiet šo paroli un saglabājiet to citur. Ja šī ierīce sabojāsies vai tiks pazaudēta, šī kopija būs nepieciešama, lai piekļūtu datiem vai tos atjaunotu.</string>
     <string name="field_exclude">Failu izslēgšanas šablons:</string>
     <string name="exclude_help">Viens paraugs rindā. Nosaukums, piemēram bin, izlaiž šo mapi. *.tmp izlaiž atbilstošos failus.</string>
     <string name="source_folders">Mapes dublēšanai:</string>

@@ -640,6 +640,9 @@ Vui lòng:
   <data name="Password_Help" xml:space="preserve">
     <value>Độ dài mật khẩu tối thiểu được khuyến nghị là 50 ký tự trở lên.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Sao chép mật khẩu này và lưu ở nơi khác. Nếu thiết bị này bị hỏng hoặc bị mất, bạn sẽ cần bản sao đó để truy cập hoặc khôi phục dữ liệu.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Sử dụng</value>
   </data>

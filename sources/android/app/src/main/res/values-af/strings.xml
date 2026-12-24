@@ -85,6 +85,8 @@
     <string name="incremental_help">’n Inkrementele rugsteun hou elke lêer wat sedert die vorige lopie verander het. Die toepassing bestuur die bewaring: moenie dit vir iets anders gebruik nie en moenie dit tussen take deel nie.</string>
     <string name="incremental_storage_help">Gee ’n eie bewaring aan waar die rugsteunweergawes gehou word.</string>
     <string name="field_password">Wagwoord:</string>
+    <string name="button_copy">Kopieer</string>
+    <string name="password_save_copy_help">Kopieer hierdie wagwoord en stoor dit iewers anders. As hierdie toestel onklaar raak of verlore gaan, sal jy daardie kopie nodig hê om toegang tot jou data te kry of dit te herstel.</string>
     <string name="field_exclude">Lêer uitsluit patroon:</string>
     <string name="exclude_help">Een patroon per reël. ’n Naam soos bin slaan daardie vouer oor. *.tmp slaan passende lêers oor.</string>
     <string name="source_folders">Vouers om te rugsteun:</string>

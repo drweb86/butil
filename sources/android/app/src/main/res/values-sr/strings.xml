@@ -82,6 +82,8 @@
     <string name="incremental_help">Постепена копија чува сваку датотеку измењену од претходног покретања. Спремиштем управља апликација: не користите га ни за шта друго и не делите га међу задацима.</string>
     <string name="incremental_storage_help">Наведите засебно спремиште у које се чувају верзије копије.</string>
     <string name="field_password">Лозинка:</string>
+    <string name="button_copy">Копирај</string>
+    <string name="password_save_copy_help">Копирајте ову лозинку и сачувајте је на другом месту. Ако овај уређај откаже или се изгуби, та копија ће вам требати да приступите подацима или их вратите.</string>
     <string name="field_exclude">Образац за искључивање датотека:</string>
     <string name="exclude_help">Један образац по реду. Име попут bin прескаче ту фасциклу. *.tmp прескаче подударне датотеке.</string>
     <string name="source_folders">Фасцикле за резервну копију:</string>

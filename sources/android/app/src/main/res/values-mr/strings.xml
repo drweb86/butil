@@ -83,6 +83,8 @@
     <string name="incremental_help">वाढीव बॅकअप मागील चालवण्यानंतर बदललेली प्रत्येक फाइल ठेवतो. साठा अॅप सांभाळतो: तो दुसऱ्या कामासाठी वापरू नका आणि कार्यांमध्ये वाटू नका.</string>
     <string name="incremental_storage_help">बॅकअप आवृत्त्या ठेवण्यासाठी स्वतंत्र साठा सांगा.</string>
     <string name="field_password">पारणांक:</string>
+    <string name="button_copy">कॉपी करा</string>
+    <string name="password_save_copy_help">हा पारणांक कॉपी करा आणि इतरत्र जतन करा. हे डिव्हाइस निकामी झाले किंवा हरवले, तर तुमच्या डेटामध्ये प्रवेश करण्यासाठी किंवा तो पुनर्संचयित करण्यासाठी त्या प्रतीची आवश्यकता असेल.</string>
     <string name="field_exclude">फाइल वगळण्याचे पॅटर्न:</string>
     <string name="exclude_help">प्रत्येक ओळीत एक नमुना. bin सारखे नाव तो फोल्डर वगळते. *.tmp जुळणाऱ्या फाइल वगळते.</string>
     <string name="source_folders">ज्या फोल्डरचा बॅकअप घ्यायचा:</string>

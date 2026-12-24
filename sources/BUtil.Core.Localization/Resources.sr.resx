@@ -643,6 +643,9 @@
   <data name="Password_Help" xml:space="preserve">
     <value>Препоручена минимална дужина лозинке је 50 знакова или више.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Копирајте ову лозинку и сачувајте је на другом месту. Ако овај уређај откаже или се изгуби, та копија ће вам требати да приступите подацима или их вратите.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Користи</value>
   </data>

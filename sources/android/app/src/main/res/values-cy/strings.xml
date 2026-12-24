@@ -86,6 +86,8 @@
     <string name="incremental_help">Mae copi wrth gefn cynyddrannol yn cadw pob ffeil a newidiwyd ers y rhediad blaenorol. Mae\'r ap yn rheoli\'r storfa: peidiwch â\'i defnyddio ar gyfer dim arall a pheidiwch â\'i rannu rhwng tasgau.</string>
     <string name="incremental_storage_help">Nodwch storfa ei hun lle cedwir fersiynau\'r copi wrth gefn.</string>
     <string name="field_password">Cyfrinair:</string>
+    <string name="button_copy">Copi</string>
+    <string name="password_save_copy_help">Copïwch y cyfrinair hwn a\'i gadw mewn man arall. Os bydd y ddyfais hon yn methu neu\'n cael ei cholli, bydd angen y copi hwnnw arnoch i gael mynediad at eich data neu ei adfer.</string>
     <string name="field_exclude">Patrwm eithrio ffeil:</string>
     <string name="exclude_help">Un patrwm fesul llinell. Mae enw fel bin yn hepgor y ffolder honno. Mae *.tmp yn hepgor ffeiliau sy\'n cyfateb.</string>
     <string name="source_folders">Ffolderi i\'w copïo wrth gefn:</string>

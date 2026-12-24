@@ -643,6 +643,9 @@ Please either:
   <data name="Password_Help" xml:space="preserve">
     <value>Recommended minimum password length is 50 characters and more.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Copia esta contraseña y guárdala n'otru sitiu. Si esti preséu falla o se pierde, vas necesitar esa copia pa acceder a los tos datos o restauralos.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Use</value>
   </data>

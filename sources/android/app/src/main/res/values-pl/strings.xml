@@ -80,6 +80,8 @@
     <string name="incremental_help">Kopia przyrostowa przechowuje każdy plik zmieniony od poprzedniego uruchomienia. Magazynem zarządza aplikacja, więc nie używaj go do niczego innego i nie udostępniaj go między zadaniami.</string>
     <string name="incremental_storage_help">Wskaż osobny magazyn, w którym będą zapisywane wersje kopii.</string>
     <string name="field_password">Hasło:</string>
+    <string name="button_copy">Kopiuj</string>
+    <string name="password_save_copy_help">Skopiuj to hasło i zapisz je w innym miejscu. Jeśli to urządzenie ulegnie awarii lub zostanie zgubione, ta kopia będzie potrzebna, aby uzyskać dostęp do danych lub je przywrócić.</string>
     <string name="field_exclude">Wzorzec wykluczenia plików:</string>
     <string name="exclude_help">Jeden wzorzec w wierszu. Nazwa taka jak bin pomija ten folder. *.tmp pomija pasujące pliki.</string>
     <string name="source_folders">Foldery do kopii zapasowej:</string>

@@ -92,4 +92,6 @@
     <string name="help_schedule">Schedule</string>
     <string name="help_privacy">Passwords wey you save dey encrypted for di device. No account, no advertising, and no telemetry.</string>
     <string name="help_more">If dis page no answer your question, di project page get di source and di issue list.</string>
+    <string name="button_copy">Copy</string>
+    <string name="password_save_copy_help">Copy dis password and save am for another place. If dis device spoil or lost, you go need dat copy to access or restore your data.</string>
 </resources>

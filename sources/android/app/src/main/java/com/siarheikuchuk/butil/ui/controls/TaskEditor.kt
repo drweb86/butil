@@ -1,5 +1,8 @@
 package com.siarheikuchuk.butil.ui.controls
 
+import android.content.ClipData
+import android.content.ClipboardManager
+import android.content.Context
 import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -212,7 +215,16 @@ private fun IncrementalFields(form: TaskDraft, busy: Boolean, browse: (DraftValu
 
 @Composable
 private fun PasswordLine(form: TaskDraft, busy: Boolean) {
+    val context = LocalContext.current
     SecretLine(stringResource(R.string.field_password), form.password, { form.password = it }, !busy)
+    OutlinedButton(
+        onClick = {
+            val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
+            clipboard.setPrimaryClip(ClipData.newPlainText("password", form.password))
+        },
+        enabled = !busy && form.password.isNotEmpty(),
+    ) { Text(stringResource(R.string.button_copy)) }
+    Text(stringResource(R.string.password_save_copy_help), style = MaterialTheme.typography.bodySmall)
 }
 
 @Composable

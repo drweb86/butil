@@ -79,6 +79,8 @@
     <string name="incremental_help">Sandaran tokokan menyimpan setiap fail yang berubah sejak larian sebelumnya. Storan diurus aplikasi: jangan gunakannya untuk perkara lain dan jangan kongsikannya antara tugas.</string>
     <string name="incremental_storage_help">Nyatakan storan tersendiri tempat versi sandaran disimpan.</string>
     <string name="field_password">Kata laluan:</string>
+    <string name="button_copy">Salin</string>
+    <string name="password_save_copy_help">Salin kata laluan ini dan simpan di tempat lain. Jika peranti ini rosak atau hilang, anda memerlukan salinan itu untuk mengakses atau memulihkan data anda.</string>
     <string name="field_exclude">Corak pengecualian fail:</string>
     <string name="exclude_help">Satu corak setiap baris. Nama seperti bin melangkau folder itu. *.tmp melangkau fail yang sepadan.</string>
     <string name="source_folders">Folder untuk disandarkan:</string>

@@ -631,6 +631,9 @@
   <data name="Password_Help" xml:space="preserve">
     <value>推奨される最小パスワード長は50文字以上です。</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>このパスワードをコピーして別の場所に保存してください。このデバイスが故障または紛失した場合、データへのアクセスや復元にそのコピーが必要になります。</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>使用</value>
   </data>

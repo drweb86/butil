@@ -643,6 +643,9 @@ Palun tehke üks järgmistest:
   <data name="Password_Help" xml:space="preserve">
     <value>Soovitatav minimaalne parooli pikkus on 50 tähemärki või rohkem.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Kopeerige see parool ja salvestage see mujale. Kui see seade läheb rikki või kaob, vajate seda koopiat andmetele juurdepääsuks või nende taastamiseks.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Kasuta</value>
   </data>

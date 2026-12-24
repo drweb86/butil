@@ -644,6 +644,9 @@ FTP 서버 앱을 사용한 WI-FI 파일 전송 설정 방법은 앱 웹사이�
   <data name="Password_Help" xml:space="preserve">
     <value>권장 최소 암호 길이는 50자 이상입니다.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>이 암호를 복사하여 다른 곳에 저장하세요. 이 기기가 고장 나거나 분실되면 데이터에 액세스하거나 복원하려면 그 복사본이 필요합니다.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>사용</value>
   </data>

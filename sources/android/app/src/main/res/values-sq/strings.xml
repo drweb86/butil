@@ -85,6 +85,8 @@
     <string name="incremental_help">Kopjimi rritës ruan çdo skedar të ndryshuar që nga nisja e mëparshme. Depozitën e administron aplikacioni: mos e përdorni për gjë tjetër dhe mos e ndani mes detyrave.</string>
     <string name="incremental_storage_help">Tregoni një depozitë të veçantë ku ruhen versionet e kopjes.</string>
     <string name="field_password">Fjalëkalimi:</string>
+    <string name="button_copy">Kopjo</string>
+    <string name="password_save_copy_help">Kopjoni këtë fjalëkalim dhe ruajeni diku tjetër. Nëse kjo pajisje prishet ose humbet, do t’ju duhet ajo kopje për të hyrë te të dhënat ose për t’i rikthyer.</string>
     <string name="field_exclude">Modeli i përjashtimit të skedarëve:</string>
     <string name="exclude_help">Një model për rresht. Një emër si bin e kapërcen atë dosje. *.tmp i kapërcen skedarët që përputhen.</string>
     <string name="source_folders">Dosjet për kopje rezervë:</string>

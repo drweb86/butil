@@ -82,6 +82,8 @@
     <string name="incremental_help">En inkrementell säkerhetskopia behåller varje fil som ändrats sedan föregående körning. Appen hanterar lagret, så använd det inte till något annat och dela det inte mellan uppgifter.</string>
     <string name="incremental_storage_help">Ange ett eget lager där versionerna av säkerhetskopian sparas.</string>
     <string name="field_password">Lösenord:</string>
+    <string name="button_copy">Kopiera</string>
+    <string name="password_save_copy_help">Kopiera det här lösenordet och spara det någon annanstans. Om den här enheten går sönder eller försvinner behöver du den kopian för att komma åt eller återställa dina data.</string>
     <string name="field_exclude">Filexkluderingsmönster:</string>
     <string name="exclude_help">Ett mönster per rad. Ett namn som bin hoppar över den mappen. *.tmp hoppar över matchande filer.</string>
     <string name="source_folders">Mappar att säkerhetskopiera:</string>

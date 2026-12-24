@@ -643,6 +643,9 @@ Prašome pasirinkti vieną iš variantų:
   <data name="Password_Help" xml:space="preserve">
     <value>Rekomenduojamas minimalus slaptažodžio ilgis yra 50 simbolių ar daugiau.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Nukopijuokite šį slaptažodį ir išsaugokite jį kitur. Jei šis įrenginys suges arba bus pamestas, tos kopijos prireiks norint pasiekti arba atkurti duomenis.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Naudoti</value>
   </data>

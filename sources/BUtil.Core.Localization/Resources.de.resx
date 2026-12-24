@@ -643,6 +643,9 @@ Bitte wählen Sie eine der folgenden Optionen:
   <data name="Password_Help" xml:space="preserve">
     <value>Die empfohlene Mindestlänge des Passworts beträgt 50 Zeichen oder mehr.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Kopieren Sie dieses Passwort und speichern Sie es an einem anderen Ort. Wenn dieses Gerät ausfällt oder verloren geht, benötigen Sie diese Kopie, um auf Ihre Daten zuzugreifen oder sie wiederherzustellen.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Verwenden</value>
   </data>

@@ -83,6 +83,8 @@
     <string name="incremental_help">Artımlı yedek, önceki çalıştırmadan beri değişen her dosyayı saklar. Depoyu uygulama yönetir: onu başka bir iş için kullanmayın ve görevler arasında paylaşmayın.</string>
     <string name="incremental_storage_help">Yedek sürümlerinin kaydedileceği ayrı bir depo belirtin.</string>
     <string name="field_password">Şifre:</string>
+    <string name="button_copy">Kopyala</string>
+    <string name="password_save_copy_help">Bu şifreyi kopyalayın ve başka bir yere kaydedin. Bu cihaz arızalanırsa veya kaybolursa, verilerinize erişmek veya onları geri yüklemek için o kopyaya ihtiyacınız olacak.</string>
     <string name="field_exclude">Dosya hariç tutma deseni:</string>
     <string name="exclude_help">Satır başına bir kalıp. bin gibi bir ad o klasörü atlar. *.tmp eşleşen dosyaları atlar.</string>
     <string name="source_folders">Yedeklenecek klasörler:</string>

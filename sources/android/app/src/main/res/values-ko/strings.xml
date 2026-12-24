@@ -82,6 +82,8 @@
     <string name="incremental_help">증분 백업은 이전 실행 이후 바뀐 파일을 모두 보관합니다. 저장소는 앱이 관리합니다. 다른 용도로 쓰거나 작업끼리 공유하지 마세요.</string>
     <string name="incremental_storage_help">백업 버전을 저장할 전용 저장소를 지정하세요.</string>
     <string name="field_password">암호:</string>
+    <string name="button_copy">복사</string>
+    <string name="password_save_copy_help">이 암호를 복사하여 다른 곳에 저장하세요. 이 기기가 고장 나거나 분실되면 데이터에 액세스하거나 복원하려면 그 복사본이 필요합니다.</string>
     <string name="field_exclude">파일 제외 패턴:</string>
     <string name="exclude_help">한 줄에 패턴 하나입니다. bin 같은 이름은 그 폴더를 건너뜁니다. *.tmp는 일치하는 파일을 건너뜁니다.</string>
     <string name="source_folders">백업할 폴더:</string>

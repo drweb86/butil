@@ -644,6 +644,9 @@ Ji kerema xwe:
   <data name="Password_Help" xml:space="preserve">
     <value>Dirêjahiya herî kêm a şîfreyê ya pêşniyarkirî 50 tîp û zêdetir e.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Ev şîfre kopî bike û li cihekî din tomar bike. Ger ev amûr xera bibe an winda bibe, ji bo gihîştina daneyan an vegerandina wan tu dê hewceyî wê kopiyê bibî.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Bikar bîne</value>
   </data>

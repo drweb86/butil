@@ -643,6 +643,9 @@ Changesзгәрешләр гадәттә түбән булганлыктан, а
   <data name="Password_Help" xml:space="preserve">
     <value>Тәкъдим ителгән минималь серсүз озынлыгы 50 символ һәм аннан да күбрәк.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Бу серсүзне күчереп алыгыз һәм башка урында саклагыз. Әгәр бу җайланма ватылса яки югалса, мәгълүматларга керү яки аларны торгызу өчен шул күчермә кирәк булачак.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Кулланыгыз</value>
   </data>

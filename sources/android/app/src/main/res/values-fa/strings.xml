@@ -82,6 +82,8 @@
     <string name="incremental_help">پشتیبان افزایشی هر فایلی را که از اجرای پیشین تغییر کرده نگه می‌دارد. ذخیره‌گاه را برنامه مدیریت می‌کند: آن را برای کار دیگری به کار نبرید و میان کارها به اشتراک نگذارید.</string>
     <string name="incremental_storage_help">یک ذخیره‌گاه جدا مشخص کنید که نسخه‌های پشتیبان در آن نگه داشته شوند.</string>
     <string name="field_password">رمز عبور:</string>
+    <string name="button_copy">کپی</string>
+    <string name="password_save_copy_help">این رمز عبور را کپی کنید و در جای دیگری ذخیره کنید. اگر این دستگاه خراب شود یا گم شود، برای دسترسی به داده‌ها یا بازیابی آن‌ها به آن نسخه نیاز خواهید داشت.</string>
     <string name="field_exclude">الگوی استثنای فایل:</string>
     <string name="exclude_help">در هر خط یک الگو. نامی مانند bin آن پوشه را رد می‌کند. *.tmp فایل‌های مطابق را رد می‌کند.</string>
     <string name="source_folders">پوشه‌های پشتیبان:</string>

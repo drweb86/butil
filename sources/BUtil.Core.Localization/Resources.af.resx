@@ -643,6 +643,9 @@ Asseblief óf:
   <data name="Password_Help" xml:space="preserve">
     <value>Aanbevole minimum wagwoordlengte is 50 karakters en meer.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Kopieer hierdie wagwoord en stoor dit iewers anders. As hierdie toestel onklaar raak of verlore gaan, sal jy daardie kopie nodig hê om toegang tot jou data te kry of dit te herstel.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Gebruik</value>
   </data>

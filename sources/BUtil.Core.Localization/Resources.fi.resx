@@ -643,6 +643,9 @@ Ole hyvä ja joko:
   <data name="Password_Help" xml:space="preserve">
     <value>Suositeltu salasanan vähimmäispituus on 50 merkkiä tai enemmän.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Kopioi tämä salasana ja tallenna se muualle. Jos tämä laite hajoaa tai katoaa, tarvitset tuota kopiota tietojen käyttämiseen tai palauttamiseen.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Käytä</value>
   </data>

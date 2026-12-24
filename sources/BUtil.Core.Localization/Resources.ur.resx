@@ -631,6 +631,9 @@
   <data name="Password_Help" xml:space="preserve">
     <value>مجوزہ کم از کم پاس ورڈ کی لمبائی 50 کردار اور اس سے زیادہ ہے۔</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>اس پاس ورڈ کو کاپی کریں اور کہیں اور محفوظ کریں۔ اگر یہ آلہ خراب ہو جائے یا گم ہو جائے تو اپنے ڈیٹا تک رسائی یا اسے بحال کرنے کے لیے آپ کو اس نقل کی ضرورت ہوگی۔</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>استعمال کریں</value>
   </data>

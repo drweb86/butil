@@ -643,6 +643,9 @@ Os gwelwch yn dda naill ai:
   <data name="Password_Help" xml:space="preserve">
     <value>Yr isafswm hyd cyfrinair a argymhellir yw 50 nod a mwy.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Copïwch y cyfrinair hwn a'i gadw mewn man arall. Os bydd y ddyfais hon yn methu neu'n cael ei cholli, bydd angen y copi hwnnw arnoch i gael mynediad at eich data neu ei adfer.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Defnydd</value>
   </data>

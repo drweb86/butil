@@ -85,6 +85,8 @@
     <string name="incremental_help">Lisäävä varmuuskopio säilyttää jokaisen tiedoston, joka on muuttunut edellisen suorituksen jälkeen. Sovellus hallitsee säilöä: älä käytä sitä muuhun äläkä jaa sitä tehtävien kesken.</string>
     <string name="incremental_storage_help">Anna erillinen säilö, johon varmuuskopion versiot tallennetaan.</string>
     <string name="field_password">Salasana:</string>
+    <string name="button_copy">Kopioi</string>
+    <string name="password_save_copy_help">Kopioi tämä salasana ja tallenna se muualle. Jos tämä laite hajoaa tai katoaa, tarvitset tuota kopiota tietojen käyttämiseen tai palauttamiseen.</string>
     <string name="field_exclude">Tiedoston poissulkumalli:</string>
     <string name="exclude_help">Yksi malli rivillä. Nimi kuten bin ohittaa sen kansion. *.tmp ohittaa täsmäävät tiedostot.</string>
     <string name="source_folders">Varmuuskopioitavat kansiot:</string>

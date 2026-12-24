@@ -84,6 +84,8 @@
     <string name="incremental_help">En trinvis sikkerhedskopi gemmer hver fil, der er ændret siden sidste kørsel. Appen styrer lageret, så brug det ikke til andet, og del det ikke mellem opgaver.</string>
     <string name="incremental_storage_help">Angiv et eget lager, hvor sikkerhedskopiernes versioner gemmes.</string>
     <string name="field_password">Adgangskode:</string>
+    <string name="button_copy">Kopiér</string>
+    <string name="password_save_copy_help">Kopiér denne adgangskode, og gem den et andet sted. Hvis denne enhed går i stykker eller bliver væk, skal du bruge den kopi til at få adgang til eller gendanne dine data.</string>
     <string name="field_exclude">Filudelukkelsesmønster:</string>
     <string name="exclude_help">Et mønster pr. linje. Et navn som bin springer den mappe over. *.tmp springer matchende filer over.</string>
     <string name="source_folders">Mapper der skal sikkerhedskopieres:</string>

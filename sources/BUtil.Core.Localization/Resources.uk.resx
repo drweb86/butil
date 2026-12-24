@@ -644,6 +644,9 @@
   <data name="Password_Help" xml:space="preserve">
     <value>Рекомендована мінімальна довжина пароля - 50 символів.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Скопіюйте цей пароль і збережіть його в іншому місці. Якщо цей пристрій вийде з ладу або буде втрачено, ця копія знадобиться, щоб отримати доступ до даних або відновити їх.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Використовувати</value>
   </data>

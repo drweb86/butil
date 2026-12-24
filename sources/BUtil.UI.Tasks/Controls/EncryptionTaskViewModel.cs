@@ -1,3 +1,6 @@
+using Avalonia;
+using Avalonia.Controls.ApplicationLifetimes;
+using Avalonia.Input.Platform;
 using BUtil.Core.Localization;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
@@ -8,16 +11,19 @@ namespace BUtil.UI.Controls;
 
 public class EncryptionTaskViewModel : ObservableObject
 {
-    public EncryptionTaskViewModel(string password, bool isPasswordCreateMode = true, bool isReadonly = false, bool isExpanded = false)
+    public EncryptionTaskViewModel(string password, bool isPasswordCreateMode = true, bool isReadonly = false, bool isExpanded = false, bool canCopyPassword = false)
     {
         _password = password;
         IsPasswordCreateMode = isPasswordCreateMode;
         IsReadonly = isReadonly;
         IsExpanded = isExpanded;
+        CanCopyPassword = canCopyPassword;
         PasswordGenerateCommand = new RelayCommand(GeneratePassword, () => IsPasswordCreateMode && !IsReadonly);
+        PasswordCopyCommand = new RelayCommand(CopyPassword, () => CanCopyPassword && !string.IsNullOrEmpty(Password));
     }
 
     public IRelayCommand PasswordGenerateCommand { get; }
+    public IRelayCommand PasswordCopyCommand { get; }
 
     private void GeneratePassword()
     {
@@ -55,11 +61,22 @@ public class EncryptionTaskViewModel : ObservableObject
         Password = temp.ToString();
     }
 
+    private void CopyPassword()
+    {
+        if (string.IsNullOrEmpty(Password))
+            return;
+
+        if (Application.Current?.ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop)
+            _ = desktop.MainWindow?.Clipboard?.SetTextAsync(Password);
+    }
+
     #region Labels
     public static string LeftMenu_Encryption => Resources.LeftMenu_Encryption;
     public static string Password_Field => Resources.Password_Field;
     public static string Password_Help => Resources.Password_Help;
     public static string Password_Generate => Resources.Password_Generate;
+    public static string Password_Copy => Resources.Button_CopyToClipboard;
+    public static string Password_SaveCopy_Help => Resources.Password_SaveCopy_Help;
     #endregion
 
     #region Password
@@ -80,6 +97,7 @@ public class EncryptionTaskViewModel : ObservableObject
             _password = value;
             OnPropertyChanged(nameof(Password));
             PasswordError = null;
+            PasswordCopyCommand.NotifyCanExecuteChanged();
         }
     }
 
@@ -111,6 +129,7 @@ public class EncryptionTaskViewModel : ObservableObject
     public bool IsPasswordCreateMode { get; }
     public bool IsReadonly { get; }
     public bool IsExpanded { get; }
+    public bool CanCopyPassword { get; }
 
     #endregion
 }

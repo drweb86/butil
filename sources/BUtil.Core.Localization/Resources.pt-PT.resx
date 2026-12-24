@@ -643,6 +643,9 @@ Por favor:
   <data name="Password_Help" xml:space="preserve">
     <value>O comprimento mínimo recomendado da senha é de 50 caracteres ou mais.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Copie esta palavra-passe e guarde-a noutro local. Se este dispositivo falhar ou se perder, precisará dessa cópia para aceder aos seus dados ou restaurá-los.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Usar</value>
   </data>

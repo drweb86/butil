@@ -643,6 +643,9 @@
   <data name="Password_Help" xml:space="preserve">
     <value>وړاندیز شوی لږترلږه د پاسورډ اوږدوالی 50 حروف او نور دي.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>دا رمز کاپي کړئ او په بل ځای کې یې وساتئ. که دا وسیله خرابه شي یا ورکه شي، خپلو معلوماتو ته د لاسرسي یا بیرته راګرځولو لپاره به تاسو هغې کاپي ته اړتیا ولرئ.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>کارول</value>
   </data>

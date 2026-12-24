@@ -81,6 +81,8 @@
     <string name="incremental_help">Sao lưu tăng dần giữ mọi tệp đã đổi từ lần chạy trước. Ứng dụng quản lý kho: đừng dùng kho cho việc khác và đừng dùng chung giữa các tác vụ.</string>
     <string name="incremental_storage_help">Chỉ định một kho riêng để lưu các phiên bản sao lưu.</string>
     <string name="field_password">Mật khẩu:</string>
+    <string name="button_copy">Sao chép</string>
+    <string name="password_save_copy_help">Sao chép mật khẩu này và lưu ở nơi khác. Nếu thiết bị này bị hỏng hoặc bị mất, bạn sẽ cần bản sao đó để truy cập hoặc khôi phục dữ liệu.</string>
     <string name="field_exclude">Mẫu loại trừ tệp:</string>
     <string name="exclude_help">Mỗi dòng một mẫu. Tên như bin sẽ bỏ qua thư mục đó. *.tmp bỏ qua tệp khớp.</string>
     <string name="source_folders">Thư mục cần sao lưu:</string>

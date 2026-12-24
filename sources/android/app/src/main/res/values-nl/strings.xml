@@ -80,6 +80,8 @@
     <string name="incremental_help">Een incrementele back-up bewaart elk bestand dat sinds de vorige uitvoering is gewijzigd. De app beheert de opslag, dus gebruik die nergens anders voor en deel hem niet tussen taken.</string>
     <string name="incremental_storage_help">Geef een eigen opslag op waar de back-upversies worden bewaard.</string>
     <string name="field_password">Wachtwoord:</string>
+    <string name="button_copy">Kopiëren</string>
+    <string name="password_save_copy_help">Kopieer dit wachtwoord en bewaar het ergens anders. Als dit apparaat defect raakt of zoekraakt, hebt u die kopie nodig om toegang te krijgen tot uw gegevens of deze te herstellen.</string>
     <string name="field_exclude">Bestandsuitsluitingspatroon:</string>
     <string name="exclude_help">Eén patroon per regel. Een naam als bin slaat die map over. *.tmp slaat overeenkomende bestanden over.</string>
     <string name="source_folders">Mappen om te back-uppen:</string>

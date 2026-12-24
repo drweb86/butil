@@ -644,6 +644,9 @@
   <data name="Password_Help" xml:space="preserve">
     <value>Нууц үгний зөвлөмжит хамгийн бага урт нь 50 тэмдэгт ба түүнээс дээш.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Энэ нууц үгийг хуулж өөр газар хадгална уу. Хэрэв энэ төхөөрөмж эвдэрвэл эсвэл алдагдвал өгөгдөлд хандах эсвэл сэргээхийн тулд тэр хуулбар хэрэгтэй болно.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Ашиглах</value>
   </data>

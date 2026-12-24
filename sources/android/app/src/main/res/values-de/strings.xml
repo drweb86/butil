@@ -81,6 +81,8 @@
     <string name="incremental_help">Die inkrementelle Sicherung behält jede Datei, die sich seit dem letzten Lauf geändert hat. Der Speicher wird von der App verwaltet. Nutzen Sie ihn für nichts anderes und teilen Sie ihn nicht zwischen Aufgaben.</string>
     <string name="incremental_storage_help">Geben Sie einen eigenen Speicher an, in dem die Sicherungsversionen abgelegt werden.</string>
     <string name="field_password">Passwort:</string>
+    <string name="button_copy">Kopieren</string>
+    <string name="password_save_copy_help">Kopieren Sie dieses Passwort und speichern Sie es an einem anderen Ort. Wenn dieses Gerät ausfällt oder verloren geht, benötigen Sie diese Kopie, um auf Ihre Daten zuzugreifen oder sie wiederherzustellen.</string>
     <string name="field_exclude">Dateiausnahmemuster:</string>
     <string name="exclude_help">Ein Muster je Zeile. Ein Name wie bin überspringt diesen Ordner. *.tmp überspringt passende Dateien.</string>
     <string name="source_folders">Ordner für die Sicherung:</string>

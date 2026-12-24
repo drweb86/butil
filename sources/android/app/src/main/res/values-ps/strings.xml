@@ -83,6 +83,8 @@
     <string name="incremental_help">زیاتېدونکی بیکاپ له تېر چلونه وروسته بدل شوی هر فایل ساتي. زېرمتون اپلیکیشن اداره کوي: بل کار ته یې مه کاروئ او د کارونو ترمنځ یې مه شریک کوئ.</string>
     <string name="incremental_storage_help">یو جلا زېرمتون وټاکئ چې د بیکاپ نسخې پکې وساتل شي.</string>
     <string name="field_password">رمز:</string>
+    <string name="button_copy">کاپي</string>
+    <string name="password_save_copy_help">دا رمز کاپي کړئ او په بل ځای کې یې وساتئ. که دا وسیله خرابه شي یا ورکه شي، خپلو معلوماتو ته د لاسرسي یا بیرته راګرځولو لپاره به تاسو هغې کاپي ته اړتیا ولرئ.</string>
     <string name="field_exclude">د فایل د ایستلو نمونه:</string>
     <string name="exclude_help">په هر کرښه کې یو بېلګه. د bin په څېر نوم هغه پوښۍ پرېږدي. *.tmp سمون لرونکي فایلونه پرېږدي.</string>
     <string name="source_folders">د بیکاپ پوښۍ:</string>

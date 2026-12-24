@@ -643,6 +643,9 @@ Per piacè sia:
   <data name="Password_Help" xml:space="preserve">
     <value>A lunghezza minima di password cunsigliata hè di 50 caratteri è più.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Copia stu codice è salvallu in un altru locu. S'ellu stu dispusitivu falla o si perde, vi hà da bisognu di quella copia per accede à i vostri dati o risturà li.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Aduprà</value>
   </data>

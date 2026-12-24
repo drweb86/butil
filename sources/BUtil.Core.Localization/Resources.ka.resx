@@ -643,6 +643,9 @@
   <data name="Password_Help" xml:space="preserve">
     <value>რეკომენდებული მინიმალური პაროლის სიგრძეა 50 სიმბოლო ან მეტი.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>დააკოპირეთ ეს პაროლი და შეინახეთ სხვაგან. თუ ეს მოწყობილობა გაფუჭდება ან დაიკარგება, მონაცემებზე წვდომისთვის ან მათ აღსადგენად დაგჭირდებათ ეს ასლი.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>გამოყენება</value>
   </data>

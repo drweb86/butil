@@ -643,6 +643,9 @@
   <data name="Password_Help" xml:space="preserve">
     <value>建議最低密碼長度為 50 個字元以上。</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>請複製此密碼並儲存在其他地方。如果此裝置故障或遺失，您將需要該副本才能存取或還原資料。</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>使用</value>
   </data>

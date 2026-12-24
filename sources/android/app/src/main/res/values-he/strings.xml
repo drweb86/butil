@@ -82,6 +82,8 @@
     <string name="incremental_help">גיבוי מצטבר שומר כל קובץ שהשתנה מאז ההפעלה הקודמת. היישום מנהל את האחסון: אל תשתמשו בו לדבר אחר ואל תשתפו אותו בין משימות.</string>
     <string name="incremental_storage_help">ציינו אחסון נפרד שבו יישמרו גרסאות הגיבוי.</string>
     <string name="field_password">סיסמה:</string>
+    <string name="button_copy">העתק</string>
+    <string name="password_save_copy_help">העתיקו סיסמה זו ושמרו אותה במקום אחר. אם המכשיר הזה יתקלקל או יאבד, תזדקקו לעותק הזה כדי לגשת לנתונים או לשחזר אותם.</string>
     <string name="field_exclude">דפוס אי-הכללת קבצים:</string>
     <string name="exclude_help">תבנית אחת בשורה. שם כמו bin מדלג על התיקייה הזו. *.tmp מדלג על קבצים תואמים.</string>
     <string name="source_folders">תיקיות לגיבוי:</string>

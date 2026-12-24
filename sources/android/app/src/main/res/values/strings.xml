@@ -98,6 +98,8 @@
     <string name="incremental_help">Incremental backup keeps each changed file since the previous run. The storage is managed by the app, so do not use it for anything else and do not share it between tasks.</string>
     <string name="incremental_storage_help">Specify a unique storage where backup versions will be saved.</string>
     <string name="field_password">Password:</string>
+    <string name="button_copy">Copy</string>
+    <string name="password_save_copy_help">Copy this password and save it somewhere else. If this device fails or is lost, you will need that copy to access or restore your data.</string>
     <string name="field_exclude">File exclude pattern:</string>
     <string name="exclude_help">One globbing pattern per line. A name such as bin skips that folder. *.tmp skips matching files.</string>
     <string name="source_folders">Folders to back up:</string>

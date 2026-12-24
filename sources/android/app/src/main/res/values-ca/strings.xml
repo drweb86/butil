@@ -86,6 +86,8 @@
     <string name="incremental_help">La còpia incremental conserva cada fitxer canviat des de l\'execució anterior. L\'aplicació gestiona l\'emmagatzematge: no el feu servir per a res més i no el compartiu entre tasques.</string>
     <string name="incremental_storage_help">Indiqueu un emmagatzematge propi on es desaran les versions de la còpia.</string>
     <string name="field_password">Contrasenya:</string>
+    <string name="button_copy">Còpia</string>
+    <string name="password_save_copy_help">Copieu aquesta contrasenya i deseu-la en un altre lloc. Si aquest dispositiu falla o es perd, necessitareu aquesta còpia per accedir a les dades o restaurar-les.</string>
     <string name="field_exclude">Patró d\'exclusió de fitxers:</string>
     <string name="exclude_help">Un patró per línia. Un nom com bin omet aquesta carpeta. *.tmp omet els fitxers coincidents.</string>
     <string name="source_folders">Carpetes per copiar:</string>

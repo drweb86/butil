@@ -643,6 +643,9 @@ Molimo uradite jedno od sljedećeg:
   <data name="Password_Help" xml:space="preserve">
     <value>Preporučena minimalna dužina lozinke je 50 znakova ili više.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Kopirajte ovu lozinku i sačuvajte je na drugom mjestu. Ako ovaj uređaj zakaže ili se izgubi, trebat će vam ta kopija da pristupite podacima ili ih vratite.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Koristi</value>
   </data>

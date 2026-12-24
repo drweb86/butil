@@ -643,6 +643,9 @@ Ju lutem bëni njërën nga këto:
   <data name="Password_Help" xml:space="preserve">
     <value>Gjatësia minimale e rekomanduar e fjalëkalimit është 50 karaktere ose më shumë.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Kopjoni këtë fjalëkalim dhe ruajeni diku tjetër. Nëse kjo pajisje prishet ose humbet, do t’ju duhet ajo kopje për të hyrë te të dhënat ose për t’i rikthyer.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Përdor</value>
   </data>

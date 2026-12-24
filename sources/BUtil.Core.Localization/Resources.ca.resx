@@ -643,6 +643,9 @@ Si us plau:
   <data name="Password_Help" xml:space="preserve">
     <value>La longitud mínima recomanada de la contrasenya és de 50 caràcters o més.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Copieu aquesta contrasenya i deseu-la en un altre lloc. Si aquest dispositiu falla o es perd, necessitareu aquesta còpia per accedir a les dades o restaurar-les.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Ús</value>
   </data>

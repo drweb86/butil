@@ -87,6 +87,8 @@
     <string name="incremental_help">Babeskopia inkrementalak aurreko exekuziotik aldatutako fitxategi bakoitza gordetzen du. Biltegia aplikazioak kudeatzen du: ez erabili besterik ezertarako eta ez partekatu zereginen artean.</string>
     <string name="incremental_storage_help">Adierazi biltegi bereizi bat babeskopiaren bertsioak gordetzeko.</string>
     <string name="field_password">Pasahitza:</string>
+    <string name="button_copy">Kopiatu</string>
+    <string name="password_save_copy_help">Kopiatu pasahitz hau eta gorde beste nonbait. Gailu honek huts egiten badu edo galtzen bada, kopia hori beharko duzu datuak atzitzeko edo leheneratzeko.</string>
     <string name="field_exclude">Fitxategiak baztertzeko eredua:</string>
     <string name="exclude_help">Lerro bakoitzeko eredu bat. bin bezalako izen batek karpeta hori saltatzen du. *.tmp-k bat datozen fitxategiak saltatzen ditu.</string>
     <string name="source_folders">Babeskopia egiteko karpetak:</string>

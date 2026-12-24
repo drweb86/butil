@@ -83,6 +83,8 @@
     <string name="incremental_help">การสำรองแบบส่วนเพิ่มจะเก็บทุกไฟล์ที่เปลี่ยนตั้งแต่ครั้งก่อน แอปเป็นผู้ดูแลที่เก็บ อย่าใช้ที่เก็บนั้นอย่างอื่น และอย่าใช้ร่วมกันระหว่างงาน</string>
     <string name="incremental_storage_help">ระบุที่เก็บเฉพาะสำหรับเก็บบันทึกรุ่นของการสำรอง</string>
     <string name="field_password">รหัสผ่าน:</string>
+    <string name="button_copy">คัดลอก</string>
+    <string name="password_save_copy_help">คัดลอกรหัสผ่านนี้และบันทึกไว้ที่อื่น หากอุปกรณ์นี้เสียหรือสูญหาย คุณจะต้องใช้สำเนานั้นเพื่อเข้าถึงหรือกู้คืนข้อมูลของคุณ</string>
     <string name="field_exclude">รูปแบบการยกเว้นไฟล์:</string>
     <string name="exclude_help">หนึ่งรูปแบบต่อบรรทัด ชื่ออย่าง bin จะข้ามโฟลเดอร์นั้น *.tmp จะข้ามไฟล์ที่ตรงกัน</string>
     <string name="source_folders">โฟลเดอร์ที่จะสำรอง:</string>

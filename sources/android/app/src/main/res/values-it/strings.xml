@@ -197,4 +197,6 @@
     <string name="help_schedule">Pianificazione</string>
     <string name="help_privacy">Le password che salvi sono cifrate sul dispositivo. Non c\'è un account, non c\'è pubblicità e non c\'è telemetria.</string>
     <string name="help_more">Se questa pagina non risponde alla tua domanda, la pagina del progetto contiene il codice sorgente e l\'elenco dei problemi.</string>
+    <string name="button_copy">Copia</string>
+    <string name="password_save_copy_help">Copia questa password e salvala altrove. Se questo dispositivo si guasta o viene smarrito, ti servirà quella copia per accedere ai dati o ripristinarli.</string>
 </resources>

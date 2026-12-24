@@ -643,6 +643,9 @@ Sila lakukan salah satu:
   <data name="Password_Help" xml:space="preserve">
     <value>Panjang minimum kata laluan yang disyorkan ialah 50 aksara atau lebih.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Salin kata laluan ini dan simpan di tempat lain. Jika peranti ini rosak atau hilang, anda memerlukan salinan itu untuk mengakses atau memulihkan data anda.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Guna</value>
   </data>

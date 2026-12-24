@@ -1757,6 +1757,15 @@ namespace BUtil.Core.Localization {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Copy this password and save it somewhere else. If this device fails or is lost, you will need that copy to access or restore your data..
+        /// </summary>
+        public static string Password_SaveCopy_Help {
+            get {
+                return ResourceManager.GetString("Password_SaveCopy_Help", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Use.
         /// </summary>
         public static string Password_Use {

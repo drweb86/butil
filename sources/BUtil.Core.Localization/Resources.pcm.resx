@@ -640,6 +640,9 @@ Abeg do one of dese:
   <data name="Password_Help" xml:space="preserve">
     <value>Recommended minimum password length na 50 characters and more.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Copy dis password and save am for another place. If dis device spoil or lost, you go need dat copy to access or restore your data.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Use</value>
   </data>

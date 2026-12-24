@@ -81,6 +81,8 @@
     <string name="incremental_help">増分バックアップは、前回の実行以降に変わったファイルをすべて残します。保管先はアプリが管理します。ほかの用途に使わず、タスク間で共有しないでください。</string>
     <string name="incremental_storage_help">バックアップの版を保存する専用の保管先を指定します。</string>
     <string name="field_password">パスワード:</string>
+    <string name="button_copy">コピー</string>
+    <string name="password_save_copy_help">このパスワードをコピーして別の場所に保存してください。このデバイスが故障または紛失した場合、データへのアクセスや復元にそのコピーが必要になります。</string>
     <string name="field_exclude">ファイル除外パターン:</string>
     <string name="exclude_help">1 行に 1 つのパターンです。bin のような名前はそのフォルダーをスキップします。*.tmp は一致するファイルをスキップします。</string>
     <string name="source_folders">バックアップするフォルダー:</string>

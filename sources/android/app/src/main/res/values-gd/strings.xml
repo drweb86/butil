@@ -85,6 +85,8 @@
     <string name="incremental_help">Cumaidh lethbhreac-glèidhidh mean air mhean gach faidhle a dh\'atharraich on ruith mu dheireadh. Stiùiridh an aplacaid an stòras: na cleachd e airson rud sam bith eile agus na co-roinn e eadar obraichean.</string>
     <string name="incremental_storage_help">Sònraich stòras fa leth far an tèid tionndaidhean an lethbhreac-glèidhidh a chumail.</string>
     <string name="field_password">Facal-faire:</string>
+    <string name="button_copy">Dèan lethbhreac</string>
+    <string name="password_save_copy_help">Dèan lethbhreac den fhacal-faire seo agus glèidh e an àite eile. Ma dh’fhailicheas an t-uidheam seo no ma thèid a chall, bidh feum agad air an lethbhreac sin gus faighinn chun an dàta agad no a thoirt air ais.</string>
     <string name="field_exclude">Pàtran às-dùnadh faidhle:</string>
     <string name="exclude_help">Aon phàtran gach loidhne. Leigidh ainm mar bin seachad air a\' phasgan sin. Leigidh *.tmp seachad air faidhlichean a tha a\' freagairt.</string>
     <string name="source_folders">Pasganan ri lethbhreac-glèidhidh:</string>

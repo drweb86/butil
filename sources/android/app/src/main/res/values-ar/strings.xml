@@ -83,6 +83,8 @@
     <string name="incremental_help">تحتفظ النسخة التزايدية بكل ملف تغيّر منذ التشغيل السابق. يدير التطبيق التخزين، فلا تستخدمه لشيء آخر ولا تشاركه بين المهام.</string>
     <string name="incremental_storage_help">حدد تخزينًا خاصًا تُحفظ فيه إصدارات النسخة الاحتياطية.</string>
     <string name="field_password">كلمة المرور:</string>
+    <string name="button_copy">نسخ</string>
+    <string name="password_save_copy_help">انسخ كلمة المرور هذه واحفظها في مكان آخر. إذا تعطل هذا الجهاز أو فُقد، فستحتاج إلى تلك النسخة للوصول إلى بياناتك أو استعادتها.</string>
     <string name="field_exclude">نمط استثناء الملف:</string>
     <string name="exclude_help">نمط واحد في كل سطر. اسم مثل bin يتخطى ذلك المجلد. *.tmp يتخطى الملفات المطابقة.</string>
     <string name="source_folders">مجلدات النسخ الاحتياطي:</string>

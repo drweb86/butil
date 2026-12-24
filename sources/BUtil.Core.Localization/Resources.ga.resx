@@ -643,6 +643,9 @@ Le do thoil ceachtar:
   <data name="Password_Help" xml:space="preserve">
     <value>Is é an t-íosfhad pasfhocail a mholtar ná 50 carachtar agus níos mó.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Cóipeáil an pasfhocal seo agus sábháil in áit eile é. Má theipeann ar an ngléas seo nó má chailltear é, beidh an chóip sin uait chun do chuid sonraí a rochtain nó a aischur.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Úsáid</value>
   </data>

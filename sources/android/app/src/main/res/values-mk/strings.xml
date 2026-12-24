@@ -85,6 +85,8 @@
     <string name="incremental_help">Постапната копија ја чува секоја датотека изменета од претходното пуштање. Складот го управува апликацијата: не го користете за друго и не го делете меѓу задачи.</string>
     <string name="incremental_storage_help">Наведете одделен склад каде што се чуваат верзиите на копијата.</string>
     <string name="field_password">Лозинка:</string>
+    <string name="button_copy">Копирај</string>
+    <string name="password_save_copy_help">Копирајте ја оваа лозинка и зачувајте ја на друго место. Ако овој уред откаже или се изгуби, ќе ви треба таа копија за да пристапите до податоците или да ги вратите.</string>
     <string name="field_exclude">Шаблон за исклучување датотеки:</string>
     <string name="exclude_help">Еден образец по ред. Име како bin ја прескокнува таа папка. *.tmp ги прескокнува соодветните датотеки.</string>
     <string name="source_folders">Папки за резервна копија:</string>

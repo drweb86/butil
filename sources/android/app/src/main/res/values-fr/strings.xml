@@ -81,6 +81,8 @@
     <string name="incremental_help">La sauvegarde incrémentielle conserve chaque fichier modifié depuis l\'exécution précédente. L\'application gère le stockage : ne l\'utilisez pour rien d\'autre et ne le partagez pas entre les tâches.</string>
     <string name="incremental_storage_help">Indiquez un stockage réservé où les versions de sauvegarde seront enregistrées.</string>
     <string name="field_password">Mot de passe :</string>
+    <string name="button_copy">Copier</string>
+    <string name="password_save_copy_help">Copiez ce mot de passe et enregistrez-le ailleurs. Si cet appareil tombe en panne ou est perdu, vous aurez besoin de cette copie pour accéder à vos données ou les restaurer.</string>
     <string name="field_exclude">Modèle d\'exclusion de fichier :</string>
     <string name="exclude_help">Un motif par ligne. Un nom comme bin ignore ce dossier. *.tmp ignore les fichiers correspondants.</string>
     <string name="source_folders">Dossiers à sauvegarder :</string>

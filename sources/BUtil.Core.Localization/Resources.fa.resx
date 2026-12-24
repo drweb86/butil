@@ -644,6 +644,9 @@
   <data name="Password_Help" xml:space="preserve">
     <value>حداقل طول رمز عبور پیشنهادی 50 نویسه یا بیشتر است.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>این رمز عبور را کپی کنید و در جای دیگری ذخیره کنید. اگر این دستگاه خراب شود یا گم شود، برای دسترسی به داده‌ها یا بازیابی آن‌ها به آن نسخه نیاز خواهید داشت.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>استفاده</value>
   </data>

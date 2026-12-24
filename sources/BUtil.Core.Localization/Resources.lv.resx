@@ -643,6 +643,9 @@ Lūdzu, izvēlieties vienu no opcijām:
   <data name="Password_Help" xml:space="preserve">
     <value>Ieteicamais minimālais paroles garums ir 50 rakstzīmes vai vairāk.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Nokopējiet šo paroli un saglabājiet to citur. Ja šī ierīce sabojāsies vai tiks pazaudēta, šī kopija būs nepieciešama, lai piekļūtu datiem vai tos atjaunotu.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Izmantot</value>
   </data>

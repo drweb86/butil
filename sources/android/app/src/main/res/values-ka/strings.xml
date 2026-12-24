@@ -85,6 +85,8 @@
     <string name="incremental_help">ნამატი სარეზერვო ასლი ინახავს ყოველ ფაილს, რომელიც შეიცვალა წინა გაშვების შემდეგ. საცავს აპი მართავს: სხვა საქმისთვის ნუ გამოიყენებთ და დავალებებს შორის ნუ გააზიარებთ.</string>
     <string name="incremental_storage_help">მიუთითეთ ცალკე საცავი, სადაც შეინახება სარეზერვო ვერსიები.</string>
     <string name="field_password">პაროლი:</string>
+    <string name="button_copy">კოპირება</string>
+    <string name="password_save_copy_help">დააკოპირეთ ეს პაროლი და შეინახეთ სხვაგან. თუ ეს მოწყობილობა გაფუჭდება ან დაიკარგება, მონაცემებზე წვდომისთვის ან მათ აღსადგენად დაგჭირდებათ ეს ასლი.</string>
     <string name="field_exclude">ფაილის გამორიცხვის ნიმუში:</string>
     <string name="exclude_help">თითო ხაზზე ერთი ნიმუში. bin-ის მსგავსი სახელი გამოტოვებს იმ საქაღალდეს. *.tmp გამოტოვებს შესაბამის ფაილებს.</string>
     <string name="source_folders">სარეზერვო საქაღალდეები:</string>

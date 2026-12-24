@@ -643,6 +643,9 @@ Weg entweder:
   <data name="Password_Help" xml:space="preserve">
     <value>Recommandéiert Minimum Passwuert Längt ass 50 Zeechen a méi.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Kopéiert dëst Passwuert a späichert et soss engzwousch. Wann dëst Apparat futti geet oder verluer geet, braucht Dir déi Kopie fir op Är Donnéeën zouzegräifen oder se ze restauréieren.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Benotzt</value>
   </data>

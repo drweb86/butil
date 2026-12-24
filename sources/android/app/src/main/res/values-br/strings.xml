@@ -87,4 +87,6 @@
     <string name="help_schedule">Steuñv</string>
     <string name="help_privacy">Ar gerioù-kuzh a enrollit a vez enrineget war an trevnad. Kont ebet, bruderezh ebet ha telemetriezh ebet.</string>
     <string name="help_more">Ma ne respont ket ar bajenn-mañ d\'ho koulenn, ez eus war bajenn ar raktres ar mammenn hag ar roll kudennnoù.</string>
+    <string name="button_copy">Eilañ</string>
+    <string name="password_save_copy_help">Eilit ar ger-tremen-mañ ha miririt anezhañ en ul lec\'h all. Ma c\'hwit an trevnad-mañ pe ma vez kollet, ho po ezhomm eus an eiladenn-se evit mont d\'ho roadennoù pe o assenziñ.</string>
 </resources>

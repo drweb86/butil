@@ -643,6 +643,9 @@
   <data name="Password_Help" xml:space="preserve">
     <value>Το συνιστώμενο ελάχιστο μήκος κωδικού πρόσβασης είναι 50 χαρακτήρες και άνω.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Αντιγράψτε αυτόν τον κωδικό πρόσβασης και αποθηκεύστε τον αλλού. Αν αυτή η συσκευή χαλάσει ή χαθεί, θα χρειαστείτε αυτό το αντίγραφο για να αποκτήσετε πρόσβαση στα δεδομένα σας ή να τα επαναφέρετε.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Χρήση</value>
   </data>

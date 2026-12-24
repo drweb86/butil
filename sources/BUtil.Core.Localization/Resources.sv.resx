@@ -643,6 +643,9 @@ Vänligen välj:
   <data name="Password_Help" xml:space="preserve">
     <value>Rekommenderad minsta lösenordslängd är 50 tecken eller mer.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Kopiera det här lösenordet och spara det någon annanstans. Om den här enheten går sönder eller försvinner behöver du den kopian för att komma åt eller återställa dina data.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Använd</value>
   </data>

@@ -643,6 +643,9 @@
   <data name="Password_Help" xml:space="preserve">
     <value>Գաղտնաբառի առաջարկվող նվազագույն երկարությունը 50 նիշ և ավելի է:</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Պատճենեք այս գաղտնաբառը և պահեք այն այլ տեղում։ Եթե այս սարքը խափանվի կամ կորի, ձեզ կպահանջվի այդ պատճենը՝ տվյալներին մուտք գործելու կամ դրանք վերականգնելու համար։</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Օգտագործեք</value>
   </data>

@@ -643,6 +643,9 @@ Por favor:
   <data name="Password_Help" xml:space="preserve">
     <value>A lonxitude mínima recomendada do contrasinal é de 50 caracteres e máis.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Copie este contrasinal e gárdeo noutro lugar. Se este dispositivo falla ou se perde, precisará desa copia para acceder aos seus datos ou restauralos.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Use</value>
   </data>

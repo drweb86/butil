@@ -640,6 +640,9 @@ Lütfen şunlardan birini yapın:
   <data name="Password_Help" xml:space="preserve">
     <value>Önerilen minimum şifre uzunluğu 50 karakter ve üzeridir.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Bu şifreyi kopyalayın ve başka bir yere kaydedin. Bu cihaz arızalanırsa veya kaybolursa, verilerinize erişmek veya onları geri yüklemek için o kopyaya ihtiyacınız olacak.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Kullan</value>
   </data>

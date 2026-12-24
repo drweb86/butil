@@ -83,6 +83,8 @@
     <string name="incremental_help">वृद्धिशील बैकअप पिछली बार के बाद बदली हर फ़ाइल रखता है। भंडार ऐप संभालता है: उसे किसी और काम में न लगाएँ और कार्यों के बीच साझा न करें।</string>
     <string name="incremental_storage_help">एक अलग भंडार बताएँ जहाँ बैकअप के संस्करण रखे जाएँगे।</string>
     <string name="field_password">पासवर्ड:</string>
+    <string name="button_copy">अनुलिपि</string>
+    <string name="password_save_copy_help">इस पासवर्ड को कॉपी करें और कहीं और सहेजें। यदि यह डिवाइस खराब हो जाए या खो जाए, तो अपने डेटा तक पहुँचने या उसे पुनर्स्थापित करने के लिए आपको उस प्रति की आवश्यकता होगी।</string>
     <string name="field_exclude">फ़ाइल छूट पैटर्न:</string>
     <string name="exclude_help">हर पंक्ति में एक पैटर्न। bin जैसा नाम उस फ़ोल्डर को छोड़ता है। *.tmp मेल खाती फ़ाइलें छोड़ता है।</string>
     <string name="source_folders">जिन फ़ोल्डरों का बैकअप लेना है:</string>

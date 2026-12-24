@@ -643,6 +643,9 @@ Proszę:
   <data name="Password_Help" xml:space="preserve">
     <value>Zalecana minimalna długość hasła to 50 znaków lub więcej.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Skopiuj to hasło i zapisz je w innym miejscu. Jeśli to urządzenie ulegnie awarii lub zostanie zgubione, ta kopia będzie potrzebna, aby uzyskać dostęp do danych lub je przywrócić.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Użyj</value>
   </data>

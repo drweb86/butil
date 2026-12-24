@@ -85,6 +85,8 @@
     <string name="incremental_help">Postopna kopija ohrani vsako datoteko, spremenjeno od prejšnjega zagona. Shrambo upravlja aplikacija: ne uporabljajte je za nič drugega in je ne delite med opravili.</string>
     <string name="incremental_storage_help">Navedite ločeno shrambo, kamor se shranijo različice kopije.</string>
     <string name="field_password">Geslo:</string>
+    <string name="button_copy">Kopiraj</string>
+    <string name="password_save_copy_help">Kopirajte to geslo in ga shranite drugam. Če ta naprava odpove ali se izgubi, boste to kopijo potrebovali za dostop do podatkov ali njihovo obnovitev.</string>
     <string name="field_exclude">Vzorec za izključitev datotek:</string>
     <string name="exclude_help">En vzorec na vrstico. Ime, kot je bin, preskoči to mapo. *.tmp preskoči ujemajoče se datoteke.</string>
     <string name="source_folders">Mape za varnostno kopijo:</string>

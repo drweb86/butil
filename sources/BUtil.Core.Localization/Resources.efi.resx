@@ -640,6 +640,9 @@ Please either:
   <data name="Password_Help" xml:space="preserve">
     <value>Recommended minimum password length is 50 characters and more.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Copy password emi ndien nim enye ke ebiet enwen. Edieke defais emi ama okụñọde midighe osop, afo eyeyem copy oro man okụt midighe ndikut data fo.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Use</value>
   </data>

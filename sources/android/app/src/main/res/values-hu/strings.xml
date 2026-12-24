@@ -82,6 +82,8 @@
     <string name="incremental_help">A növekményes mentés megőrzi az előző futás óta megváltozott minden fájlt. A tárolót az alkalmazás kezeli: ne használja másra, és ne ossza meg feladatok között.</string>
     <string name="incremental_storage_help">Adjon meg egy külön tárolót, ahová a mentés verziói kerülnek.</string>
     <string name="field_password">Jelszó:</string>
+    <string name="button_copy">Másolás</string>
+    <string name="password_save_copy_help">Másolja ki ezt a jelszót, és mentse el máshová. Ha ez az eszköz meghibásodik vagy elveszik, erre a másolatra lesz szüksége az adatok eléréséhez vagy visszaállításához.</string>
     <string name="field_exclude">Fájl kizárási minta:</string>
     <string name="exclude_help">Soronként egy minta. A bin-hez hasonló név kihagyja azt a mappát. A *.tmp kihagyja az illeszkedő fájlokat.</string>
     <string name="source_folders">Mentendő mappák:</string>

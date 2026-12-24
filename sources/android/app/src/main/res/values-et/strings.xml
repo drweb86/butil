@@ -85,6 +85,8 @@
     <string name="incremental_help">Juurdekasvav varukoopia säilitab iga faili, mis on eelmise käivituse järel muutunud. Hoidlat haldab rakendus: ära kasuta seda millekski muuks ega jaga seda toimingute vahel.</string>
     <string name="incremental_storage_help">Määra eraldi hoidla, kuhu varukoopia versioonid salvestatakse.</string>
     <string name="field_password">Parool:</string>
+    <string name="button_copy">Kopeeri</string>
+    <string name="password_save_copy_help">Kopeerige see parool ja salvestage see mujale. Kui see seade läheb rikki või kaob, vajate seda koopiat andmetele juurdepääsuks või nende taastamiseks.</string>
     <string name="field_exclude">Faili välistusmuster:</string>
     <string name="exclude_help">Üks muster rea kohta. Nimi nagu bin jätab selle kausta vahele. *.tmp jätab vastavad failid vahele.</string>
     <string name="source_folders">Varundatavad kaustad:</string>

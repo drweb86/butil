@@ -82,6 +82,8 @@
     <string name="incremental_help">增量備份會保留自上一次執行之後有改動嘅每個檔案。儲存位置由應用程式管理，唔好挪作他用，亦唔好喺工作之間共用。</string>
     <string name="incremental_storage_help">指定一個專用儲存位置，用嚟保存備份版本。</string>
     <string name="field_password">密碼：</string>
+    <string name="button_copy">複製</string>
+    <string name="password_save_copy_help">請複製呢個密碼，並儲存喺其他地方。如果呢部裝置壞咗或者唔見咗，你會需要嗰份副本先可以存取或者還原資料。</string>
     <string name="field_exclude">文件排除模式：</string>
     <string name="exclude_help">每一行一個模式。bin 呢類名稱會跳過嗰個資料夾。*.tmp 會跳過相符嘅檔案。</string>
     <string name="source_folders">要備份嘅資料夾：</string>

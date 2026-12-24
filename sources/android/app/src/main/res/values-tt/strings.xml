@@ -87,6 +87,8 @@
     <string name="incremental_help">Арттырылган саклау алдагы эшләтүдән соң үзгәргән һәр файлны саклый. Саклагычны кушымта идарә итә: аны башка эшкә кулланмагыз һәм бурычлар арасында бүлешмәгез.</string>
     <string name="incremental_storage_help">Саклау версияләре сакланачак аерым саклагыч күрсәтегез.</string>
     <string name="field_password">Серсүз:</string>
+    <string name="button_copy">Күчермә</string>
+    <string name="password_save_copy_help">Бу серсүзне күчереп алыгыз һәм башка урында саклагыз. Әгәр бу җайланма ватылса яки югалса, мәгълүматларга керү яки аларны торгызу өчен шул күчермә кирәк булачак.</string>
     <string name="field_exclude">Файл үрнәкне чыгармый:</string>
     <string name="exclude_help">Һәр юлда бер үрнәк. bin кебек исем шул папканы калдыра. *.tmp туры килгән файлларны калдыра.</string>
     <string name="source_folders">Сакланачак папкалар:</string>

@@ -640,6 +640,9 @@
   <data name="Password_Help" xml:space="preserve">
     <value>सिफारिश केलेली किमान पारणांक लांबी 50 वर्णे आणि त्यापेक्षा जास्त आहे.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>हा पारणांक कॉपी करा आणि इतरत्र जतन करा. हे डिव्हाइस निकामी झाले किंवा हरवले, तर तुमच्या डेटामध्ये प्रवेश करण्यासाठी किंवा तो पुनर्संचयित करण्यासाठी त्या प्रतीची आवश्यकता असेल.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>वापर करा</value>
   </data>

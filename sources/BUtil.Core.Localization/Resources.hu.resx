@@ -643,6 +643,9 @@ Kérjük, válasszon:
   <data name="Password_Help" xml:space="preserve">
     <value>Az ajánlott minimális jelszóhossz 50 karakter vagy több.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Másolja ki ezt a jelszót, és mentse el máshová. Ha ez az eszköz meghibásodik vagy elveszik, erre a másolatra lesz szüksége az adatok eléréséhez vagy visszaállításához.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Használat</value>
   </data>

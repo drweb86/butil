@@ -643,6 +643,9 @@ Vă rugăm să:
   <data name="Password_Help" xml:space="preserve">
     <value>Lungimea minimă recomandată a parolei este de 50 de caractere sau mai mult.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Copiați această parolă și salvați-o în altă parte. Dacă acest dispozitiv se defectează sau se pierde, veți avea nevoie de acea copie pentru a accesa sau a restaura datele.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Utilizare</value>
   </data>

@@ -82,6 +82,8 @@
     <string name="incremental_help">Eng inkrementell Sécherung behält all Fichier, deen zanter der leschter Ausféierung geännert gouf. D\'App verwalt d\'Lager: benotzt et fir näischt anescht a deelt et net tëscht Aufgaben.</string>
     <string name="incremental_storage_help">Gitt e reservéiert Lager un, wou d\'Versioune vun der Sécherung gespäichert ginn.</string>
     <string name="field_password">Passwuert:</string>
+    <string name="button_copy">Kopie</string>
+    <string name="password_save_copy_help">Kopéiert dëst Passwuert a späichert et soss engzwousch. Wann dëst Apparat futti geet oder verluer geet, braucht Dir déi Kopie fir op Är Donnéeën zouzegräifen oder se ze restauréieren.</string>
     <string name="field_exclude">Datei ausgeschloss Muster:</string>
     <string name="exclude_help">Ee Muster pro Zeil. En Numm wéi bin iwwerspréngt deen Dossier. *.tmp iwwerspréngt passend Fichieren.</string>
     <string name="source_folders">Dossieren fir d\'Sécherung:</string>

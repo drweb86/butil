@@ -87,6 +87,8 @@
     <string name="incremental_help">Pliiĝa sekurkopio gardas ĉiun dosieron ŝanĝitan ekde la antaŭa lanĉo. La aplikaĵo administras la konservejon: ne uzu ĝin por io alia kaj ne kunhavu ĝin inter taskoj.</string>
     <string name="incremental_storage_help">Indiku apartan konservejon, kie la versioj de la sekurkopio estos gardataj.</string>
     <string name="field_password">Pasvorto:</string>
+    <string name="button_copy">Kopiu</string>
+    <string name="password_save_copy_help">Kopiu ĉi tiun pasvorton kaj konservu ĝin aliloke. Se ĉi tiu aparato paneos aŭ perdiĝos, vi bezonos tiun kopion por aliri aŭ restaŭri viajn datumojn.</string>
     <string name="field_exclude">Dosiera ekskluda ŝablono:</string>
     <string name="exclude_help">Unu ŝablono en linio. Nomo kiel bin preterlasas tiun dosierujon. *.tmp preterlasas kongruajn dosierojn.</string>
     <string name="source_folders">Dosierujoj por sekurkopii:</string>

@@ -646,6 +646,9 @@ Sceglie una delle seguenti opzioni:
   <data name="Password_Help" xml:space="preserve">
     <value>La lunghezza minima consigliata della password è di 50 caratteri e oltre.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Copia questa password e salvala altrove. Se questo dispositivo si guasta o viene smarrito, ti servirà quella copia per accedere ai dati o ripristinarli.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Use</value>
   </data>

@@ -642,6 +642,9 @@
   <data name="Password_Help" xml:space="preserve">
     <value>推荐的最小密码长度为50个字符或更多。</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>请复制此密码并保存在其他地方。如果此设备损坏或丢失，您将需要该副本来访问或恢复数据。</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>使用</value>
   </data>

@@ -643,6 +643,9 @@ Prosím vyberte jednu z možností:
   <data name="Password_Help" xml:space="preserve">
     <value>Odporúčaná minimálna dĺžka hesla je 50 znakov a viac.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Skopírujte toto heslo a uložte ho inde. Ak toto zariadenie zlyhá alebo sa stratí, budete túto kópiu potrebovať na prístup k údajom alebo ich obnovenie.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Použiť</value>
   </data>

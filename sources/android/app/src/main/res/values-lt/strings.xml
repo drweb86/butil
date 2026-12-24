@@ -85,6 +85,8 @@
     <string name="incremental_help">Prieaugio kopija saugo kiekvieną failą, pakeistą nuo ankstesnio paleidimo. Saugyklą tvarko programa: nenaudokite jos kam nors kitam ir nedalinkite jos tarp užduočių.</string>
     <string name="incremental_storage_help">Nurodykite atskirą saugyklą, kurioje bus laikomos kopijos versijos.</string>
     <string name="field_password">Slaptažodis:</string>
+    <string name="button_copy">Kopijuoti</string>
+    <string name="password_save_copy_help">Nukopijuokite šį slaptažodį ir išsaugokite jį kitur. Jei šis įrenginys suges arba bus pamestas, tos kopijos prireiks norint pasiekti arba atkurti duomenis.</string>
     <string name="field_exclude">Failų išskyrimo šablonas:</string>
     <string name="exclude_help">Viena šablonas eilutėje. Vardas, pavyzdžiui bin, praleidžia tą aplanką. *.tmp praleidžia atitinkančius failus.</string>
     <string name="source_folders">Aplankai atsarginei kopijai:</string>

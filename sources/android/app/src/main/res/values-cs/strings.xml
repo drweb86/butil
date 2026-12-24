@@ -81,6 +81,8 @@
     <string name="incremental_help">Přírůstková záloha uchovává každý soubor změněný od minulého běhu. Úložiště spravuje aplikace, proto ho nepoužívejte k ničemu jinému a nesdílejte ho mezi úlohami.</string>
     <string name="incremental_storage_help">Zadejte samostatné úložiště, kam se budou ukládat verze záloh.</string>
     <string name="field_password">Heslo:</string>
+    <string name="button_copy">Kopírovat</string>
+    <string name="password_save_copy_help">Zkopírujte toto heslo a uložte ho jinam. Pokud toto zařízení selže nebo se ztratí, budete tuto kopii potřebovat pro přístup k datům nebo jejich obnovení.</string>
     <string name="field_exclude">Vzor pro vyloučení souborů:</string>
     <string name="exclude_help">Jeden vzor na řádek. Jméno jako bin tuto složku přeskočí. *.tmp přeskočí odpovídající soubory.</string>
     <string name="source_folders">Složky k zálohování:</string>

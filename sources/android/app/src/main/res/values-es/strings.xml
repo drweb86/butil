@@ -82,6 +82,8 @@
     <string name="incremental_help">La copia incremental conserva cada archivo cambiado desde la ejecución anterior. La aplicación administra el almacenamiento: no lo use para otra cosa ni lo comparta entre tareas.</string>
     <string name="incremental_storage_help">Indique un almacenamiento propio donde se guardarán las versiones de la copia.</string>
     <string name="field_password">Contraseña:</string>
+    <string name="button_copy">Copiar</string>
+    <string name="password_save_copy_help">Copie esta contraseña y guárdela en otro lugar. Si este dispositivo falla o se pierde, necesitará esa copia para acceder a sus datos o restaurarlos.</string>
     <string name="field_exclude">Patrón de exclusión de archivos:</string>
     <string name="exclude_help">Un patrón por línea. Un nombre como bin omite esa carpeta. *.tmp omite los archivos que coinciden.</string>
     <string name="source_folders">Carpetas de las que hacer copia:</string>

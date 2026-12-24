@@ -640,6 +640,9 @@ Veuillez :
   <data name="Password_Help" xml:space="preserve">
     <value>La longueur minimale recommandée pour le mot de passe est de 50 caractères ou plus.</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>Copiez ce mot de passe et enregistrez-le ailleurs. Si cet appareil tombe en panne ou est perdu, vous aurez besoin de cette copie pour accéder à vos données ou les restaurer.</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>Utiliser</value>
   </data>

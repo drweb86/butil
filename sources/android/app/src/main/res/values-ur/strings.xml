@@ -83,6 +83,8 @@
     <string name="incremental_help">بڑھوتری بیک اپ پچھلی بار کے بعد بدلی ہر فائل رکھتا ہے۔ ذخیرہ ایپ سنبھالتا ہے: اسے کسی اور کام میں نہ لائیں اور کاموں کے درمیان بانٹیں نہیں۔</string>
     <string name="incremental_storage_help">ایک الگ ذخیرہ بتائیں جہاں بیک اپ کے ورژن رکھے جائیں۔</string>
     <string name="field_password">پاس ورڈ:</string>
+    <string name="button_copy">کاپی کریں</string>
+    <string name="password_save_copy_help">اس پاس ورڈ کو کاپی کریں اور کہیں اور محفوظ کریں۔ اگر یہ آلہ خراب ہو جائے یا گم ہو جائے تو اپنے ڈیٹا تک رسائی یا اسے بحال کرنے کے لیے آپ کو اس نقل کی ضرورت ہوگی۔</string>
     <string name="field_exclude">فائل خارج کرنے کا پیٹرن:</string>
     <string name="exclude_help">ہر سطر میں ایک نمونہ۔ bin جیسا نام اس فولڈر کو چھوڑتا ہے۔ *.tmp مماثل فائلیں چھوڑتا ہے۔</string>
     <string name="source_folders">جن فولڈروں کا بیک اپ لینا ہے:</string>

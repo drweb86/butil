@@ -643,6 +643,9 @@
   <data name="Password_Help" xml:space="preserve">
     <value>ความยาวรหัสผ่านขั้นต่ำที่แนะนำคือ 50 ตัวอักษรขึ้นไป</value>
   </data>
+  <data name="Password_SaveCopy_Help" xml:space="preserve">
+    <value>คัดลอกรหัสผ่านนี้และบันทึกไว้ที่อื่น หากอุปกรณ์นี้เสียหรือสูญหาย คุณจะต้องใช้สำเนานั้นเพื่อเข้าถึงหรือกู้คืนข้อมูลของคุณ</value>
+  </data>
   <data name="Password_Use" xml:space="preserve">
     <value>ใช้</value>
   </data>

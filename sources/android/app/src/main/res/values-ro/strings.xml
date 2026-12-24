@@ -80,6 +80,8 @@
     <string name="incremental_help">Copia incrementală păstrează fiecare fișier schimbat de la rularea anterioară. Aplicația gestionează spațiul: nu îl folosiți pentru altceva și nu îl împărțiți între sarcini.</string>
     <string name="incremental_storage_help">Indicați un spațiu propriu unde se salvează versiunile copiei.</string>
     <string name="field_password">Parolă:</string>
+    <string name="button_copy">Copiere</string>
+    <string name="password_save_copy_help">Copiați această parolă și salvați-o în altă parte. Dacă acest dispozitiv se defectează sau se pierde, veți avea nevoie de acea copie pentru a accesa sau a restaura datele.</string>
     <string name="field_exclude">Model de excludere fișiere:</string>
     <string name="exclude_help">Un tipar pe linie. Un nume ca bin omite dosarul acela. *.tmp omite fișierele potrivite.</string>
     <string name="source_folders">Dosare de copiat:</string>
