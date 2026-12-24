@@ -10,6 +10,7 @@ permissions:
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+  RELEASE_TAG: ${{ github.event.release.tag_name }}
 
 jobs:
   build-linux:
@@ -57,7 +58,7 @@ jobs:
             echo "No Linux packages found"
             exit 1
           fi
-          gh release upload "${{ github.event.release.tag_name }}" "${files[@]}" --clobber
+          gh release upload "$RELEASE_TAG" "${files[@]}" --clobber
 
   build-windows:
     runs-on: windows-latest
@@ -80,13 +81,14 @@ jobs:
         run: |
           $version = (Get-Content "CHANGELOG.md" -First 1).Substring(2)
           echo "version=$version" >> $env:GITHUB_OUTPUT
+          echo "VERSION=$version" >> $env:GITHUB_ENV
           echo "Version: $version"
 
       - name: Publish win-x64
         shell: pwsh
         working-directory: sources
         run: |
-          $v = "${{ steps.version.outputs.version }}"
+          $v = $env:VERSION
           dotnet publish "/p:InformationalVersion=$v" "/p:VersionPrefix=$v" "/p:Version=$v" "/p:AssemblyVersion=$v" `
             "--runtime=win-x64" -c Release "/p:PublishDir=../../Output/publish/x64" `
             /p:PublishReadyToRun=false /p:RunAnalyzersDuringBuild=False --self-contained true --property WarningLevel=0
@@ -96,7 +98,7 @@ jobs:
         shell: pwsh
         working-directory: sources
         run: |
-          $v = "${{ steps.version.outputs.version }}"
+          $v = $env:VERSION
           dotnet publish "/p:InformationalVersion=$v" "/p:VersionPrefix=$v" "/p:Version=$v" "/p:AssemblyVersion=$v" `
             "--runtime=win-arm64" -c Release "/p:PublishDir=../../Output/publish/arm64" `
             /p:PublishReadyToRun=false /p:RunAnalyzersDuringBuild=False --self-contained true --property WarningLevel=0
@@ -106,7 +108,7 @@ jobs:
         shell: pwsh
         run: |
           $ErrorActionPreference = "Stop"
-          $v = "${{ steps.version.outputs.version }}"
+          $v = $env:VERSION
           & ".\scripts\pack-msix.ps1" -Version $v
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
@@ -135,7 +137,7 @@ jobs:
         shell: pwsh
         working-directory: sources
         run: |
-          $v = "${{ steps.version.outputs.version }}"
+          $v = $env:VERSION
           & "C:\Program Files (x86)\NSIS\Bin\makensis.exe" "/DPRODUCT_VERSION=$v" "setup.nsi"
           if ($LASTEXITCODE -ne 0) { exit 1 }
 
@@ -143,7 +145,7 @@ jobs:
         id: hash
         shell: pwsh
         run: |
-          $v = "${{ steps.version.outputs.version }}"
+          $v = $env:VERSION
           $hash = (Get-FileHash -Path "Output\butil_${v}_windows_setup.exe" -Algorithm SHA256).Hash
           echo "hash=$hash" >> $env:GITHUB_OUTPUT
           echo "Installer SHA256: $hash"
@@ -151,7 +153,7 @@ jobs:
       - name: Pack 7z archive
         shell: pwsh
         run: |
-          $v = "${{ steps.version.outputs.version }}"
+          $v = $env:VERSION
           Push-Location "Output\publish"
           & "C:\Program Files\7-Zip\7z.exe" a -y "..\butil_${v}_windows_archive.7z" * -mx9 -t7z -m0=lzma2 -ms=on -sccUTF-8 -ssw
           if ($LASTEXITCODE -ne 0) { exit 1 }
@@ -176,11 +178,11 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          $v = "${{ steps.version.outputs.version }}"
-          gh release upload "${{ github.event.release.tag_name }}" "Output\butil_${v}_windows_setup.exe" --clobber
-          gh release upload "${{ github.event.release.tag_name }}" "Output\butil_${v}_windows_archive.7z" --clobber
+          $v = $env:VERSION
+          gh release upload "$env:RELEASE_TAG" "Output\butil_${v}_windows_setup.exe" --clobber
+          gh release upload "$env:RELEASE_TAG" "Output\butil_${v}_windows_archive.7z" --clobber
           Get-ChildItem "Output\butil_${v}_windows_*.msix" | ForEach-Object {
-            gh release upload "${{ github.event.release.tag_name }}" $_.FullName --clobber
+            gh release upload "$env:RELEASE_TAG" $_.FullName --clobber
           }
 
   build-android:
@@ -209,6 +211,7 @@ jobs:
           sdkmanager --install "platforms;android-37.2" "build-tools;36.0.0"
 
       - name: Prepare Android signing key
+        id: signing
         env:
           ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
@@ -217,6 +220,7 @@ jobs:
         run: |
           if [ -z "${ANDROID_KEYSTORE_BASE64}" ]; then
             echo "ANDROID_KEYSTORE_BASE64 is not set. The standalone APK and the store AABs will be unsigned."
+            echo "signed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           missing=0
@@ -227,23 +231,28 @@ jobs:
             fi
           done
           [ "$missing" -eq 0 ] || exit 1
-          echo "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "${{ github.workspace }}/android-release.keystore"
+          keystore="${RUNNER_TEMP}/android-release.keystore"
+          printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$keystore"
+          chmod 600 "$keystore"
+          echo "signed=true" >> "$GITHUB_OUTPUT"
 
       - name: Get version
         id: version
         run: |
           version=$(head -1 CHANGELOG.md | sed 's/^\xEF\xBB\xBF//' | grep -oE '[0-9]{4}\.[0-9]{2}\.[0-9]{2}' | head -1)
           echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "VERSION=$version" >> "$GITHUB_ENV"
           echo "Version: $version"
 
       - name: Build Android standalone APK and store AABs
         env:
           VERSION: ${{ steps.version.outputs.version }}
-          ANDROID_KEYSTORE_FILE: ${{ github.workspace }}/android-release.keystore
+          ANDROID_KEYSTORE_FILE: ${{ runner.temp }}/android-release.keystore
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
+          trap 'rm -f "$ANDROID_KEYSTORE_FILE"' EXIT
           sed -i 's/\r$//' sources/android/ci-build.sh
           bash sources/android/ci-build.sh
 
@@ -262,17 +271,17 @@ jobs:
         if: github.event_name == 'release'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SIGNED: ${{ steps.signing.outputs.signed }}
         run: |
-          if [ ! -f "${{ github.workspace }}/android-release.keystore" ]; then
+          if [ "$SIGNED" != "true" ]; then
             echo "Unsigned build. Skipping GitHub Release upload."
             exit 0
           fi
-          v="${{ steps.version.outputs.version }}"
-          gh release upload "${{ github.event.release.tag_name }}" "Output/butil_${v}_android.apk" --clobber
-          gh release upload "${{ github.event.release.tag_name }}" "Output/butil_${v}_android_google.aab" --clobber
-          gh release upload "${{ github.event.release.tag_name }}" "Output/butil_${v}_android_rustore.aab" --clobber
-          gh release upload "${{ github.event.release.tag_name }}" "Output/butil_${v}_android_huawei.aab" --clobber
-          gh release upload "${{ github.event.release.tag_name }}" "Output/butil_${v}_android_google.mapping.txt" --clobber
+          gh release upload "$RELEASE_TAG" "Output/butil_${VERSION}_android.apk" --clobber
+          gh release upload "$RELEASE_TAG" "Output/butil_${VERSION}_android_google.aab" --clobber
+          gh release upload "$RELEASE_TAG" "Output/butil_${VERSION}_android_rustore.aab" --clobber
+          gh release upload "$RELEASE_TAG" "Output/butil_${VERSION}_android_huawei.aab" --clobber
+          gh release upload "$RELEASE_TAG" "Output/butil_${VERSION}_android_google.mapping.txt" --clobber
 
   update-apt-repo:
     needs: build-linux
@@ -288,8 +297,10 @@ jobs:
           path: debs
 
       - name: Import GPG key
+        env:
+          DEB_GPG_PRIVATE_KEY: ${{ secrets.DEB_GPG_PRIVATE_KEY }}
         run: |
-          echo "${{ secrets.DEB_GPG_PRIVATE_KEY }}" | gpg --batch --import
+          printf '%s\n' "$DEB_GPG_PRIVATE_KEY" | gpg --batch --import
           GPG_KEY_ID=$(gpg --list-secret-keys --keyid-format long 2>/dev/null \
             | grep "^sec" | head -1 | awk '{print $2}' | cut -d'/' -f2)
           echo "GPG_KEY_ID=$GPG_KEY_ID" >> "$GITHUB_ENV"
@@ -297,6 +308,8 @@ jobs:
           gpgconf --kill gpg-agent
 
       - name: Build APT repository
+        env:
+          DEB_GPG_PASSPHRASE: ${{ secrets.DEB_GPG_PASSPHRASE }}
         run: |
           sudo apt-get update
           sudo apt-get install -y dpkg-dev apt-utils
@@ -326,19 +339,22 @@ jobs:
             -o APT::FTPArchive::Release::Description="BUtil APT Repository" \
             release . > Release
 
-          gpg --batch --yes --pinentry-mode loopback --passphrase "${{ secrets.DEB_GPG_PASSPHRASE }}" --default-key "$GPG_KEY_ID" -abs -o Release.gpg Release
-          gpg --batch --yes --pinentry-mode loopback --passphrase "${{ secrets.DEB_GPG_PASSPHRASE }}" --default-key "$GPG_KEY_ID" --clearsign -o InRelease Release
+          printf '%s\n' "$DEB_GPG_PASSPHRASE" | gpg --batch --yes --pinentry-mode loopback --passphrase-fd 0 --default-key "$GPG_KEY_ID" -abs -o Release.gpg Release
+          printf '%s\n' "$DEB_GPG_PASSPHRASE" | gpg --batch --yes --pinentry-mode loopback --passphrase-fd 0 --default-key "$GPG_KEY_ID" --clearsign -o InRelease Release
           cd ../..
 
       - name: Force-push to gh-pages
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           cd apt-repo
           git init -b gh-pages
-          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          gh auth setup-git
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "APT repo for ${{ github.event.release.tag_name }}"
+          git commit -m "APT repo for ${RELEASE_TAG}"
           git push --force origin gh-pages
 
   update-winget:
@@ -358,9 +374,11 @@ jobs:
         run: dotnet run
 
       - name: Create winget-pkgs branch
+        env:
+          GH_TOKEN: ${{ secrets.WINGET_FORK_PAT }}
+          version: ${{ needs.build-windows.outputs.version }}
+          hash: ${{ needs.build-windows.outputs.installer_hash }}
         run: |
-          version="${{ needs.build-windows.outputs.version }}"
-          hash="${{ needs.build-windows.outputs.installer_hash }}"
           release_date=$(echo "$version" | tr '.' '-')
           current_year=$(date +%Y)
 
@@ -368,9 +386,8 @@ jobs:
           echo "Hash: $hash"
           echo "Release date: $release_date"
 
-          git clone --depth 1 \
-            "https://x-access-token:${{ secrets.WINGET_FORK_PAT }}@github.com/drweb86/winget-pkgs.git" \
-            winget-fork
+          gh auth setup-git
+          git clone --depth 1 "https://github.com/drweb86/winget-pkgs.git" winget-fork
           cd winget-fork
           git checkout -b "butil-${version}"
 
