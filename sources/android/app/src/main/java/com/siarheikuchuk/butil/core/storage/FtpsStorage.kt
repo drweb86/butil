@@ -12,15 +12,19 @@ import java.io.OutputStream
 import java.net.Socket
 import java.net.SocketTimeoutException
 import java.nio.ByteBuffer
+import java.net.IDN
+import java.net.InetAddress
 import java.security.Security
 import java.security.cert.CertificateException
 import java.security.cert.X509Certificate
 import javax.net.ssl.SSLEngine
 import javax.net.ssl.SSLEngineResult
+import javax.net.ssl.SSLSession
 import javax.net.ssl.SSLSocket
 import javax.net.ssl.TrustManagerFactory
 import javax.net.ssl.X509ExtendedTrustManager
 import javax.net.ssl.X509TrustManager
+import javax.security.auth.x500.X500Principal
 
 internal class FtpsStorage(
     private val context: Context,
@@ -186,51 +190,197 @@ internal class FtpsStorage(
     }
 }
 
-private class PinningTrustManager(
+internal class PinningTrustManager(
     private val settings: FtpsSettings,
     private val autodetect: Boolean,
+    private val system: X509TrustManager? = systemTrust(),
 ) : X509ExtendedTrustManager() {
-    private val system = systemTrust()
-
     override fun checkClientTrusted(chain: Array<out X509Certificate>?, authType: String?) = Unit
 
     override fun checkClientTrusted(chain: Array<out X509Certificate>?, authType: String?, socket: Socket?) = Unit
 
     override fun checkClientTrusted(chain: Array<out X509Certificate>?, authType: String?, engine: SSLEngine?) = Unit
 
-    override fun checkServerTrusted(chain: Array<out X509Certificate>?, authType: String?) = check(chain, authType)
+    override fun checkServerTrusted(chain: Array<out X509Certificate>?, authType: String?) =
+        checkFtpsServerCertificate(chain, authType, settings, autodetect, system, session = null)
 
-    override fun checkServerTrusted(chain: Array<out X509Certificate>?, authType: String?, socket: Socket?) = check(chain, authType)
+    override fun checkServerTrusted(chain: Array<out X509Certificate>?, authType: String?, socket: Socket?) =
+        checkFtpsServerCertificate(chain, authType, settings, autodetect, system, sslSession(socket), socket, engine = null)
 
-    override fun checkServerTrusted(chain: Array<out X509Certificate>?, authType: String?, engine: SSLEngine?) = check(chain, authType)
-
-    private fun check(chain: Array<out X509Certificate>?, authType: String?) {
-        val cert = chain?.firstOrNull() ?: throw CertificateException("FTPS server presented no certificate.")
-        val hex = cert.encoded.joinToString("") { "%02X".format(it) }
-        if (trustedBySystem(chain, authType)) return
-        if (settings.trustedCertificate.equals(hex, ignoreCase = true)) return
-        // First sight of this certificate. Remember it for the form, and reject
-        // this attempt. The next connection presents the same hex and is accepted.
-        if (autodetect) settings.trustedCertificate = hex
-        throw CertificateException("FTPS certificate is not trusted.")
-    }
+    override fun checkServerTrusted(chain: Array<out X509Certificate>?, authType: String?, engine: SSLEngine?) =
+        checkFtpsServerCertificate(chain, authType, settings, autodetect, system, sslSession(engine), socket = null, engine)
 
     override fun getAcceptedIssuers(): Array<X509Certificate> = system?.acceptedIssuers ?: emptyArray()
+}
 
-    private fun trustedBySystem(chain: Array<out X509Certificate>, authType: String?): Boolean {
-        return try {
-            system?.checkServerTrusted(chain, authType)
-            system != null
-        } catch (_: CertificateException) {
-            false
+/**
+ * A system-trusted chain is accepted only when the certificate also matches the
+ * configured host. Data sockets often connect to a PASV IP, so the name check
+ * uses [FtpsSettings.host] rather than the socket peer. A pinned DER certificate
+ * is accepted even when the name does not match, which is how a self-signed NAS
+ * certificate is trusted.
+ */
+internal fun checkFtpsServerCertificate(
+    chain: Array<out X509Certificate>?,
+    authType: String?,
+    settings: FtpsSettings,
+    autodetect: Boolean,
+    system: X509TrustManager?,
+    session: SSLSession?,
+    socket: Socket? = null,
+    engine: SSLEngine? = null,
+) {
+    val cert = chain?.firstOrNull() ?: throw CertificateException("FTPS server presented no certificate.")
+    val hex = cert.encoded.joinToString("") { "%02X".format(it) }
+    if (trustedBySystem(system, chain, authType, socket, engine) && ftpsHostnameMatches(settings.host, session)) return
+    if (settings.trustedCertificate.equals(hex, ignoreCase = true)) return
+    // First sight of this certificate. Remember it for the form, and reject
+    // this attempt. The next connection presents the same hex and is accepted.
+    if (autodetect) settings.trustedCertificate = hex
+    throw CertificateException("FTPS certificate is not trusted.")
+}
+
+internal fun ftpsHostnameMatches(host: String, session: SSLSession?): Boolean {
+    if (session == null) return false
+    val trimmed = host.trim().removePrefix("[").removeSuffix("]").trimEnd('.')
+    if (trimmed.isEmpty()) return false
+    val name = if (isIpLiteral(trimmed)) trimmed else try {
+        IDN.toASCII(trimmed)
+    } catch (_: Exception) {
+        return false
+    }
+    val cert = try {
+        session.peerCertificates.firstOrNull() as? X509Certificate
+    } catch (_: Exception) {
+        null
+    } ?: return false
+    return certificateMatchesHost(cert, name)
+}
+
+/**
+ * HTTPS host check against the leaf certificate. IP hosts match iPAddress names
+ * only. DNS hosts match dNSName entries, or the common name when the certificate
+ * has no DNS names.
+ */
+internal fun certificateMatchesHost(cert: X509Certificate, host: String): Boolean {
+    val names = try {
+        cert.subjectAlternativeNames
+    } catch (_: Exception) {
+        null
+    }
+    return if (isIpLiteral(host)) {
+        ipAddresses(names).any { ipEquals(it, host) }
+    } else {
+        val dnsNames = dnsNames(names)
+        if (dnsNames.isNotEmpty()) dnsNames.any { dnsMatches(host, it) }
+        else commonName(cert)?.let { dnsMatches(host, asciiName(it)) } == true
+    }
+}
+
+private fun isIpLiteral(host: String): Boolean {
+    if (IPV4.matches(host)) return true
+    return host.contains(':')
+}
+
+private fun ipAddresses(names: Collection<List<*>>?): List<String> =
+    names.orEmpty().mapNotNull { entry ->
+        if (entry.size >= 2 && entry[0] == 7) entry[1] as? String else null
+    }
+
+private fun dnsNames(names: Collection<List<*>>?): List<String> =
+    names.orEmpty().mapNotNull { entry ->
+        if (entry.size >= 2 && entry[0] == 2) entry[1] as? String else null
+    }
+
+private fun ipEquals(left: String, right: String): Boolean {
+    val leftBytes = ipBytes(left) ?: return false
+    val rightBytes = ipBytes(right) ?: return false
+    return leftBytes.contentEquals(rightBytes)
+}
+
+private fun ipBytes(value: String): ByteArray? {
+    val literal = value.trim().removePrefix("[").removeSuffix("]")
+    if (!isIpLiteral(literal)) return null
+    return try {
+        InetAddress.getByName(literal).address
+    } catch (_: Exception) {
+        null
+    }
+}
+
+private fun asciiName(name: String): String {
+    val trimmed = name.trim().trimEnd('.')
+    return try {
+        IDN.toASCII(trimmed)
+    } catch (_: Exception) {
+        trimmed
+    }
+}
+
+private fun dnsMatches(host: String, pattern: String): Boolean {
+    val expected = host.lowercase()
+    val candidate = asciiName(pattern).lowercase()
+    if (candidate.isEmpty() || candidate == "*") return false
+    if (!candidate.startsWith("*.")) return expected == candidate
+    val suffix = candidate.substring(1)
+    if (!expected.endsWith(suffix)) return false
+    val prefix = expected.removeSuffix(suffix)
+    return prefix.isNotEmpty() && !prefix.contains('.')
+}
+
+private fun commonName(cert: X509Certificate): String? {
+    val dn = cert.subjectX500Principal.getName(X500Principal.RFC2253)
+    val parts = dn.split(',')
+    for (part in parts) {
+        val item = part.trim()
+        if (item.startsWith("CN=", ignoreCase = true)) return item.substring(3)
+    }
+    return null
+}
+
+private val IPV4 = Regex("""\d{1,3}(\.\d{1,3}){3}""")
+
+private fun sslSession(socket: Socket?): SSLSession? {
+    val ssl = socket as? SSLSocket ?: return null
+    return ssl.handshakeSession ?: try {
+        ssl.session
+    } catch (_: Exception) {
+        null
+    }
+}
+
+private fun sslSession(engine: SSLEngine?): SSLSession? {
+    if (engine == null) return null
+    return engine.handshakeSession ?: engine.session
+}
+
+private fun trustedBySystem(
+    system: X509TrustManager?,
+    chain: Array<out X509Certificate>,
+    authType: String?,
+    socket: Socket?,
+    engine: SSLEngine?,
+): Boolean {
+    val trust = system ?: return false
+    return try {
+        val certificates = chain.filterIsInstance<X509Certificate>().toTypedArray()
+        when {
+            trust is X509ExtendedTrustManager && socket != null ->
+                trust.checkServerTrusted(certificates, authType, socket)
+            trust is X509ExtendedTrustManager && engine != null ->
+                trust.checkServerTrusted(certificates, authType, engine)
+            else -> trust.checkServerTrusted(certificates, authType)
         }
+        true
+    } catch (_: CertificateException) {
+        false
     }
+}
 
-    private fun systemTrust(): X509TrustManager? {
-        val factory = TrustManagerFactory.getInstance(TrustManagerFactory.getDefaultAlgorithm())
-        factory.init(null as java.security.KeyStore?)
-        return factory.trustManagers.filterIsInstance<X509TrustManager>().firstOrNull()
-    }
+private fun systemTrust(): X509TrustManager? {
+    val factory = TrustManagerFactory.getInstance(TrustManagerFactory.getDefaultAlgorithm())
+    factory.init(null as java.security.KeyStore?)
+    return factory.trustManagers.filterIsInstance<X509TrustManager>().firstOrNull()
 }
 
 /**
