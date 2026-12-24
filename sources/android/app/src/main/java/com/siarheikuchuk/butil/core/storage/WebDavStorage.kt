@@ -226,10 +226,7 @@ internal class WebDavStorage(private val context: Context, settings: WebDavSetti
         val socket: Socket = if (!https) {
             raw
         } else {
-            val factory = SSLSocketFactory.getDefault() as SSLSocketFactory
-            val ssl = factory.createSocket(raw, target.host, port, true) as SSLSocket
-            ssl.startHandshake()
-            ssl
+            startWebDavTls(raw, target.host, port)
         }
         val path = (target.rawPath?.takeIf { it.isNotEmpty() } ?: "/") +
             (target.rawQuery?.let { "?$it" } ?: "")
@@ -365,6 +362,30 @@ private class ChunkedStream(private val input: InputStream) : InputStream() {
         if (remaining == 0) readAsciiLine(input)
         return read
     }
+}
+
+/**
+ * Wrap [raw] in TLS and require the certificate to match [host].
+ * [SSLSocket.startHandshake] checks the chain only unless HTTPS endpoint
+ * identification is set first.
+ */
+internal fun startWebDavTls(
+    raw: Socket,
+    host: String,
+    port: Int,
+    factory: SSLSocketFactory = SSLSocketFactory.getDefault() as SSLSocketFactory,
+): SSLSocket {
+    val ssl = factory.createSocket(raw, host, port, true) as SSLSocket
+    ssl.sslParameters = ssl.sslParameters.apply {
+        endpointIdentificationAlgorithm = "HTTPS"
+    }
+    try {
+        ssl.startHandshake()
+    } catch (error: Exception) {
+        ssl.close()
+        throw error
+    }
+    return ssl
 }
 
 private fun readAsciiLine(input: InputStream): String {
