@@ -34,7 +34,7 @@ class UploadFolderService : Service() {
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         val name = intent?.getStringExtra(UploadScheduler.EXTRA_NAME)
-        if (name.isNullOrBlank()) {
+        if (name.isNullOrBlank() || !FileNameValidator.isValid(name)) {
             if (runningName == null) {
                 startInForeground(getString(R.string.app_name))
                 stopSelf()

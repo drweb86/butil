@@ -129,10 +129,10 @@ class UploadFolderStore(context: Context) {
         return null
     }
 
-    private fun taskFile(name: String) = File(root, name + TASK_EXTENSION)
-    private fun scheduleFile(name: String) = File(root, "$name.schedule.json")
-    private fun statusFile(name: String) = File(root, "$name.status.txt")
-    private fun startedFile(name: String) = File(root, "$name.started.txt")
+    private fun taskFile(name: String) = TaskFiles.contained(root, name, TASK_EXTENSION)
+    private fun scheduleFile(name: String) = TaskFiles.contained(root, name, ".schedule.json")
+    private fun statusFile(name: String) = TaskFiles.contained(root, name, ".status.txt")
+    private fun startedFile(name: String) = TaskFiles.contained(root, name, ".started.txt")
 
     private fun moveFile(from: File, to: File) {
         if (from.absolutePath == to.absolutePath || !from.isFile) return

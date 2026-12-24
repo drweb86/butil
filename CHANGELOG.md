@@ -21,6 +21,7 @@
 - Desktop and Android: task names allow letters, digits, spaces and `. _ - ( )` only, so a crafted name cannot run extra shell commands from a Linux cron job.
 - Linux: task secrets are encrypted with a per-user key file instead of a key derived from world-readable machine-id. Existing tasks are reencrypted on first launch after the update.
 - Linux source installer: uses a private temp directory, validates the release version, builds as the invoking user, and installs the published files with sudo.
+- Android: the scheduled-task receiver is not exported, and task names from that receiver are validated before they are used in file paths.
 
 ## Changes
 - Desktop uses Avalonia 12.2.2 and the Fluent2 theme. SkiaSharp stays on 3.119.4, which is the version Avalonia 12.2.2 is built against. The AWS S3 SDK is 4.1.100. Microsoft.Extensions.FileSystemGlobbing and System.Security.Cryptography.ProtectedData are 11.0.1. Tests use Microsoft.NET.Test.Sdk 18.13.0.

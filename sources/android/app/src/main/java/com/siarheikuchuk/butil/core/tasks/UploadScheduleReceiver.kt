@@ -17,6 +17,7 @@ class UploadScheduleReceiver : BroadcastReceiver() {
             AlarmManager.ACTION_SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED -> UploadScheduler.rescheduleAll(context)
             UploadScheduler.ACTION_RUN -> {
                 val name = intent.getStringExtra(UploadScheduler.EXTRA_NAME) ?: return
+                if (!FileNameValidator.isValid(name)) return
                 try {
                     UploadFolderService.start(context, name)
                 } catch (error: IllegalStateException) {

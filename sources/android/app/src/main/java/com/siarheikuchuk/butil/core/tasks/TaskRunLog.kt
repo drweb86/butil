@@ -75,7 +75,7 @@ internal class TaskRunLog(context: Context) {
         }
     }
 
-    private fun file(taskName: String) = File(directory, "$taskName.txt")
+    private fun file(taskName: String) = TaskFiles.contained(directory, taskName, ".txt")
 
     private fun closeWriter() {
         try {
