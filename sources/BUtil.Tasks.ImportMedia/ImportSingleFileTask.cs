@@ -6,6 +6,7 @@ using BUtil.Core.State;
 using BUtil.Core.Storages;
 using BUtil.Interop.Tasks.Core;
 using BUtil.Core.TasksTree.MediaSyncBackupModel;
+using BUtil.Tasks.ImportMedia;
 using System;
 using System.IO;
 using System.Linq;
@@ -115,6 +116,9 @@ class ImportSingleFileTask : BuTaskV2
 
         var fileName = $"{relativeFileName}{Path.GetExtension(this.File)}";
         var destFile = string.IsNullOrWhiteSpace(relativeDir) ? fileName : Path.Combine(relativeDir, fileName);
+
+        if (!ImportMediaTransformFileName.IsSafeRelativePath(destFile))
+            throw new InvalidDataException($"Unsafe import destination path '{destFile}'.");
 
         return destFile;
     }

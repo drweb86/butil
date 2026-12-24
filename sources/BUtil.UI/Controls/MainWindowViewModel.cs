@@ -208,16 +208,15 @@ public partial class MainWindowViewModel : ViewModelBase
         WindowManager._switchView = x => CurrentPage = x;
         var args = Environment.GetCommandLineArgs().Skip(1).ToArray();
 
-        if (args.Length == 2 && args[0].Cmp(TasksAppArguments.LaunchTask) && args[1].StartsWith(TasksAppArguments.RunTask))
+        if (DesktopLaunchArguments.TryGetLaunchTaskName(args, out var taskName))
         {
-            var taskName = args[1][(TasksAppArguments.RunTask.Length + 1)..];
             if (!FileNameValidator.IsValid(taskName))
                 throw new ArgumentException($"Invalid task name '{taskName}'.");
             WindowManager.SwitchToLaunchTask(taskName, closeApplicationOnClose: true);
         }
-        else if (args.Length == 1 && args[0].EndsWith(IncrementalBackupModelConstants.BrotliAes256V1StateFile))
+        else if (RestoreLaunchArguments.TryGetRestoreStorageFolder(args, out var restoreFolder))
         {
-            var folderStorage = new FolderStorageSettingsV2 { DestinationFolder = System.IO.Path.GetDirectoryName(args[0]) ?? throw new Exception() };
+            var folderStorage = new FolderStorageSettingsV2 { DestinationFolder = restoreFolder };
             WindowManager.SwitchView(new RestoreViewModel(folderStorage, null));
         }
         else

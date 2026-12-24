@@ -1,4 +1,3 @@
-using BUtil.Core.FileSystem;
 using BUtil.Core.Localization;
 using BUtil.Core.TasksTree.MediaSyncBackupModel;
 using System.IO;
@@ -32,16 +31,47 @@ public static class ImportMediaTransformFileName
 
         try
         {
-            var str = DateTokenReplacer.ParseString(transformFileName, DateTime.Now);
-            using var tempFolder = new TempFolder();
-            var fullPath = Path.Combine(tempFolder.Folder, str);
-            Directory.CreateDirectory(fullPath);
-            return null;
+            var expanded = DateTokenReplacer.ParseString(transformFileName, DateTime.Now);
+            return IsSafeRelativePath(expanded)
+                ? null
+                : Resources.ImportMediaTask_Field_TransformFileName_Validation_Invalid;
         }
         catch
         {
             return Resources.ImportMediaTask_Field_TransformFileName_Validation_Invalid;
         }
+    }
+
+    public static bool IsSafeRelativePath(string? relativePath)
+    {
+        if (string.IsNullOrWhiteSpace(relativePath))
+            return false;
+
+        if (Path.IsPathRooted(relativePath))
+            return false;
+
+        if (relativePath.Contains(':'))
+            return false;
+
+        if (relativePath.IndexOfAny(Path.GetInvalidPathChars()) >= 0)
+            return false;
+
+        var parts = relativePath.Replace('\\', '/').Split('/', StringSplitOptions.None);
+        var hasSegment = false;
+        foreach (var part in parts)
+        {
+            if (part.Length == 0)
+                continue;
+
+            hasSegment = true;
+            if (part == "." || part == "..")
+                return false;
+
+            if (part.IndexOfAny(Path.GetInvalidFileNameChars()) >= 0)
+                return false;
+        }
+
+        return hasSegment;
     }
 
     public static string? TryBuildExample(string transformFileName, string outputFolder)
