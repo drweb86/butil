@@ -7,6 +7,7 @@ using System.IO;
 using System.Linq;
 using System.Net.Http;
 using System.Net.Http.Headers;
+using System.Security;
 using System.Text;
 using WebDav;
 
@@ -48,32 +49,161 @@ class WebDavStorage : StorageBase<WebDavStorageSettingsV2>
         _client = new WebDavClient(httpClient);
     }
 
-    private string GetUri(string? relativePath)
+    internal string GetUri(string? relativePath)
     {
         var prefix = _basePath.TrimEnd('/');
         if (string.IsNullOrWhiteSpace(relativePath))
             return prefix + "/";
-        var normalized = relativePath.Replace('\\', '/').Trim('/');
+
+        var normalized = NormalizeRelativePath(relativePath);
         var encoded = string.Join("/", normalized.Split('/').Select(Uri.EscapeDataString));
-        return $"{prefix}/{encoded}";
+        return string.IsNullOrEmpty(prefix) ? "/" + encoded : $"{prefix}/{encoded}";
     }
 
-    private string ToRelativePath(string? resourceUri)
+    internal bool TryToRelativePath(string? resourceUri, out string relativePath)
     {
-        if (string.IsNullOrEmpty(resourceUri)) return string.Empty;
-        string path;
-        if (Uri.TryCreate(resourceUri, UriKind.Absolute, out var uri))
-            path = uri.AbsolutePath;
-        else
-            path = resourceUri;
+        relativePath = string.Empty;
+        if (string.IsNullOrEmpty(resourceUri))
+            return false;
 
-        path = Uri.UnescapeDataString(path);
+        if (!TryGetUnescapedPath(resourceUri, out var path))
+            return false;
 
+        path = path.Replace('\\', '/');
         var prefix = _basePath.TrimEnd('/');
-        if (!string.IsNullOrEmpty(prefix) && path.StartsWith(prefix, StringComparison.OrdinalIgnoreCase))
-            path = path[prefix.Length..];
+        string remainder;
+        if (string.IsNullOrEmpty(prefix))
+        {
+            remainder = path.Trim('/');
+        }
+        else if (IsAbsolutePath(path))
+        {
+            if (path.Equals(prefix, StringComparison.OrdinalIgnoreCase) ||
+                path.Equals(prefix + "/", StringComparison.OrdinalIgnoreCase))
+            {
+                remainder = string.Empty;
+            }
+            else if (path.StartsWith(prefix + "/", StringComparison.OrdinalIgnoreCase))
+            {
+                remainder = path[(prefix.Length + 1)..];
+            }
+            else
+            {
+                return false;
+            }
+        }
+        else
+        {
+            remainder = path;
+        }
 
-        return path.Trim('/');
+        remainder = remainder.Trim('/');
+        if (string.IsNullOrEmpty(remainder))
+        {
+            relativePath = string.Empty;
+            return true;
+        }
+
+        return TryNormalizeRelativePath(remainder, allowEmpty: false, out relativePath);
+    }
+
+    private static string NormalizeRelativePath(string relativePath)
+    {
+        if (!TryNormalizeRelativePath(relativePath, allowEmpty: false, out var normalized))
+            throw new SecurityException("WebDAV path is outside the configured base path.");
+        return normalized;
+    }
+
+    internal static bool TryNormalizeRelativePath(string relativePath, bool allowEmpty, out string normalized)
+    {
+        normalized = string.Empty;
+        if (string.IsNullOrWhiteSpace(relativePath))
+            return allowEmpty;
+
+        if (ContainsControlChars(relativePath))
+            return false;
+
+        var candidate = relativePath.Replace('\\', '/').Trim('/');
+        if (string.IsNullOrEmpty(candidate))
+            return allowEmpty;
+
+        if (candidate.Length >= 2 && candidate[1] == ':')
+            return false;
+
+        var parts = candidate.Split('/', StringSplitOptions.RemoveEmptyEntries);
+        if (parts.Length == 0)
+            return allowEmpty;
+
+        foreach (var part in parts)
+        {
+            if (part == "." || part == "..")
+                return false;
+        }
+
+        normalized = string.Join("/", parts);
+        return true;
+    }
+
+    private static bool TryGetUnescapedPath(string resourceUri, out string path)
+    {
+        path = string.Empty;
+        string raw;
+        if (Uri.TryCreate(resourceUri, UriKind.Absolute, out var uri) &&
+            (uri.Scheme == Uri.UriSchemeHttp || uri.Scheme == Uri.UriSchemeHttps))
+        {
+            raw = GetOriginalPath(uri);
+        }
+        else
+        {
+            raw = resourceUri;
+            var cut = raw.IndexOfAny(['?', '#']);
+            if (cut >= 0)
+                raw = raw[..cut];
+        }
+
+        try
+        {
+            path = Uri.UnescapeDataString(raw);
+            return !ContainsControlChars(path);
+        }
+        catch (UriFormatException)
+        {
+            return false;
+        }
+    }
+
+    private static string GetOriginalPath(Uri uri)
+    {
+        var original = uri.OriginalString;
+        var schemeIdx = original.IndexOf("://", StringComparison.Ordinal);
+        if (schemeIdx < 0)
+            return "/";
+
+        var pathStart = original.IndexOf('/', schemeIdx + 3);
+        if (pathStart < 0)
+            return "/";
+
+        var rawPath = original[pathStart..];
+        var cut = rawPath.IndexOfAny(['?', '#']);
+        if (cut >= 0)
+            rawPath = rawPath[..cut];
+        return string.IsNullOrEmpty(rawPath) ? "/" : rawPath;
+    }
+
+    private static bool IsAbsolutePath(string path)
+    {
+        return path.StartsWith('/');
+    }
+
+    private static bool ContainsControlChars(string value)
+    {
+        foreach (var ch in value)
+        {
+            if (char.IsControl(ch))
+                return true;
+        }
+
+        return false;
     }
 
     public override string? Test()
@@ -210,7 +340,8 @@ class WebDavStorage : StorageBase<WebDavStorageSettingsV2>
 
         foreach (var resource in result.Resources.Skip(1)) // skip self
         {
-            var rel = ToRelativePath(resource.Uri);
+            if (!TryToRelativePath(resource.Uri, out var rel) || string.IsNullOrEmpty(rel))
+                continue;
             if (resource.IsCollection)
             {
                 if (option == SearchOption.AllDirectories)
@@ -236,7 +367,9 @@ class WebDavStorage : StorageBase<WebDavStorageSettingsV2>
         return [.. result.Resources
             .Skip(1)
             .Where(r => r.IsCollection)
-            .Select(r => ToRelativePath(r.Uri))
+            .Select(r => TryToRelativePath(r.Uri, out var rel) ? rel : null)
+            .Where(p => !string.IsNullOrEmpty(p))
+            .Select(p => p!)
             .Where(p => mask == null || LinuxFileHelper.FitsMask(Path.GetFileName(p), mask))];
     }
 

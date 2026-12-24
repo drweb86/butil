@@ -17,6 +17,7 @@
 - Windows: removed the unused `cmd.exe` helper that ran a caller-supplied command string.
 - Android: S3 and Azure path prefixes and relative names are rejected when they contain `..`. The storage form shows a validation error, and a bad prefix already stored in a task file stops the storage from opening.
 - Desktop: S3 and Azure listing and folder delete use only keys that start with the requested prefix.
+- Desktop and Android: WebDAV listing and requests reject `..`, `.`, and names outside the configured base path.
 - Desktop and Android: S3 bucket names, regions and service URLs are validated before the endpoint is built, so a crafted task file cannot change the host that receives signed requests.
 - Desktop and Android: task names allow letters, digits, spaces and `. _ - ( )` only, so a crafted name cannot run extra shell commands from a Linux cron job.
 - Linux: task secrets are encrypted with a per-user key file instead of a key derived from world-readable machine-id. Existing tasks are reencrypted on first launch after the update.

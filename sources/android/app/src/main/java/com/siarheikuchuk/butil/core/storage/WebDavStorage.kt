@@ -96,8 +96,10 @@ internal class WebDavStorage(private val context: Context, settings: WebDavSetti
             val decoded = java.net.URLDecoder.decode(href.replace("&amp;", "&"), Charsets.UTF_8)
             val absolute = if (decoded.startsWith("http")) decoded else origin + if (decoded.startsWith("/")) decoded else "/$decoded"
             if (absolute.trimEnd('/') == self) continue
+            if (!isUnderBasePath(absolute)) continue
             val name = absolute.trimEnd('/').substringAfterLast('/')
-            if (name.isBlank() || name == "." || name == "..") continue
+            if (name.isBlank() || name == "." || name == ".." || name.any { it.isISOControl() }) continue
+            if (!RemotePaths.isValidRelative(name)) continue
             val directory = Regex("(?is)<(?:\\w+:)?collection\\s*/>").containsMatchIn(block) || absolute.endsWith("/")
             val length = Regex("(?is)<(?:\\w+:)?getcontentlength>(\\d+)</(?:\\w+:)?getcontentlength>")
                 .find(block)?.groupValues?.get(1)?.toLongOrNull() ?: 0L
@@ -107,6 +109,32 @@ internal class WebDavStorage(private val context: Context, settings: WebDavSetti
             entries += DavEntry(name, directory, length, modified)
         }
         return entries
+    }
+
+    private fun isUnderBasePath(absolute: String): Boolean {
+        val path = decodedPath(absolute) ?: return false
+        if (path.split('/').any { it == "." || it == ".." || it.any(Char::isISOControl) })
+            return false
+        val prefix = basePath.trimEnd('/')
+        if (prefix.isEmpty())
+            return true
+        val normalized = path.trimEnd('/').ifEmpty { "/" }
+        return normalized.equals(prefix, ignoreCase = true) ||
+            path.startsWith("$prefix/", ignoreCase = true)
+    }
+
+    private fun decodedPath(absolute: String): String? {
+        val withoutQuery = absolute.substringBefore('#').substringBefore('?')
+        val path = if (withoutQuery.startsWith("http://") || withoutQuery.startsWith("https://")) {
+            val scheme = withoutQuery.indexOf("://")
+            val slash = withoutQuery.indexOf('/', scheme + 3)
+            if (slash < 0) "/" else withoutQuery.substring(slash)
+        } else if (withoutQuery.startsWith("/")) {
+            withoutQuery
+        } else {
+            return null
+        }
+        return path.ifEmpty { "/" }
     }
 
     private fun httpDate(value: String): Long {
