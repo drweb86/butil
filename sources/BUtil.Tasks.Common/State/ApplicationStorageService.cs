@@ -5,6 +5,7 @@ using BUtil.Core.Hashing;
 using BUtil.Interop.Logs;
 using BUtil.Core.Misc;
 using BUtil.Core.Services;
+using BUtil.Core.Storages;
 using System;
 using System.IO;
 using System.Linq;
@@ -33,7 +34,7 @@ public class ApplicationStorageService(ICachedHashService hashService, StorageSp
 
         var sourceItemDiectory = SourceItemHelper.GetSourceItemDirectory(sourceItem);
         var sourceItemRelativeFileName = SourceItemHelper.GetSourceItemRelativeFileName(sourceItemDiectory, storageFile.FileState);
-        var destinationFileName = Path.Combine(destinationFolder, sourceItemRelativeFileName);
+        var destinationFileName = StoragePathSecurity.ResolveRelativePathInsideRoot(destinationFolder, sourceItemRelativeFileName, allowEmpty: false, nameof(destinationFolder));
         FileHelper.EnsureFolderCreatedForFile(destinationFileName);
         DownloadInternal(storageFile, destinationFileName, destinationFolder);
     }

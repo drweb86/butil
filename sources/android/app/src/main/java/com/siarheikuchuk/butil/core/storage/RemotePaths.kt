@@ -6,10 +6,14 @@ package com.siarheikuchuk.butil.core.storage
  */
 object RemotePaths {
     fun normalizeRelative(path: String, allowEmpty: Boolean = false): String {
-        val parts = path.replace('\\', '/')
+        val normalized = path.replace('\\', '/')
+        if (normalized.startsWith("/") || (normalized.length >= 2 && normalized[1] == ':')) {
+            throw IllegalArgumentException("Relative path escapes the destination folder.")
+        }
+        val parts = normalized
             .split('/')
             .filter { it.isNotEmpty() && it != "." }
-        if (parts.any { it == ".." }) {
+        if (parts.any { it == ".." || it.contains(':') }) {
             throw IllegalArgumentException("Relative path escapes the destination folder.")
         }
         if (parts.isEmpty()) {

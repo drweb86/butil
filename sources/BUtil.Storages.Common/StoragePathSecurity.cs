@@ -16,6 +16,8 @@ public static class StoragePathSecurity
             throw new ArgumentException("Path cannot be empty.", paramName);
         }
 
+        EnsureSafeRelativePath(relativePath, paramName);
+
         var combined = Path.GetFullPath(Path.Combine(root, relativePath));
         var comparison = OperatingSystem.IsWindows() ? StringComparison.OrdinalIgnoreCase : StringComparison.Ordinal;
         var normalizedRoot = root.TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
@@ -27,5 +29,21 @@ public static class StoragePathSecurity
             throw new SecurityException(paramName);
 
         return combined;
+    }
+
+    public static void EnsureSafeRelativePath(string relativePath, string paramName)
+    {
+        if (Path.IsPathRooted(relativePath))
+            throw new SecurityException(paramName);
+
+        if (relativePath.Length >= 2 && relativePath[1] == ':')
+            throw new SecurityException(paramName);
+
+        var parts = relativePath.Replace('\\', '/').Split('/', StringSplitOptions.RemoveEmptyEntries);
+        foreach (var part in parts)
+        {
+            if (part == "..")
+                throw new SecurityException(paramName);
+        }
     }
 }

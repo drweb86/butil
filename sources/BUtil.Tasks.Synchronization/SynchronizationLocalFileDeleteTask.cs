@@ -1,6 +1,6 @@
 using BUtil.Interop.Tasks.Events;
-using BUtil.Core.FileSystem;
 using BUtil.Core.Localization;
+using BUtil.Core.Storages;
 using BUtil.Tasks.Synchronization.Synchronization;
 using BUtil.Interop.Tasks.Core;
 using System.IO;
@@ -14,6 +14,6 @@ class SynchronizationLocalFileDeleteTask(SynchronizationServices synchronization
 
     protected override void ExecuteInternal()
     {
-        File.Delete(FileHelper.Combine(_localFolder, _relativeFileName));
+        File.Delete(StoragePathSecurity.ResolveRelativePathInsideRoot(_localFolder, _relativeFileName, allowEmpty: false, nameof(_relativeFileName)));
     }
 }

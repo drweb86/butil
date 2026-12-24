@@ -17,8 +17,7 @@ public static class SourceItemHelper
         if (!item.IsFolder)
             return fileName;
 
-        var target = item.Target.TrimEnd(['\\', '/']);
-        return fileName[(target.Length + 1)..];
+        return FileHelper.GetRelativeFileName(item.Target, fileName);
     }
 
     public static string GetSourceItemDirectory(SourceItemV2 sourceItem)

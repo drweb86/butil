@@ -29,6 +29,28 @@ public class StorageHardeningTests
     }
 
     [TestMethod]
+    public void StoragePathSecurity_RejectsAbsoluteAndParentRelativePaths()
+    {
+        var root = Path.Combine(Path.GetTempPath(), "butil-tests-root-" + Guid.NewGuid().ToString("N"));
+        Directory.CreateDirectory(root);
+
+        try
+        {
+            _ = ExpectThrows<SecurityException>(() =>
+                StoragePathSecurity.ResolveRelativePathInsideRoot(root, Path.Combine(root, "outside.txt"), allowEmpty: false, nameof(root)));
+            _ = ExpectThrows<SecurityException>(() =>
+                StoragePathSecurity.ResolveRelativePathInsideRoot(root, "..\\..\\evil.txt", allowEmpty: false, nameof(root)));
+            var inside = StoragePathSecurity.ResolveRelativePathInsideRoot(root, "docs\\readme.txt", allowEmpty: false, nameof(root));
+            Assert.AreEqual(Path.GetFullPath(Path.Combine(root, "docs", "readme.txt")), inside);
+        }
+        finally
+        {
+            if (Directory.Exists(root))
+                Directory.Delete(root, true);
+        }
+    }
+
+    [TestMethod]
     public void StoragePathSecurity_AllowsRootWhenEmptyIsAllowed()
     {
         var root = Path.Combine(Path.GetTempPath(), "butil-tests-root-" + Guid.NewGuid().ToString("N"));

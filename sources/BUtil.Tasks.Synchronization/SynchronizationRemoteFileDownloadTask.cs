@@ -2,6 +2,7 @@ using BUtil.Interop.Tasks.Events;
 using BUtil.Core.FileSystem;
 using BUtil.Core.Localization;
 using BUtil.Core.State;
+using BUtil.Core.Storages;
 using BUtil.Tasks.Synchronization.Synchronization;
 using BUtil.Interop.Tasks.Core;
 using System.IO;
@@ -26,7 +27,7 @@ class SynchronizationRemoteFileDownloadTask : BuTaskV2
         var actualRemoteFile = FileHelper.Combine('\\', model.RemoteSourceItem.Target, actualRemoteRelativeFileName);
         _storageFile = model.RemoteStorageFiles.Single(x => FileHelper.CompareFileNames(x.FileState.FileName, actualRemoteFile));
         _synchronizationServices = synchronizationServices;
-        _destinationFile = FileHelper.Combine(model.TaskOptions.LocalFolder, relativeFileName)!;
+        _destinationFile = StoragePathSecurity.ResolveRelativePathInsideRoot(model.TaskOptions.LocalFolder, relativeFileName, allowEmpty: false, nameof(relativeFileName));
     }
 
     protected override void ExecuteInternal()

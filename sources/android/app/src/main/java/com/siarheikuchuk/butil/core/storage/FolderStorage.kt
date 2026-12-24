@@ -57,38 +57,41 @@ internal object LocalFolder {
     }
 
     fun open(context: Context, location: String, relativePath: String): InputStream {
+        val relative = RemotePaths.normalizeRelative(relativePath)
         val document = document(context, location)
         if (document != null) {
-            val file = findDocument(document, relativePath) ?: throw IllegalStateException("Cannot read $relativePath")
+            val file = findDocument(document, relative) ?: throw IllegalStateException("Cannot read $relative")
             return context.contentResolver.openInputStream(file.uri)
-                ?: throw IllegalStateException("Cannot read $relativePath")
+                ?: throw IllegalStateException("Cannot read $relative")
         }
-        return File(location, relativePath).inputStream()
+        return resolveInside(location, relative).inputStream()
     }
 
     fun write(context: Context, location: String, relativePath: String, open: () -> InputStream, modifiedUtcMillis: Long = 0L) {
         requireDirectory(context, location)
+        val relative = RemotePaths.normalizeRelative(relativePath)
         val document = document(context, location)
         if (document != null) {
-            val file = ensureDocumentFile(document, relativePath)
+            val file = ensureDocumentFile(document, relative)
             context.contentResolver.openOutputStream(file.uri, "wt")?.use { output ->
                 open().use { input -> StorageIo.copy(input, output) }
-            } ?: throw IllegalStateException("Cannot write $relativePath")
+            } ?: throw IllegalStateException("Cannot write $relative")
             return
         }
-        val target = File(location, relativePath)
+        val target = resolveInside(location, relative)
         target.parentFile?.mkdirs()
         target.outputStream().use { output -> open().use { input -> StorageIo.copy(input, output) } }
         if (modifiedUtcMillis > 0) target.setLastModified(modifiedUtcMillis)
     }
 
     fun delete(context: Context, location: String, relativePath: String) {
+        val relative = RemotePaths.normalizeRelative(relativePath)
         val document = document(context, location)
         if (document != null) {
-            findDocument(document, relativePath)?.delete()
+            findDocument(document, relative)?.delete()
             return
         }
-        File(location, relativePath).delete()
+        resolveInside(location, relative).delete()
     }
 
     data class Child(val name: String, val directory: Boolean, val length: Long, val modifiedUtcMillis: Long)
@@ -98,13 +101,14 @@ internal object LocalFolder {
             requireDirectory(context, location)
             return
         }
+        val relative = RemotePaths.normalizeRelative(relativePath)
         val rootDocument = document(context, location)
         if (rootDocument == null) {
-            File(location, relativePath).mkdirs()
+            resolveInside(location, relative).mkdirs()
             return
         }
         var current: DocumentFile = rootDocument
-        for (part in relativePath.split('/').filter { it.isNotEmpty() }) {
+        for (part in relative.split('/').filter { it.isNotEmpty() }) {
             val existing = current.findFile(part)
             current = when {
                 existing == null -> current.createDirectory(part) ?: throw IllegalStateException("Cannot create $part")
@@ -116,16 +120,18 @@ internal object LocalFolder {
 
     fun describe(context: Context, location: String, relativePath: String): Child? {
         if (relativePath.isBlank()) return Child("", true, 0, 0)
-        val parent = relativePath.substringBeforeLast('/', "")
-        val name = relativePath.substringAfterLast('/')
+        val relative = RemotePaths.normalizeRelative(relativePath)
+        val parent = relative.substringBeforeLast('/', "")
+        val name = relative.substringAfterLast('/')
         return children(context, location, parent).firstOrNull { it.name == name }
     }
 
     fun children(context: Context, location: String, relativePath: String): List<Child> {
         requireDirectory(context, location)
+        val relative = RemotePaths.normalizeRelative(relativePath, allowEmpty = true)
         val document = document(context, location)
         if (document != null) {
-            val directory = if (relativePath.isBlank()) document else findDocument(document, relativePath)
+            val directory = if (relative.isBlank()) document else findDocument(document, relative)
             if (directory == null || !directory.isDirectory) return emptyList()
             return directory.listFiles().mapNotNull { child ->
                 val name = child.name ?: return@mapNotNull null
@@ -133,16 +139,30 @@ internal object LocalFolder {
                 Child(name, child.isDirectory, child.length().coerceAtLeast(0), child.lastModified())
             }
         }
-        val directory = if (relativePath.isBlank()) File(location) else File(location, relativePath)
+        val directory = resolveInside(location, relative, allowEmpty = true)
         return directory.listFiles().orEmpty().map { child ->
             Child(child.name, child.isDirectory, child.length(), child.lastModified())
         }
     }
 
     fun exists(context: Context, location: String, relativePath: String): Boolean {
+        val relative = RemotePaths.normalizeRelative(relativePath)
         val document = document(context, location)
-        if (document != null) return findDocument(document, relativePath)?.isFile == true
-        return File(location, relativePath).isFile
+        if (document != null) return findDocument(document, relative)?.isFile == true
+        return resolveInside(location, relative).isFile
+    }
+
+    internal fun resolveInside(location: String, relativePath: String, allowEmpty: Boolean = false): File {
+        val relative = RemotePaths.normalizeRelative(relativePath, allowEmpty)
+        val root = File(location).canonicalFile
+        if (relative.isEmpty()) return root
+        val target = File(root, relative).canonicalFile
+        val rootPath = root.path
+        val prefix = if (rootPath.endsWith(File.separator)) rootPath else rootPath + File.separator
+        if (target.path != rootPath && !target.path.startsWith(prefix)) {
+            throw IllegalArgumentException("Relative path escapes the destination folder.")
+        }
+        return target
     }
 
     private fun walkDocumentFiles(directory: DocumentFile, relative: String, into: MutableList<RemoteFile>) {
@@ -232,7 +252,7 @@ private class FolderStorage(
         val relative = RemotePaths.normalizeRelative(relativeFileName)
         val document = rootDocument()
         if (document != null) return find(document, relative)?.isFile == true
-        return File(settings.destinationFolder, relative).isFile
+        return LocalFolder.resolveInside(settings.destinationFolder, relative).isFile
     }
 
     override fun upload(relativeFileName: String, length: Long, open: () -> InputStream) {
@@ -245,7 +265,7 @@ private class FolderStorage(
             } ?: throw IllegalStateException("Cannot write $relative")
             return
         }
-        val target = File(settings.destinationFolder, relative)
+        val target = LocalFolder.resolveInside(settings.destinationFolder, relative)
         target.parentFile?.mkdirs()
         val temporary = File(target.parentFile, target.name + ".tmp." + java.util.UUID.randomUUID().toString().replace("-", ""))
         try {
@@ -271,7 +291,7 @@ private class FolderStorage(
             find(document, relative)?.delete()
             return
         }
-        File(settings.destinationFolder, relative).deleteRecursively()
+        LocalFolder.resolveInside(settings.destinationFolder, relative, allowEmpty = true).deleteRecursively()
     }
 
     override fun download(relativeFileName: String): InputStream {
@@ -282,7 +302,7 @@ private class FolderStorage(
             return context.contentResolver.openInputStream(file.uri)
                 ?: throw IllegalStateException("Cannot read $relative")
         }
-        return File(settings.destinationFolder, relative).inputStream()
+        return LocalFolder.resolveInside(settings.destinationFolder, relative).inputStream()
     }
 
     override fun delete(relativeFileName: String) {
@@ -292,7 +312,7 @@ private class FolderStorage(
             find(document, relative)?.delete()
             return
         }
-        File(settings.destinationFolder, relative).delete()
+        LocalFolder.resolveInside(settings.destinationFolder, relative).delete()
     }
 
     override fun listFiles(): List<RemoteFile> = LocalFolder.listRemoteFiles(context, settings.destinationFolder)

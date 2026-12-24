@@ -6,6 +6,7 @@ using BUtil.Core.Localization;
 using BUtil.Interop.Logs;
 using BUtil.Core.Misc;
 using BUtil.Core.State;
+using BUtil.Core.Storages;
 using BUtil.Tasks.Synchronization.Synchronization;
 using BUtil.Interop.Tasks.Core;
 using BUtil.Tasks.Common.States;
@@ -143,7 +144,7 @@ class SynchronizationRootTask : SequentialBuTask
         var deletedFiles = new List<string>();
         foreach (var deletedFile in deleteItems)
         {
-            var actualLocalFile = Path.Combine(_model.LocalSourceItem.Target, deletedFile.RelativeFileName);
+            var actualLocalFile = StoragePathSecurity.ResolveRelativePathInsideRoot(_model.LocalSourceItem.Target, deletedFile.RelativeFileName, allowEmpty: false, nameof(deletedFile.RelativeFileName));
             deletedFiles.Add(actualLocalFile);
         }
 
@@ -161,7 +162,7 @@ class SynchronizationRootTask : SequentialBuTask
                     [.. updateCreateItems
                         .Select(x => {
                             var actualFile = x.ActualFile!;
-                            var fileStateFileName = FileHelper.Combine(_model.LocalSourceItem.Target, actualFile.RelativeFileName);
+                            var fileStateFileName = StoragePathSecurity.ResolveRelativePathInsideRoot(_model.LocalSourceItem.Target, actualFile.RelativeFileName, allowEmpty: false, nameof(actualFile.RelativeFileName));
                             return new FileState(fileStateFileName, actualFile.ModifiedAtUtc, actualFile.Size, actualFile.Sha512);
                         })],
                     fileName => ConvertFileNameToStorageRelatedByRepositorySubfolderAndVirtualizedRemoteSourceItem(actualRemoteSourceItem, fileName)

@@ -2,6 +2,7 @@ package com.siarheikuchuk.butil.core.tasks
 
 import com.siarheikuchuk.butil.core.services.CompressionService
 import com.siarheikuchuk.butil.core.services.EncryptionService
+import com.siarheikuchuk.butil.core.storage.RemotePaths
 import com.siarheikuchuk.butil.core.storage.Storage
 import org.json.JSONArray
 import org.json.JSONObject
@@ -65,10 +66,10 @@ object BackupNames {
         val file = fileName.replace('\\', '/')
         if (file.equals(root, ignoreCase = true)) return ""
         val prefix = "$root/"
-        if (file.startsWith(prefix, ignoreCase = true)) {
-            return file.substring(prefix.length)
+        if (!file.startsWith(prefix, ignoreCase = true)) {
+            throw IllegalArgumentException("File is outside the source folder.")
         }
-        return file.trimStart('/')
+        return RemotePaths.normalizeRelative(file.substring(prefix.length))
     }
 }
 

@@ -1,7 +1,9 @@
-﻿using System;
+﻿using BUtil.Core.Storages;
+using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using System.Security;
 
 namespace BUtil.Core.FileSystem;
 
@@ -109,6 +111,21 @@ public static class FileHelper
             .TrimEnd('\\')
             .TrimEnd('/');
 
-        return file[(folder.Length + 1)..];
+        if (string.IsNullOrEmpty(folder) || string.IsNullOrEmpty(file) || file.Length <= folder.Length)
+            throw new SecurityException(nameof(file));
+
+        var comparison = OperatingSystem.IsWindows() ? StringComparison.OrdinalIgnoreCase : StringComparison.Ordinal;
+        var normalizedFolder = folder.Replace('\\', '/');
+        var normalizedFile = file.Replace('\\', '/');
+        if (!normalizedFile.StartsWith(normalizedFolder + "/", comparison))
+            throw new SecurityException(nameof(file));
+
+        var separator = file[folder.Length];
+        if (separator != '\\' && separator != '/')
+            throw new SecurityException(nameof(file));
+
+        var relativeFileName = file[(folder.Length + 1)..];
+        StoragePathSecurity.EnsureSafeRelativePath(relativeFileName, nameof(file));
+        return relativeFileName;
     }
 }
