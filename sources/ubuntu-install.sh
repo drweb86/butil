@@ -1,7 +1,7 @@
 #!/bin/bash
 
-# Fail on first error.
-set -e
+# Fail on first error, unset variables, and pipeline failures.
+set -euo pipefail
 
 # Default values
 LATEST_SOURCES=false
@@ -15,61 +15,119 @@ done
 sourceCodeInstallationDirectory=/usr/local/src/butil
 binariesInstallationDirectory=/usr/local/butil
 
-if [ "$EUID" -eq 0 ]
-  then echo "Please do not run this script with sudo, root permissions"
-  exit
+if [ "${EUID}" -eq 0 ]; then
+    echo "Please do not run this script with sudo, root permissions"
+    exit 1
 fi
+
+umask 077
+workdir=$(mktemp -d "${TMPDIR:-/tmp}/butil-install.XXXXXXXXXX")
+chmod 700 "${workdir}"
+cleanup() {
+    rm -rf "${workdir}"
+}
+trap cleanup EXIT
+
+download() {
+    local url=$1
+    local destination=$2
+    wget --https-only -O "${destination}" "${url}"
+}
 
 echo
 echo Install .Net 11
 echo
-wget https://dot.net/v1/dotnet-install.sh -O /tmp/dotnet-install.sh
-chmod +x /tmp/dotnet-install.sh
-/tmp/dotnet-install.sh --channel 11.0
+dotnet_install_script="${workdir}/dotnet-install.sh"
+download "https://dot.net/v1/dotnet-install.sh" "${dotnet_install_script}"
+if ! grep -q "dotnet-install" "${dotnet_install_script}"; then
+    echo "Downloaded .NET install script failed a basic content check." >&2
+    exit 1
+fi
+chmod 700 "${dotnet_install_script}"
+"${dotnet_install_script}" --channel 11.0
+export DOTNET_ROOT="${DOTNET_ROOT:-${HOME}/.dotnet}"
+export PATH="${DOTNET_ROOT}:${PATH}"
+if ! command -v dotnet >/dev/null 2>&1; then
+    echo "dotnet was not found after installing the .NET SDK." >&2
+    exit 1
+fi
 sudo apt install dbus-x11 cron unzip
 echo
 
 echo
 echo Cleaning installation directories
 echo
-sudo rm -rf ${sourceCodeInstallationDirectory}
-sudo rm -rf ${binariesInstallationDirectory}
+sudo rm -rf "${sourceCodeInstallationDirectory}"
+sudo rm -rf "${binariesInstallationDirectory}"
 
 echo
 echo Get source code
 echo
-version=$(wget -qO- https://api.github.com/repos/drweb86/butil/releases/latest | grep '"tag_name"' | cut -d'"' -f4)
-echo "Latest release: $version"
-
-if [ "$LATEST_SOURCES" = true ]; then
-	wget -O /tmp/butil-src.zip https://github.com/drweb86/butil/archive/refs/heads/master.zip
-else
-	wget -O /tmp/butil-src.zip https://github.com/drweb86/butil/archive/refs/tags/${version}.zip
+version=$(wget --https-only -qO- "https://api.github.com/repos/drweb86/butil/releases/latest" | grep '"tag_name"' | cut -d'"' -f4)
+if [[ ! "${version}" =~ ^[0-9]{4}\.[0-9]{2}\.[0-9]{2}$ ]]; then
+    echo "Unexpected release version: ${version}" >&2
+    exit 1
 fi
-sudo unzip -q /tmp/butil-src.zip -d /tmp/butil-src-extracted
-sudo mv /tmp/butil-src-extracted/butil-* ${sourceCodeInstallationDirectory}
-rm -f /tmp/butil-src.zip
-sudo rm -rf /tmp/butil-src-extracted
-cd ${sourceCodeInstallationDirectory}
+echo "Latest release: ${version}"
+
+source_zip="${workdir}/butil-src.zip"
+extract_dir="${workdir}/src"
+mkdir -p "${extract_dir}"
+
+if [ "${LATEST_SOURCES}" = true ]; then
+    download "https://github.com/drweb86/butil/archive/refs/heads/master.zip" "${source_zip}"
+else
+    download "https://github.com/drweb86/butil/archive/refs/tags/${version}.zip" "${source_zip}"
+fi
+
+if unzip -Z -1 "${source_zip}" | grep -Eq '(^/|(^|/)\.\.(/|$))'; then
+    echo "Source archive contains unsafe paths." >&2
+    exit 1
+fi
+unzip -q "${source_zip}" -d "${extract_dir}"
+
+shopt -s nullglob
+source_trees=("${extract_dir}"/butil-*)
+shopt -u nullglob
+if [ "${#source_trees[@]}" -ne 1 ] || [ ! -d "${source_trees[0]}" ]; then
+    echo "Expected exactly one butil-* directory in the source archive." >&2
+    exit 1
+fi
+source_tree="${source_trees[0]}"
+
+sudo mkdir -p /usr/local/src
+sudo cp -a "${source_tree}" "${sourceCodeInstallationDirectory}"
 
 echo
 echo Building
 echo
-cd ./sources
-sudo /root/.dotnet/dotnet publish /p:Version=${version} /p:AssemblyVersion=${version} -c Release --property:PublishDir=${binariesInstallationDirectory} --use-current-runtime --self-contained
+publish_dir="${workdir}/publish"
+mkdir -p "${publish_dir}"
+(
+    cd "${source_tree}/sources"
+    dotnet publish "/p:Version=${version}" "/p:AssemblyVersion=${version}" -c Release --property:PublishDir="${publish_dir}" --use-current-runtime --self-contained
+)
+if [ ! -f "${publish_dir}/butil-ui.Desktop" ] || [ ! -f "${publish_dir}/butilc" ]; then
+    echo "Publish did not produce the expected BUtil binaries." >&2
+    exit 1
+fi
+
+sudo mkdir -p "${binariesInstallationDirectory}"
+sudo cp -a "${publish_dir}/." "${binariesInstallationDirectory}/"
+sudo chmod 755 "${binariesInstallationDirectory}/butil-ui.Desktop" "${binariesInstallationDirectory}/butilc"
 
 echo
 echo Prepare PNG icon for Gnome, ico files are not handled
 echo
-sudo cp "${sourceCodeInstallationDirectory}/help/Assets/Icon 120x120.png" "${binariesInstallationDirectory}/Icon 120x120.png"
+sudo cp "${source_tree}/help/Assets/Icon 120x120.png" "${binariesInstallationDirectory}/Icon 120x120.png"
+sudo chmod 644 "${binariesInstallationDirectory}/Icon 120x120.png"
 
 echo
 echo Prepare shortcut
 echo
 
-temporaryShortcut=/tmp/BUtil.desktop
-sudo rm -f ${temporaryShortcut}
-cat > ${temporaryShortcut} << EOL
+temporaryShortcut="${workdir}/BUtil.desktop"
+cat > "${temporaryShortcut}" << EOL
 [Desktop Entry]
 Encoding=UTF-8
 Version=${version}
@@ -83,25 +141,24 @@ Exec=${binariesInstallationDirectory}/butil-ui.Desktop
 Icon=${binariesInstallationDirectory}/Icon 120x120.png
 StartupWMClass=butil-ui.Desktop
 EOL
-sudo chmod -R 775 ${temporaryShortcut}
+chmod 644 "${temporaryShortcut}"
+
+echo
+echo Create shortcut in /usr/share/applications/BUtil.desktop
+echo
+sudo install -m 644 "${temporaryShortcut}" /usr/share/applications/BUtil.desktop
+gio set "/usr/share/applications/BUtil.desktop" metadata::trusted true || true
 
 desktopDir=$(xdg-user-dir DESKTOP)
-declare -a shortcutLocations=("/usr/share/applications" "${desktopDir}")
-
-for shortcutLocation in "${shortcutLocations[@]}"
-do
-
-shortcutFile=${shortcutLocation}/BUtil.desktop
-
-echo
-echo Create shortcut in ${shortcutFile}
-echo
-
-sudo cp ${temporaryShortcut} "${shortcutFile}"
-sudo chmod -R 775 "${shortcutFile}"
-gio set "${shortcutFile}" metadata::trusted true
-
-done
+if [ -n "${desktopDir}" ] && [ -d "${desktopDir}" ]; then
+    shortcutFile="${desktopDir}/BUtil.desktop"
+    echo
+    echo Create shortcut in "${shortcutFile}"
+    echo
+    cp "${temporaryShortcut}" "${shortcutFile}"
+    chmod 755 "${shortcutFile}"
+    gio set "${shortcutFile}" metadata::trusted true || true
+fi
 
 echo
 echo
