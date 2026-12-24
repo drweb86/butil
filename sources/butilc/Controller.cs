@@ -187,7 +187,16 @@ class Controller
         var outputFile = inputFile[..^("." + SourceItemHelper.AES256V1Extension).Length]; ;
 
         using var ioc = new CommonServicesIoc(log, (s) => { });
-        ioc.EncryptionService.DecryptAes256File(inputFile, outputFile, password);
+        try
+        {
+            ioc.EncryptionService.DecryptAes256File(inputFile, outputFile, password);
+        }
+        catch (Exception e)
+        {
+            log.WriteLine(LoggingEvent.Error, e.Message);
+            log.Close(false);
+            Environment.Exit(-1);
+        }
         log.Close(true);
         Environment.Exit(0);
     }

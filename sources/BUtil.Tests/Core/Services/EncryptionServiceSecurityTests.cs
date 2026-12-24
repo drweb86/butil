@@ -90,12 +90,150 @@ public class EncryptionServiceSecurityTests
         DecryptAndExpectInvalidHeader(payload);
     }
 
+    [TestMethod]
+    public void DecryptFile_RoundTrip_Works()
+    {
+        using var dir = new TempDirectory();
+        var service = new EncryptionService();
+        var plainPath = Path.Combine(dir.Path, "plain.txt");
+        var encryptedPath = Path.Combine(dir.Path, "plain.txt.aes256");
+        var outputPath = Path.Combine(dir.Path, "plain-out.txt");
+        var plain = Encoding.UTF8.GetBytes("file-roundtrip-content");
+
+        File.WriteAllBytes(plainPath, plain);
+        service.EncryptAes256File(plainPath, encryptedPath, "correct-password");
+        service.DecryptAes256File(encryptedPath, outputPath, "correct-password");
+
+        CollectionAssert.AreEqual(plain, File.ReadAllBytes(outputPath));
+        AssertNoDecryptTempFiles(dir.Path);
+    }
+
+    [TestMethod]
+    public void DecryptFile_WrongPassword_DoesNotLeavePlaintextOrOverwriteDestination()
+    {
+        using var dir = new TempDirectory();
+        var service = new EncryptionService();
+        var plainPath = Path.Combine(dir.Path, "plain.txt");
+        var encryptedPath = Path.Combine(dir.Path, "plain.txt.aes256");
+        var missingOutput = Path.Combine(dir.Path, "missing-out.txt");
+        var existingOutput = Path.Combine(dir.Path, "existing-out.txt");
+        File.WriteAllBytes(plainPath, Encoding.UTF8.GetBytes(new string('A', 200) + "SECRET-PLAINTEXT-MARKER"));
+        service.EncryptAes256File(plainPath, encryptedPath, "correct-password");
+        File.WriteAllText(existingOutput, "PREVIOUS-DESTINATION-CONTENT");
+
+        var missing = ExpectThrows<InvalidOperationException>(
+            () => service.DecryptAes256File(encryptedPath, missingOutput, "wrong-password"));
+        var existing = ExpectThrows<InvalidOperationException>(
+            () => service.DecryptAes256File(encryptedPath, existingOutput, "wrong-password"));
+
+        Assert.AreEqual(EncryptionService.DecryptionFailedMessage, missing.Message);
+        Assert.AreEqual(EncryptionService.DecryptionFailedMessage, existing.Message);
+        Assert.IsFalse(File.Exists(missingOutput));
+        Assert.AreEqual("PREVIOUS-DESTINATION-CONTENT", File.ReadAllText(existingOutput));
+        AssertNoDecryptTempFiles(dir.Path);
+    }
+
+    [TestMethod]
+    public void DecryptFile_TamperedOrTruncatedCiphertext_DoesNotLeavePartialPlaintext()
+    {
+        using var dir = new TempDirectory();
+        var service = new EncryptionService();
+        var plainPath = Path.Combine(dir.Path, "plain.txt");
+        var encryptedPath = Path.Combine(dir.Path, "plain.txt.aes256");
+        var tamperedPath = Path.Combine(dir.Path, "tampered.aes256");
+        var truncatedPath = Path.Combine(dir.Path, "truncated.aes256");
+        var tamperedOutput = Path.Combine(dir.Path, "tampered-out.txt");
+        var truncatedOutput = Path.Combine(dir.Path, "truncated-out.txt");
+        var plain = Encoding.UTF8.GetBytes(new string('A', 200) + "SECRET-PLAINTEXT-MARKER");
+
+        File.WriteAllBytes(plainPath, plain);
+        service.EncryptAes256File(plainPath, encryptedPath, "correct-password");
+
+        var tampered = File.ReadAllBytes(encryptedPath);
+        tampered[^1] ^= 0x01;
+        File.WriteAllBytes(tamperedPath, tampered);
+
+        var truncated = File.ReadAllBytes(encryptedPath);
+        Array.Resize(ref truncated, truncated.Length - 3);
+        File.WriteAllBytes(truncatedPath, truncated);
+
+        var tamperError = ExpectThrows<InvalidOperationException>(
+            () => service.DecryptAes256File(tamperedPath, tamperedOutput, "correct-password"));
+        var truncateError = ExpectThrows<InvalidOperationException>(
+            () => service.DecryptAes256File(truncatedPath, truncatedOutput, "correct-password"));
+        var headerError = ExpectThrows<InvalidOperationException>(
+            () => service.DecryptAes256File(WriteInvalidHeader(dir.Path), Path.Combine(dir.Path, "header-out.txt"), "correct-password"));
+
+        Assert.AreEqual(EncryptionService.DecryptionFailedMessage, tamperError.Message);
+        Assert.AreEqual(tamperError.Message, truncateError.Message);
+        Assert.AreEqual(tamperError.Message, headerError.Message);
+        Assert.IsFalse(File.Exists(tamperedOutput));
+        Assert.IsFalse(File.Exists(truncatedOutput));
+        Assert.IsFalse(File.Exists(Path.Combine(dir.Path, "header-out.txt")));
+        AssertNoDecryptTempFiles(dir.Path);
+    }
+
+    [TestMethod]
+    public void Decrypt_WrongPasswordAndTamperedCiphertext_UseSameError()
+    {
+        var service = new EncryptionService();
+        var plain = Encoding.UTF8.GetBytes(new string('B', 64));
+        var encrypted = service.EncryptAes256(plain, "correct-password");
+        var tampered = (byte[])encrypted.Clone();
+        tampered[^1] ^= 0x01;
+
+        using var wrongInput = new MemoryStream(encrypted);
+        using var wrongOutput = new MemoryStream();
+        using var tamperInput = new MemoryStream(tampered);
+        using var tamperOutput = new MemoryStream();
+
+        var wrong = ExpectThrows<InvalidOperationException>(
+            () => service.DecryptAes256(wrongInput, wrongOutput, "wrong-password"));
+        var tamper = ExpectThrows<InvalidOperationException>(
+            () => service.DecryptAes256(tamperInput, tamperOutput, "correct-password"));
+
+        Assert.AreEqual(EncryptionService.DecryptionFailedMessage, wrong.Message);
+        Assert.AreEqual(wrong.Message, tamper.Message);
+        Assert.IsNull(wrong.InnerException);
+        Assert.IsNull(tamper.InnerException);
+    }
+
     private static void DecryptAndExpectInvalidHeader(byte[] payload)
     {
         var service = new EncryptionService();
         using var input = new MemoryStream(payload);
         using var output = new MemoryStream();
-        _ = ExpectThrows<InvalidOperationException>(() => service.DecryptAes256(input, output, "pw"));
+        var error = ExpectThrows<InvalidOperationException>(() => service.DecryptAes256(input, output, "pw"));
+        Assert.AreEqual(EncryptionService.DecryptionFailedMessage, error.Message);
+    }
+
+    private static string WriteInvalidHeader(string directory)
+    {
+        var path = Path.Combine(directory, "header.aes256");
+        File.WriteAllBytes(path, [0, 0, 0, 0]);
+        return path;
+    }
+
+    private static void AssertNoDecryptTempFiles(string directory)
+    {
+        Assert.AreEqual(0, Directory.GetFiles(directory, ".butil-decrypt-*.part").Length);
+    }
+
+    private sealed class TempDirectory : IDisposable
+    {
+        public TempDirectory()
+        {
+            Path = System.IO.Path.Combine(System.IO.Path.GetTempPath(), "butil-enc-" + Guid.NewGuid().ToString("N"));
+            Directory.CreateDirectory(Path);
+        }
+
+        public string Path { get; }
+
+        public void Dispose()
+        {
+            if (Directory.Exists(Path))
+                Directory.Delete(Path, true);
+        }
     }
 
     private static byte[] CreateV1Header(

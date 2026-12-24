@@ -29,6 +29,7 @@ class EncryptionService: IEncryptionService
     private const int CreateKeyIterations = 1000;
     private const string HashAlgorithm = "SHA512";
     private const int MaxHashAlgorithmNameLength = 16;
+    internal const string DecryptionFailedMessage = "Decryption failed.";
 
     public byte[] EncryptAes256(byte[] data, string password)
     {
@@ -101,6 +102,44 @@ class EncryptionService: IEncryptionService
 
     public void DecryptAes256(Stream inputStream, Stream outputStream, string password)
     {
+        try
+        {
+            DecryptAes256Core(inputStream, outputStream, password);
+        }
+        catch (Exception exception) when (exception is not OutOfMemoryException)
+        {
+            throw new InvalidOperationException(DecryptionFailedMessage);
+        }
+    }
+
+    public void DecryptAes256File(string inputFile, string outputFile, string password)
+    {
+        var fullOutput = Path.GetFullPath(outputFile);
+        var outputDirectory = Path.GetDirectoryName(fullOutput);
+        if (string.IsNullOrEmpty(outputDirectory))
+            throw new InvalidOperationException(DecryptionFailedMessage);
+
+        var tempFile = Path.Combine(outputDirectory, ".butil-decrypt-" + Guid.NewGuid().ToString("N") + ".part");
+        try
+        {
+            using (var fsInput = new FileStream(inputFile, FileMode.Open, FileAccess.Read, FileShare.Read))
+            using (var fsOutput = CreatePrivateTempFile(tempFile))
+            {
+                DecryptAes256(fsInput, fsOutput, password);
+            }
+
+            File.Move(tempFile, fullOutput, overwrite: true);
+            tempFile = string.Empty;
+        }
+        finally
+        {
+            if (!string.IsNullOrEmpty(tempFile))
+                TryDeleteFile(tempFile);
+        }
+    }
+
+    private static void DecryptAes256Core(Stream inputStream, Stream outputStream, string password)
+    {
         using var binaryReader = new BinaryReader(inputStream, Encoding.ASCII, true);
         var version = binaryReader.ReadInt32();
 
@@ -136,11 +175,32 @@ class EncryptionService: IEncryptionService
         cryptoStream.Flush();
     }
 
-    public void DecryptAes256File(string inputFile, string outputFile, string password)
+    private static FileStream CreatePrivateTempFile(string path)
     {
-        using var fsInput = new FileStream(inputFile, FileMode.Open, FileAccess.Read);
-        using var fsOutput = new FileStream(outputFile, FileMode.Create, FileAccess.Write);
-        DecryptAes256(fsInput, fsOutput, password);
+        var options = new FileStreamOptions
+        {
+            Mode = FileMode.CreateNew,
+            Access = FileAccess.Write,
+            Share = FileShare.None,
+        };
+
+        if (!OperatingSystem.IsWindows())
+            options.UnixCreateMode = UnixFileMode.UserRead | UnixFileMode.UserWrite;
+
+        return new FileStream(path, options);
+    }
+
+    private static void TryDeleteFile(string path)
+    {
+        try
+        {
+            if (File.Exists(path))
+                File.Delete(path);
+        }
+        catch
+        {
+            // Best effort after a failed decrypt.
+        }
     }
 
     private static byte[] CreateRandomBytes(int bytesLength)

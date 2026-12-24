@@ -127,7 +127,15 @@ public static class InteractiveConsoleMode
         WriteCommandLineHint(buildCommandLine(input, password));
 
         using var ioc = new CommonServicesIoc(new ConsoleLog(), _ => { });
-        run(ioc, input, output, password);
+        try
+        {
+            run(ioc, input, output, password);
+        }
+        catch (Exception e)
+        {
+            Console.Error.WriteLine(e.Message);
+            Environment.Exit(-1);
+        }
         Console.WriteLine(Resources.TechnicalTool_Completed);
     }
 

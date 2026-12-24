@@ -3,12 +3,16 @@ package com.siarheikuchuk.butil.core.services;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.EOFException;
+import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 import java.nio.charset.StandardCharsets;
+import java.nio.file.AtomicMoveNotSupportedException;
+import java.nio.file.Files;
+import java.nio.file.StandardCopyOption;
 import java.security.GeneralSecurityException;
 import java.security.SecureRandom;
 import java.util.Arrays;
@@ -93,36 +97,66 @@ public final class EncryptionService implements IEncryptionService {
 
     @Override
     public void decryptAes256(InputStream inputStream, OutputStream outputStream, String password) throws IOException {
-        int version = readInt32Le(inputStream);
-        if (version != VERSION) {
-            throw new IllegalStateException("Unsupported version");
-        }
+        try {
+            int version = readInt32Le(inputStream);
+            if (version != VERSION) {
+                throw new IllegalStateException("Unsupported version");
+            }
 
-        int keySizeBits = readInt32Le(inputStream);
-        int blockSizeBits = readInt32Le(inputStream);
-        int iterations = readInt32Le(inputStream);
-        String hashAlgorithm = readAsciiString(inputStream);
-        if (keySizeBits != KEY_SIZE_BITS || blockSizeBits != BLOCK_SIZE_BITS) {
-            throw new IllegalArgumentException("Unsupported encrypted file header");
-        }
-        if (iterations < MIN_CREATE_KEY_ITERATIONS || iterations > CREATE_KEY_ITERATIONS) {
-            throw new IllegalArgumentException("iterations");
-        }
-        if (!HASH_ALGORITHM.equals(hashAlgorithm)) {
-            throw new IllegalArgumentException("hashAlgorithm");
-        }
+            int keySizeBits = readInt32Le(inputStream);
+            int blockSizeBits = readInt32Le(inputStream);
+            int iterations = readInt32Le(inputStream);
+            String hashAlgorithm = readAsciiString(inputStream);
+            if (keySizeBits != KEY_SIZE_BITS || blockSizeBits != BLOCK_SIZE_BITS) {
+                throw new IllegalArgumentException("Unsupported encrypted file header");
+            }
+            if (iterations < MIN_CREATE_KEY_ITERATIONS || iterations > CREATE_KEY_ITERATIONS) {
+                throw new IllegalArgumentException("iterations");
+            }
+            if (!HASH_ALGORITHM.equals(hashAlgorithm)) {
+                throw new IllegalArgumentException("hashAlgorithm");
+            }
 
-        byte[] keySalt = readExactly(inputStream, KEY_SIZE_BITS / 8);
-        byte[] key = createKey(password, keySalt, iterations, hashAlgorithm);
-        byte[] iv = readExactly(inputStream, BLOCK_SIZE_BITS / 8);
-        transform(inputStream, outputStream, key, iv, Cipher.DECRYPT_MODE);
+            byte[] keySalt = readExactly(inputStream, KEY_SIZE_BITS / 8);
+            byte[] key = createKey(password, keySalt, iterations, hashAlgorithm);
+            byte[] iv = readExactly(inputStream, BLOCK_SIZE_BITS / 8);
+            transform(inputStream, outputStream, key, iv, Cipher.DECRYPT_MODE);
+        } catch (InvalidPasswordException ex) {
+            throw ex;
+        } catch (IOException | RuntimeException ex) {
+            throw new InvalidPasswordException(ex);
+        }
     }
 
     @Override
     public void decryptAes256File(String inputFile, String outputFile, String password) throws IOException {
-        try (InputStream input = new FileInputStream(inputFile);
-                OutputStream output = new FileOutputStream(outputFile)) {
-            decryptAes256(input, output, password);
+        File output = new File(outputFile).getAbsoluteFile();
+        File parent = output.getParentFile();
+        if (parent == null) {
+            throw new IOException("The password is incorrect.");
+        }
+
+        File temp = File.createTempFile("butil-decrypt-", ".part", parent);
+        boolean moved = false;
+        try {
+            try (InputStream input = new FileInputStream(inputFile);
+                    OutputStream tempOut = new FileOutputStream(temp)) {
+                decryptAes256(input, tempOut, password);
+            }
+            try {
+                Files.move(
+                        temp.toPath(),
+                        output.toPath(),
+                        StandardCopyOption.REPLACE_EXISTING,
+                        StandardCopyOption.ATOMIC_MOVE);
+            } catch (AtomicMoveNotSupportedException ex) {
+                Files.move(temp.toPath(), output.toPath(), StandardCopyOption.REPLACE_EXISTING);
+            }
+            moved = true;
+        } finally {
+            if (!moved && temp.exists() && !temp.delete()) {
+                temp.deleteOnExit();
+            }
         }
     }
 
@@ -149,6 +183,9 @@ public final class EncryptionService implements IEncryptionService {
             }
             throw new IOException(ex.getMessage(), ex);
         } catch (GeneralSecurityException ex) {
+            if (mode == Cipher.DECRYPT_MODE) {
+                throw new InvalidPasswordException(ex);
+            }
             throw new IOException(ex.getMessage(), ex);
         }
     }

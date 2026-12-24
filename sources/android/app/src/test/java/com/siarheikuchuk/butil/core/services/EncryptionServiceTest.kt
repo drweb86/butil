@@ -1,11 +1,16 @@
 package com.siarheikuchuk.butil.core.services
 
 import org.junit.Assert.assertArrayEquals
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertThrows
+import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.io.ByteArrayInputStream
 import java.io.ByteArrayOutputStream
+import java.io.File
 import java.nio.charset.StandardCharsets
+import java.nio.file.Files
 
 class EncryptionServiceTest {
     @Test
@@ -51,6 +56,62 @@ class EncryptionServiceTest {
     @Test(timeout = 5000)
     fun decryptV1_UnknownHashAlgorithm_Throws() {
         decryptAndExpectFailure(createV1Header(hashAlgorithm = "SHA256"))
+    }
+
+    @Test
+    fun decryptFile_WrongPassword_DoesNotLeaveOutputOrOverwriteDestination() {
+        val service = EncryptionService()
+        val dir = Files.createTempDirectory("butil-enc-").toFile()
+        try {
+            val plain = File(dir, "plain.txt")
+            val encrypted = File(dir, "plain.txt.aes256")
+            val missingOutput = File(dir, "missing-out.txt")
+            val existingOutput = File(dir, "existing-out.txt")
+            plain.writeBytes(("A".repeat(200) + "SECRET-PLAINTEXT-MARKER").toByteArray(StandardCharsets.UTF_8))
+            service.encryptAes256File(plain.absolutePath, encrypted.absolutePath, "correct-password")
+            existingOutput.writeText("PREVIOUS-DESTINATION-CONTENT")
+
+            val missing = assertThrows(InvalidPasswordException::class.java) {
+                service.decryptAes256File(encrypted.absolutePath, missingOutput.absolutePath, "wrong-password")
+            }
+            val existing = assertThrows(InvalidPasswordException::class.java) {
+                service.decryptAes256File(encrypted.absolutePath, existingOutput.absolutePath, "wrong-password")
+            }
+
+            assertEquals("The password is incorrect.", missing.message)
+            assertEquals(missing.message, existing.message)
+            assertFalse(missingOutput.exists())
+            assertEquals("PREVIOUS-DESTINATION-CONTENT", existingOutput.readText())
+            assertTrue(dir.listFiles()?.none { it.name.startsWith("butil-decrypt-") } ?: true)
+        } finally {
+            dir.deleteRecursively()
+        }
+    }
+
+    @Test
+    fun decryptFile_TamperedCiphertext_DoesNotLeavePartialPlaintext() {
+        val service = EncryptionService()
+        val dir = Files.createTempDirectory("butil-enc-").toFile()
+        try {
+            val plain = File(dir, "plain.txt")
+            val encrypted = File(dir, "plain.txt.aes256")
+            val output = File(dir, "out.txt")
+            plain.writeBytes(("A".repeat(200) + "SECRET-PLAINTEXT-MARKER").toByteArray(StandardCharsets.UTF_8))
+            service.encryptAes256File(plain.absolutePath, encrypted.absolutePath, "correct-password")
+            val tampered = encrypted.readBytes()
+            tampered[tampered.lastIndex] = (tampered[tampered.lastIndex].toInt() xor 0x01).toByte()
+            encrypted.writeBytes(tampered)
+
+            val error = assertThrows(InvalidPasswordException::class.java) {
+                service.decryptAes256File(encrypted.absolutePath, output.absolutePath, "correct-password")
+            }
+
+            assertEquals("The password is incorrect.", error.message)
+            assertFalse(output.exists())
+            assertTrue(dir.listFiles()?.none { it.name.startsWith("butil-decrypt-") } ?: true)
+        } finally {
+            dir.deleteRecursively()
+        }
     }
 
     private fun decryptAndExpectFailure(payload: ByteArray) {
