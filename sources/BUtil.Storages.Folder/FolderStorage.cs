@@ -34,6 +34,7 @@ public class FolderStorage : StorageBase<FolderStorageSettingsV2>
 
             var destinationDirectory = Path.GetDirectoryName(destinationFile) ?? string.Empty;
             FileHelper.EnsureFolderCreated(destinationDirectory);
+            destinationFile = StoragePathSecurity.ResolveRelativePathInsideRoot(Settings.DestinationFolder, relativeFileName, allowEmpty: false, nameof(relativeFileName));
 
             Copy(sourceFile, destinationFile);
 
@@ -191,6 +192,8 @@ public class FolderStorage : StorageBase<FolderStorageSettingsV2>
 
         var destinationDirectory = Path.GetDirectoryName(toPath) ?? string.Empty;
         FileHelper.EnsureFolderCreated(destinationDirectory);
+        fromPath = StoragePathSecurity.ResolveRelativePathInsideRoot(Settings.DestinationFolder, fromRelativeFileName, allowEmpty: false, nameof(fromRelativeFileName));
+        toPath = StoragePathSecurity.ResolveRelativePathInsideRoot(Settings.DestinationFolder, toRelativeFileName, allowEmpty: false, nameof(toRelativeFileName));
 
         File.Move(fromPath, toPath);
     }

@@ -34,6 +34,7 @@ class WindowsSambaStorage : StorageBase<SambaStorageSettingsV2>
             var destinationDirectory = Path.GetDirectoryName(destinationFile) ?? string.Empty;
             if (!Directory.Exists(destinationDirectory))
                 Directory.CreateDirectory(destinationDirectory);
+            destinationFile = StoragePathSecurity.ResolveRelativePathInsideRoot(Settings.Url, relativeFileName, allowEmpty: false, nameof(relativeFileName));
 
             Copy(sourceFile, destinationFile);
 
@@ -214,6 +215,8 @@ class WindowsSambaStorage : StorageBase<SambaStorageSettingsV2>
         var destinationDirectory = Path.GetDirectoryName(to) ?? string.Empty;
         if (!Directory.Exists(destinationDirectory))
             Directory.CreateDirectory(destinationDirectory);
+        from = StoragePathSecurity.ResolveRelativePathInsideRoot(Settings.Url, fromRelativeFileName, allowEmpty: false, nameof(fromRelativeFileName));
+        to = StoragePathSecurity.ResolveRelativePathInsideRoot(Settings.Url, toRelativeFileName, allowEmpty: false, nameof(toRelativeFileName));
 
         File.Move(from, to);
     }

@@ -30,6 +30,7 @@
 - Desktop: import-media transform validation rejects `..`, rooted paths, and `:`, and no longer creates directories while checking the pattern. Import also refuses a destination path that would leave the output folder.
 - Desktop: launching a task requires the `Task=` argument prefix. Opening a backup state file uses the canonical folder of that file as the restore storage root.
 - Desktop and Android: backup, synchronization, import, and folder listing skip nested symbolic links and junctions, so a link inside a selected folder cannot pull in files from outside that folder or recurse through a link cycle.
+- Desktop: folder and Samba storage, restore, and synchronization keep resolved paths inside the destination root. Nested symbolic links and junctions are rejected, `.` is not treated as a file path, and Windows alternate data streams and device names are rejected.
 
 ## Changes
 - Desktop uses Avalonia 12.2.2 and the Fluent2 theme. SkiaSharp stays on 3.119.4, which is the version Avalonia 12.2.2 is built against. The AWS S3 SDK is 4.1.100. Microsoft.Extensions.FileSystemGlobbing and System.Security.Cryptography.ProtectedData are 11.0.1. Tests use Microsoft.NET.Test.Sdk 18.13.0.

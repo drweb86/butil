@@ -34,9 +34,17 @@ public class ApplicationStorageService(ICachedHashService hashService, StorageSp
 
         var sourceItemDiectory = SourceItemHelper.GetSourceItemDirectory(sourceItem);
         var sourceItemRelativeFileName = SourceItemHelper.GetSourceItemRelativeFileName(sourceItemDiectory, storageFile.FileState);
-        var destinationFileName = StoragePathSecurity.ResolveRelativePathInsideRoot(destinationFolder, sourceItemRelativeFileName, allowEmpty: false, nameof(destinationFolder));
+        Download(storageFile, destinationFolder, sourceItemRelativeFileName);
+    }
+
+    public void Download(StorageFile storageFile, string destinationRoot, string relativeFileName)
+    {
+        _log.WriteLine(LoggingEvent.Debug, $"Storage: downloading \"{storageFile.FileState.FileName}\"");
+
+        var destinationFileName = StoragePathSecurity.ResolveRelativePathInsideRoot(destinationRoot, relativeFileName, allowEmpty: false, nameof(relativeFileName));
         FileHelper.EnsureFolderCreatedForFile(destinationFileName);
-        DownloadInternal(storageFile, destinationFileName, destinationFolder);
+        destinationFileName = StoragePathSecurity.ResolveRelativePathInsideRoot(destinationRoot, relativeFileName, allowEmpty: false, nameof(relativeFileName));
+        DownloadInternal(storageFile, destinationFileName, destinationRoot);
     }
 
     private bool IsFileAlreadyExists(StorageFile storageFile, string destinationFileName)

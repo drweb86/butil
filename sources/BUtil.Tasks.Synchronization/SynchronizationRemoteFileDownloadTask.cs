@@ -5,7 +5,6 @@ using BUtil.Core.State;
 using BUtil.Core.Storages;
 using BUtil.Tasks.Synchronization.Synchronization;
 using BUtil.Interop.Tasks.Core;
-using System.IO;
 using System.Linq;
 
 namespace BUtil.Core.TasksTree.Synchronization;
@@ -14,7 +13,8 @@ class SynchronizationRemoteFileDownloadTask : BuTaskV2
 {
     private readonly SynchronizationServices _synchronizationServices;
     private readonly StorageFile _storageFile;
-    private readonly string _destinationFile;
+    private readonly string _localFolder;
+    private readonly string _relativeFileName;
 
     public SynchronizationRemoteFileDownloadTask(SynchronizationServices synchronizationServices, TaskEvents events,
         SynchronizationModel model, string relativeFileName)
@@ -27,11 +27,13 @@ class SynchronizationRemoteFileDownloadTask : BuTaskV2
         var actualRemoteFile = FileHelper.Combine('\\', model.RemoteSourceItem.Target, actualRemoteRelativeFileName);
         _storageFile = model.RemoteStorageFiles.Single(x => FileHelper.CompareFileNames(x.FileState.FileName, actualRemoteFile));
         _synchronizationServices = synchronizationServices;
-        _destinationFile = StoragePathSecurity.ResolveRelativePathInsideRoot(model.TaskOptions.LocalFolder, relativeFileName, allowEmpty: false, nameof(relativeFileName));
+        _localFolder = model.TaskOptions.LocalFolder;
+        _relativeFileName = relativeFileName;
+        _ = StoragePathSecurity.ResolveRelativePathInsideRoot(_localFolder, _relativeFileName, allowEmpty: false, nameof(relativeFileName));
     }
 
     protected override void ExecuteInternal()
     {
-        _synchronizationServices.StorageSpecificServices.ApplicationStorageService.Download(_storageFile, _destinationFile);
+        _synchronizationServices.StorageSpecificServices.ApplicationStorageService.Download(_storageFile, _localFolder, _relativeFileName);
     }
 }
