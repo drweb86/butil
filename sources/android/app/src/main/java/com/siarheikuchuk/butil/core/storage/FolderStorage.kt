@@ -6,6 +6,7 @@ import com.siarheikuchuk.butil.R
 import androidx.documentfile.provider.DocumentFile
 import java.io.File
 import java.io.InputStream
+import java.nio.file.Files
 
 internal class ListedFile(
     val relativePath: String,
@@ -41,8 +42,7 @@ internal object LocalFolder {
         if (document != null) {
             walkDocumentFiles(document, "", files)
         } else {
-            val root = File(location)
-            walkFileEntries(root, root, files)
+            files += listFileEntries(File(location))
         }
         return files.sortedBy { it.relativePath }
     }
@@ -178,13 +178,28 @@ internal object LocalFolder {
         }
     }
 
+    internal fun listFileEntries(root: File): List<RemoteFile> {
+        val files = mutableListOf<RemoteFile>()
+        walkFileEntries(root, root, files)
+        return files
+    }
+
     private fun walkFileEntries(root: File, current: File, into: MutableList<RemoteFile>) {
         for (child in current.listFiles() ?: return) {
+            if (isLink(child)) continue
             if (child.isDirectory) {
                 walkFileEntries(root, child, into)
             } else if (child.isFile) {
                 into += RemoteFile(child.relativeTo(root).invariantSeparatorsPath, child.length(), child.lastModified())
             }
+        }
+    }
+
+    private fun isLink(file: File): Boolean {
+        return try {
+            Files.isSymbolicLink(file.toPath())
+        } catch (_: Exception) {
+            true
         }
     }
 

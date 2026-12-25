@@ -1,7 +1,9 @@
 namespace BUtil.Tasks.Synchronization.Synchronization;
 
+using BUtil.Core.FileSystem;
 using BUtil.Core.Hashing;
 using System.IO;
+using System.Linq;
 
 class SynchronizationActualFilesService(ICachedHashService hashService, string folder)
 {
@@ -19,7 +21,7 @@ class SynchronizationActualFilesService(ICachedHashService hashService, string f
     public SynchronizationState Calculate()
     {
         var fileSystemState = new SynchronizationState();
-        var files = Directory.GetFiles(_folder, "*.*", SearchOption.AllDirectories);
+        var files = LocalFileEnumeration.EnumerateFiles(_folder, SearchOption.AllDirectories).ToArray();
 
         foreach (var file in files)
         {

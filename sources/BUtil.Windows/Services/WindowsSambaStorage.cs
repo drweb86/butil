@@ -1,4 +1,5 @@
 using BUtil.Core;
+using BUtil.Core.FileSystem;
 using BUtil.Core.Localization;
 using BUtil.Interop.Logs;
 using BUtil.Core.Storages;
@@ -56,8 +57,8 @@ class WindowsSambaStorage : StorageBase<SambaStorageSettingsV2>
     {
         var fullPathName = StoragePathSecurity.ResolveRelativePathInsideRoot(Settings.Url, relativeFolderName, allowEmpty: true, nameof(relativeFolderName));
 
-        return [.. Directory
-            .GetDirectories(fullPathName, mask ?? "*")
+        return [.. LocalFileEnumeration
+            .EnumerateDirectories(fullPathName, mask ?? "*")
             .Select(x => x[fullPathName.Length..])
             .Select(x => x.Trim(['\\', '/']))];
     }
@@ -184,8 +185,8 @@ class WindowsSambaStorage : StorageBase<SambaStorageSettingsV2>
     {
         var actualFolder = StoragePathSecurity.ResolveRelativePathInsideRoot(Settings.Url, relativeFolderName, allowEmpty: true, nameof(relativeFolderName));
 
-        return [.. Directory
-            .GetFiles(actualFolder, "*", option)
+        return [.. LocalFileEnumeration
+            .EnumerateFiles(actualFolder, option)
             .Select(x => x[actualFolder.Length..])
             .Select(x => x.Trim(['\\', '/']))];
     }

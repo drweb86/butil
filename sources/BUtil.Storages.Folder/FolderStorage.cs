@@ -104,8 +104,8 @@ public class FolderStorage : StorageBase<FolderStorageSettingsV2>
     {
         var fullPathName = StoragePathSecurity.ResolveRelativePathInsideRoot(Settings.DestinationFolder, relativeFolderName, allowEmpty: true, nameof(relativeFolderName));
 
-        return [.. Directory
-            .GetDirectories(fullPathName, mask ?? "*")
+        return [.. LocalFileEnumeration
+            .EnumerateDirectories(fullPathName, mask ?? "*")
             .Select(x => x[fullPathName.Length..])
             .Select(x => x.Trim(['\\', '/']))];
     }
@@ -160,8 +160,8 @@ public class FolderStorage : StorageBase<FolderStorageSettingsV2>
     {
         var actualFolder = StoragePathSecurity.ResolveRelativePathInsideRoot(Settings.DestinationFolder, relativeFolderName, allowEmpty: true, nameof(relativeFolderName));
 
-        return [.. Directory
-            .GetFiles(actualFolder, "*", option)
+        return [.. LocalFileEnumeration
+            .EnumerateFiles(actualFolder, option)
             .Select(x => x[actualFolder.Length..])
             .Select(x => x.Trim(['\\', '/']))];
     }

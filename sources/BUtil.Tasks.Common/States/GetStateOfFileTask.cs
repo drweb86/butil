@@ -1,5 +1,6 @@
 using BUtil.Interop.Tasks;
 using BUtil.Core.ConfigurationFileModels.V2;
+using BUtil.Core.FileSystem;
 using BUtil.Interop.Tasks.Events;
 using BUtil.Interop.Logs;
 using BUtil.Core.Misc;
@@ -13,6 +14,7 @@ namespace BUtil.Tasks.Common.States;
 internal class GetStateOfFileTask : BuTaskV2
 {
     private readonly CommonServicesIoc _servicesIoc;
+    private readonly SourceItemV2 _item;
     private readonly string _fileName;
     public FileState? State { get; private set; }
 
@@ -20,6 +22,7 @@ internal class GetStateOfFileTask : BuTaskV2
         base(servicesIoc.Log, events, string.Empty)
     {
         _servicesIoc = servicesIoc;
+        _item = item;
         _fileName = fileName;
         Title = string.Format(BUtil.Core.Localization.Resources.State_File_Get, SourceItemHelper.GetFriendlyFileName(item, fileName));
     }
@@ -27,6 +30,9 @@ internal class GetStateOfFileTask : BuTaskV2
     protected override void ExecuteInternal()
     {
         var fileInfo = new FileInfo(_fileName);
+        if (_item.IsFolder && LocalFileEnumeration.IsLink(fileInfo))
+            throw new IOException($"Skipped link \"{_fileName}\".");
+
         State = new FileState(_fileName, fileInfo.LastWriteTimeUtc, fileInfo.Length, _servicesIoc.CachedHashService.GetSha512(_fileName, true));
     }
 }
