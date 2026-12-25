@@ -29,6 +29,8 @@ class S3Storage : StorageBase<S3StorageSettingsV2>
             throw new InvalidDataException("Bucket name is not specified.");
 
         S3EndpointValidator.Validate(Settings);
+        if (!string.IsNullOrWhiteSpace(Settings.PathPrefix))
+            RemotePaths.NormalizeRelative(Settings.PathPrefix);
 
         _client = CreateClient();
     }
@@ -59,10 +61,10 @@ class S3Storage : StorageBase<S3StorageSettingsV2>
 
     private string GetKey(string? relativePath)
     {
-        var normalized = relativePath?.Replace('\\', '/').Trim('/') ?? string.Empty;
+        var normalized = RemotePaths.NormalizeRelative(relativePath, allowEmpty: true);
         if (string.IsNullOrWhiteSpace(Settings.PathPrefix))
             return normalized;
-        var prefix = Settings.PathPrefix.Trim('/');
+        var prefix = RemotePaths.NormalizeRelative(Settings.PathPrefix);
         return string.IsNullOrEmpty(normalized) ? prefix : $"{prefix}/{normalized}";
     }
 
@@ -70,7 +72,7 @@ class S3Storage : StorageBase<S3StorageSettingsV2>
     {
         var prefix = string.IsNullOrWhiteSpace(Settings.PathPrefix)
             ? string.Empty
-            : Settings.PathPrefix.Trim('/') + "/";
+            : RemotePaths.NormalizeRelative(Settings.PathPrefix) + "/";
         if (!string.IsNullOrEmpty(prefix) && key.StartsWith(prefix, StringComparison.Ordinal))
             key = key[prefix.Length..];
         return key;

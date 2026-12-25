@@ -5,6 +5,9 @@
 - Desktop: a rejected FTPS certificate shows the trust message instead of the raw certificate callback error.
 
 ## Security Audit Fixes
+- Desktop: FTPS certificate pins are compared as bytes without regard to hex case. Autodetect keeps the received certificate aside until the rejected connection ends, then fills the UI field.
+- Desktop: Azure Blob move uses a unique temporary file that other processes cannot open. The update check asks the operating system to consult the certificate revocation list.
+- Desktop and Android: S3, Azure, FTPS, and SFTP reject relative names that contain line breaks or other control characters. Desktop S3 and Azure also reject `..` the same way Android already does. Azure container names must follow Azure naming rules, and Android encodes the container name in the request URL.
 - Desktop: log messages replace line breaks and control characters, script output redacts storage secrets, exception logs keep the type and message, crash reports go to the private application data folder, and Linux task, state, and log files are owner-only.
 - Android: WebDAV checks that the TLS certificate matches the configured host before sending credentials.
 - Android: FTPS accepts a system-trusted certificate only when it matches the configured host. A pinned certificate is still accepted for a self-signed server.

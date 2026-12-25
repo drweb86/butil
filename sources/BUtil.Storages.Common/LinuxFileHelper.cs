@@ -17,6 +17,12 @@ public static class LinuxFileHelper
         if (path.Contains(".."))
             throw new SecurityException("[..] is not allowed in path.");
 
+        foreach (var ch in path)
+        {
+            if (char.IsControl(ch))
+                throw new SecurityException("Control characters are not allowed in path.");
+        }
+
         return path.Trim(['\\', '/']);
     }
 

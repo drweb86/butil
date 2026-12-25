@@ -12,6 +12,9 @@ internal class AzureBlobStorage(private val settings: AzureBlobSettings) : Stora
         if (!ACCOUNT_NAME.matches(settings.accountName)) throw IllegalArgumentException("Account name is invalid.")
         if (settings.accountKey.isBlank()) throw IllegalArgumentException("Account key is not specified.")
         if (settings.containerName.isBlank()) throw IllegalArgumentException("Container name is not specified.")
+        if (!CONTAINER_NAME.matches(settings.containerName) || settings.containerName.contains("--")) {
+            throw IllegalArgumentException("Container name is invalid.")
+        }
         if (settings.pathPrefix.isNotBlank()) RemotePaths.normalizeRelative(settings.pathPrefix)
     }
 
@@ -188,7 +191,7 @@ internal class AzureBlobStorage(private val settings: AzureBlobSettings) : Stora
         )
         versionHeaders.putAll(extra)
         val encodedBlob = if (blob.isEmpty()) "" else "/" + RemotePaths.encodeSegments(blob)
-        val resourcePath = "/${settings.containerName}$encodedBlob"
+        val resourcePath = "/${RemotePaths.encodeSegments(settings.containerName)}$encodedBlob"
         val authorization = AzureSharedKey.authorization(
             method = method,
             account = settings.accountName,
@@ -231,5 +234,6 @@ internal class AzureBlobStorage(private val settings: AzureBlobSettings) : Stora
         private const val BLOCK_SIZE = 8 * 1024 * 1024
         private const val SINGLE_PUT_LIMIT = 64L * 1024 * 1024
         private val ACCOUNT_NAME = Regex("^[a-z0-9]{3,24}$")
+        private val CONTAINER_NAME = Regex("^[a-z0-9](?:[a-z0-9-]{1,61}[a-z0-9])?$")
     }
 }

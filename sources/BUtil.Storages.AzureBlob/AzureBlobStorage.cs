@@ -28,6 +28,10 @@ class AzureBlobStorage : StorageBase<AzureBlobStorageSettingsV2>
             throw new InvalidDataException("Account key is not specified.");
         if (string.IsNullOrWhiteSpace(Settings.ContainerName))
             throw new InvalidDataException("Container name is not specified.");
+        if (!IsValidContainerName(Settings.ContainerName))
+            throw new InvalidDataException("Container name is invalid.");
+        if (!string.IsNullOrWhiteSpace(Settings.PathPrefix))
+            RemotePaths.NormalizeRelative(Settings.PathPrefix);
 
         var credential = new StorageSharedKeyCredential(Settings.AccountName, Settings.AccountKey);
         var serviceUri = new Uri($"https://{Settings.AccountName}.blob.core.windows.net");
@@ -37,10 +41,10 @@ class AzureBlobStorage : StorageBase<AzureBlobStorageSettingsV2>
 
     private string GetKey(string? relativePath)
     {
-        var normalized = relativePath?.Replace('\\', '/').Trim('/') ?? string.Empty;
+        var normalized = RemotePaths.NormalizeRelative(relativePath, allowEmpty: true);
         if (string.IsNullOrWhiteSpace(Settings.PathPrefix))
             return normalized;
-        var prefix = Settings.PathPrefix.Trim('/');
+        var prefix = RemotePaths.NormalizeRelative(Settings.PathPrefix);
         return string.IsNullOrEmpty(normalized) ? prefix : $"{prefix}/{normalized}";
     }
 
@@ -48,7 +52,7 @@ class AzureBlobStorage : StorageBase<AzureBlobStorageSettingsV2>
     {
         var prefix = string.IsNullOrWhiteSpace(Settings.PathPrefix)
             ? string.Empty
-            : Settings.PathPrefix.Trim('/') + "/";
+            : RemotePaths.NormalizeRelative(Settings.PathPrefix) + "/";
         if (!string.IsNullOrEmpty(prefix) && key.StartsWith(prefix, StringComparison.Ordinal))
             key = key[prefix.Length..];
         return key;
@@ -136,15 +140,20 @@ class AzureBlobStorage : StorageBase<AzureBlobStorageSettingsV2>
         var fromBlob = _container.GetBlobClient(GetKey(fromRelativeFileName));
         var toBlob = _container.GetBlobClient(GetKey(toRelativeFileName));
 
-        var tmp = Path.GetTempFileName();
+        var tmp = Path.Combine(Path.GetTempPath(), "butil-azure-move-" + Guid.NewGuid().ToString("N") + ".tmp");
         try
         {
-            fromBlob.DownloadTo(tmp);
-            toBlob.Upload(tmp, overwrite: true);
+            using (var fs = new FileStream(tmp, FileMode.CreateNew, FileAccess.ReadWrite, FileShare.None))
+            {
+                fromBlob.DownloadTo(fs);
+                fs.Position = 0;
+                toBlob.Upload(fs, overwrite: true);
+            }
         }
         finally
         {
-            File.Delete(tmp);
+            if (File.Exists(tmp))
+                File.Delete(tmp);
         }
         fromBlob.DeleteIfExists();
     }
@@ -198,6 +207,24 @@ class AzureBlobStorage : StorageBase<AzureBlobStorageSettingsV2>
         foreach (var c in accountName)
         {
             if (c is not (>= 'a' and <= 'z') and not (>= '0' and <= '9'))
+                return false;
+        }
+
+        return true;
+    }
+
+    internal static bool IsValidContainerName(string containerName)
+    {
+        if (containerName.Length is < 3 or > 63)
+            return false;
+        if (containerName[0] == '-' || containerName[^1] == '-')
+            return false;
+        if (containerName.Contains("--", StringComparison.Ordinal))
+            return false;
+
+        foreach (var c in containerName)
+        {
+            if (c is not (>= 'a' and <= 'z') and not (>= '0' and <= '9') and not '-')
                 return false;
         }
 

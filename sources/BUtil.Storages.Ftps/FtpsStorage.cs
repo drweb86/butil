@@ -17,6 +17,7 @@ class FtpsStorage : StorageBase<FtpsStorageSettingsV2>
     private readonly string? _normalizedFolder;
     private readonly FtpClient _client;
     private readonly bool _autodetectConnectionSettings;
+    private string? _detectedCertificate;
 
     internal FtpsStorage(ILog log, FtpsStorageSettingsV2 settings, bool autodetectConnectionSettings)
         : base(log, settings)
@@ -92,8 +93,17 @@ class FtpsStorage : StorageBase<FtpsStorageSettingsV2>
         client.Config.EncryptionMode = GetFtpEncryptionMode();
         // FluentFTP defaults to TLS 1.2. Forcing the OS default negotiates TLS 1.3, and Synology then answers 426 after creating the file.
         client.ValidateCertificate += OnClientValidateCertificate;
-        client.Connect();
-        return client;
+        try
+        {
+            client.Connect();
+            return client;
+        }
+        catch
+        {
+            client.Dispose();
+            ApplyDetectedCertificate();
+            throw;
+        }
     }
 
     private void OnClientValidateCertificate(FluentFTP.Client.BaseClient.BaseFtpClient control, FtpSslValidationEventArgs e)
@@ -104,23 +114,31 @@ class FtpsStorage : StorageBase<FtpsStorageSettingsV2>
             return;
         }
 
-        var receivedCertificate = e.Certificate.GetRawCertDataString();
-        if (!string.IsNullOrWhiteSpace(Settings.TrustedCertificate) &&
-            receivedCertificate == Settings.TrustedCertificate)
+        var receivedCertificate = e.Certificate?.GetRawCertDataString();
+        if (!string.IsNullOrWhiteSpace(receivedCertificate) &&
+            FtpsCertificatePin.Matches(Settings.TrustedCertificate, receivedCertificate))
         {
             e.Accept = true;
             return;
         }
 
-        if (_autodetectConnectionSettings)
+        if (_autodetectConnectionSettings && !string.IsNullOrWhiteSpace(receivedCertificate))
         {
-            Settings.TrustedCertificate = receivedCertificate;
+            _detectedCertificate = receivedCertificate;
             Log.WriteLine(LoggingEvent.Error, "FTPS server certificate was received and filled in the UI. Verify it out-of-band and click Save if trusted.");
         }
 
         var message = string.Format(BUtil.Core.Localization.Resources.Ftps_CertificateRejected, e.PolicyErrors);
         Log.WriteLine(LoggingEvent.Error, message);
         throw new InvalidOperationException(message);
+    }
+
+    private void ApplyDetectedCertificate()
+    {
+        if (string.IsNullOrWhiteSpace(_detectedCertificate))
+            return;
+
+        Settings.TrustedCertificate = _detectedCertificate;
     }
 
     private FtpEncryptionMode GetFtpEncryptionMode()

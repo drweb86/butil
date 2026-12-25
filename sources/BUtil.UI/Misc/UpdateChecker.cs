@@ -20,6 +20,7 @@ public static class UpdateChecker
         using var handler = new HttpClientHandler
         {
             AutomaticDecompression = DecompressionMethods.GZip | DecompressionMethods.Deflate,
+            CheckCertificateRevocationList = true,
         };
         using HttpClient client = new(handler)
         {

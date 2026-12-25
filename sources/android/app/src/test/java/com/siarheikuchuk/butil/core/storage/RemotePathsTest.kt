@@ -15,5 +15,7 @@ class RemotePathsTest {
         assertTrue(RemotePaths.isValidRelative("backups/my-pc"))
         assertTrue(RemotePaths.isValidRelative("", allowEmpty = true))
         assertEquals("backups/my-pc", RemotePaths.normalizeRelative("backups/./my-pc"))
+        assertFalse(RemotePaths.isValidRelative("folder/\nfile.txt"))
+        assertFalse(RemotePaths.isValidRelative("folder/\r\nfile.txt"))
     }
 }
