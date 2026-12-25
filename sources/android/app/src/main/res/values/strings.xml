@@ -99,7 +99,13 @@
     <string name="incremental_storage_help">Specify a unique storage where backup versions will be saved.</string>
     <string name="field_password">Password:</string>
     <string name="button_copy">Copy</string>
+    <string name="password_generate">Generate password…</string>
+    <string name="password_help">Recommended minimum password length is 50 characters and more.</string>
     <string name="password_save_copy_help">Copy this password and save it somewhere else. If this device fails or is lost, you will need that copy to access or restore your data.</string>
+    <string name="password_change_confirm">Change the encryption password? The backup will be re-encrypted with the new password. Save a copy of the new password outside this device, in case this device fails and you need to access your data. Other devices that use this storage must use the same password.</string>
+    <string name="password_change_failed">The password could not be changed. The storage still uses the previous password.</string>
+    <string name="integrity_verification_script_ps1">Integrity verification script.ps1</string>
+    <string name="integrity_verification_script_sh">Integrity verification script.sh</string>
     <string name="field_exclude">File exclude pattern:</string>
     <string name="exclude_help">One globbing pattern per line. A name such as bin skips that folder. *.tmp skips matching files.</string>
     <string name="source_folders">Folders to back up:</string>

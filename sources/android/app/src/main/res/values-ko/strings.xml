@@ -83,7 +83,13 @@
     <string name="incremental_storage_help">백업 버전을 저장할 전용 저장소를 지정하세요.</string>
     <string name="field_password">암호:</string>
     <string name="button_copy">복사</string>
+    <string name="password_generate">암호 생성…</string>
+    <string name="password_help">권장 최소 암호 길이는 50자 이상입니다.</string>
     <string name="password_save_copy_help">이 암호를 복사하여 다른 곳에 저장하세요. 이 기기가 고장 나거나 분실되면 데이터에 액세스하거나 복원하려면 그 복사본이 필요합니다.</string>
+    <string name="password_change_confirm">암호화 암호를 변경할까요? 백업이 새 암호로 다시 암호화됩니다. 이 기기가 고장 나 데이터에 액세스해야 할 경우를 대비해 새 암호의 복사본을 이 기기 외부에 저장하세요. 이 저장소를 사용하는 다른 기기는 같은 암호를 사용해야 합니다.</string>
+    <string name="password_change_failed">암호를 변경하지 못했습니다. 저장소는 여전히 이전 암호를 사용합니다.</string>
+    <string name="integrity_verification_script_ps1">무결성 검증 스크립트.ps1</string>
+    <string name="integrity_verification_script_sh">무결성 검증 스크립트.sh</string>
     <string name="field_exclude">파일 제외 패턴:</string>
     <string name="exclude_help">한 줄에 패턴 하나입니다. bin 같은 이름은 그 폴더를 건너뜁니다. *.tmp는 일치하는 파일을 건너뜁니다.</string>
     <string name="source_folders">백업할 폴더:</string>

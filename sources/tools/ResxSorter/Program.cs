@@ -104,6 +104,7 @@ namespace Codice.SortResX
                 "LogFile_Marker_Errors",
                 "LogFile_Marker_Successful",
                 "File_IntegrityVerificationScript_Ps1",
+                "File_IntegrityVerificationScript_Sh1",
 		"BackupVersion_Button_Delete"
             };
 

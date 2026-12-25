@@ -81,7 +81,13 @@
     <string name="incremental_storage_help">Indicați un spațiu propriu unde se salvează versiunile copiei.</string>
     <string name="field_password">Parolă:</string>
     <string name="button_copy">Copiere</string>
+    <string name="password_generate">Generare parolă…</string>
+    <string name="password_help">Lungimea minimă recomandată a parolei este de 50 de caractere sau mai mult.</string>
     <string name="password_save_copy_help">Copiați această parolă și salvați-o în altă parte. Dacă acest dispozitiv se defectează sau se pierde, veți avea nevoie de acea copie pentru a accesa sau a restaura datele.</string>
+    <string name="password_change_confirm">Schimbați parola de criptare? Copia de rezervă va fi recriptată cu noua parolă. Salvați o copie a noii parole în afara acestui dispozitiv, în cazul în care acest dispozitiv se defectează și trebuie să accesați datele. Celelalte dispozitive care folosesc acest spațiu de stocare trebuie să folosească aceeași parolă.</string>
+    <string name="password_change_failed">Parola nu a putut fi schimbată. Spațiul de stocare folosește în continuare parola anterioară.</string>
+    <string name="integrity_verification_script_ps1">Script verificare integritate.ps1</string>
+    <string name="integrity_verification_script_sh">Script verificare integritate.sh</string>
     <string name="field_exclude">Model de excludere fișiere:</string>
     <string name="exclude_help">Un tipar pe linie. Un nume ca bin omite dosarul acela. *.tmp omite fișierele potrivite.</string>
     <string name="source_folders">Dosare de copiat:</string>

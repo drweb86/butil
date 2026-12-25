@@ -304,6 +304,9 @@ Gebruiksscenario: U kopieert gegevens naar een externe server. Er is een problee
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integriteitsverificatiescript.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integriteitsverificatiescript.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Integriteitsverificatiescripts opslaan</value>
   </data>
@@ -642,6 +645,12 @@ Kies een van de volgende opties:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Aanbevolen minimale wachtwoordlengte is 50 tekens of meer.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Het versleutelingswachtwoord wijzigen? De back-up wordt opnieuw versleuteld met het nieuwe wachtwoord. Bewaar een kopie van het nieuwe wachtwoord buiten dit apparaat, voor het geval dit apparaat defect raakt en u toegang tot uw gegevens nodig hebt. Andere apparaten die deze opslag gebruiken, moeten hetzelfde wachtwoord gebruiken.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Het wachtwoord kon niet worden gewijzigd. De opslag gebruikt nog steeds het vorige wachtwoord.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Kopieer dit wachtwoord en bewaar het ergens anders. Als dit apparaat defect raakt of zoekraakt, hebt u die kopie nodig om toegang te krijgen tot uw gegevens of deze te herstellen.</value>

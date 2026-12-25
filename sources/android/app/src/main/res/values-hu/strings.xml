@@ -83,7 +83,13 @@
     <string name="incremental_storage_help">Adjon meg egy külön tárolót, ahová a mentés verziói kerülnek.</string>
     <string name="field_password">Jelszó:</string>
     <string name="button_copy">Másolás</string>
+    <string name="password_generate">Jelszó generálása…</string>
+    <string name="password_help">Az ajánlott minimális jelszóhossz 50 karakter vagy több.</string>
     <string name="password_save_copy_help">Másolja ki ezt a jelszót, és mentse el máshová. Ha ez az eszköz meghibásodik vagy elveszik, erre a másolatra lesz szüksége az adatok eléréséhez vagy visszaállításához.</string>
+    <string name="password_change_confirm">Módosítja a titkosítási jelszót? A biztonsági mentés az új jelszóval újra titkosítva lesz. Mentse el az új jelszó másolatát ezen az eszközön kívülre, arra az esetre, ha ez az eszköz meghibásodik, és hozzá kell férnie az adataihoz. A többi eszköznek, amely ezt a tárhelyet használja, ugyanazt a jelszót kell használnia.</string>
+    <string name="password_change_failed">A jelszót nem sikerült módosítani. A tárhely továbbra is az előző jelszót használja.</string>
+    <string name="integrity_verification_script_ps1">Integritasellenorzo szkript.ps1</string>
+    <string name="integrity_verification_script_sh">Integritasellenorzo szkript.sh</string>
     <string name="field_exclude">Fájl kizárási minta:</string>
     <string name="exclude_help">Soronként egy minta. A bin-hez hasonló név kihagyja azt a mappát. A *.tmp kihagyja az illeszkedő fájlokat.</string>
     <string name="source_folders">Mentendő mappák:</string>

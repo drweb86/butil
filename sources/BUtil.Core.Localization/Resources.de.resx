@@ -304,6 +304,9 @@ Anwendungsszenario: Sie kopieren Daten auf einen entfernten Server. Es gibt ein 
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integritätsüberprüfungsskript.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integritätsüberprüfungsskript.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Speichern von Integritätsüberprüfungsskripten</value>
   </data>
@@ -642,6 +645,12 @@ Bitte wählen Sie eine der folgenden Optionen:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Die empfohlene Mindestlänge des Passworts beträgt 50 Zeichen oder mehr.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Verschlüsselungspasswort ändern? Die Sicherung wird mit dem neuen Passwort neu verschlüsselt. Speichern Sie eine Kopie des neuen Passworts außerhalb dieses Geräts, falls dieses Gerät ausfällt und Sie auf Ihre Daten zugreifen müssen. Andere Geräte, die diesen Speicher verwenden, müssen dasselbe Passwort verwenden.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Das Passwort konnte nicht geändert werden. Der Speicher verwendet weiterhin das vorherige Passwort.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Kopieren Sie dieses Passwort und speichern Sie es an einem anderen Ort. Wenn dieses Gerät ausfällt oder verloren geht, benötigen Sie diese Kopie, um auf Ihre Daten zuzugreifen oder sie wiederherzustellen.</value>

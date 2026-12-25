@@ -304,6 +304,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Скрипт за проверка на целостта.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Скрипт за проверка на целостта.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Запазване на скриптове за проверка на целостта</value>
   </data>
@@ -642,6 +645,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Препоръчителната минимална дължина на паролата е 50 символа или повече.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Да се промени ли паролата за шифроване? Архивът ще бъде шифрован отново с новата парола. Запазете копие на новата парола извън това устройство, в случай че устройството се повреди и ви е нужен достъп до данните. Другите устройства, които използват това хранилище, трябва да използват същата парола.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Паролата не можа да бъде променена. Хранилището все още използва предишната парола.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Копирайте тази парола и я запазете другаде. Ако това устройство се повреди или бъде изгубено, ще ви трябва това копие, за да получите достъп до данните или да ги възстановите.</value>

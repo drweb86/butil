@@ -304,6 +304,9 @@ Erabilera eszenatokia: datuak urruneko zerbitzarian kopiatzen dituzu. Arazo bat 
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integrity verification script.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integrity verification script.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Osotasuna egiaztatzeko scriptak gordetzen</value>
   </data>
@@ -642,6 +645,12 @@ Mesedez, bai:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Gomendatutako pasahitzaren gutxieneko luzera 50 karaktere edo gehiagokoa da.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Aldatu enkriptatze-pasahitza? Babeskopia berriro enkriptatuko da pasahitz berriarekin. Gorde pasahitz berriaren kopia gailu honetatik kanpo, gailu honek huts egiten badu eta datuak atzitu behar badituzu. Biltegiratze hau erabiltzen duten beste gailuek pasahitz bera erabili behar dute.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Ezin izan da pasahitza aldatu. Biltegiratzeak aurreko pasahitza erabiltzen jarraitzen du.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Kopiatu pasahitz hau eta gorde beste nonbait. Gailu honek huts egiten badu edo galtzen bada, kopia hori beharko duzu datuak atzitzeko edo leheneratzeko.</value>

@@ -304,6 +304,9 @@ Scenarij korištenja: Kopirate podatke na udaljeni poslužitelj. Problem: ISP sm
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Skripta za provjeru integriteta.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Skripta za provjeru integriteta.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Spremanje skripti za provjeru integriteta</value>
   </data>
@@ -642,6 +645,12 @@ Molimo odaberite jednu od opcija:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Preporučena minimalna duljina lozinke je 50 znakova ili više.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Promijeniti lozinku za šifriranje? Sigurnosna kopija ponovno će se šifrirati novom lozinkom. Spremite kopiju nove lozinke izvan ovog uređaja, u slučaju da ovaj uređaj zakaže i trebate pristupiti podacima. Ostali uređaji koji koriste ovu pohranu moraju koristiti istu lozinku.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Lozinku nije bilo moguće promijeniti. Pohrana i dalje koristi prethodnu lozinku.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Kopirajte ovu lozinku i spremite je na drugo mjesto. Ako ovaj uređaj zakaže ili se izgubi, trebat će vam ta kopija za pristup podacima ili njihov povrat.</value>

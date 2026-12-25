@@ -84,7 +84,13 @@
     <string name="incremental_storage_help">ایک الگ ذخیرہ بتائیں جہاں بیک اپ کے ورژن رکھے جائیں۔</string>
     <string name="field_password">پاس ورڈ:</string>
     <string name="button_copy">کاپی کریں</string>
+    <string name="password_generate">پاس ورڈ جنریٹ کریں…</string>
+    <string name="password_help">مجوزہ کم از کم پاس ورڈ کی لمبائی 50 کردار اور اس سے زیادہ ہے۔</string>
     <string name="password_save_copy_help">اس پاس ورڈ کو کاپی کریں اور کہیں اور محفوظ کریں۔ اگر یہ آلہ خراب ہو جائے یا گم ہو جائے تو اپنے ڈیٹا تک رسائی یا اسے بحال کرنے کے لیے آپ کو اس نقل کی ضرورت ہوگی۔</string>
+    <string name="password_change_confirm">خفیہ کاری کا پاس ورڈ تبدیل کریں؟ بیک اپ نئے پاس ورڈ سے دوبارہ خفیہ کیا جائے گا۔ نئے پاس ورڈ کی ایک نقل اس آلے سے باہر محفوظ کریں، اگر یہ آلہ خراب ہو جائے اور آپ کو اپنے ڈیٹا تک رسائی درکار ہو۔ اس اسٹوریج کو استعمال کرنے والے دیگر آلات کو وہی پاس ورڈ استعمال کرنا ہوگا۔</string>
+    <string name="password_change_failed">پاس ورڈ تبدیل نہیں ہو سکا۔ اسٹوریج اب بھی پچھلا پاس ورڈ استعمال کر رہا ہے۔</string>
+    <string name="integrity_verification_script_ps1">انضباط کی تصدیق کا اسکرپٹ.ps1</string>
+    <string name="integrity_verification_script_sh">انضباط کی تصدیق کا اسکرپٹ.sh</string>
     <string name="field_exclude">فائل خارج کرنے کا پیٹرن:</string>
     <string name="exclude_help">ہر سطر میں ایک نمونہ۔ bin جیسا نام اس فولڈر کو چھوڑتا ہے۔ *.tmp مماثل فائلیں چھوڑتا ہے۔</string>
     <string name="source_folders">جن فولڈروں کا بیک اپ لینا ہے:</string>

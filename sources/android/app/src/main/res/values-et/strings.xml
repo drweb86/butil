@@ -86,7 +86,13 @@
     <string name="incremental_storage_help">Määra eraldi hoidla, kuhu varukoopia versioonid salvestatakse.</string>
     <string name="field_password">Parool:</string>
     <string name="button_copy">Kopeeri</string>
+    <string name="password_generate">Genereeri parool…</string>
+    <string name="password_help">Soovitatav minimaalne parooli pikkus on 50 tähemärki või rohkem.</string>
     <string name="password_save_copy_help">Kopeerige see parool ja salvestage see mujale. Kui see seade läheb rikki või kaob, vajate seda koopiat andmetele juurdepääsuks või nende taastamiseks.</string>
+    <string name="password_change_confirm">Kas muuta krüptimise parooli? Varukoopia krüptitakse uue parooliga uuesti. Salvestage uue parooli koopia väljaspool seda seadet juhuks, kui see seade läheb rikki ja teil on vaja andmetele juurde pääseda. Teised seadmed, mis seda salvestusruumi kasutavad, peavad kasutama sama parooli.</string>
+    <string name="password_change_failed">Parooli ei õnnestunud muuta. Salvestusruum kasutab endiselt eelmist parooli.</string>
+    <string name="integrity_verification_script_ps1">Tervikluse kontrollimise skript.ps1</string>
+    <string name="integrity_verification_script_sh">Tervikluse kontrollimise skript.sh</string>
     <string name="field_exclude">Faili välistusmuster:</string>
     <string name="exclude_help">Üks muster rea kohta. Nimi nagu bin jätab selle kausta vahele. *.tmp jätab vastavad failid vahele.</string>
     <string name="source_folders">Varundatavad kaustad:</string>

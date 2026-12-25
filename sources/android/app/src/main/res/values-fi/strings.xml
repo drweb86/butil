@@ -86,7 +86,13 @@
     <string name="incremental_storage_help">Anna erillinen säilö, johon varmuuskopion versiot tallennetaan.</string>
     <string name="field_password">Salasana:</string>
     <string name="button_copy">Kopioi</string>
+    <string name="password_generate">Luo salasana…</string>
+    <string name="password_help">Suositeltu salasanan vähimmäispituus on 50 merkkiä tai enemmän.</string>
     <string name="password_save_copy_help">Kopioi tämä salasana ja tallenna se muualle. Jos tämä laite hajoaa tai katoaa, tarvitset tuota kopiota tietojen käyttämiseen tai palauttamiseen.</string>
+    <string name="password_change_confirm">Vaihdetaanko salauksen salasana? Varmuuskopio salataan uudelleen uudella salasanalla. Tallenna uuden salasanan kopio tämän laitteen ulkopuolelle siltä varalta, että tämä laite hajoaa ja tarvitset pääsyn tietoihisi. Muiden tätä tallennustilaa käyttävien laitteiden on käytettävä samaa salasanaa.</string>
+    <string name="password_change_failed">Salasanaa ei voitu vaihtaa. Tallennustila käyttää edelleen aiempaa salasanaa.</string>
+    <string name="integrity_verification_script_ps1">Eheyden tarkistuskomentosarja.ps1</string>
+    <string name="integrity_verification_script_sh">Eheyden tarkistuskomentosarja.sh</string>
     <string name="field_exclude">Tiedoston poissulkumalli:</string>
     <string name="exclude_help">Yksi malli rivillä. Nimi kuten bin ohittaa sen kansion. *.tmp ohittaa täsmäävät tiedostot.</string>
     <string name="source_folders">Varmuuskopioitavat kansiot:</string>

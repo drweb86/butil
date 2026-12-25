@@ -304,6 +304,9 @@ Scenariu de utilizare: Copiați date pe un server la distanță. Există o probl
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Script verificare integritate.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Script verificare integritate.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Se salvează scripturile de verificare a integrității</value>
   </data>
@@ -642,6 +645,12 @@ Vă rugăm să:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Lungimea minimă recomandată a parolei este de 50 de caractere sau mai mult.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Schimbați parola de criptare? Copia de rezervă va fi recriptată cu noua parolă. Salvați o copie a noii parole în afara acestui dispozitiv, în cazul în care acest dispozitiv se defectează și trebuie să accesați datele. Celelalte dispozitive care folosesc acest spațiu de stocare trebuie să folosească aceeași parolă.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Parola nu a putut fi schimbată. Spațiul de stocare folosește în continuare parola anterioară.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Copiați această parolă și salvați-o în altă parte. Dacă acest dispozitiv se defectează sau se pierde, veți avea nevoie de acea copie pentru a accesa sau a restaura datele.</value>

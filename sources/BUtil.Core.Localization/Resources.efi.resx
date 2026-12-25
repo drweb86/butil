@@ -301,6 +301,9 @@ Usage scenario: You copy data to remote server. There's a problem: ISP drops upl
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integrity verification script.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integrity verification script.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Saving integrity verification scripts</value>
   </data>
@@ -639,6 +642,12 @@ Please either:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Recommended minimum password length is 50 characters and more.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Change encryption password emi? Backup eyekpep re-encrypt ye password obufa. Nim copy password obufa ke ebiet enwen ke defais emi, edieke defais emi ama okụñọde ndien afo ama oyem ndikut data fo. Defais mfen emi esịn storage emi ekpedi esịn password kiet.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Idikemke ndi change password. Storage esịn ke previous password.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Copy password emi ndien nim enye ke ebiet enwen. Edieke defais emi ama okụñọde midighe osop, afo eyeyem copy oro man okụt midighe ndikut data fo.</value>

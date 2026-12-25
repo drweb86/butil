@@ -304,6 +304,9 @@ Bruksscenario: Du kopierer data til ein ekstern tenar. Det er eit problem: ISP r
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integritetskontrollskript.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integritetskontrollskript.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Lagrar integritetskontrollskript</value>
   </data>
@@ -642,6 +645,12 @@ Ver venleg og gjer eitt av følgjande:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Tilrådd minimum passordlengd er 50 teikn eller meir.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Endre krypteringspassordet? Tryggingskopien blir kryptert på nytt med det nye passordet. Lagre ein kopi av det nye passordet utanfor denne eininga, i tilfelle denne eininga sviktar og du treng tilgang til dataa dine. Andre einingar som brukar denne lagringa, må bruke det same passordet.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Passordet kunne ikkje endrast. Lagringa brukar framleis det førre passordet.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Kopier dette passordet og lagre det ein annan stad. Viss denne eininga sviktar eller blir borte, treng du den kopien for å få tilgang til eller gjenopprette dataa dine.</value>

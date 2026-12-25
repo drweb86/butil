@@ -86,7 +86,13 @@
     <string name="incremental_storage_help">Sònraich stòras fa leth far an tèid tionndaidhean an lethbhreac-glèidhidh a chumail.</string>
     <string name="field_password">Facal-faire:</string>
     <string name="button_copy">Dèan lethbhreac</string>
+    <string name="password_generate">Cruthaich facal-faire…</string>
+    <string name="password_help">Is e an fhad facal-faire as ìsle a thathar a’ moladh 50 caractar agus barrachd.</string>
     <string name="password_save_copy_help">Dèan lethbhreac den fhacal-faire seo agus glèidh e an àite eile. Ma dh’fhailicheas an t-uidheam seo no ma thèid a chall, bidh feum agad air an lethbhreac sin gus faighinn chun an dàta agad no a thoirt air ais.</string>
+    <string name="password_change_confirm">Atharraich am facal-faire crioptachaidh? Thèid an lethbhreac-glèidhidh ath-chrioptachadh leis an fhacal-faire ùr. Glèidh lethbhreac den fhacal-faire ùr taobh a-muigh an uidheim seo, air eagal ’s gum fàillig an t-uidheam seo agus gum bi feum agad faighinn chun an dàta agad. Feumaidh uidheaman eile a chleachdas an stòras seo an aon fhacal-faire a chleachdadh.</string>
+    <string name="password_change_failed">Cha b’ urrainn am facal-faire atharrachadh. Tha an stòras fhathast a’ cleachdadh an fhacail-faire a bh’ ann roimhe.</string>
+    <string name="integrity_verification_script_ps1">Integrity verification script.ps1</string>
+    <string name="integrity_verification_script_sh">Integrity verification script.sh</string>
     <string name="field_exclude">Pàtran às-dùnadh faidhle:</string>
     <string name="exclude_help">Aon phàtran gach loidhne. Leigidh ainm mar bin seachad air a\' phasgan sin. Leigidh *.tmp seachad air faidhlichean a tha a\' freagairt.</string>
     <string name="source_folders">Pasganan ri lethbhreac-glèidhidh:</string>

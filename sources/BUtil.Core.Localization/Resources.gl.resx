@@ -304,6 +304,9 @@ Escenario de uso: copia os datos ao servidor remoto. Hai un problema: o ISP redu
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integrity verification script.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integrity verification script.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Gardando scripts de verificación da integridade</value>
   </data>
@@ -642,6 +645,12 @@ Por favor:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>A lonxitude mínima recomendada do contrasinal é de 50 caracteres e máis.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Cambiar o contrasinal de cifrado? A copia de seguridade volverase cifrar co novo contrasinal. Garde unha copia do novo contrasinal fóra deste dispositivo, por se este dispositivo falla e precisa acceder aos seus datos. Os demais dispositivos que usen este almacenamento deben usar o mesmo contrasinal.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Non se puido cambiar o contrasinal. O almacenamento segue a usar o contrasinal anterior.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Copie este contrasinal e gárdeo noutro lugar. Se este dispositivo falla ou se perde, precisará desa copia para acceder aos seus datos ou restauralos.</value>

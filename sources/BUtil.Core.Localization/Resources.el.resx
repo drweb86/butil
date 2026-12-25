@@ -304,6 +304,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Σενάριο επαλήθευσης ακεραιότητας.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Σενάριο επαλήθευσης ακεραιότητας.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Αποθήκευση σεναρίων επαλήθευσης ακεραιότητας</value>
   </data>
@@ -642,6 +645,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Το συνιστώμενο ελάχιστο μήκος κωδικού πρόσβασης είναι 50 χαρακτήρες και άνω.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Αλλαγή του κωδικού πρόσβασης κρυπτογράφησης; Το αντίγραφο ασφαλείας θα κρυπτογραφηθεί ξανά με τον νέο κωδικό πρόσβασης. Αποθηκεύστε ένα αντίγραφο του νέου κωδικού πρόσβασης εκτός αυτής της συσκευής, σε περίπτωση που αυτή η συσκευή χαλάσει και χρειαστείτε πρόσβαση στα δεδομένα σας. Οι άλλες συσκευές που χρησιμοποιούν αυτόν τον χώρο αποθήκευσης πρέπει να χρησιμοποιούν τον ίδιο κωδικό πρόσβασης.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αλλαγή του κωδικού πρόσβασης. Ο χώρος αποθήκευσης εξακολουθεί να χρησιμοποιεί τον προηγούμενο κωδικό πρόσβασης.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Αντιγράψτε αυτόν τον κωδικό πρόσβασης και αποθηκεύστε τον αλλού. Αν αυτή η συσκευή χαλάσει ή χαθεί, θα χρειαστείτε αυτό το αντίγραφο για να αποκτήσετε πρόσβαση στα δεδομένα σας ή να τα επαναφέρετε.</value>

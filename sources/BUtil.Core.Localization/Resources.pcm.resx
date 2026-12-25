@@ -301,6 +301,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integrity verification script.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integrity verification script.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Saving integrity verification scripts</value>
   </data>
@@ -639,6 +642,12 @@ Abeg do one of dese:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Recommended minimum password length na 50 characters and more.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Change di encryption password? Di backup go dey re-encrypt with di new password. Save copy of di new password outside dis device, if dis device spoil and you need to access your data. Other devices wey dey use dis storage must use di same password.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Dem no fit change di password. Di storage still dey use di previous password.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Copy dis password and save am for another place. If dis device spoil or lost, you go need dat copy to access or restore your data.</value>

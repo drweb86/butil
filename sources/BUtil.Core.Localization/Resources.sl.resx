@@ -304,6 +304,9 @@ Scenarij uporabe: Kopirate podatke na oddaljeni strežnik. Težava: ponudnik int
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Skripta za preverjanje celovitosti.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Skripta za preverjanje celovitosti.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Shranjevanje skript za preverjanje celovitosti</value>
   </data>
@@ -642,6 +645,12 @@ Prosimo, izberite eno od možnosti:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Priporočena minimalna dolžina gesla je 50 znakov ali več.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Spremeniti geslo za šifriranje? Varnostna kopija bo znova šifrirana z novim geslom. Shranite kopijo novega gesla zunaj te naprave, če ta naprava odpove in potrebujete dostop do podatkov. Druge naprave, ki uporabljajo to shrambo, morajo uporabljati isto geslo.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Gesla ni bilo mogoče spremeniti. Shramba še vedno uporablja prejšnje geslo.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Kopirajte to geslo in ga shranite drugam. Če ta naprava odpove ali se izgubi, boste to kopijo potrebovali za dostop do podatkov ali njihovo obnovitev.</value>

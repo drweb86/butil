@@ -81,7 +81,13 @@
     <string name="incremental_storage_help">Geef een eigen opslag op waar de back-upversies worden bewaard.</string>
     <string name="field_password">Wachtwoord:</string>
     <string name="button_copy">Kopiëren</string>
+    <string name="password_generate">Wachtwoord genereren…</string>
+    <string name="password_help">Aanbevolen minimale wachtwoordlengte is 50 tekens of meer.</string>
     <string name="password_save_copy_help">Kopieer dit wachtwoord en bewaar het ergens anders. Als dit apparaat defect raakt of zoekraakt, hebt u die kopie nodig om toegang te krijgen tot uw gegevens of deze te herstellen.</string>
+    <string name="password_change_confirm">Het versleutelingswachtwoord wijzigen? De back-up wordt opnieuw versleuteld met het nieuwe wachtwoord. Bewaar een kopie van het nieuwe wachtwoord buiten dit apparaat, voor het geval dit apparaat defect raakt en u toegang tot uw gegevens nodig hebt. Andere apparaten die deze opslag gebruiken, moeten hetzelfde wachtwoord gebruiken.</string>
+    <string name="password_change_failed">Het wachtwoord kon niet worden gewijzigd. De opslag gebruikt nog steeds het vorige wachtwoord.</string>
+    <string name="integrity_verification_script_ps1">Integriteitsverificatiescript.ps1</string>
+    <string name="integrity_verification_script_sh">Integriteitsverificatiescript.sh</string>
     <string name="field_exclude">Bestandsuitsluitingspatroon:</string>
     <string name="exclude_help">Eén patroon per regel. Een naam als bin slaat die map over. *.tmp slaat overeenkomende bestanden over.</string>
     <string name="source_folders">Mappen om te back-uppen:</string>

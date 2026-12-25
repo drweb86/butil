@@ -84,7 +84,13 @@
     <string name="incremental_storage_help">బ్యాకప్ వెర్షన్లు ఉంచే ప్రత్యేక నిల్వను పేర్కొనండి.</string>
     <string name="field_password">పాస్వర్డ్:</string>
     <string name="button_copy">నకలు చేయండి</string>
+    <string name="password_generate">పాస్వర్డ్ రూపొందించు…</string>
+    <string name="password_help">సిఫార్సు చేసిన కనిష్ట పాస్వర్డ్ నిడివి 50 అక్షరాలు మరియు ఎక్కువ.</string>
     <string name="password_save_copy_help">ఈ పాస్‌వర్డ్‌ను కాపీ చేసి మరెక్కడైనా సేవ్ చేయండి. ఈ పరికరం విఫలమైతే లేదా పోతే, మీ డేటాను యాక్సెస్ చేయడానికి లేదా పునరుద్ధరించడానికి ఆ కాపీ అవసరం.</string>
+    <string name="password_change_confirm">ఎన్‌క్రిప్షన్ పాస్‌వర్డ్‌ను మార్చాలా? బ్యాకప్ కొత్త పాస్‌వర్డ్‌తో మళ్లీ ఎన్‌క్రిప్ట్ చేయబడుతుంది. ఈ పరికరం విఫలమై మీ డేటాను యాక్సెస్ చేయాల్సి వస్తే, కొత్త పాస్‌వర్డ్ కాపీని ఈ పరికరం వెలుపల సేవ్ చేయండి. ఈ నిల్వను ఉపయోగించే ఇతర పరికరాలు అదే పాస్‌వర్డ్‌ను ఉపయోగించాలి.</string>
+    <string name="password_change_failed">పాస్‌వర్డ్‌ను మార్చలేకపోయాము. నిల్వ ఇంకా మునుపటి పాస్‌వర్డ్‌ను ఉపయోగిస్తోంది.</string>
+    <string name="integrity_verification_script_ps1">అఖండతను పరిశీలన చేసే స్క్రిప్ట్.ps1</string>
+    <string name="integrity_verification_script_sh">అఖండతను పరిశీలన చేసే స్క్రిప్ట్.sh</string>
     <string name="field_exclude">ఫైల్ వదిలి పెట్టు నియమావళి:</string>
     <string name="exclude_help">ఒక్కో పంక్తికి ఒక నమూనా. bin వంటి పేరు ఆ ఫోల్డర్‌ను దాటవేస్తుంది. *.tmp సరిపోయే ఫైళ్లను దాటవేస్తుంది.</string>
     <string name="source_folders">బ్యాకప్ చేయాల్సిన ఫోల్డర్లు:</string>

@@ -86,7 +86,13 @@
     <string name="incremental_storage_help">Embarek cuda diyar bike ku guhertoyên hilanînê lê bêne girtin.</string>
     <string name="field_password">Şîfre:</string>
     <string name="button_copy">Kopî bike</string>
+    <string name="password_generate">Şîfre çêbike…</string>
+    <string name="password_help">Dirêjahiya herî kêm a şîfreyê ya pêşniyarkirî 50 tîp û zêdetir e.</string>
     <string name="password_save_copy_help">Ev şîfre kopî bike û li cihekî din tomar bike. Ger ev amûr xera bibe an winda bibe, ji bo gihîştina daneyan an vegerandina wan tu dê hewceyî wê kopiyê bibî.</string>
+    <string name="password_change_confirm">Şîfreya şîfrekirinê were guhertin? Piştgirî dê bi şîfreya nû dîsa were şîfrekirin. Kopiyek ji şîfreya nû li derveyî vê amûrê tomar bike, ger ev amûr xera bibe û tu hewceyî gihîştina daneyên xwe bibî. Amûrên din ên ku vê hilanînê bikar tînin divê heman şîfreyê bikar bînin.</string>
+    <string name="password_change_failed">Şîfre nehat guhertin. Hilanîn hîn jî şîfreya berê bikar tîne.</string>
+    <string name="integrity_verification_script_ps1">Skripta pirastina yekitiye.ps1</string>
+    <string name="integrity_verification_script_sh">Skripta pirastina yekitiye.sh</string>
     <string name="field_exclude">Şêweya derxistina pelê:</string>
     <string name="exclude_help">Di her rêzê de nimûneyek. Navek wekî bin wê peldankê derbas dike. *.tmp pelên lihevhatî derbas dike.</string>
     <string name="source_folders">Peldankên ji bo hilanînê:</string>

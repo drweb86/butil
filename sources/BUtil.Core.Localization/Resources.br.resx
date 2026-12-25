@@ -304,6 +304,9 @@ Usage scenario: You copy data to remote server. There's a problem: ISP drops upl
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integrity verification script.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integrity verification script.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Saving integrity verification scripts</value>
   </data>
@@ -642,6 +645,12 @@ Please either:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Recommended minimum password length is 50 characters and more.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Cheñch ger-tremen an enrinegañ? Ad-enrineget e vo ar saveteadenn gant ar ger-tremen nevez. Mirit un eiladenn eus ar ger-tremen nevez er-maez eus an trevnad-mañ, ma c'hwit an trevnad-mañ ha ma vo ezhomm deoc'h mont d'ho roadennoù. An trevnadoù all a implij ar stokañ-mañ a rank implijout an hevelep ger-tremen.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>N'eus ket bet gallet cheñch ar ger-tremen. Ar stokañ a implij c'hoazh ar ger-tremen kent.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Eilit ar ger-tremen-mañ ha miririt anezhañ en ul lec'h all. Ma c'hwit an trevnad-mañ pe ma vez kollet, ho po ezhomm eus an eiladenn-se evit mont d'ho roadennoù pe o assenziñ.</value>

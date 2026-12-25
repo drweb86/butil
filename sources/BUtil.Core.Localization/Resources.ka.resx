@@ -304,6 +304,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>მთლიანობის შემოწმების სკრიპტი.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>მთლიანობის შემოწმების სკრიპტი.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>მთლიანობის შემოწმების სკრიპტების შენახვა</value>
   </data>
@@ -642,6 +645,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>რეკომენდებული მინიმალური პაროლის სიგრძეა 50 სიმბოლო ან მეტი.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>შეიცვალოს დაშიფვრის პაროლი? სარეზერვო ასლი ხელახლა დაიშიფრება ახალი პაროლით. შეინახეთ ახალი პაროლის ასლი ამ მოწყობილობის გარეთ, თუ ეს მოწყობილობა გაფუჭდება და მონაცემებზე წვდომა დაგჭირდებათ. სხვა მოწყობილობებმა, რომლებიც ამ საცავს იყენებენ, იგივე პაროლი უნდა გამოიყენონ.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>პაროლის შეცვლა ვერ მოხერხდა. საცავი კვლავ იყენებს წინა პაროლს.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>დააკოპირეთ ეს პაროლი და შეინახეთ სხვაგან. თუ ეს მოწყობილობა გაფუჭდება ან დაიკარგება, მონაცემებზე წვდომისთვის ან მათ აღსადგენად დაგჭირდებათ ეს ასლი.</value>

@@ -305,6 +305,9 @@ Il y a un problème : le fournisseur d'accès réduit la vitesse d'upload après
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Script de vérification d'intégrité.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Script de vérification d'intégrité.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Enregistrement des scripts de vérification d'intégrité</value>
   </data>
@@ -639,6 +642,12 @@ Veuillez :
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>La longueur minimale recommandée pour le mot de passe est de 50 caractères ou plus.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Modifier le mot de passe de chiffrement ? La sauvegarde sera rechiffrée avec le nouveau mot de passe. Enregistrez une copie du nouveau mot de passe en dehors de cet appareil, au cas où cet appareil tomberait en panne et que vous auriez besoin d'accéder à vos données. Les autres appareils qui utilisent ce stockage doivent utiliser le même mot de passe.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Le mot de passe n'a pas pu être modifié. Le stockage utilise toujours le mot de passe précédent.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Copiez ce mot de passe et enregistrez-le ailleurs. Si cet appareil tombe en panne ou est perdu, vous aurez besoin de cette copie pour accéder à vos données ou les restaurer.</value>

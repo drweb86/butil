@@ -304,6 +304,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integrity verification script.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integrity verification script.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Сафлыкны тикшерү сценарийларын саклау</value>
   </data>
@@ -642,6 +645,12 @@ Changesзгәрешләр гадәттә түбән булганлыктан, а
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Тәкъдим ителгән минималь серсүз озынлыгы 50 символ һәм аннан да күбрәк.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Шифрлау серсүзен үзгәртергәме? Резерв күчермә яңа серсүз белән яңадан шифрлана. Бу җайланма ватылса һәм мәгълүматларга керергә кирәк булса, яңа серсүзнең күчермәсен бу җайланмадан тыш саклагыз. Бу саклагычны кулланучы башка җайланмалар шул ук серсүзне кулланырга тиеш.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Серсүзне үзгәртеп булмады. Саклагыч элеккеге серсүзне куллануын дәвам итә.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Бу серсүзне күчереп алыгыз һәм башка урында саклагыз. Әгәр бу җайланма ватылса яки югалса, мәгълүматларга керү яки аларны торгызу өчен шул күчермә кирәк булачак.</value>

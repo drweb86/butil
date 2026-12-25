@@ -88,7 +88,13 @@
     <string name="incremental_storage_help">Adierazi biltegi bereizi bat babeskopiaren bertsioak gordetzeko.</string>
     <string name="field_password">Pasahitza:</string>
     <string name="button_copy">Kopiatu</string>
+    <string name="password_generate">Sortu pasahitza…</string>
+    <string name="password_help">Gomendatutako pasahitzaren gutxieneko luzera 50 karaktere edo gehiagokoa da.</string>
     <string name="password_save_copy_help">Kopiatu pasahitz hau eta gorde beste nonbait. Gailu honek huts egiten badu edo galtzen bada, kopia hori beharko duzu datuak atzitzeko edo leheneratzeko.</string>
+    <string name="password_change_confirm">Aldatu enkriptatze-pasahitza? Babeskopia berriro enkriptatuko da pasahitz berriarekin. Gorde pasahitz berriaren kopia gailu honetatik kanpo, gailu honek huts egiten badu eta datuak atzitu behar badituzu. Biltegiratze hau erabiltzen duten beste gailuek pasahitz bera erabili behar dute.</string>
+    <string name="password_change_failed">Ezin izan da pasahitza aldatu. Biltegiratzeak aurreko pasahitza erabiltzen jarraitzen du.</string>
+    <string name="integrity_verification_script_ps1">Integrity verification script.ps1</string>
+    <string name="integrity_verification_script_sh">Integrity verification script.sh</string>
     <string name="field_exclude">Fitxategiak baztertzeko eredua:</string>
     <string name="exclude_help">Lerro bakoitzeko eredu bat. bin bezalako izen batek karpeta hori saltatzen du. *.tmp-k bat datozen fitxategiak saltatzen ditu.</string>
     <string name="source_folders">Babeskopia egiteko karpetak:</string>

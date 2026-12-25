@@ -82,7 +82,13 @@
     <string name="incremental_storage_help">Zadejte samostatné úložiště, kam se budou ukládat verze záloh.</string>
     <string name="field_password">Heslo:</string>
     <string name="button_copy">Kopírovat</string>
+    <string name="password_generate">Vygenerovat heslo…</string>
+    <string name="password_help">Doporučená minimální délka hesla je 50 znaků a více.</string>
     <string name="password_save_copy_help">Zkopírujte toto heslo a uložte ho jinam. Pokud toto zařízení selže nebo se ztratí, budete tuto kopii potřebovat pro přístup k datům nebo jejich obnovení.</string>
+    <string name="password_change_confirm">Změnit šifrovací heslo? Záloha bude znovu zašifrována novým heslem. Uložte si kopii nového hesla mimo toto zařízení pro případ, že toto zařízení selže a budete potřebovat přístup k datům. Ostatní zařízení, která používají toto úložiště, musí používat stejné heslo.</string>
+    <string name="password_change_failed">Heslo se nepodařilo změnit. Úložiště stále používá předchozí heslo.</string>
+    <string name="integrity_verification_script_ps1">Skript overeni integrity.ps1</string>
+    <string name="integrity_verification_script_sh">Skript overeni integrity.sh</string>
     <string name="field_exclude">Vzor pro vyloučení souborů:</string>
     <string name="exclude_help">Jeden vzor na řádek. Jméno jako bin tuto složku přeskočí. *.tmp přeskočí odpovídající soubory.</string>
     <string name="source_folders">Složky k zálohování:</string>

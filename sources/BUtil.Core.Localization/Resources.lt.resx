@@ -304,6 +304,9 @@ Naudojimo scenarijus: Kopijuojate duomenis į nuotolinį serverį. Problema: int
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Vientisumo patikros scenarijus.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Vientisumo patikros scenarijus.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Vientisumo patikros scenarijų išsaugojimas</value>
   </data>
@@ -642,6 +645,12 @@ Prašome pasirinkti vieną iš variantų:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Rekomenduojamas minimalus slaptažodžio ilgis yra 50 simbolių ar daugiau.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Keisti šifravimo slaptažodį? Atsarginė kopija bus iš naujo užšifruota nauju slaptažodžiu. Išsaugokite naujo slaptažodžio kopiją ne šiame įrenginyje, jei šis įrenginys sugestų ir jums reikėtų pasiekti duomenis. Kiti įrenginiai, naudojantys šią saugyklą, turi naudoti tą patį slaptažodį.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Slaptažodžio pakeisti nepavyko. Saugykla vis dar naudoja ankstesnį slaptažodį.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Nukopijuokite šį slaptažodį ir išsaugokite jį kitur. Jei šis įrenginys suges arba bus pamestas, tos kopijos prireiks norint pasiekti arba atkurti duomenis.</value>

@@ -304,6 +304,9 @@ Escenari d'ús: copieu dades al servidor remot. Hi ha un problema: l'ISP baixa l
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integrity verification script.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integrity verification script.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Desar els scripts de verificació d'integritat</value>
   </data>
@@ -642,6 +645,12 @@ Si us plau:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>La longitud mínima recomanada de la contrasenya és de 50 caràcters o més.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Voleu canviar la contrasenya de xifratge? La còpia de seguretat es tornarà a xifrar amb la contrasenya nova. Deseu una còpia de la contrasenya nova fora d'aquest dispositiu, per si aquest dispositiu falla i necessiteu accedir a les dades. Els altres dispositius que utilitzen aquest emmagatzematge han d'utilitzar la mateixa contrasenya.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>No s'ha pogut canviar la contrasenya. L'emmagatzematge encara utilitza la contrasenya anterior.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Copieu aquesta contrasenya i deseu-la en un altre lloc. Si aquest dispositiu falla o es perd, necessitareu aquesta còpia per accedir a les dades o restaurar-les.</value>

@@ -11,25 +11,26 @@
 			<Setter Property="CornerRadius" Value="4" />
 		</Style>
 	</UserControl.Styles>
-	<Border Background="#66000000"
+	<Border Background="#99000000"
 			IsHitTestVisible="True"
 			HorizontalAlignment="Stretch"
 			VerticalAlignment="Stretch">
 		<Border HorizontalAlignment="Center"
 				VerticalAlignment="Center"
 				Margin="16"
-				MaxWidth="360"
+				MaxWidth="480"
 				MinWidth="220"
 				Padding="14 12"
 				CornerRadius="10"
 				BorderThickness="1"
-				BorderBrush="{DynamicResource SystemControlForegroundBaseMediumLowBrush}"
-				Background="{DynamicResource SystemControlBackgroundChromeMediumBrush}"
+				BorderBrush="{DynamicResource CardStrokeColorDefaultBrush}"
+				Background="{DynamicResource SolidBackgroundFillColorBaseBrush}"
 				BoxShadow="0 8 24 0 #66000000">
 			<StackPanel Spacing="12">
 				<TextBlock Text="{Binding #Root.Message}"
 						   TextWrapping="Wrap"
-						   LineHeight="20" />
+						   LineHeight="20"
+						   Foreground="{DynamicResource SystemControlForegroundBaseHighBrush}" />
 				<StackPanel Orientation="Horizontal"
 							HorizontalAlignment="Right"
 							Spacing="8">

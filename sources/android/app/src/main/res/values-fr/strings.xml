@@ -82,7 +82,13 @@
     <string name="incremental_storage_help">Indiquez un stockage réservé où les versions de sauvegarde seront enregistrées.</string>
     <string name="field_password">Mot de passe :</string>
     <string name="button_copy">Copier</string>
+    <string name="password_generate">Générer le mot de passe…</string>
+    <string name="password_help">La longueur minimale recommandée pour le mot de passe est de 50 caractères ou plus.</string>
     <string name="password_save_copy_help">Copiez ce mot de passe et enregistrez-le ailleurs. Si cet appareil tombe en panne ou est perdu, vous aurez besoin de cette copie pour accéder à vos données ou les restaurer.</string>
+    <string name="password_change_confirm">Modifier le mot de passe de chiffrement ? La sauvegarde sera rechiffrée avec le nouveau mot de passe. Enregistrez une copie du nouveau mot de passe en dehors de cet appareil, au cas où cet appareil tomberait en panne et que vous auriez besoin d\'accéder à vos données. Les autres appareils qui utilisent ce stockage doivent utiliser le même mot de passe.</string>
+    <string name="password_change_failed">Le mot de passe n\'a pas pu être modifié. Le stockage utilise toujours le mot de passe précédent.</string>
+    <string name="integrity_verification_script_ps1">Script de vérification d\'intégrité.ps1</string>
+    <string name="integrity_verification_script_sh">Script de vérification d\'intégrité.sh</string>
     <string name="field_exclude">Modèle d\'exclusion de fichier :</string>
     <string name="exclude_help">Un motif par ligne. Un nom comme bin ignore ce dossier. *.tmp ignore les fichiers correspondants.</string>
     <string name="source_folders">Dossiers à sauvegarder :</string>

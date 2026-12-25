@@ -84,7 +84,13 @@
     <string name="incremental_storage_help">指定一个专用存储位置，用来保存备份版本。</string>
     <string name="field_password">密码：</string>
     <string name="button_copy">复制</string>
+    <string name="password_generate">生成密码…</string>
+    <string name="password_help">推荐的最小密码长度为50个字符或更多。</string>
     <string name="password_save_copy_help">请复制此密码并保存在其他地方。如果此设备损坏或丢失，您将需要该副本来访问或恢复数据。</string>
+    <string name="password_change_confirm">要更改加密密码吗？备份将使用新密码重新加密。请将新密码的副本保存在此设备之外，以防此设备损坏且您需要访问数据。使用此存储的其他设备必须使用相同的密码。</string>
+    <string name="password_change_failed">无法更改密码。存储仍在使用之前的密码。</string>
+    <string name="integrity_verification_script_ps1">完整性验证脚本.ps1</string>
+    <string name="integrity_verification_script_sh">完整性验证脚本.sh</string>
     <string name="field_exclude">文件排除模式：</string>
     <string name="exclude_help">每行一个模式。bin 这样的名称会跳过该文件夹。*.tmp 会跳过匹配的文件。</string>
     <string name="source_folders">要备份的文件夹：</string>

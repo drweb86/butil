@@ -304,6 +304,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>इंटीग्रिटी वेरिफिकेशन स्क्रिप्ट.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>इंटीग्रिटी वेरिफिकेशन स्क्रिप्ट.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>इंटीग्रिटी वेरिफिकेशन स्क्रिप्ट्स सहेज रहे हैं</value>
   </data>
@@ -642,6 +645,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>अनुशंसित न्यूनतम पासवर्ड लंबाई 50 वर्णों और अधिक है।</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>एन्क्रिप्शन पासवर्ड बदलें? बैकअप को नए पासवर्ड से फिर से एन्क्रिप्ट किया जाएगा। नए पासवर्ड की एक प्रति इस डिवाइस के बाहर सहेजें, यदि यह डिवाइस खराब हो जाए और आपको अपने डेटा तक पहुँचने की आवश्यकता हो। इस स्टोरेज का उपयोग करने वाले अन्य डिवाइसों को वही पासवर्ड उपयोग करना होगा।</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>पासवर्ड नहीं बदला जा सका। स्टोरेज अभी भी पिछला पासवर्ड उपयोग कर रहा है।</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>इस पासवर्ड को कॉपी करें और कहीं और सहेजें। यदि यह डिवाइस खराब हो जाए या खो जाए, तो अपने डेटा तक पहुँचने या उसे पुनर्स्थापित करने के लिए आपको उस प्रति की आवश्यकता होगी।</value>

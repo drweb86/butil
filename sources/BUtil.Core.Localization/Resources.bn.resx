@@ -298,6 +298,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>অখণ্ডতা যাচাইকরণ স্ক্রিপ্ট.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>অখণ্ডতা যাচাইকরণ স্ক্রিপ্ট.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>অখণ্ডতা যাচাইকরণ স্ক্রিপ্টগুলি সংরক্ষণ করছে</value>
   </data>
@@ -636,6 +639,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>অনুমোদিত ন্যূনতম পাসওয়ার্ডের দৈর্ঘ্য 50 অক্ষর এবং তার অধিক।</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>এনক্রিপশন পাসওয়ার্ড পরিবর্তন করবেন? নতুন পাসওয়ার্ড দিয়ে ব্যাকআপ আবার এনক্রিপ্ট করা হবে। এই ডিভাইসটি নষ্ট হলে এবং আপনার ডেটা অ্যাক্সেস করতে হলে নতুন পাসওয়ার্ডের একটি কপি এই ডিভাইসের বাইরে সংরক্ষণ করুন। এই স্টোরেজ ব্যবহার করা অন্যান্য ডিভাইসকে একই পাসওয়ার্ড ব্যবহার করতে হবে।</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>পাসওয়ার্ড পরিবর্তন করা যায়নি। স্টোরেজ এখনও আগের পাসওয়ার্ড ব্যবহার করছে।</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>এই পাসওয়ার্ডটি কপি করে অন্য কোথাও সংরক্ষণ করুন। এই ডিভাইসটি নষ্ট হলে বা হারিয়ে গেলে, আপনার ডেটা অ্যাক্সেস বা পুনরুদ্ধার করতে সেই কপির প্রয়োজন হবে।</value>

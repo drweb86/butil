@@ -85,7 +85,13 @@
     <string name="incremental_storage_help">Indique um armazenamento próprio onde as versões da cópia serão guardadas.</string>
     <string name="field_password">Senha:</string>
     <string name="button_copy">Copiar</string>
+    <string name="password_generate">Gerar senha…</string>
+    <string name="password_help">O comprimento mínimo recomendado para a senha é de 50 caracteres ou mais.</string>
     <string name="password_save_copy_help">Copie esta senha e salve-a em outro lugar. Se este dispositivo falhar ou for perdido, você precisará dessa cópia para acessar ou restaurar seus dados.</string>
+    <string name="password_change_confirm">Alterar a senha de criptografia? O backup será criptografado novamente com a nova senha. Salve uma cópia da nova senha fora deste dispositivo, caso este dispositivo falhe e você precise acessar seus dados. Outros dispositivos que usam este armazenamento devem usar a mesma senha.</string>
+    <string name="password_change_failed">Não foi possível alterar a senha. O armazenamento ainda usa a senha anterior.</string>
+    <string name="integrity_verification_script_ps1">Script de verificação de integridade.ps1</string>
+    <string name="integrity_verification_script_sh">Script de verificação de integridade.sh</string>
     <string name="field_exclude">Padrão de exclusão de arquivo:</string>
     <string name="exclude_help">Um padrão por linha. Um nome como bin ignora essa pasta. *.tmp ignora os arquivos correspondentes.</string>
     <string name="source_folders">Pastas para copiar:</string>

@@ -86,7 +86,13 @@
     <string name="incremental_storage_help">Indique un almacenamento propio onde se gardarán as versións da copia.</string>
     <string name="field_password">Contrasinal:</string>
     <string name="button_copy">Copiar</string>
+    <string name="password_generate">Xerar contrasinal…</string>
+    <string name="password_help">A lonxitude mínima recomendada do contrasinal é de 50 caracteres e máis.</string>
     <string name="password_save_copy_help">Copie este contrasinal e gárdeo noutro lugar. Se este dispositivo falla ou se perde, precisará desa copia para acceder aos seus datos ou restauralos.</string>
+    <string name="password_change_confirm">Cambiar o contrasinal de cifrado? A copia de seguridade volverase cifrar co novo contrasinal. Garde unha copia do novo contrasinal fóra deste dispositivo, por se este dispositivo falla e precisa acceder aos seus datos. Os demais dispositivos que usen este almacenamento deben usar o mesmo contrasinal.</string>
+    <string name="password_change_failed">Non se puido cambiar o contrasinal. O almacenamento segue a usar o contrasinal anterior.</string>
+    <string name="integrity_verification_script_ps1">Integrity verification script.ps1</string>
+    <string name="integrity_verification_script_sh">Integrity verification script.sh</string>
     <string name="field_exclude">Padrón de exclusión de ficheiros:</string>
     <string name="exclude_help">Un patrón por liña. Un nome como bin omite ese cartafol. *.tmp omite os ficheiros que coinciden.</string>
     <string name="source_folders">Cartafoles para copiar:</string>

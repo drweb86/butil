@@ -86,7 +86,13 @@
     <string name="incremental_storage_help">მიუთითეთ ცალკე საცავი, სადაც შეინახება სარეზერვო ვერსიები.</string>
     <string name="field_password">პაროლი:</string>
     <string name="button_copy">კოპირება</string>
+    <string name="password_generate">პაროლის გენერირება…</string>
+    <string name="password_help">რეკომენდებული მინიმალური პაროლის სიგრძეა 50 სიმბოლო ან მეტი.</string>
     <string name="password_save_copy_help">დააკოპირეთ ეს პაროლი და შეინახეთ სხვაგან. თუ ეს მოწყობილობა გაფუჭდება ან დაიკარგება, მონაცემებზე წვდომისთვის ან მათ აღსადგენად დაგჭირდებათ ეს ასლი.</string>
+    <string name="password_change_confirm">შეიცვალოს დაშიფვრის პაროლი? სარეზერვო ასლი ხელახლა დაიშიფრება ახალი პაროლით. შეინახეთ ახალი პაროლის ასლი ამ მოწყობილობის გარეთ, თუ ეს მოწყობილობა გაფუჭდება და მონაცემებზე წვდომა დაგჭირდებათ. სხვა მოწყობილობებმა, რომლებიც ამ საცავს იყენებენ, იგივე პაროლი უნდა გამოიყენონ.</string>
+    <string name="password_change_failed">პაროლის შეცვლა ვერ მოხერხდა. საცავი კვლავ იყენებს წინა პაროლს.</string>
+    <string name="integrity_verification_script_ps1">მთლიანობის შემოწმების სკრიპტი.ps1</string>
+    <string name="integrity_verification_script_sh">მთლიანობის შემოწმების სკრიპტი.sh</string>
     <string name="field_exclude">ფაილის გამორიცხვის ნიმუში:</string>
     <string name="exclude_help">თითო ხაზზე ერთი ნიმუში. bin-ის მსგავსი სახელი გამოტოვებს იმ საქაღალდეს. *.tmp გამოტოვებს შესაბამის ფაილებს.</string>
     <string name="source_folders">სარეზერვო საქაღალდეები:</string>

@@ -304,6 +304,9 @@ Scenariu d'usu: Copiate i dati à u servitore remotu. Ci hè un prublema: l'ISP 
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integrity verification script.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integrity verification script.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Salvà script di verificazione di integrità</value>
   </data>
@@ -642,6 +645,12 @@ Per piacè sia:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>A lunghezza minima di password cunsigliata hè di 50 caratteri è più.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Cambià a password di cifratura? A copia di salvezza serà ricifrata cù a nova password. Salvate una copia di a nova password fora di stu dispusitivu, casu mai stu dispusitivu falla è avete bisognu d'accede à i vostri dati. L'altri dispusitivi chì usanu stu almacenamentu devenu usà a stessa password.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Ùn hè statu pussibule di cambià a password. L'almacenamentu usa sempre a password precedente.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Copia stu codice è salvallu in un altru locu. S'ellu stu dispusitivu falla o si perde, vi hà da bisognu di quella copia per accede à i vostri dati o risturà li.</value>

@@ -83,7 +83,13 @@
     <string name="incremental_storage_help">ציינו אחסון נפרד שבו יישמרו גרסאות הגיבוי.</string>
     <string name="field_password">סיסמה:</string>
     <string name="button_copy">העתק</string>
+    <string name="password_generate">צור סיסמה…</string>
+    <string name="password_help">אורך סיסמה מינימלי מומלץ הוא 50 תווים ומעלה.</string>
     <string name="password_save_copy_help">העתיקו סיסמה זו ושמרו אותה במקום אחר. אם המכשיר הזה יתקלקל או יאבד, תזדקקו לעותק הזה כדי לגשת לנתונים או לשחזר אותם.</string>
+    <string name="password_change_confirm">לשנות את סיסמת ההצפנה? הגיבוי יוצפן מחדש עם הסיסמה החדשה. שמרו עותק של הסיסמה החדשה מחוץ למכשיר הזה, למקרה שהמכשיר הזה יתקלקל ותצטרכו לגשת לנתונים. מכשירים אחרים שמשתמשים באחסון הזה חייבים להשתמש באותה סיסמה.</string>
+    <string name="password_change_failed">לא ניתן היה לשנות את הסיסמה. האחסון עדיין משתמש בסיסמה הקודמת.</string>
+    <string name="integrity_verification_script_ps1">סקריפט אימות שלמות.ps1</string>
+    <string name="integrity_verification_script_sh">סקריפט אימות שלמות.sh</string>
     <string name="field_exclude">דפוס אי-הכללת קבצים:</string>
     <string name="exclude_help">תבנית אחת בשורה. שם כמו bin מדלג על התיקייה הזו. *.tmp מדלג על קבצים תואמים.</string>
     <string name="source_folders">תיקיות לגיבוי:</string>

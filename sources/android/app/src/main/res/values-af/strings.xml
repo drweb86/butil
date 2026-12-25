@@ -86,7 +86,13 @@
     <string name="incremental_storage_help">Gee ’n eie bewaring aan waar die rugsteunweergawes gehou word.</string>
     <string name="field_password">Wagwoord:</string>
     <string name="button_copy">Kopieer</string>
+    <string name="password_generate">Genereer wagwoord…</string>
+    <string name="password_help">Aanbevole minimum wagwoordlengte is 50 karakters en meer.</string>
     <string name="password_save_copy_help">Kopieer hierdie wagwoord en stoor dit iewers anders. As hierdie toestel onklaar raak of verlore gaan, sal jy daardie kopie nodig hê om toegang tot jou data te kry of dit te herstel.</string>
+    <string name="password_change_confirm">Verander die enkripsiewagwoord? Die rugsteun sal met die nuwe wagwoord herenkripteer word. Stoor \'n kopie van die nuwe wagwoord buite hierdie toestel, ingeval hierdie toestel onklaar raak en jy toegang tot jou data nodig het. Ander toestelle wat hierdie stoor gebruik, moet dieselfde wagwoord gebruik.</string>
+    <string name="password_change_failed">Die wagwoord kon nie verander word nie. Die stoor gebruik steeds die vorige wagwoord.</string>
+    <string name="integrity_verification_script_ps1">Integrity verification script.ps1</string>
+    <string name="integrity_verification_script_sh">Integrity verification script.sh</string>
     <string name="field_exclude">Lêer uitsluit patroon:</string>
     <string name="exclude_help">Een patroon per reël. ’n Naam soos bin slaan daardie vouer oor. *.tmp slaan passende lêers oor.</string>
     <string name="source_folders">Vouers om te rugsteun:</string>

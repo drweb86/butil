@@ -806,6 +806,15 @@ namespace BUtil.Core.Localization {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Integrity verification script.sh.
+        /// </summary>
+        public static string File_IntegrityVerificationScript_Sh1 {
+            get {
+                return ResourceManager.GetString("File_IntegrityVerificationScript_Sh1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Saving integrity verification scripts.
         /// </summary>
         public static string File_IntegrityVerificationScript_Saving {
@@ -1753,6 +1762,24 @@ namespace BUtil.Core.Localization {
         public static string Password_Help {
             get {
                 return ResourceManager.GetString("Password_Help", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Change the encryption password? The backup will be re-encrypted with the new password. Save a copy of the new password outside this device, in case this device fails and you need to access your data. Other devices that use this storage must use the same password..
+        /// </summary>
+        public static string Password_Change_Confirm {
+            get {
+                return ResourceManager.GetString("Password_Change_Confirm", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The password could not be changed. The storage still uses the previous password..
+        /// </summary>
+        public static string Password_Change_Failed {
+            get {
+                return ResourceManager.GetString("Password_Change_Failed", resourceCulture);
             }
         }
         

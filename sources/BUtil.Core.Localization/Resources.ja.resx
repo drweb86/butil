@@ -299,6 +299,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>整合性確認スクリプト.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>整合性確認スクリプト.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>整合性確認スクリプトを保存中</value>
   </data>
@@ -630,6 +633,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>推奨される最小パスワード長は50文字以上です。</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>暗号化パスワードを変更しますか？バックアップは新しいパスワードで再暗号化されます。このデバイスが故障してデータにアクセスする必要が生じた場合に備え、新しいパスワードのコピーをこのデバイス以外の場所に保存してください。このストレージを使用する他のデバイスは同じパスワードを使用する必要があります。</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>パスワードを変更できませんでした。ストレージは引き続き以前のパスワードを使用しています。</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>このパスワードをコピーして別の場所に保存してください。このデバイスが故障または紛失した場合、データへのアクセスや復元にそのコピーが必要になります。</value>

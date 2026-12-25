@@ -304,6 +304,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Скрипта за верификација на интегритет.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Скрипта за верификација на интегритет.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Зачувување скрипти за верификација на интегритет</value>
   </data>
@@ -642,6 +645,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Препорачана минимална должина на лозинката е 50 знаци или повеќе.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Да се промени лозинката за шифрирање? Резервната копија ќе биде повторно шифрирана со новата лозинка. Зачувајте копија од новата лозинка надвор од овој уред, во случај овој уред да откаже и да ви треба пристап до податоците. Другите уреди што го користат ова складиште мора да ја користат истата лозинка.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Лозинката не можеше да се промени. Складиштето сè уште ја користи претходната лозинка.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Копирајте ја оваа лозинка и зачувајте ја на друго место. Ако овој уред откаже или се изгуби, ќе ви треба таа копија за да пристапите до податоците или да ги вратите.</value>

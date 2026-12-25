@@ -86,7 +86,13 @@
     <string name="incremental_storage_help">Նշեք առանձին պահոց, որտեղ կպահվեն պահուստի տարբերակները։</string>
     <string name="field_password">Գաղտնաբառ:</string>
     <string name="button_copy">Պատճենել</string>
+    <string name="password_generate">Ստեղծել գաղտնաբառը…</string>
+    <string name="password_help">Գաղտնաբառի առաջարկվող նվազագույն երկարությունը 50 նիշ և ավելի է:</string>
     <string name="password_save_copy_help">Պատճենեք այս գաղտնաբառը և պահեք այն այլ տեղում։ Եթե այս սարքը խափանվի կամ կորի, ձեզ կպահանջվի այդ պատճենը՝ տվյալներին մուտք գործելու կամ դրանք վերականգնելու համար։</string>
+    <string name="password_change_confirm">Փոխե՞լ գաղտնագրման գաղտնաբառը։ Պահուստային պատճենը կրկին կգաղտնագրվի նոր գաղտնաբառով։ Պահեք նոր գաղտնաբառի պատճենը այս սարքից դուրս՝ այն դեպքում, եթե այս սարքը խափանվի և ձեզ անհրաժեշտ լինի մուտք գործել ձեր տվյալներին։ Այս պահեստն օգտագործող մյուս սարքերը պետք է օգտագործեն նույն գաղտնաբառը։</string>
+    <string name="password_change_failed">Գաղտնաբառը չհաջողվեց փոխել։ Պահեստը դեռ օգտագործում է նախորդ գաղտնաբառը։</string>
+    <string name="integrity_verification_script_ps1">Ամբողջականության ստուգման սցենար.ps1</string>
+    <string name="integrity_verification_script_sh">Ամբողջականության ստուգման սցենար.sh</string>
     <string name="field_exclude">Ֆայլի բացառման օրինակը.</string>
     <string name="exclude_help">Յուրաքանչյուր տողում մեկ ձևանմուշ։ bin-ի նման անունը բաց է թողնում այդ պանակը։ *.tmp-ն բաց է թողնում համընկնող ֆայլերը։</string>
     <string name="source_folders">Պահուստավորման պանակներ.</string>

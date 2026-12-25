@@ -304,6 +304,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Ամբողջականության ստուգման սցենար.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Ամբողջականության ստուգման սցենար.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Ամբողջականության ստուգման սկրիպտների պահպանում</value>
   </data>
@@ -642,6 +645,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Գաղտնաբառի առաջարկվող նվազագույն երկարությունը 50 նիշ և ավելի է:</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Փոխե՞լ գաղտնագրման գաղտնաբառը։ Պահուստային պատճենը կրկին կգաղտնագրվի նոր գաղտնաբառով։ Պահեք նոր գաղտնաբառի պատճենը այս սարքից դուրս՝ այն դեպքում, եթե այս սարքը խափանվի և ձեզ անհրաժեշտ լինի մուտք գործել ձեր տվյալներին։ Այս պահեստն օգտագործող մյուս սարքերը պետք է օգտագործեն նույն գաղտնաբառը։</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Գաղտնաբառը չհաջողվեց փոխել։ Պահեստը դեռ օգտագործում է նախորդ գաղտնաբառը։</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Պատճենեք այս գաղտնաբառը և պահեք այն այլ տեղում։ Եթե այս սարքը խափանվի կամ կորի, ձեզ կպահանջվի այդ պատճենը՝ տվյալներին մուտք գործելու կամ դրանք վերականգնելու համար։</value>

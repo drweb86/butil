@@ -304,6 +304,9 @@ Scenariusz użycia: Kopiujesz dane na zdalny serwer. Jest problem: dostawca inte
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Skrypt weryfikacji integralności.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Skrypt weryfikacji integralności.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Zapisywanie skryptów weryfikacji integralności</value>
   </data>
@@ -642,6 +645,12 @@ Proszę:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Zalecana minimalna długość hasła to 50 znaków lub więcej.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Zmienić hasło szyfrowania? Kopia zapasowa zostanie ponownie zaszyfrowana nowym hasłem. Zapisz kopię nowego hasła poza tym urządzeniem na wypadek, gdyby to urządzenie uległo awarii i potrzebny był dostęp do danych. Inne urządzenia korzystające z tego magazynu muszą używać tego samego hasła.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Nie udało się zmienić hasła. Magazyn nadal używa poprzedniego hasła.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Skopiuj to hasło i zapisz je w innym miejscu. Jeśli to urządzenie ulegnie awarii lub zostanie zgubione, ta kopia będzie potrzebna, aby uzyskać dostęp do danych lub je przywrócić.</value>

@@ -86,7 +86,13 @@
     <string name="incremental_storage_help">Нөөцийн хувилбарууд хадгалагдах тусдаа агуулах заана уу.</string>
     <string name="field_password">Нууц үг:</string>
     <string name="button_copy">Хуулах</string>
+    <string name="password_generate">Нууц үг үүсгэх…</string>
+    <string name="password_help">Нууц үгний зөвлөмжит хамгийн бага урт нь 50 тэмдэгт ба түүнээс дээш.</string>
     <string name="password_save_copy_help">Энэ нууц үгийг хуулж өөр газар хадгална уу. Хэрэв энэ төхөөрөмж эвдэрвэл эсвэл алдагдвал өгөгдөлд хандах эсвэл сэргээхийн тулд тэр хуулбар хэрэгтэй болно.</string>
+    <string name="password_change_confirm">Шифрлэлтийн нууц үгийг өөрчлөх үү? Нөөц хуулбарыг шинэ нууц үгээр дахин шифрлэнэ. Энэ төхөөрөмж эвдэрч өгөгдөлд хандах шаардлагатай болсон тохиолдолд шинэ нууц үгийн хуулбарыг энэ төхөөрөмжөөс гадуур хадгална уу. Энэ хадгалалтыг ашигладаг бусад төхөөрөмж ижил нууц үг ашиглах ёстой.</string>
+    <string name="password_change_failed">Нууц үгийг өөрчилж чадсангүй. Хадгалалт өмнөх нууц үгийг ашигласаар байна.</string>
+    <string name="integrity_verification_script_ps1">Бурэн бус байдлыг шалгах скрипт.ps1</string>
+    <string name="integrity_verification_script_sh">Бурэн бус байдлыг шалгах скрипт.sh</string>
     <string name="field_exclude">Файл хасах загвар:</string>
     <string name="exclude_help">Мөр бүрд нэг загвар. bin гэх мэт нэр тэр хавтсыг алгасна. *.tmp таарсан файлыг алгасна.</string>
     <string name="source_folders">Нөөцлөх хавтас:</string>

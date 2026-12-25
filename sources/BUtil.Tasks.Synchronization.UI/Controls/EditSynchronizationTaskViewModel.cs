@@ -18,6 +18,8 @@ namespace BUtil.Tasks.Synchronization.UI.Controls;
 public class EditSynchronizationTaskViewModel : BUtil.UI.Controls.ViewModelBase
 {
     private readonly string _taskName;
+    private readonly string _originalPassword;
+    private bool _passwordChangeConfirmed;
 
     public EditSynchronizationTaskViewModel(string taskName, bool isNew)
     {
@@ -37,7 +39,8 @@ public class EditSynchronizationTaskViewModel : BUtil.UI.Controls.ViewModelBase
         };
         SetWindowTitleForEdit(taskName, isNew);
         var model = (SynchronizationTaskModelOptionsV2)task.Model;
-        EncryptionTaskViewModel = new BUtil.UI.Controls.EncryptionTaskViewModel(model.Password, isNew, !isNew, isNew, canCopyPassword: true);
+        _originalPassword = model.Password;
+        EncryptionTaskViewModel = new BUtil.UI.Controls.EncryptionTaskViewModel(model.Password, true, false, isNew, canCopyPassword: true);
         EncryptionTaskViewModel.PropertyChanged += (_, e) =>
         {
             if (e.PropertyName == nameof(BUtil.UI.Controls.EncryptionTaskViewModel.Password))
@@ -156,6 +159,31 @@ public class EditSynchronizationTaskViewModel : BUtil.UI.Controls.ViewModelBase
             return;
         }
 
+        if (!IsNew &&
+            !string.Equals(_originalPassword, EncryptionTaskViewModel.Password, StringComparison.Ordinal) &&
+            !_passwordChangeConfirmed &&
+            !BUtil.Tasks.Common.Storage.StoragePasswordRotation.StorageAlreadyUsesPassword(
+                StorageViewModel.GetStorageSettings(),
+                EncryptionTaskViewModel.Password))
+        {
+            ConfirmMessage = Resources.Password_Change_Confirm;
+            return;
+        }
+
+        if (!IsNew && !string.Equals(_originalPassword, EncryptionTaskViewModel.Password, StringComparison.Ordinal))
+        {
+            var rotationError = BUtil.Tasks.Common.Storage.StoragePasswordRotation.TryChange(
+                StorageViewModel.GetStorageSettings(),
+                _originalPassword,
+                EncryptionTaskViewModel.Password);
+            _passwordChangeConfirmed = false;
+            if (!string.IsNullOrWhiteSpace(rotationError))
+            {
+                FormErrorsText = Resources.Password_Change_Failed + Environment.NewLine + rotationError;
+                return;
+            }
+        }
+
         var storeService = new TaskStore(new LocalFileSystem());
         var scheduler = PlatformSpecificExperience.Instance.GetTaskSchedulerService();
         if (!IsNew)
@@ -175,6 +203,37 @@ public class EditSynchronizationTaskViewModel : BUtil.UI.Controls.ViewModelBase
     #region Labels
     public static string Button_Cancel => Resources.Button_Cancel;
     public static string Button_OK => Resources.Button_OK;
+
+    #endregion
+
+    #region ConfirmMessage
+
+    private string? _confirmMessage;
+
+    public string? ConfirmMessage
+    {
+        get => _confirmMessage;
+        set
+        {
+            if (value == _confirmMessage)
+                return;
+            _confirmMessage = value;
+            OnPropertyChanged(nameof(ConfirmMessage));
+        }
+    }
+
+    public void ConfirmPasswordChangeCommand()
+    {
+        ConfirmMessage = null;
+        _passwordChangeConfirmed = true;
+        ButtonOkCommand();
+    }
+
+    public void CancelConfirmCommand()
+    {
+        ConfirmMessage = null;
+        _passwordChangeConfirmed = false;
+    }
 
     #endregion
 }

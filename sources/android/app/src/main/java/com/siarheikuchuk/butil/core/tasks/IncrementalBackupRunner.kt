@@ -76,7 +76,15 @@ class IncrementalBackupRunner(private val context: Context) {
                     return null
                 }
                 onProgress("Writing backup state.")
-                BackupStateCodec.write(storage, task.password, state, work)
+                val stateFile = BackupStateCodec.write(storage, task.password, state, work)
+                IntegrityVerificationScript.write(
+                    storage,
+                    state,
+                    stateFile,
+                    work,
+                    context.getString(com.siarheikuchuk.butil.R.string.integrity_verification_script_ps1),
+                    context.getString(com.siarheikuchuk.butil.R.string.integrity_verification_script_sh),
+                )
                 removeUnknownVersions(storage, state)
                 if (quotaReached) "Finished. Some files were skipped because the upload limit was reached." else null
             }

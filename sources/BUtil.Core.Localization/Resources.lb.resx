@@ -304,6 +304,9 @@ Benotzungsszenario: Dir kopéiert Daten op Remote Server. Et gëtt e Problem: IS
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integrity verification script.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integrity verification script.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Spueren Integritéit Verifizéierungsskripter</value>
   </data>
@@ -642,6 +645,12 @@ Weg entweder:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Recommandéiert Minimum Passwuert Längt ass 50 Zeechen a méi.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Verschlësselungspasswuert änneren? D'Sécherung gëtt mam neie Passwuert nei verschlësselt. Späichert eng Kopie vum neie Passwuert ausserhalb vun dësem Apparat, falls dëst Apparat futti geet an Dir op Är Donnéeën zougräife musst. Aner Apparater, déi dëse Späicher benotzen, mussen datselwecht Passwuert benotzen.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>D'Passwuert konnt net geännert ginn. De Späicher benotzt nach ëmmer dat viregt Passwuert.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Kopéiert dëst Passwuert a späichert et soss engzwousch. Wann dëst Apparat futti geet oder verluer geet, braucht Dir déi Kopie fir op Är Donnéeën zouzegräifen oder se ze restauréieren.</value>

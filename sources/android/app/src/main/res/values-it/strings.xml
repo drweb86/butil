@@ -198,5 +198,11 @@
     <string name="help_privacy">Le password che salvi sono cifrate sul dispositivo. Non c\'è un account, non c\'è pubblicità e non c\'è telemetria.</string>
     <string name="help_more">Se questa pagina non risponde alla tua domanda, la pagina del progetto contiene il codice sorgente e l\'elenco dei problemi.</string>
     <string name="button_copy">Copia</string>
+    <string name="password_generate">Genera password…</string>
+    <string name="password_help">La lunghezza minima consigliata della password è di 50 caratteri e oltre.</string>
     <string name="password_save_copy_help">Copia questa password e salvala altrove. Se questo dispositivo si guasta o viene smarrito, ti servirà quella copia per accedere ai dati o ripristinarli.</string>
+    <string name="password_change_confirm">Cambiare la password di crittografia? Il backup verrà crittografato di nuovo con la nuova password. Salva una copia della nuova password al di fuori di questo dispositivo, nel caso in cui questo dispositivo si guasti e tu debba accedere ai tuoi dati. Gli altri dispositivi che usano questo archivio devono usare la stessa password.</string>
+    <string name="password_change_failed">Non è stato possibile cambiare la password. L\'archivio usa ancora la password precedente.</string>
+    <string name="integrity_verification_script_ps1">Script verifica integrità.ps1</string>
+    <string name="integrity_verification_script_sh">Script verifica integrità.sh</string>
 </resources>

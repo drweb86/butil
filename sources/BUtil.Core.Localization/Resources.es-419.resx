@@ -304,6 +304,9 @@ Escenario de uso: copia datos al servidor remoto. Hay un problema: el ISP reduce
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integrity verification script.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integrity verification script.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Guardar scripts de verificación de integridad</value>
   </data>
@@ -642,6 +645,12 @@ Por favor:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>La longitud mínima recomendada de la contraseña es de 50 caracteres o más.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>¿Cambiar la contraseña de cifrado? La copia de seguridad se volverá a cifrar con la nueva contraseña. Guarde una copia de la nueva contraseña fuera de este dispositivo, por si este dispositivo falla y necesita acceder a sus datos. Los demás dispositivos que usen este almacenamiento deben usar la misma contraseña.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>No se pudo cambiar la contraseña. El almacenamiento sigue usando la contraseña anterior.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Copie esta contraseña y guárdela en otro lugar. Si este dispositivo falla o se pierde, necesitará esa copia para acceder a sus datos o restaurarlos.</value>

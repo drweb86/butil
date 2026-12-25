@@ -84,7 +84,13 @@
     <string name="incremental_storage_help">حدد تخزينًا خاصًا تُحفظ فيه إصدارات النسخة الاحتياطية.</string>
     <string name="field_password">كلمة المرور:</string>
     <string name="button_copy">نسخ</string>
+    <string name="password_generate">توليد كلمة مرور…</string>
+    <string name="password_help">الحد الأدنى الموصى به لطول كلمة المرور هو 50 حرفاً أو أكثر.</string>
     <string name="password_save_copy_help">انسخ كلمة المرور هذه واحفظها في مكان آخر. إذا تعطل هذا الجهاز أو فُقد، فستحتاج إلى تلك النسخة للوصول إلى بياناتك أو استعادتها.</string>
+    <string name="password_change_confirm">هل تريد تغيير كلمة مرور التشفير؟ ستُعاد تشفير النسخة الاحتياطية بكلمة المرور الجديدة. احفظ نسخة من كلمة المرور الجديدة خارج هذا الجهاز، في حال تعطل هذا الجهاز واحتجت إلى الوصول إلى بياناتك. يجب أن تستخدم الأجهزة الأخرى التي تستخدم هذا التخزين كلمة المرور نفسها.</string>
+    <string name="password_change_failed">تعذر تغيير كلمة المرور. لا يزال التخزين يستخدم كلمة المرور السابقة.</string>
+    <string name="integrity_verification_script_ps1">نص التحقق من التكامل.ps1</string>
+    <string name="integrity_verification_script_sh">نص التحقق من التكامل.sh</string>
     <string name="field_exclude">نمط استثناء الملف:</string>
     <string name="exclude_help">نمط واحد في كل سطر. اسم مثل bin يتخطى ذلك المجلد. *.tmp يتخطى الملفات المطابقة.</string>
     <string name="source_folders">مجلدات النسخ الاحتياطي:</string>

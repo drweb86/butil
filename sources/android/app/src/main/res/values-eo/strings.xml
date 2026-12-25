@@ -88,7 +88,13 @@
     <string name="incremental_storage_help">Indiku apartan konservejon, kie la versioj de la sekurkopio estos gardataj.</string>
     <string name="field_password">Pasvorto:</string>
     <string name="button_copy">Kopiu</string>
+    <string name="password_generate">Generi pasvorton…</string>
+    <string name="password_help">Rekomendita minimuma pasvortlongo estas 50 signoj kaj pli.</string>
     <string name="password_save_copy_help">Kopiu ĉi tiun pasvorton kaj konservu ĝin aliloke. Se ĉi tiu aparato paneos aŭ perdiĝos, vi bezonos tiun kopion por aliri aŭ restaŭri viajn datumojn.</string>
+    <string name="password_change_confirm">Ĉu ŝanĝi la ĉifran pasvorton? La sekurkopio estos reĉifrita per la nova pasvorto. Konservu kopion de la nova pasvorto ekster ĉi tiu aparato, se ĉi tiu aparato paneos kaj vi bezonos aliri viajn datumojn. Aliaj aparatoj kiuj uzas ĉi tiun konservejon devas uzi la saman pasvorton.</string>
+    <string name="password_change_failed">La pasvorto ne povis esti ŝanĝita. La konservejo ankoraŭ uzas la antaŭan pasvorton.</string>
+    <string name="integrity_verification_script_ps1">Integrity verification script.ps1</string>
+    <string name="integrity_verification_script_sh">Integrity verification script.sh</string>
     <string name="field_exclude">Dosiera ekskluda ŝablono:</string>
     <string name="exclude_help">Unu ŝablono en linio. Nomo kiel bin preterlasas tiun dosierujon. *.tmp preterlasas kongruajn dosierojn.</string>
     <string name="source_folders">Dosierujoj por sekurkopii:</string>

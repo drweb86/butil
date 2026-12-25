@@ -301,6 +301,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>अखंडता पडताळणी स्क्रिप्ट.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>अखंडता पडताळणी स्क्रिप्ट.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>अखंडता पडताळणी स्क्रिप्ट सुरक्षित करणे</value>
   </data>
@@ -639,6 +642,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>सिफारिश केलेली किमान पारणांक लांबी 50 वर्णे आणि त्यापेक्षा जास्त आहे.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>एन्क्रिप्शन पारणांक बदलायचा? बॅकअप नवीन पारणांकाने पुन्हा एन्क्रिप्ट केला जाईल. हे डिव्हाइस निकामी झाले आणि तुम्हाला तुमच्या डेटामध्ये प्रवेश करायचा असेल, तर नवीन पारणांकाची प्रत या डिव्हाइसच्या बाहेर जतन करा. हे स्टोरेज वापरणारी इतर डिव्हाइसेस तोच पारणांक वापरतील.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>पारणांक बदलता आला नाही. स्टोरेज अजूनही मागील पारणांक वापरत आहे.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>हा पारणांक कॉपी करा आणि इतरत्र जतन करा. हे डिव्हाइस निकामी झाले किंवा हरवले, तर तुमच्या डेटामध्ये प्रवेश करण्यासाठी किंवा तो पुनर्संचयित करण्यासाठी त्या प्रतीची आवश्यकता असेल.</value>

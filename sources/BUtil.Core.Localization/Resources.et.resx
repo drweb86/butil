@@ -304,6 +304,9 @@ Kasutusjuht: kopeerite andmeid kaugserverisse. Probleem on selles, et ISP vähen
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Tervikluse kontrollimise skript.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Tervikluse kontrollimise skript.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Tervikluse kontrollimise skriptide salvestamine</value>
   </data>
@@ -642,6 +645,12 @@ Palun tehke üks järgmistest:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Soovitatav minimaalne parooli pikkus on 50 tähemärki või rohkem.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Kas muuta krüptimise parooli? Varukoopia krüptitakse uue parooliga uuesti. Salvestage uue parooli koopia väljaspool seda seadet juhuks, kui see seade läheb rikki ja teil on vaja andmetele juurde pääseda. Teised seadmed, mis seda salvestusruumi kasutavad, peavad kasutama sama parooli.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Parooli ei õnnestunud muuta. Salvestusruum kasutab endiselt eelmist parooli.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Kopeerige see parool ja salvestage see mujale. Kui see seade läheb rikki või kaob, vajate seda koopiat andmetele juurdepääsuks või nende taastamiseks.</value>

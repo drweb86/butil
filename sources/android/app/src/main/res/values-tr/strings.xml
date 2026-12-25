@@ -84,7 +84,13 @@
     <string name="incremental_storage_help">Yedek sürümlerinin kaydedileceği ayrı bir depo belirtin.</string>
     <string name="field_password">Şifre:</string>
     <string name="button_copy">Kopyala</string>
+    <string name="password_generate">Şifre oluştur…</string>
+    <string name="password_help">Önerilen minimum şifre uzunluğu 50 karakter ve üzeridir.</string>
     <string name="password_save_copy_help">Bu şifreyi kopyalayın ve başka bir yere kaydedin. Bu cihaz arızalanırsa veya kaybolursa, verilerinize erişmek veya onları geri yüklemek için o kopyaya ihtiyacınız olacak.</string>
+    <string name="password_change_confirm">Şifreleme şifresi değiştirilsin mi? Yedekleme yeni şifreyle yeniden şifrelenecek. Bu cihaz arızalanırsa ve verilerinize erişmeniz gerekirse diye yeni şifrenin bir kopyasını bu cihazın dışında kaydedin. Bu depolamayı kullanan diğer cihazlar aynı şifreyi kullanmalıdır.</string>
+    <string name="password_change_failed">Şifre değiştirilemedi. Depolama hâlâ önceki şifreyi kullanıyor.</string>
+    <string name="integrity_verification_script_ps1">Bütünlük doğrulama scripti.ps1</string>
+    <string name="integrity_verification_script_sh">Bütünlük doğrulama scripti.sh</string>
     <string name="field_exclude">Dosya hariç tutma deseni:</string>
     <string name="exclude_help">Satır başına bir kalıp. bin gibi bir ad o klasörü atlar. *.tmp eşleşen dosyaları atlar.</string>
     <string name="source_folders">Yedeklenecek klasörler:</string>

@@ -304,6 +304,9 @@ Brugsscenarie: Du kopierer data til en fjernserver. Der er et problem: Internetu
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integritetsverificeringsscript.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integritetsverificeringsscript.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Gemmer integritetsverificeringsscripts</value>
   </data>
@@ -642,6 +645,12 @@ Vælg venligst:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Anbefalet minimumlængde for adgangskode er 50 tegn eller mere.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Skift krypteringsadgangskoden? Sikkerhedskopien bliver krypteret igen med den nye adgangskode. Gem en kopi af den nye adgangskode uden for denne enhed, hvis denne enhed går i stykker, og du skal have adgang til dine data. Andre enheder, der bruger denne lagerplads, skal bruge den samme adgangskode.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Adgangskoden kunne ikke ændres. Lageret bruger stadig den tidligere adgangskode.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Kopiér denne adgangskode, og gem den et andet sted. Hvis denne enhed går i stykker eller bliver væk, skal du bruge den kopi til at få adgang til eller gendanne dine data.</value>

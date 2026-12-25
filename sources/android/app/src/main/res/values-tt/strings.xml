@@ -88,7 +88,13 @@
     <string name="incremental_storage_help">Саклау версияләре сакланачак аерым саклагыч күрсәтегез.</string>
     <string name="field_password">Серсүз:</string>
     <string name="button_copy">Күчермә</string>
+    <string name="password_generate">Серсүз ясау…</string>
+    <string name="password_help">Тәкъдим ителгән минималь серсүз озынлыгы 50 символ һәм аннан да күбрәк.</string>
     <string name="password_save_copy_help">Бу серсүзне күчереп алыгыз һәм башка урында саклагыз. Әгәр бу җайланма ватылса яки югалса, мәгълүматларга керү яки аларны торгызу өчен шул күчермә кирәк булачак.</string>
+    <string name="password_change_confirm">Шифрлау серсүзен үзгәртергәме? Резерв күчермә яңа серсүз белән яңадан шифрлана. Бу җайланма ватылса һәм мәгълүматларга керергә кирәк булса, яңа серсүзнең күчермәсен бу җайланмадан тыш саклагыз. Бу саклагычны кулланучы башка җайланмалар шул ук серсүзне кулланырга тиеш.</string>
+    <string name="password_change_failed">Серсүзне үзгәртеп булмады. Саклагыч элеккеге серсүзне куллануын дәвам итә.</string>
+    <string name="integrity_verification_script_ps1">Integrity verification script.ps1</string>
+    <string name="integrity_verification_script_sh">Integrity verification script.sh</string>
     <string name="field_exclude">Файл үрнәкне чыгармый:</string>
     <string name="exclude_help">Һәр юлда бер үрнәк. bin кебек исем шул папканы калдыра. *.tmp туры килгән файлларны калдыра.</string>
     <string name="source_folders">Сакланачак папкалар:</string>

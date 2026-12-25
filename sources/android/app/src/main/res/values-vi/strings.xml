@@ -82,7 +82,13 @@
     <string name="incremental_storage_help">Chỉ định một kho riêng để lưu các phiên bản sao lưu.</string>
     <string name="field_password">Mật khẩu:</string>
     <string name="button_copy">Sao chép</string>
+    <string name="password_generate">Tạo mật khẩu…</string>
+    <string name="password_help">Độ dài mật khẩu tối thiểu được khuyến nghị là 50 ký tự trở lên.</string>
     <string name="password_save_copy_help">Sao chép mật khẩu này và lưu ở nơi khác. Nếu thiết bị này bị hỏng hoặc bị mất, bạn sẽ cần bản sao đó để truy cập hoặc khôi phục dữ liệu.</string>
+    <string name="password_change_confirm">Thay đổi mật khẩu mã hóa? Bản sao lưu sẽ được mã hóa lại bằng mật khẩu mới. Lưu một bản sao mật khẩu mới bên ngoài thiết bị này, phòng khi thiết bị này bị hỏng và bạn cần truy cập dữ liệu. Các thiết bị khác dùng bộ nhớ này phải dùng cùng một mật khẩu.</string>
+    <string name="password_change_failed">Không thể thay đổi mật khẩu. Bộ nhớ vẫn dùng mật khẩu trước đó.</string>
+    <string name="integrity_verification_script_ps1">Script kiểm tra tính toàn vẹn.ps1</string>
+    <string name="integrity_verification_script_sh">Script kiểm tra tính toàn vẹn.sh</string>
     <string name="field_exclude">Mẫu loại trừ tệp:</string>
     <string name="exclude_help">Mỗi dòng một mẫu. Tên như bin sẽ bỏ qua thư mục đó. *.tmp bỏ qua tệp khớp.</string>
     <string name="source_folders">Thư mục cần sao lưu:</string>

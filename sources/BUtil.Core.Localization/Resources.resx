@@ -364,6 +364,9 @@ Usage scenario: You copy data to remote server. There's a problem: ISP drops upl
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integrity verification script.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integrity verification script.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Saving integrity verification scripts</value>
   </data>
@@ -699,6 +702,12 @@ Please either:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Recommended minimum password length is 50 characters and more.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Change the encryption password? The backup will be re-encrypted with the new password. Save a copy of the new password outside this device, in case this device fails and you need to access your data. Other devices that use this storage must use the same password.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>The password could not be changed. The storage still uses the previous password.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Copy this password and save it somewhere else. If this device fails or is lost, you will need that copy to access or restore your data.</value>

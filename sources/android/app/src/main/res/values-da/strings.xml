@@ -85,7 +85,13 @@
     <string name="incremental_storage_help">Angiv et eget lager, hvor sikkerhedskopiernes versioner gemmes.</string>
     <string name="field_password">Adgangskode:</string>
     <string name="button_copy">Kopiér</string>
+    <string name="password_generate">Generér adgangskode…</string>
+    <string name="password_help">Anbefalet minimumlængde for adgangskode er 50 tegn eller mere.</string>
     <string name="password_save_copy_help">Kopiér denne adgangskode, og gem den et andet sted. Hvis denne enhed går i stykker eller bliver væk, skal du bruge den kopi til at få adgang til eller gendanne dine data.</string>
+    <string name="password_change_confirm">Skift krypteringsadgangskoden? Sikkerhedskopien bliver krypteret igen med den nye adgangskode. Gem en kopi af den nye adgangskode uden for denne enhed, hvis denne enhed går i stykker, og du skal have adgang til dine data. Andre enheder, der bruger denne lagerplads, skal bruge den samme adgangskode.</string>
+    <string name="password_change_failed">Adgangskoden kunne ikke ændres. Lageret bruger stadig den tidligere adgangskode.</string>
+    <string name="integrity_verification_script_ps1">Integritetsverificeringsscript.ps1</string>
+    <string name="integrity_verification_script_sh">Integritetsverificeringsscript.sh</string>
     <string name="field_exclude">Filudelukkelsesmønster:</string>
     <string name="exclude_help">Et mønster pr. linje. Et navn som bin springer den mappe over. *.tmp springer matchende filer over.</string>
     <string name="source_folders">Mapper der skal sikkerhedskopieres:</string>

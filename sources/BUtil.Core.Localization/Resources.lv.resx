@@ -304,6 +304,9 @@ Lietošanas scenārijs: Jūs kopējat datus uz attālo serveri. Problēma: inter
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integritates parbaudes skripts.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integritates parbaudes skripts.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Integritātes pārbaudes skriptu saglabāšana</value>
   </data>
@@ -642,6 +645,12 @@ Lūdzu, izvēlieties vienu no opcijām:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Ieteicamais minimālais paroles garums ir 50 rakstzīmes vai vairāk.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Mainīt šifrēšanas paroli? Dublējums tiks atkārtoti šifrēts ar jauno paroli. Saglabājiet jaunās paroles kopiju ārpus šīs ierīces gadījumam, ja šī ierīce sabojāsies un jums būs nepieciešama piekļuve datiem. Citām ierīcēm, kas izmanto šo krātuvi, jāizmanto tā pati parole.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Paroli neizdevās mainīt. Krātuve joprojām izmanto iepriekšējo paroli.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Nokopējiet šo paroli un saglabājiet to citur. Ja šī ierīce sabojāsies vai tiks pazaudēta, šī kopija būs nepieciešama, lai piekļūtu datiem vai tos atjaunotu.</value>

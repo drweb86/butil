@@ -303,6 +303,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>அதிகார சரிபார்ப்பு ஸ்கிரிப்ட்.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>அதிகார சரிபார்ப்பு ஸ்கிரிப்ட்.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>அதிகார சரிபார்ப்பு ஸ்கிரிப்டுகளைச் சேமித்து கொண்டு இருக்கிறேன்</value>
   </data>
@@ -641,6 +644,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>பதிவு செய்யப்பட்ட குறைந்தபட்ச கடவுச்சொல் நீளம் 50 எழுத்துகள் மற்றும் அதற்கு மேலாக இருக்க வேண்டும்.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>குறியாக்க கடவுச்சொல்லை மாற்றவா? காப்புப்பிரதி புதிய கடவுச்சொல்லுடன் மீண்டும் குறியாக்கம் செய்யப்படும். இந்த சாதனம் பழுதடைந்து உங்கள் தரவை அணுக வேண்டியிருந்தால், புதிய கடவுச்சொல்லின் நகலை இந்த சாதனத்திற்கு வெளியே சேமிக்கவும். இந்த சேமிப்பகத்தைப் பயன்படுத்தும் பிற சாதனங்கள் அதே கடவுச்சொல்லைப் பயன்படுத்த வேண்டும்.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>கடவுச்சொல்லை மாற்ற முடியவில்லை. சேமிப்பகம் இன்னும் முந்தைய கடவுச்சொல்லைப் பயன்படுத்துகிறது.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>இந்த கடவுச்சொல்லை நகலெடுத்து வேறு இடத்தில் சேமிக்கவும். இந்த சாதனம் பழுதடைந்தாலோ அல்லது தொலைந்தாலோ, உங்கள் தரவை அணுக அல்லது மீட்டெடுக்க அந்த நகல் தேவைப்படும்.</value>

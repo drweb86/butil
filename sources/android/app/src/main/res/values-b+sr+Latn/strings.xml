@@ -85,7 +85,13 @@
     <string name="incremental_storage_help">Navedite zasebno spremište u koje se čuvaju verzije kopije.</string>
     <string name="field_password">Lozinka:</string>
     <string name="button_copy">Kopiraj</string>
+    <string name="password_generate">Generiši lozinku…</string>
+    <string name="password_help">Preporučena minimalna dužina lozinke je 50 znakova ili više.</string>
     <string name="password_save_copy_help">Kopirajte ovu lozinku i sačuvajte je na drugom mestu. Ako ovaj uređaj otkaže ili se izgubi, ta kopija će vam trebati da pristupite podacima ili ih vratite.</string>
+    <string name="password_change_confirm">Promeniti lozinku za šifrovanje? Rezervna kopija će biti ponovo šifrovana novom lozinkom. Sačuvajte kopiju nove lozinke van ovog uređaja, u slučaju da ovaj uređaj otkaže i trebate pristupiti podacima. Drugi uređaji koji koriste ovo skladište moraju koristiti istu lozinku.</string>
+    <string name="password_change_failed">Lozinka nije mogla biti promenjena. Skladište i dalje koristi prethodnu lozinku.</string>
+    <string name="integrity_verification_script_ps1">Skripta za proveru integriteta.ps1</string>
+    <string name="integrity_verification_script_sh">Skripta za proveru integriteta.sh</string>
     <string name="field_exclude">Obrazac za isključivanje datoteka:</string>
     <string name="exclude_help">Jedan obrazac po redu. Ime poput bin preskače tu fasciklu. *.tmp preskače podudarne datoteke.</string>
     <string name="source_folders">Fascikle za rezervnu kopiju:</string>

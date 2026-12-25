@@ -304,6 +304,9 @@ Bruksscenario: Du kopierer data til en ekstern server. Det er et problem: ISP re
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integritetsverifiseringsskript.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integritetsverifiseringsskript.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Lagrer integritetsverifiseringsskript</value>
   </data>
@@ -642,6 +645,12 @@ Vennligst gjør ett av følgende:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Anbefalt minimum passordlengde er 50 tegn eller mer.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Endre krypteringspassordet? Sikkerhetskopien blir kryptert på nytt med det nye passordet. Lagre en kopi av det nye passordet utenfor denne enheten, i tilfelle denne enheten svikter og du trenger tilgang til dataene dine. Andre enheter som bruker denne lagringen, må bruke det samme passordet.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Passordet kunne ikke endres. Lagringen bruker fortsatt det forrige passordet.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Kopier dette passordet og lagre det et annet sted. Hvis denne enheten svikter eller blir borte, trenger du den kopien for å få tilgang til eller gjenopprette dataene dine.</value>

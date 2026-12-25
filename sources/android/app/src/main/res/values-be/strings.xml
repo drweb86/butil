@@ -86,7 +86,13 @@
     <string name="incremental_storage_help">Пазначце асобнае сховішча, куды будуць захоўвацца версіі рэзервовых копій.</string>
     <string name="field_password">Пароль:</string>
     <string name="button_copy">Капіяваць</string>
+    <string name="password_generate">Згенераваць пароль…</string>
+    <string name="password_help">Рэкамендаваная мінімальная даўжыня пароля — 50 сімвалаў і больш.</string>
     <string name="password_save_copy_help">Скапіюйце гэты пароль і захавайце яго ў іншым месцы. Калі гэтая прылада выйдзе з ладу або будзе згублена, гэтая копія спатрэбіцца, каб атрымаць доступ да даных або аднавіць іх.</string>
+    <string name="password_change_confirm">Змяніць пароль шыфравання? Рэзервовая копія будзе перашыфравана новым паролем. Захавайце копію новага пароля па-за гэтай прыладай на выпадак, калі гэтая прылада выйдзе з ладу і вам спатрэбіцца доступ да даных. Іншыя прылады, якія выкарыстоўваюць гэтае сховішча, павінны выкарыстоўваць той жа пароль.</string>
+    <string name="password_change_failed">Не ўдалося змяніць пароль. Сховішча па-ранейшаму выкарыстоўвае папярэдні пароль.</string>
+    <string name="integrity_verification_script_ps1">Скрыпт праверкі цэласнасці.ps1</string>
+    <string name="integrity_verification_script_sh">Скрыпт праверкі цэласнасці.sh</string>
     <string name="field_exclude">Шаблон выключэння файлаў:</string>
     <string name="exclude_help">Адзін шаблон на радок. Імя накшталт bin прапускае гэтую папку. *.tmp прапускае адпаведныя файлы.</string>
     <string name="source_folders">Папкі для рэзервовага капіявання:</string>

@@ -86,7 +86,13 @@
     <string name="incremental_storage_help">Norādiet atsevišķu krātuvi, kurā glabāt kopijas versijas.</string>
     <string name="field_password">Parole:</string>
     <string name="button_copy">Kopēt</string>
+    <string name="password_generate">Ģenerēt paroli…</string>
+    <string name="password_help">Ieteicamais minimālais paroles garums ir 50 rakstzīmes vai vairāk.</string>
     <string name="password_save_copy_help">Nokopējiet šo paroli un saglabājiet to citur. Ja šī ierīce sabojāsies vai tiks pazaudēta, šī kopija būs nepieciešama, lai piekļūtu datiem vai tos atjaunotu.</string>
+    <string name="password_change_confirm">Mainīt šifrēšanas paroli? Dublējums tiks atkārtoti šifrēts ar jauno paroli. Saglabājiet jaunās paroles kopiju ārpus šīs ierīces gadījumam, ja šī ierīce sabojāsies un jums būs nepieciešama piekļuve datiem. Citām ierīcēm, kas izmanto šo krātuvi, jāizmanto tā pati parole.</string>
+    <string name="password_change_failed">Paroli neizdevās mainīt. Krātuve joprojām izmanto iepriekšējo paroli.</string>
+    <string name="integrity_verification_script_ps1">Integritates parbaudes skripts.ps1</string>
+    <string name="integrity_verification_script_sh">Integritates parbaudes skripts.sh</string>
     <string name="field_exclude">Failu izslēgšanas šablons:</string>
     <string name="exclude_help">Viens paraugs rindā. Nosaukums, piemēram bin, izlaiž šo mapi. *.tmp izlaiž atbilstošos failus.</string>
     <string name="source_folders">Mapes dublēšanai:</string>

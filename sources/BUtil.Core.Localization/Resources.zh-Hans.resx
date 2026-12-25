@@ -303,6 +303,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>完整性验证脚本.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>完整性验证脚本.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>保存完整性验证脚本</value>
   </data>
@@ -641,6 +644,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>推荐的最小密码长度为50个字符或更多。</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>要更改加密密码吗？备份将使用新密码重新加密。请将新密码的副本保存在此设备之外，以防此设备损坏且您需要访问数据。使用此存储的其他设备必须使用相同的密码。</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>无法更改密码。存储仍在使用之前的密码。</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>请复制此密码并保存在其他地方。如果此设备损坏或丢失，您将需要该副本来访问或恢复数据。</value>

@@ -304,6 +304,9 @@ Scenaro de uzado: Vi kopias datumojn al fora servilo. Estas problemo: ISP malpli
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integrity verification script.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integrity verification script.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Konservado de integreckontrolaj skriptoj</value>
   </data>
@@ -642,6 +645,12 @@ Bonvolu ĉu:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Rekomendita minimuma pasvortlongo estas 50 signoj kaj pli.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Ĉu ŝanĝi la ĉifran pasvorton? La sekurkopio estos reĉifrita per la nova pasvorto. Konservu kopion de la nova pasvorto ekster ĉi tiu aparato, se ĉi tiu aparato paneos kaj vi bezonos aliri viajn datumojn. Aliaj aparatoj kiuj uzas ĉi tiun konservejon devas uzi la saman pasvorton.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>La pasvorto ne povis esti ŝanĝita. La konservejo ankoraŭ uzas la antaŭan pasvorton.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Kopiu ĉi tiun pasvorton kaj konservu ĝin aliloke. Se ĉi tiu aparato paneos aŭ perdiĝos, vi bezonos tiun kopion por aliri aŭ restaŭri viajn datumojn.</value>

@@ -304,6 +304,9 @@ Usage scenario: You copy data to remote server. There's a problem: ISP drops upl
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integrity verification script.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integrity verification script.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Saving integrity verification scripts</value>
   </data>
@@ -642,6 +645,12 @@ Please either:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Recommended minimum password length is 50 characters and more.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>¿Camudar la contraseña de cifráu? La copia de seguridá volverá cifrase cola contraseña nueva. Guarda una copia de la contraseña nueva fuera d'esti preséu, por si esti preséu falla y necesites acceder a los tos datos. Los demás preseos qu'usen esti almacenamientu tienen d'usar la mesma contraseña.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Nun se pudo camudar la contraseña. L'almacenamientu sigue usando la contraseña anterior.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Copia esta contraseña y guárdala n'otru sitiu. Si esti preséu falla o se pierde, vas necesitar esa copia pa acceder a los tos datos o restauralos.</value>

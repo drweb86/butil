@@ -322,6 +322,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>完整性驗證腳本.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>完整性驗證腳本.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>保存完整性驗證腳本</value>
   </data>
@@ -659,6 +662,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>建議的最小密碼長度係50個字符或者以上。</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>要更改加密密碼？備份會用新密碼重新加密。請將新密碼嘅副本儲存喺呢部裝置以外，以防呢部裝置壞咗而你需要存取資料。其他使用呢個儲存空間嘅裝置必須使用相同密碼。</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>無法更改密碼。儲存空間仍然使用先前嘅密碼。</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>請複製呢個密碼，並儲存喺其他地方。如果呢部裝置壞咗或者唔見咗，你會需要嗰份副本先可以存取或者還原資料。</value>

@@ -88,5 +88,11 @@
     <string name="help_privacy">Ar gerioù-kuzh a enrollit a vez enrineget war an trevnad. Kont ebet, bruderezh ebet ha telemetriezh ebet.</string>
     <string name="help_more">Ma ne respont ket ar bajenn-mañ d\'ho koulenn, ez eus war bajenn ar raktres ar mammenn hag ar roll kudennnoù.</string>
     <string name="button_copy">Eilañ</string>
+    <string name="password_generate">Generate password…</string>
+    <string name="password_help">Recommended minimum password length is 50 characters and more.</string>
     <string name="password_save_copy_help">Eilit ar ger-tremen-mañ ha miririt anezhañ en ul lec\'h all. Ma c\'hwit an trevnad-mañ pe ma vez kollet, ho po ezhomm eus an eiladenn-se evit mont d\'ho roadennoù pe o assenziñ.</string>
+    <string name="password_change_confirm">Cheñch ger-tremen an enrinegañ? Ad-enrineget e vo ar saveteadenn gant ar ger-tremen nevez. Mirit un eiladenn eus ar ger-tremen nevez er-maez eus an trevnad-mañ, ma c\'hwit an trevnad-mañ ha ma vo ezhomm deoc\'h mont d\'ho roadennoù. An trevnadoù all a implij ar stokañ-mañ a rank implijout an hevelep ger-tremen.</string>
+    <string name="password_change_failed">N\'eus ket bet gallet cheñch ar ger-tremen. Ar stokañ a implij c\'hoazh ar ger-tremen kent.</string>
+    <string name="integrity_verification_script_ps1">Integrity verification script.ps1</string>
+    <string name="integrity_verification_script_sh">Integrity verification script.sh</string>
 </resources>

@@ -83,7 +83,13 @@
     <string name="incremental_storage_help">Укажите отдельное хранилище, куда будут сохраняться версии резервных копий.</string>
     <string name="field_password">Пароль:</string>
     <string name="button_copy">Копировать</string>
+    <string name="password_generate">Сгенерировать пароль…</string>
+    <string name="password_help">Рекомендуемая минимальная длина пароля - 50 символов.</string>
     <string name="password_save_copy_help">Скопируйте этот пароль и сохраните его в другом месте. Если это устройство выйдет из строя или будет потеряно, эта копия понадобится, чтобы получить доступ к данным или восстановить их.</string>
+    <string name="password_change_confirm">Изменить пароль шифрования? Резервная копия будет повторно зашифрована новым паролем. Сохраните копию нового пароля вне этого устройства на случай, если это устройство выйдет из строя и вам понадобится доступ к данным. Другие устройства, использующие это хранилище, должны использовать тот же пароль.</string>
+    <string name="password_change_failed">Не удалось изменить пароль. Хранилище по-прежнему использует предыдущий пароль.</string>
+    <string name="integrity_verification_script_ps1">Скрипт проверки целостности.ps1</string>
+    <string name="integrity_verification_script_sh">Скрипт проверки целостности.sh</string>
     <string name="field_exclude">Маска исключения файлов:</string>
     <string name="exclude_help">Один шаблон на строку. Имя вроде bin пропускает эту папку. *.tmp пропускает подходящие файлы.</string>
     <string name="source_folders">Папки для резервного копирования:</string>

@@ -86,7 +86,13 @@
     <string name="incremental_storage_help">Наведете одделен склад каде што се чуваат верзиите на копијата.</string>
     <string name="field_password">Лозинка:</string>
     <string name="button_copy">Копирај</string>
+    <string name="password_generate">Генерирај лозинка…</string>
+    <string name="password_help">Препорачана минимална должина на лозинката е 50 знаци или повеќе.</string>
     <string name="password_save_copy_help">Копирајте ја оваа лозинка и зачувајте ја на друго место. Ако овој уред откаже или се изгуби, ќе ви треба таа копија за да пристапите до податоците или да ги вратите.</string>
+    <string name="password_change_confirm">Да се промени лозинката за шифрирање? Резервната копија ќе биде повторно шифрирана со новата лозинка. Зачувајте копија од новата лозинка надвор од овој уред, во случај овој уред да откаже и да ви треба пристап до податоците. Другите уреди што го користат ова складиште мора да ја користат истата лозинка.</string>
+    <string name="password_change_failed">Лозинката не можеше да се промени. Складиштето сè уште ја користи претходната лозинка.</string>
+    <string name="integrity_verification_script_ps1">Скрипта за верификација на интегритет.ps1</string>
+    <string name="integrity_verification_script_sh">Скрипта за верификација на интегритет.sh</string>
     <string name="field_exclude">Шаблон за исклучување датотеки:</string>
     <string name="exclude_help">Еден образец по ред. Име како bin ја прескокнува таа папка. *.tmp ги прескокнува соодветните датотеки.</string>
     <string name="source_folders">Папки за резервна копија:</string>

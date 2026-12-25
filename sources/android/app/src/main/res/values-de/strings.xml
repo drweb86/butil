@@ -82,7 +82,13 @@
     <string name="incremental_storage_help">Geben Sie einen eigenen Speicher an, in dem die Sicherungsversionen abgelegt werden.</string>
     <string name="field_password">Passwort:</string>
     <string name="button_copy">Kopieren</string>
+    <string name="password_generate">Passwort generieren…</string>
+    <string name="password_help">Die empfohlene Mindestlänge des Passworts beträgt 50 Zeichen oder mehr.</string>
     <string name="password_save_copy_help">Kopieren Sie dieses Passwort und speichern Sie es an einem anderen Ort. Wenn dieses Gerät ausfällt oder verloren geht, benötigen Sie diese Kopie, um auf Ihre Daten zuzugreifen oder sie wiederherzustellen.</string>
+    <string name="password_change_confirm">Verschlüsselungspasswort ändern? Die Sicherung wird mit dem neuen Passwort neu verschlüsselt. Speichern Sie eine Kopie des neuen Passworts außerhalb dieses Geräts, falls dieses Gerät ausfällt und Sie auf Ihre Daten zugreifen müssen. Andere Geräte, die diesen Speicher verwenden, müssen dasselbe Passwort verwenden.</string>
+    <string name="password_change_failed">Das Passwort konnte nicht geändert werden. Der Speicher verwendet weiterhin das vorherige Passwort.</string>
+    <string name="integrity_verification_script_ps1">Integritätsüberprüfungsskript.ps1</string>
+    <string name="integrity_verification_script_sh">Integritätsüberprüfungsskript.sh</string>
     <string name="field_exclude">Dateiausnahmemuster:</string>
     <string name="exclude_help">Ein Muster je Zeile. Ein Name wie bin überspringt diesen Ordner. *.tmp überspringt passende Dateien.</string>
     <string name="source_folders">Ordner für die Sicherung:</string>

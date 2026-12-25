@@ -88,7 +88,13 @@
     <string name="incremental_storage_help">指定一個專用儲存位置，用來保存備份版本。</string>
     <string name="field_password">密碼：</string>
     <string name="button_copy">複製</string>
+    <string name="password_generate">產生密碼…</string>
+    <string name="password_help">建議最低密碼長度為 50 個字元以上。</string>
     <string name="password_save_copy_help">請複製此密碼並儲存在其他地方。如果此裝置故障或遺失，您將需要該副本才能存取或還原資料。</string>
+    <string name="password_change_confirm">要變更加密密碼嗎？備份將使用新密碼重新加密。請將新密碼的副本儲存在此裝置之外，以防此裝置故障且您需要存取資料。使用此儲存空間的其他裝置必須使用相同的密碼。</string>
+    <string name="password_change_failed">無法變更密碼。儲存空間仍在使用先前的密碼。</string>
+    <string name="integrity_verification_script_ps1">完整性驗證指令碼.ps1</string>
+    <string name="integrity_verification_script_sh">完整性驗證指令碼.sh</string>
     <string name="field_exclude">檔案排除模式：</string>
     <string name="exclude_help">每行一個模式。bin 這樣的名稱會略過該資料夾。*.tmp 會略過相符的檔案。</string>
     <string name="source_folders">要備份的資料夾：</string>

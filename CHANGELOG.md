@@ -1,8 +1,15 @@
 # 2026.12.22
 (not published)
 
+## New Features
+- Desktop and Android: backup and synchronization task editing can change the encryption password. The app asks for confirmation, then re-encrypts the storage state with the new password.
+- Android: backup and synchronization password fields have a Generate password button, matching the desktop app.
+- Desktop and Android: backup and synchronization also write a Linux `.sh` integrity verification script next to the PowerShell script.
+
 ## Bug Fixes
 - Desktop: a rejected FTPS certificate shows the trust message instead of the raw certificate callback error.
+- Android: incremental backup and synchronization write and update the PowerShell integrity verification script, matching the desktop app.
+- Desktop and Android: integrity verification script comments describe the current way to run the PowerShell script, without changing the system execution policy.
 
 ## Security Audit Fixes
 - Desktop: FTPS certificate pins are compared as bytes without regard to hex case. Autodetect keeps the received certificate aside until the rejected connection ends, then fills the UI field.

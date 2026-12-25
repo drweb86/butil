@@ -304,6 +304,9 @@ Suidheachadh cleachdaidh: Bidh thu a’ dèanamh lethbhreac den dàta gu frithea
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integrity verification script.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integrity verification script.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Sgriobtaichean dearbhaidh iomlanachd a shàbhaladh</value>
   </data>
@@ -642,6 +645,12 @@ Feuch an dàrna cuid:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Is e an fhad facal-faire as ìsle a thathar a’ moladh 50 caractar agus barrachd.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Atharraich am facal-faire crioptachaidh? Thèid an lethbhreac-glèidhidh ath-chrioptachadh leis an fhacal-faire ùr. Glèidh lethbhreac den fhacal-faire ùr taobh a-muigh an uidheim seo, air eagal ’s gum fàillig an t-uidheam seo agus gum bi feum agad faighinn chun an dàta agad. Feumaidh uidheaman eile a chleachdas an stòras seo an aon fhacal-faire a chleachdadh.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Cha b’ urrainn am facal-faire atharrachadh. Tha an stòras fhathast a’ cleachdadh an fhacail-faire a bh’ ann roimhe.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Dèan lethbhreac den fhacal-faire seo agus glèidh e an àite eile. Ma dh’fhailicheas an t-uidheam seo no ma thèid a chall, bidh feum agad air an lethbhreac sin gus faighinn chun an dàta agad no a thoirt air ais.</value>

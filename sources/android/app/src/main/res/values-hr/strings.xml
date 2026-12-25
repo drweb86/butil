@@ -86,7 +86,13 @@
     <string name="incremental_storage_help">Navedite zasebno spremište u koje se spremaju inačice kopije.</string>
     <string name="field_password">Lozinka:</string>
     <string name="button_copy">Kopiraj</string>
+    <string name="password_generate">Generiraj lozinku…</string>
+    <string name="password_help">Preporučena minimalna duljina lozinke je 50 znakova ili više.</string>
     <string name="password_save_copy_help">Kopirajte ovu lozinku i spremite je na drugo mjesto. Ako ovaj uređaj zakaže ili se izgubi, trebat će vam ta kopija za pristup podacima ili njihov povrat.</string>
+    <string name="password_change_confirm">Promijeniti lozinku za šifriranje? Sigurnosna kopija ponovno će se šifrirati novom lozinkom. Spremite kopiju nove lozinke izvan ovog uređaja, u slučaju da ovaj uređaj zakaže i trebate pristupiti podacima. Ostali uređaji koji koriste ovu pohranu moraju koristiti istu lozinku.</string>
+    <string name="password_change_failed">Lozinku nije bilo moguće promijeniti. Pohrana i dalje koristi prethodnu lozinku.</string>
+    <string name="integrity_verification_script_ps1">Skripta za provjeru integriteta.ps1</string>
+    <string name="integrity_verification_script_sh">Skripta za provjeru integriteta.sh</string>
     <string name="field_exclude">Uzorak za isključivanje datoteka:</string>
     <string name="exclude_help">Jedan uzorak po retku. Ime poput bin preskače tu mapu. *.tmp preskače podudarne datoteke.</string>
     <string name="source_folders">Mape za sigurnosnu kopiju:</string>

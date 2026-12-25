@@ -131,7 +131,15 @@ class SynchronizationRunner(private val context: Context) {
         state.lastStates.removeAll { it.sourceItem.id == BackupNames.EMPTY_ID }
         state.lastStates += BackupSourceState(source, nextFiles)
         onProgress("Writing synchronization state.")
-        BackupStateCodec.write(storage, task.password, state, work)
+        val stateFile = BackupStateCodec.write(storage, task.password, state, work)
+        IntegrityVerificationScript.write(
+            storage,
+            state,
+            stateFile,
+            work,
+            context.getString(com.siarheikuchuk.butil.R.string.integrity_verification_script_ps1),
+            context.getString(com.siarheikuchuk.butil.R.string.integrity_verification_script_sh),
+        )
         return null
     }
 

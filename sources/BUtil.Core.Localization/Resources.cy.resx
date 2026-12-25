@@ -304,6 +304,9 @@ Senario defnydd: Rydych chi'n copïo data i'r gweinydd pell. Mae yna broblem: ma
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integrity verification script.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integrity verification script.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Arbed sgriptiau dilysu cywirdeb</value>
   </data>
@@ -642,6 +645,12 @@ Os gwelwch yn dda naill ai:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Yr isafswm hyd cyfrinair a argymhellir yw 50 nod a mwy.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Newid y cyfrinair amgryptio? Bydd y copi wrth gefn yn cael ei ailamgryptio gyda'r cyfrinair newydd. Cadwch gopi o'r cyfrinair newydd y tu allan i'r ddyfais hon, rhag ofn i'r ddyfais hon fethu ac y bydd angen i chi gael mynediad at eich data. Rhaid i ddyfeisiau eraill sy'n defnyddio'r storfa hon ddefnyddio'r un cyfrinair.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Ni ellid newid y cyfrinair. Mae'r storfa yn dal i ddefnyddio'r cyfrinair blaenorol.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Copïwch y cyfrinair hwn a'i gadw mewn man arall. Os bydd y ddyfais hon yn methu neu'n cael ei cholli, bydd angen y copi hwnnw arnoch i gael mynediad at eich data neu ei adfer.</value>

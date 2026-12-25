@@ -86,7 +86,13 @@
     <string name="incremental_storage_help">Tilgreindu sérstaka geymslu þar sem útgáfur afritsins eru vistaðar.</string>
     <string name="field_password">Lykilorð:</string>
     <string name="button_copy">Afrita</string>
+    <string name="password_generate">Búa til lykilorð…</string>
+    <string name="password_help">Ráðlögð lágmarkslengd lykilorðs er 50 stafir eða fleiri.</string>
     <string name="password_save_copy_help">Afritaðu þetta lykilorð og vistaðu það annars staðar. Ef þetta tæki bilar eða týnist þarftu þetta afrit til að fá aðgang að gögnunum eða endurheimta þau.</string>
+    <string name="password_change_confirm">Breyta dulkóðunarlykilorðinu? Afritið verður dulkóðað aftur með nýja lykilorðinu. Vistaðu afrit af nýja lykilorðinu utan þessa tækis, ef þetta tæki bilar og þú þarft að fá aðgang að gögnunum þínum. Önnur tæki sem nota þessa geymslu verða að nota sama lykilorð.</string>
+    <string name="password_change_failed">Ekki tókst að breyta lykilorðinu. Geymslan notar enn fyrra lykilorðið.</string>
+    <string name="integrity_verification_script_ps1">Heilleikasannprófunarskrifta.ps1</string>
+    <string name="integrity_verification_script_sh">Heilleikasannprófunarskrifta.sh</string>
     <string name="field_exclude">Útilokunarmynstur skráa:</string>
     <string name="exclude_help">Eitt mynstur í línu. Nafn eins og bin sleppir þeirri möppu. *.tmp sleppir skrám sem passa.</string>
     <string name="source_folders">Möppur til að afrita:</string>

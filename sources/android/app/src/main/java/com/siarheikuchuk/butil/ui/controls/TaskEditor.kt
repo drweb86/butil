@@ -18,6 +18,7 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Close
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.DropdownMenuItem
@@ -34,6 +35,7 @@ import androidx.compose.material3.ExposedDropdownMenuAnchorType
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.TimePicker
 import androidx.compose.material3.rememberTimePickerState
 import androidx.compose.runtime.Composable
@@ -68,8 +70,10 @@ import com.siarheikuchuk.butil.core.tasks.BackupClock
 import com.siarheikuchuk.butil.core.tasks.FtpsServerTask
 import com.siarheikuchuk.butil.core.tasks.ImportMediaRules
 import com.siarheikuchuk.butil.core.tasks.ImportMediaTask
+import com.siarheikuchuk.butil.core.services.PasswordGenerator
 import com.siarheikuchuk.butil.core.tasks.IncrementalBackupRunner
 import com.siarheikuchuk.butil.core.tasks.IncrementalBackupTask
+import com.siarheikuchuk.butil.core.tasks.StoragePasswordRotation
 import com.siarheikuchuk.butil.core.tasks.Schedule
 import com.siarheikuchuk.butil.core.tasks.SourceFolder
 import com.siarheikuchuk.butil.core.tasks.SynchronizationTask
@@ -95,6 +99,7 @@ fun TaskEditor(
     val scope = rememberCoroutineScope()
     var message by remember { mutableStateOf<String?>(null) }
     var busy by remember { mutableStateOf(false) }
+    var confirmPasswordChange by remember { mutableStateOf(false) }
     var showTime by remember { mutableStateOf(false) }
     val timeState = rememberTimePickerState(form.hour, form.minute, true)
     val pickFolder = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri ->
@@ -180,6 +185,14 @@ fun TaskEditor(
                     }
                     message = tested.error
                     if (tested.error == null) {
+                        if (form.passwordChanged()) {
+                            val alreadyMatches = withContext(Dispatchers.IO) { form.storageAlreadyUsesNewPassword(context) }
+                            if (!alreadyMatches) {
+                                confirmPasswordChange = true
+                                busy = false
+                                return@launch
+                            }
+                        }
                         form.save(store)
                         UploadScheduler.reschedule(context, form.task())
                         onClose()
@@ -189,6 +202,38 @@ fun TaskEditor(
             }) { Text(stringResource(R.string.button_ok)) }
             OutlinedButton(onClick = onClose, enabled = !busy) { Text(stringResource(R.string.button_cancel)) }
         }
+    }
+    if (confirmPasswordChange) {
+        AlertDialog(
+            onDismissRequest = { if (!busy) confirmPasswordChange = false },
+            text = { Text(stringResource(R.string.password_change_confirm)) },
+            confirmButton = {
+                TextButton(
+                    enabled = !busy,
+                    onClick = {
+                        confirmPasswordChange = false
+                        busy = true
+                        scope.launch {
+                            val rotationError = withContext(Dispatchers.IO) { form.rotatePassword(context) }
+                            if (rotationError != null) {
+                                message = rotationError
+                                busy = false
+                                return@launch
+                            }
+                            form.save(store)
+                            UploadScheduler.reschedule(context, form.task())
+                            busy = false
+                            onClose()
+                        }
+                    },
+                ) { Text(stringResource(R.string.button_ok)) }
+            },
+            dismissButton = {
+                TextButton(enabled = !busy, onClick = { confirmPasswordChange = false }) {
+                    Text(stringResource(R.string.button_cancel))
+                }
+            },
+        )
     }
 }
 
@@ -217,6 +262,11 @@ private fun IncrementalFields(form: TaskDraft, busy: Boolean, browse: (DraftValu
 private fun PasswordLine(form: TaskDraft, busy: Boolean) {
     val context = LocalContext.current
     SecretLine(stringResource(R.string.field_password), form.password, { form.password = it }, !busy)
+    Text(stringResource(R.string.password_help), style = MaterialTheme.typography.bodySmall)
+    OutlinedButton(
+        onClick = { form.password = PasswordGenerator.generate() },
+        enabled = !busy,
+    ) { Text(stringResource(R.string.password_generate)) }
     OutlinedButton(
         onClick = {
             val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
@@ -481,6 +531,7 @@ private class StorageDraft(initial: StorageSettings) {
 private class TaskDraft(store: UploadFolderStore, private val kind: String, existingName: String?) {
     private val original = existingName
     private val loaded = existingName?.let { store.loadAny(it) }
+    private val originalPassword = passwordOf(loaded)
     var name by mutableStateOf(loaded?.name ?: "")
     var nameError by mutableStateOf<String?>(null)
     var password by mutableStateOf(passwordOf(loaded))
@@ -583,6 +634,49 @@ private class TaskDraft(store: UploadFolderStore, private val kind: String, exis
             if (folderError != null) return TaskTestResult(settings, null, folderError)
         }
         return TaskTestResult(settings, null, null)
+    }
+
+    fun passwordChanged(): Boolean {
+        return original != null &&
+            (kind == "Incremental" || kind == "Synchronization") &&
+            password != originalPassword
+    }
+
+    fun storageAlreadyUsesNewPassword(context: android.content.Context): Boolean {
+        if (!passwordChanged()) return false
+        val work = java.io.File(context.cacheDir, "password-check-" + System.nanoTime()).apply { mkdirs() }
+        return try {
+            StorageFactory.open(context, storageDraft().settings(), autodetect = false).use { storage ->
+                StoragePasswordRotation.storageAlreadyUsesPassword(storage, password, work)
+            }
+        } catch (_: Exception) {
+            false
+        } finally {
+            work.deleteRecursively()
+        }
+    }
+
+    fun rotatePassword(context: android.content.Context): String? {
+        if (!passwordChanged()) return null
+        val work = java.io.File(context.cacheDir, "password-change-" + System.nanoTime()).apply { mkdirs() }
+        return try {
+            StorageFactory.open(context, storageDraft().settings(), autodetect = false).use { storage ->
+                val error = StoragePasswordRotation.change(
+                    storage,
+                    originalPassword,
+                    password,
+                    work,
+                    context.getString(R.string.integrity_verification_script_ps1),
+                    context.getString(R.string.integrity_verification_script_sh),
+                )
+                if (error == null) null
+                else context.getString(R.string.password_change_failed) + "\n" + error
+            }
+        } catch (error: Exception) {
+            context.getString(R.string.password_change_failed) + "\n" + (error.message ?: error.toString())
+        } finally {
+            work.deleteRecursively()
+        }
     }
 
     fun save(store: UploadFolderStore) {

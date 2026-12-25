@@ -86,7 +86,13 @@
     <string name="incremental_storage_help">Oppgi eit eige lager der versjonane av tryggingskopien blir lagra.</string>
     <string name="field_password">Passord:</string>
     <string name="button_copy">Kopier</string>
+    <string name="password_generate">Generer passord…</string>
+    <string name="password_help">Tilrådd minimum passordlengd er 50 teikn eller meir.</string>
     <string name="password_save_copy_help">Kopier dette passordet og lagre det ein annan stad. Viss denne eininga sviktar eller blir borte, treng du den kopien for å få tilgang til eller gjenopprette dataa dine.</string>
+    <string name="password_change_confirm">Endre krypteringspassordet? Tryggingskopien blir kryptert på nytt med det nye passordet. Lagre ein kopi av det nye passordet utanfor denne eininga, i tilfelle denne eininga sviktar og du treng tilgang til dataa dine. Andre einingar som brukar denne lagringa, må bruke det same passordet.</string>
+    <string name="password_change_failed">Passordet kunne ikkje endrast. Lagringa brukar framleis det førre passordet.</string>
+    <string name="integrity_verification_script_ps1">Integritetskontrollskript.ps1</string>
+    <string name="integrity_verification_script_sh">Integritetskontrollskript.sh</string>
     <string name="field_exclude">Filekskluderingsmønster:</string>
     <string name="exclude_help">Eitt mønster per linje. Eit namn som bin hoppar over den mappa. *.tmp hoppar over samsvarande filer.</string>
     <string name="source_folders">Mapper som skal tryggingskopierast:</string>

@@ -82,7 +82,13 @@
     <string name="incremental_storage_help">Zaxira versiyalari saqlanadigan alohida omborni koʻrsating.</string>
     <string name="field_password">Parol:</string>
     <string name="button_copy">Nusxalash</string>
+    <string name="password_generate">Parol yaratish…</string>
+    <string name="password_help">Tavsiya etilgan minimal parol uzunligi 50 belgi va undan ko\'p.</string>
     <string name="password_save_copy_help">Ushbu parolni nusxalang va boshqa joyda saqlang. Agar bu qurilma ishdan chiqsa yoki yo‘qolsa, ma’lumotlarga kirish yoki ularni tiklash uchun o‘sha nusxa kerak bo‘ladi.</string>
+    <string name="password_change_confirm">Shifrlash paroli o‘zgartirilsinmi? Zaxira nusxa yangi parol bilan qayta shifrlanadi. Agar bu qurilma ishdan chiqsa va ma’lumotlarga kirish kerak bo‘lsa, yangi parol nusxasini ushbu qurilmadan tashqarida saqlang. Ushbu xotiradan foydalanadigan boshqa qurilmalar bir xil paroldan foydalanishi kerak.</string>
+    <string name="password_change_failed">Parolni o‘zgartirib bo‘lmadi. Xotira hali ham oldingi paroldan foydalanmoqda.</string>
+    <string name="integrity_verification_script_ps1">Yaxlitlikni tekshirish skripti.ps1</string>
+    <string name="integrity_verification_script_sh">Yaxlitlikni tekshirish skripti.sh</string>
     <string name="field_exclude">Fayl istisno shabloni:</string>
     <string name="exclude_help">Har satrda bitta andoza. bin kabi nom oʻsha jildni tashlab ketadi. *.tmp mos fayllarni tashlab ketadi.</string>
     <string name="source_folders">Zaxiralanadigan jildlar:</string>

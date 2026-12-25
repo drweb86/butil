@@ -84,7 +84,13 @@
     <string name="incremental_storage_help">बॅकअप आवृत्त्या ठेवण्यासाठी स्वतंत्र साठा सांगा.</string>
     <string name="field_password">पारणांक:</string>
     <string name="button_copy">कॉपी करा</string>
+    <string name="password_generate">पारणांक तयार करा…</string>
+    <string name="password_help">सिफारिश केलेली किमान पारणांक लांबी 50 वर्णे आणि त्यापेक्षा जास्त आहे.</string>
     <string name="password_save_copy_help">हा पारणांक कॉपी करा आणि इतरत्र जतन करा. हे डिव्हाइस निकामी झाले किंवा हरवले, तर तुमच्या डेटामध्ये प्रवेश करण्यासाठी किंवा तो पुनर्संचयित करण्यासाठी त्या प्रतीची आवश्यकता असेल.</string>
+    <string name="password_change_confirm">एन्क्रिप्शन पारणांक बदलायचा? बॅकअप नवीन पारणांकाने पुन्हा एन्क्रिप्ट केला जाईल. हे डिव्हाइस निकामी झाले आणि तुम्हाला तुमच्या डेटामध्ये प्रवेश करायचा असेल, तर नवीन पारणांकाची प्रत या डिव्हाइसच्या बाहेर जतन करा. हे स्टोरेज वापरणारी इतर डिव्हाइसेस तोच पारणांक वापरतील.</string>
+    <string name="password_change_failed">पारणांक बदलता आला नाही. स्टोरेज अजूनही मागील पारणांक वापरत आहे.</string>
+    <string name="integrity_verification_script_ps1">अखंडता पडताळणी स्क्रिप्ट.ps1</string>
+    <string name="integrity_verification_script_sh">अखंडता पडताळणी स्क्रिप्ट.sh</string>
     <string name="field_exclude">फाइल वगळण्याचे पॅटर्न:</string>
     <string name="exclude_help">प्रत्येक ओळीत एक नमुना. bin सारखे नाव तो फोल्डर वगळते. *.tmp जुळणाऱ्या फाइल वगळते.</string>
     <string name="source_folders">ज्या फोल्डरचा बॅकअप घ्यायचा:</string>

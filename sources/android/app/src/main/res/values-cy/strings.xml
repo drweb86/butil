@@ -87,7 +87,13 @@
     <string name="incremental_storage_help">Nodwch storfa ei hun lle cedwir fersiynau\'r copi wrth gefn.</string>
     <string name="field_password">Cyfrinair:</string>
     <string name="button_copy">Copi</string>
+    <string name="password_generate">Cynhyrchu cyfrinair…</string>
+    <string name="password_help">Yr isafswm hyd cyfrinair a argymhellir yw 50 nod a mwy.</string>
     <string name="password_save_copy_help">Copïwch y cyfrinair hwn a\'i gadw mewn man arall. Os bydd y ddyfais hon yn methu neu\'n cael ei cholli, bydd angen y copi hwnnw arnoch i gael mynediad at eich data neu ei adfer.</string>
+    <string name="password_change_confirm">Newid y cyfrinair amgryptio? Bydd y copi wrth gefn yn cael ei ailamgryptio gyda\'r cyfrinair newydd. Cadwch gopi o\'r cyfrinair newydd y tu allan i\'r ddyfais hon, rhag ofn i\'r ddyfais hon fethu ac y bydd angen i chi gael mynediad at eich data. Rhaid i ddyfeisiau eraill sy\'n defnyddio\'r storfa hon ddefnyddio\'r un cyfrinair.</string>
+    <string name="password_change_failed">Ni ellid newid y cyfrinair. Mae\'r storfa yn dal i ddefnyddio\'r cyfrinair blaenorol.</string>
+    <string name="integrity_verification_script_ps1">Integrity verification script.ps1</string>
+    <string name="integrity_verification_script_sh">Integrity verification script.sh</string>
     <string name="field_exclude">Patrwm eithrio ffeil:</string>
     <string name="exclude_help">Un patrwm fesul llinell. Mae enw fel bin yn hepgor y ffolder honno. Mae *.tmp yn hepgor ffeiliau sy\'n cyfateb.</string>
     <string name="source_folders">Ffolderi i\'w copïo wrth gefn:</string>

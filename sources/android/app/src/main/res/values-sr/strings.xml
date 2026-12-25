@@ -83,7 +83,13 @@
     <string name="incremental_storage_help">Наведите засебно спремиште у које се чувају верзије копије.</string>
     <string name="field_password">Лозинка:</string>
     <string name="button_copy">Копирај</string>
+    <string name="password_generate">Генериши лозинку…</string>
+    <string name="password_help">Препоручена минимална дужина лозинке је 50 знакова или више.</string>
     <string name="password_save_copy_help">Копирајте ову лозинку и сачувајте је на другом месту. Ако овај уређај откаже или се изгуби, та копија ће вам требати да приступите подацима или их вратите.</string>
+    <string name="password_change_confirm">Променити лозинку за шифровање? Резервна копија ће бити поново шифрована новом лозинком. Сачувајте копију нове лозинке ван овог уређаја, у случају да овај уређај откаже и требате приступити подацима. Други уређаји који користе ово складиште морају користити исту лозинку.</string>
+    <string name="password_change_failed">Лозинка није могла бити промењена. Складиште и даље користи претходну лозинку.</string>
+    <string name="integrity_verification_script_ps1">Скрипта за проверу интегритета.ps1</string>
+    <string name="integrity_verification_script_sh">Скрипта за проверу интегритета.sh</string>
     <string name="field_exclude">Образац за искључивање датотека:</string>
     <string name="exclude_help">Један образац по реду. Име попут bin прескаче ту фасциклу. *.tmp прескаче подударне датотеке.</string>
     <string name="source_folders">Фасцикле за резервну копију:</string>

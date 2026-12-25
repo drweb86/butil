@@ -301,6 +301,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Script verifikasi integritas.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Script verifikasi integritas.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Menyimpan script verifikasi integritas</value>
   </data>
@@ -639,6 +642,12 @@ Silakan:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Panjang kata sandi minimum yang direkomendasikan adalah 50 karakter atau lebih.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Ubah kata sandi enkripsi? Cadangan akan dienkripsi ulang dengan kata sandi baru. Simpan salinan kata sandi baru di luar perangkat ini, jika perangkat ini rusak dan Anda perlu mengakses data Anda. Perangkat lain yang menggunakan penyimpanan ini harus menggunakan kata sandi yang sama.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Kata sandi tidak dapat diubah. Penyimpanan masih menggunakan kata sandi sebelumnya.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Salin kata sandi ini dan simpan di tempat lain. Jika perangkat ini rusak atau hilang, Anda memerlukan salinan itu untuk mengakses atau memulihkan data Anda.</value>

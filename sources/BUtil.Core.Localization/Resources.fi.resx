@@ -304,6 +304,9 @@ Käyttöskenaario: Kopioit tietoja etäpalvelimelle. Ongelma: ISP laskee latausn
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Eheyden tarkistuskomentosarja.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Eheyden tarkistuskomentosarja.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Tallennetaan eheyden tarkistuskomentosarjoja</value>
   </data>
@@ -642,6 +645,12 @@ Ole hyvä ja joko:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Suositeltu salasanan vähimmäispituus on 50 merkkiä tai enemmän.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Vaihdetaanko salauksen salasana? Varmuuskopio salataan uudelleen uudella salasanalla. Tallenna uuden salasanan kopio tämän laitteen ulkopuolelle siltä varalta, että tämä laite hajoaa ja tarvitset pääsyn tietoihisi. Muiden tätä tallennustilaa käyttävien laitteiden on käytettävä samaa salasanaa.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Salasanaa ei voitu vaihtaa. Tallennustila käyttää edelleen aiempaa salasanaa.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Kopioi tämä salasana ja tallenna se muualle. Jos tämä laite hajoaa tai katoaa, tarvitset tuota kopiota tietojen käyttämiseen tai palauttamiseen.</value>

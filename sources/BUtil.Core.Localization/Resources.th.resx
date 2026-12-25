@@ -304,6 +304,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>สคริปต์ตรวจสอบความสมบูรณ์.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>สคริปต์ตรวจสอบความสมบูรณ์.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>กำลังบันทึกสคริปต์ตรวจสอบความสมบูรณ์</value>
   </data>
@@ -642,6 +645,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>ความยาวรหัสผ่านขั้นต่ำที่แนะนำคือ 50 ตัวอักษรขึ้นไป</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>เปลี่ยนรหัสผ่านการเข้ารหัสหรือไม่ การสำรองข้อมูลจะถูกเข้ารหัสใหม่ด้วยรหัสผ่านใหม่ บันทึกสำเนารหัสผ่านใหม่ไว้นอกอุปกรณ์นี้ ในกรณีที่อุปกรณ์นี้เสียและคุณต้องเข้าถึงข้อมูลของคุณ อุปกรณ์อื่นที่ใช้ที่เก็บข้อมูลนี้ต้องใช้รหัสผ่านเดียวกัน</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>ไม่สามารถเปลี่ยนรหัสผ่านได้ ที่เก็บข้อมูลยังคงใช้รหัสผ่านเดิม</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>คัดลอกรหัสผ่านนี้และบันทึกไว้ที่อื่น หากอุปกรณ์นี้เสียหรือสูญหาย คุณจะต้องใช้สำเนานั้นเพื่อเข้าถึงหรือกู้คืนข้อมูลของคุณ</value>

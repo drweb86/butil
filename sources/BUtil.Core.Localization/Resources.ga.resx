@@ -304,6 +304,9 @@ Cás úsáide: Déanann tú sonraí a chóipeáil chuig an gcianfhreastalaí. T�
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integrity verification script.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integrity verification script.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Shábháil scripteanna fíoraithe sláine</value>
   </data>
@@ -642,6 +645,12 @@ Le do thoil ceachtar:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Is é an t-íosfhad pasfhocail a mholtar ná 50 carachtar agus níos mó.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Athraigh an pasfhocal criptithe? Athchriptiúfar an cúltaca leis an bpasfhocal nua. Sábháil cóip den phasfhocal nua lasmuigh den ghléas seo, ar eagla go dteipfidh ar an ngléas seo agus go mbeidh ort do chuid sonraí a rochtain. Ní mór do ghléasanna eile a úsáideann an stóras seo an pasfhocal céanna a úsáid.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Níorbh fhéidir an pasfhocal a athrú. Úsáideann an stóras an pasfhocal roimhe seo fós.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Cóipeáil an pasfhocal seo agus sábháil in áit eile é. Má theipeann ar an ngléas seo nó má chailltear é, beidh an chóip sin uait chun do chuid sonraí a rochtain nó a aischur.</value>

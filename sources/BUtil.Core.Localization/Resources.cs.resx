@@ -304,6 +304,9 @@ Scénář použití: Kopírujete data na vzdálený server. Problém: Poskytovat
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Skript overeni integrity.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Skript overeni integrity.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Ukládání skriptů pro ověření integrity</value>
   </data>
@@ -642,6 +645,12 @@ Prosím vyberte:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Doporučená minimální délka hesla je 50 znaků a více.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Změnit šifrovací heslo? Záloha bude znovu zašifrována novým heslem. Uložte si kopii nového hesla mimo toto zařízení pro případ, že toto zařízení selže a budete potřebovat přístup k datům. Ostatní zařízení, která používají toto úložiště, musí používat stejné heslo.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Heslo se nepodařilo změnit. Úložiště stále používá předchozí heslo.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Zkopírujte toto heslo a uložte ho jinam. Pokud toto zařízení selže nebo se ztratí, budete tuto kopii potřebovat pro přístup k datům nebo jejich obnovení.</value>

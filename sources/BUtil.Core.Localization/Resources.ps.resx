@@ -304,6 +304,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integrity verification script.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integrity verification script.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>د بشپړتیا تایید سکریپټونه خوندي کول</value>
   </data>
@@ -642,6 +645,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>وړاندیز شوی لږترلږه د پاسورډ اوږدوالی 50 حروف او نور دي.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>د کوډ کولو پاسورډ بدل کړئ؟ بیک اپ به د نوي پاسورډ سره بیا کوډ شي. د نوي پاسورډ یوه کاپي د دې وسیلې څخه بهر وساتئ، که دا وسیله خرابه شي او تاسو خپلو معلوماتو ته لاسرسي ته اړتیا ولرئ. هغه نورې وسیلې چې دا ذخیره کاروي باید ورته پاسورډ وکاروي.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>پاسورډ بدل نشو. ذخیره لا هم پخوانی پاسورډ کاروي.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>دا رمز کاپي کړئ او په بل ځای کې یې وساتئ. که دا وسیله خرابه شي یا ورکه شي، خپلو معلوماتو ته د لاسرسي یا بیرته راګرځولو لپاره به تاسو هغې کاپي ته اړتیا ولرئ.</value>

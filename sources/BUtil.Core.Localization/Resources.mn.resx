@@ -304,6 +304,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Бурэн бус байдлыг шалгах скрипт.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Бурэн бус байдлыг шалгах скрипт.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Бүрэн бүтэн байдлыг шалгах скриптүүдийг хадгалж байна</value>
   </data>
@@ -643,6 +646,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Нууц үгний зөвлөмжит хамгийн бага урт нь 50 тэмдэгт ба түүнээс дээш.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Шифрлэлтийн нууц үгийг өөрчлөх үү? Нөөц хуулбарыг шинэ нууц үгээр дахин шифрлэнэ. Энэ төхөөрөмж эвдэрч өгөгдөлд хандах шаардлагатай болсон тохиолдолд шинэ нууц үгийн хуулбарыг энэ төхөөрөмжөөс гадуур хадгална уу. Энэ хадгалалтыг ашигладаг бусад төхөөрөмж ижил нууц үг ашиглах ёстой.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Нууц үгийг өөрчилж чадсангүй. Хадгалалт өмнөх нууц үгийг ашигласаар байна.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Энэ нууц үгийг хуулж өөр газар хадгална уу. Хэрэв энэ төхөөрөмж эвдэрвэл эсвэл алдагдвал өгөгдөлд хандах эсвэл сэргээхийн тулд тэр хуулбар хэрэгтэй болно.</value>

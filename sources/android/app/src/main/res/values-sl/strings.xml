@@ -86,7 +86,13 @@
     <string name="incremental_storage_help">Navedite ločeno shrambo, kamor se shranijo različice kopije.</string>
     <string name="field_password">Geslo:</string>
     <string name="button_copy">Kopiraj</string>
+    <string name="password_generate">Ustvari geslo…</string>
+    <string name="password_help">Priporočena minimalna dolžina gesla je 50 znakov ali več.</string>
     <string name="password_save_copy_help">Kopirajte to geslo in ga shranite drugam. Če ta naprava odpove ali se izgubi, boste to kopijo potrebovali za dostop do podatkov ali njihovo obnovitev.</string>
+    <string name="password_change_confirm">Spremeniti geslo za šifriranje? Varnostna kopija bo znova šifrirana z novim geslom. Shranite kopijo novega gesla zunaj te naprave, če ta naprava odpove in potrebujete dostop do podatkov. Druge naprave, ki uporabljajo to shrambo, morajo uporabljati isto geslo.</string>
+    <string name="password_change_failed">Gesla ni bilo mogoče spremeniti. Shramba še vedno uporablja prejšnje geslo.</string>
+    <string name="integrity_verification_script_ps1">Skripta za preverjanje celovitosti.ps1</string>
+    <string name="integrity_verification_script_sh">Skripta za preverjanje celovitosti.sh</string>
     <string name="field_exclude">Vzorec za izključitev datotek:</string>
     <string name="exclude_help">En vzorec na vrstico. Ime, kot je bin, preskoči to mapo. *.tmp preskoči ujemajoče se datoteke.</string>
     <string name="source_folders">Mape za varnostno kopijo:</string>

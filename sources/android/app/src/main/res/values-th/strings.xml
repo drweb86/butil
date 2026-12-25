@@ -84,7 +84,13 @@
     <string name="incremental_storage_help">ระบุที่เก็บเฉพาะสำหรับเก็บบันทึกรุ่นของการสำรอง</string>
     <string name="field_password">รหัสผ่าน:</string>
     <string name="button_copy">คัดลอก</string>
+    <string name="password_generate">สร้างรหัสผ่าน…</string>
+    <string name="password_help">ความยาวรหัสผ่านขั้นต่ำที่แนะนำคือ 50 ตัวอักษรขึ้นไป</string>
     <string name="password_save_copy_help">คัดลอกรหัสผ่านนี้และบันทึกไว้ที่อื่น หากอุปกรณ์นี้เสียหรือสูญหาย คุณจะต้องใช้สำเนานั้นเพื่อเข้าถึงหรือกู้คืนข้อมูลของคุณ</string>
+    <string name="password_change_confirm">เปลี่ยนรหัสผ่านการเข้ารหัสหรือไม่ การสำรองข้อมูลจะถูกเข้ารหัสใหม่ด้วยรหัสผ่านใหม่ บันทึกสำเนารหัสผ่านใหม่ไว้นอกอุปกรณ์นี้ ในกรณีที่อุปกรณ์นี้เสียและคุณต้องเข้าถึงข้อมูลของคุณ อุปกรณ์อื่นที่ใช้ที่เก็บข้อมูลนี้ต้องใช้รหัสผ่านเดียวกัน</string>
+    <string name="password_change_failed">ไม่สามารถเปลี่ยนรหัสผ่านได้ ที่เก็บข้อมูลยังคงใช้รหัสผ่านเดิม</string>
+    <string name="integrity_verification_script_ps1">สคริปต์ตรวจสอบความสมบูรณ์.ps1</string>
+    <string name="integrity_verification_script_sh">สคริปต์ตรวจสอบความสมบูรณ์.sh</string>
     <string name="field_exclude">รูปแบบการยกเว้นไฟล์:</string>
     <string name="exclude_help">หนึ่งรูปแบบต่อบรรทัด ชื่ออย่าง bin จะข้ามโฟลเดอร์นั้น *.tmp จะข้ามไฟล์ที่ตรงกัน</string>
     <string name="source_folders">โฟลเดอร์ที่จะสำรอง:</string>

@@ -304,6 +304,9 @@ Cenário de uso: Você copia dados para um servidor remoto. Há um problema: o I
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Script de verificação de integridade.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Script de verificação de integridade.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Salvando scripts de verificação de integridade</value>
   </data>
@@ -642,6 +645,12 @@ Por favor, escolha uma das opções:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>O comprimento mínimo recomendado para a senha é de 50 caracteres ou mais.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Alterar a senha de criptografia? O backup será criptografado novamente com a nova senha. Salve uma cópia da nova senha fora deste dispositivo, caso este dispositivo falhe e você precise acessar seus dados. Outros dispositivos que usam este armazenamento devem usar a mesma senha.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Não foi possível alterar a senha. O armazenamento ainda usa a senha anterior.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Copie esta senha e salve-a em outro lugar. Se este dispositivo falhar ou for perdido, você precisará dessa cópia para acessar ou restaurar seus dados.</value>

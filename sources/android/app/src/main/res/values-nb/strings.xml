@@ -86,7 +86,13 @@
     <string name="incremental_storage_help">Oppgi et eget lager der versjonene av sikkerhetskopien lagres.</string>
     <string name="field_password">Passord:</string>
     <string name="button_copy">Kopier</string>
+    <string name="password_generate">Generer passord…</string>
+    <string name="password_help">Anbefalt minimum passordlengde er 50 tegn eller mer.</string>
     <string name="password_save_copy_help">Kopier dette passordet og lagre det et annet sted. Hvis denne enheten svikter eller blir borte, trenger du den kopien for å få tilgang til eller gjenopprette dataene dine.</string>
+    <string name="password_change_confirm">Endre krypteringspassordet? Sikkerhetskopien blir kryptert på nytt med det nye passordet. Lagre en kopi av det nye passordet utenfor denne enheten, i tilfelle denne enheten svikter og du trenger tilgang til dataene dine. Andre enheter som bruker denne lagringen, må bruke det samme passordet.</string>
+    <string name="password_change_failed">Passordet kunne ikke endres. Lagringen bruker fortsatt det forrige passordet.</string>
+    <string name="integrity_verification_script_ps1">Integritetsverifiseringsskript.ps1</string>
+    <string name="integrity_verification_script_sh">Integritetsverifiseringsskript.sh</string>
     <string name="field_exclude">Filekskluderingsmønster:</string>
     <string name="exclude_help">Ett mønster per linje. Et navn som bin hopper over den mappen. *.tmp hopper over samsvarende filer.</string>
     <string name="source_folders">Mapper som skal sikkerhetskopieres:</string>

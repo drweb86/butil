@@ -304,6 +304,9 @@ Gebruik scenario: Jy kopieer data na afgeleë bediener. Daar is 'n probleem: ISP
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integrity verification script.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integrity verification script.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Stoor integriteit verifikasie skrifte</value>
   </data>
@@ -642,6 +645,12 @@ Asseblief óf:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Aanbevole minimum wagwoordlengte is 50 karakters en meer.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Verander die enkripsiewagwoord? Die rugsteun sal met die nuwe wagwoord herenkripteer word. Stoor 'n kopie van die nuwe wagwoord buite hierdie toestel, ingeval hierdie toestel onklaar raak en jy toegang tot jou data nodig het. Ander toestelle wat hierdie stoor gebruik, moet dieselfde wagwoord gebruik.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Die wagwoord kon nie verander word nie. Die stoor gebruik steeds die vorige wagwoord.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Kopieer hierdie wagwoord en stoor dit iewers anders. As hierdie toestel onklaar raak of verlore gaan, sal jy daardie kopie nodig hê om toegang tot jou data te kry of dit te herstel.</value>

@@ -304,6 +304,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>סקריפט אימות שלמות.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>סקריפט אימות שלמות.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>שומר סקריפטים לאימות שלמות</value>
   </data>
@@ -642,6 +645,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>אורך סיסמה מינימלי מומלץ הוא 50 תווים ומעלה.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>לשנות את סיסמת ההצפנה? הגיבוי יוצפן מחדש עם הסיסמה החדשה. שמרו עותק של הסיסמה החדשה מחוץ למכשיר הזה, למקרה שהמכשיר הזה יתקלקל ותצטרכו לגשת לנתונים. מכשירים אחרים שמשתמשים באחסון הזה חייבים להשתמש באותה סיסמה.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>לא ניתן היה לשנות את הסיסמה. האחסון עדיין משתמש בסיסמה הקודמת.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>העתיקו סיסמה זו ושמרו אותה במקום אחר. אם המכשיר הזה יתקלקל או יאבד, תזדקקו לעותק הזה כדי לגשת לנתונים או לשחזר אותם.</value>

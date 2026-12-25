@@ -304,6 +304,9 @@ Foydalanish stsenariysi: Siz masofaviy serverga ma'lumotlarni nusxalaysiz. Muamm
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Yaxlitlikni tekshirish skripti.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Yaxlitlikni tekshirish skripti.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Yaxlitlikni tekshirish skriptlarini saqlash</value>
   </data>
@@ -643,6 +646,12 @@ Iltimos:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Tavsiya etilgan minimal parol uzunligi 50 belgi va undan ko'p.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Shifrlash paroli o‘zgartirilsinmi? Zaxira nusxa yangi parol bilan qayta shifrlanadi. Agar bu qurilma ishdan chiqsa va ma’lumotlarga kirish kerak bo‘lsa, yangi parol nusxasini ushbu qurilmadan tashqarida saqlang. Ushbu xotiradan foydalanadigan boshqa qurilmalar bir xil paroldan foydalanishi kerak.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Parolni o‘zgartirib bo‘lmadi. Xotira hali ham oldingi paroldan foydalanmoqda.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Ushbu parolni nusxalang va boshqa joyda saqlang. Agar bu qurilma ishdan chiqsa yoki yo‘qolsa, ma’lumotlarga kirish yoki ularni tiklash uchun o‘sha nusxa kerak bo‘ladi.</value>

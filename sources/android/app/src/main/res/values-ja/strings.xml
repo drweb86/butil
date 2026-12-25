@@ -82,7 +82,13 @@
     <string name="incremental_storage_help">バックアップの版を保存する専用の保管先を指定します。</string>
     <string name="field_password">パスワード:</string>
     <string name="button_copy">コピー</string>
+    <string name="password_generate">パスワードを生成…</string>
+    <string name="password_help">推奨される最小パスワード長は50文字以上です。</string>
     <string name="password_save_copy_help">このパスワードをコピーして別の場所に保存してください。このデバイスが故障または紛失した場合、データへのアクセスや復元にそのコピーが必要になります。</string>
+    <string name="password_change_confirm">暗号化パスワードを変更しますか？バックアップは新しいパスワードで再暗号化されます。このデバイスが故障してデータにアクセスする必要が生じた場合に備え、新しいパスワードのコピーをこのデバイス以外の場所に保存してください。このストレージを使用する他のデバイスは同じパスワードを使用する必要があります。</string>
+    <string name="password_change_failed">パスワードを変更できませんでした。ストレージは引き続き以前のパスワードを使用しています。</string>
+    <string name="integrity_verification_script_ps1">整合性確認スクリプト.ps1</string>
+    <string name="integrity_verification_script_sh">整合性確認スクリプト.sh</string>
     <string name="field_exclude">ファイル除外パターン:</string>
     <string name="exclude_help">1 行に 1 つのパターンです。bin のような名前はそのフォルダーをスキップします。*.tmp は一致するファイルをスキップします。</string>
     <string name="source_folders">バックアップするフォルダー:</string>

@@ -304,6 +304,9 @@ Notkunardæmi: Þú afritar gögn á fjarlægan þjón. Vandamál er: Netþjónu
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Heilleikasannprófunarskrifta.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Heilleikasannprófunarskrifta.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Vista heilleikasannprófunarskriftur</value>
   </data>
@@ -642,6 +645,12 @@ Vinsamlegast annaðhvort:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Ráðlögð lágmarkslengd lykilorðs er 50 stafir eða fleiri.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Breyta dulkóðunarlykilorðinu? Afritið verður dulkóðað aftur með nýja lykilorðinu. Vistaðu afrit af nýja lykilorðinu utan þessa tækis, ef þetta tæki bilar og þú þarft að fá aðgang að gögnunum þínum. Önnur tæki sem nota þessa geymslu verða að nota sama lykilorð.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Ekki tókst að breyta lykilorðinu. Geymslan notar enn fyrra lykilorðið.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Afritaðu þetta lykilorð og vistaðu það annars staðar. Ef þetta tæki bilar eða týnist þarftu þetta afrit til að fá aðgang að gögnunum eða endurheimta þau.</value>

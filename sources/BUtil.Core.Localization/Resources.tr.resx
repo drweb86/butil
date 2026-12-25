@@ -301,6 +301,9 @@ Kullanım senaryosu: Verileri uzak sunucuya kopyalıyorsunuz. Bir sorun var: ISS
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Bütünlük doğrulama scripti.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Bütünlük doğrulama scripti.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Bütünlük doğrulama scriptleri kaydediliyor</value>
   </data>
@@ -639,6 +642,12 @@ Lütfen şunlardan birini yapın:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Önerilen minimum şifre uzunluğu 50 karakter ve üzeridir.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Şifreleme şifresi değiştirilsin mi? Yedekleme yeni şifreyle yeniden şifrelenecek. Bu cihaz arızalanırsa ve verilerinize erişmeniz gerekirse diye yeni şifrenin bir kopyasını bu cihazın dışında kaydedin. Bu depolamayı kullanan diğer cihazlar aynı şifreyi kullanmalıdır.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Şifre değiştirilemedi. Depolama hâlâ önceki şifreyi kullanıyor.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Bu şifreyi kopyalayın ve başka bir yere kaydedin. Bu cihaz arızalanırsa veya kaybolursa, verilerinize erişmek veya onları geri yüklemek için o kopyaya ihtiyacınız olacak.</value>

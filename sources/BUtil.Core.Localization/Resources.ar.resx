@@ -304,6 +304,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>نص التحقق من التكامل.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>نص التحقق من التكامل.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>حفظ نصوص التحقق من التكامل</value>
   </data>
@@ -642,6 +645,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>الحد الأدنى الموصى به لطول كلمة المرور هو 50 حرفاً أو أكثر.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>هل تريد تغيير كلمة مرور التشفير؟ ستُعاد تشفير النسخة الاحتياطية بكلمة المرور الجديدة. احفظ نسخة من كلمة المرور الجديدة خارج هذا الجهاز، في حال تعطل هذا الجهاز واحتجت إلى الوصول إلى بياناتك. يجب أن تستخدم الأجهزة الأخرى التي تستخدم هذا التخزين كلمة المرور نفسها.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>تعذر تغيير كلمة المرور. لا يزال التخزين يستخدم كلمة المرور السابقة.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>انسخ كلمة المرور هذه واحفظها في مكان آخر. إذا تعطل هذا الجهاز أو فُقد، فستحتاج إلى تلك النسخة للوصول إلى بياناتك أو استعادتها.</value>

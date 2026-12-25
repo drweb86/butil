@@ -80,7 +80,13 @@
     <string name="incremental_storage_help">Nyatakan storan tersendiri tempat versi sandaran disimpan.</string>
     <string name="field_password">Kata laluan:</string>
     <string name="button_copy">Salin</string>
+    <string name="password_generate">Jana kata laluan…</string>
+    <string name="password_help">Panjang minimum kata laluan yang disyorkan ialah 50 aksara atau lebih.</string>
     <string name="password_save_copy_help">Salin kata laluan ini dan simpan di tempat lain. Jika peranti ini rosak atau hilang, anda memerlukan salinan itu untuk mengakses atau memulihkan data anda.</string>
+    <string name="password_change_confirm">Tukar kata laluan penyulitan? Sandaran akan disulitkan semula dengan kata laluan baharu. Simpan salinan kata laluan baharu di luar peranti ini, sekiranya peranti ini rosak dan anda perlu mengakses data anda. Peranti lain yang menggunakan storan ini mesti menggunakan kata laluan yang sama.</string>
+    <string name="password_change_failed">Kata laluan tidak dapat ditukar. Storan masih menggunakan kata laluan sebelumnya.</string>
+    <string name="integrity_verification_script_ps1">Skrip pengesahan integriti.ps1</string>
+    <string name="integrity_verification_script_sh">Skrip pengesahan integriti.sh</string>
     <string name="field_exclude">Corak pengecualian fail:</string>
     <string name="exclude_help">Satu corak setiap baris. Nama seperti bin melangkau folder itu. *.tmp melangkau fail yang sepadan.</string>
     <string name="source_folders">Folder untuk disandarkan:</string>

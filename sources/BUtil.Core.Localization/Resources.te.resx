@@ -299,6 +299,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>అఖండతను పరిశీలన చేసే స్క్రిప్ట్.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>అఖండతను పరిశీలన చేసే స్క్రిప్ట్.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>అఖండతను పరిశీలించే స్క్రిప్ట్‌లను సేవ్ చేయడం</value>
   </data>
@@ -635,6 +638,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>సిఫార్సు చేసిన కనిష్ట పాస్వర్డ్ నిడివి 50 అక్షరాలు మరియు ఎక్కువ.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>ఎన్‌క్రిప్షన్ పాస్‌వర్డ్‌ను మార్చాలా? బ్యాకప్ కొత్త పాస్‌వర్డ్‌తో మళ్లీ ఎన్‌క్రిప్ట్ చేయబడుతుంది. ఈ పరికరం విఫలమై మీ డేటాను యాక్సెస్ చేయాల్సి వస్తే, కొత్త పాస్‌వర్డ్ కాపీని ఈ పరికరం వెలుపల సేవ్ చేయండి. ఈ నిల్వను ఉపయోగించే ఇతర పరికరాలు అదే పాస్‌వర్డ్‌ను ఉపయోగించాలి.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>పాస్‌వర్డ్‌ను మార్చలేకపోయాము. నిల్వ ఇంకా మునుపటి పాస్‌వర్డ్‌ను ఉపయోగిస్తోంది.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>ఈ పాస్‌వర్డ్‌ను కాపీ చేసి మరెక్కడైనా సేవ్ చేయండి. ఈ పరికరం విఫలమైతే లేదా పోతే, మీ డేటాను యాక్సెస్ చేయడానికి లేదా పునరుద్ధరించడానికి ఆ కాపీ అవసరం.</value>

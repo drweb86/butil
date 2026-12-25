@@ -86,7 +86,13 @@
     <string name="incremental_storage_help">Nurodykite atskirą saugyklą, kurioje bus laikomos kopijos versijos.</string>
     <string name="field_password">Slaptažodis:</string>
     <string name="button_copy">Kopijuoti</string>
+    <string name="password_generate">Generuoti slaptažodį…</string>
+    <string name="password_help">Rekomenduojamas minimalus slaptažodžio ilgis yra 50 simbolių ar daugiau.</string>
     <string name="password_save_copy_help">Nukopijuokite šį slaptažodį ir išsaugokite jį kitur. Jei šis įrenginys suges arba bus pamestas, tos kopijos prireiks norint pasiekti arba atkurti duomenis.</string>
+    <string name="password_change_confirm">Keisti šifravimo slaptažodį? Atsarginė kopija bus iš naujo užšifruota nauju slaptažodžiu. Išsaugokite naujo slaptažodžio kopiją ne šiame įrenginyje, jei šis įrenginys sugestų ir jums reikėtų pasiekti duomenis. Kiti įrenginiai, naudojantys šią saugyklą, turi naudoti tą patį slaptažodį.</string>
+    <string name="password_change_failed">Slaptažodžio pakeisti nepavyko. Saugykla vis dar naudoja ankstesnį slaptažodį.</string>
+    <string name="integrity_verification_script_ps1">Vientisumo patikros scenarijus.ps1</string>
+    <string name="integrity_verification_script_sh">Vientisumo patikros scenarijus.sh</string>
     <string name="field_exclude">Failų išskyrimo šablonas:</string>
     <string name="exclude_help">Viena šablonas eilutėje. Vardas, pavyzdžiui bin, praleidžia tą aplanką. *.tmp praleidžia atitinkančius failus.</string>
     <string name="source_folders">Aplankai atsarginei kopijai:</string>

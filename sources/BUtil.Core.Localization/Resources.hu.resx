@@ -304,6 +304,9 @@ Használati eset: Adatokat másol egy távoli kiszolgálóra. Probléma: az inte
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integritasellenorzo szkript.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integritasellenorzo szkript.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Integritás-ellenőrző szkriptek mentése</value>
   </data>
@@ -642,6 +645,12 @@ Kérjük, válasszon:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Az ajánlott minimális jelszóhossz 50 karakter vagy több.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Módosítja a titkosítási jelszót? A biztonsági mentés az új jelszóval újra titkosítva lesz. Mentse el az új jelszó másolatát ezen az eszközön kívülre, arra az esetre, ha ez az eszköz meghibásodik, és hozzá kell férnie az adataihoz. A többi eszköznek, amely ezt a tárhelyet használja, ugyanazt a jelszót kell használnia.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>A jelszót nem sikerült módosítani. A tárhely továbbra is az előző jelszót használja.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Másolja ki ezt a jelszót, és mentse el máshová. Ha ez az eszköz meghibásodik vagy elveszik, erre a másolatra lesz szüksége az adatok eléréséhez vagy visszaállításához.</value>

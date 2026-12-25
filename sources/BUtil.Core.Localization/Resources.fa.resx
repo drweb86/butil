@@ -304,6 +304,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>اسکریپت تأیید یکپارچگی.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>اسکریپت تأیید یکپارچگی.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>ذخیره اسکریپت‌های تأیید یکپارچگی</value>
   </data>
@@ -643,6 +646,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>حداقل طول رمز عبور پیشنهادی 50 نویسه یا بیشتر است.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>رمز عبور رمزگذاری تغییر کند؟ پشتیبان با رمز عبور جدید دوباره رمزگذاری می‌شود. نسخه‌ای از رمز عبور جدید را خارج از این دستگاه ذخیره کنید، در صورتی که این دستگاه خراب شود و به داده‌های خود نیاز داشته باشید. دستگاه‌های دیگری که از این فضای ذخیره‌سازی استفاده می‌کنند باید از همان رمز عبور استفاده کنند.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>رمز عبور تغییر نکرد. فضای ذخیره‌سازی همچنان از رمز عبور قبلی استفاده می‌کند.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>این رمز عبور را کپی کنید و در جای دیگری ذخیره کنید. اگر این دستگاه خراب شود یا گم شود، برای دسترسی به داده‌ها یا بازیابی آن‌ها به آن نسخه نیاز خواهید داشت.</value>

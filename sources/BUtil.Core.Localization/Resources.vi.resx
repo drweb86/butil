@@ -301,6 +301,9 @@ Kịch bản sử dụng: Bạn sao chép dữ liệu đến máy chủ từ xa.
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Script kiểm tra tính toàn vẹn.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Script kiểm tra tính toàn vẹn.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Đang lưu các script kiểm tra tính toàn vẹn</value>
   </data>
@@ -639,6 +642,12 @@ Vui lòng:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Độ dài mật khẩu tối thiểu được khuyến nghị là 50 ký tự trở lên.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Thay đổi mật khẩu mã hóa? Bản sao lưu sẽ được mã hóa lại bằng mật khẩu mới. Lưu một bản sao mật khẩu mới bên ngoài thiết bị này, phòng khi thiết bị này bị hỏng và bạn cần truy cập dữ liệu. Các thiết bị khác dùng bộ nhớ này phải dùng cùng một mật khẩu.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Không thể thay đổi mật khẩu. Bộ nhớ vẫn dùng mật khẩu trước đó.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Sao chép mật khẩu này và lưu ở nơi khác. Nếu thiết bị này bị hỏng hoặc bị mất, bạn sẽ cần bản sao đó để truy cập hoặc khôi phục dữ liệu.</value>

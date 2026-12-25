@@ -83,7 +83,13 @@
     <string name="incremental_storage_help">یک ذخیره‌گاه جدا مشخص کنید که نسخه‌های پشتیبان در آن نگه داشته شوند.</string>
     <string name="field_password">رمز عبور:</string>
     <string name="button_copy">کپی</string>
+    <string name="password_generate">ایجاد رمز عبور…</string>
+    <string name="password_help">حداقل طول رمز عبور پیشنهادی 50 نویسه یا بیشتر است.</string>
     <string name="password_save_copy_help">این رمز عبور را کپی کنید و در جای دیگری ذخیره کنید. اگر این دستگاه خراب شود یا گم شود، برای دسترسی به داده‌ها یا بازیابی آن‌ها به آن نسخه نیاز خواهید داشت.</string>
+    <string name="password_change_confirm">رمز عبور رمزگذاری تغییر کند؟ پشتیبان با رمز عبور جدید دوباره رمزگذاری می‌شود. نسخه‌ای از رمز عبور جدید را خارج از این دستگاه ذخیره کنید، در صورتی که این دستگاه خراب شود و به داده‌های خود نیاز داشته باشید. دستگاه‌های دیگری که از این فضای ذخیره‌سازی استفاده می‌کنند باید از همان رمز عبور استفاده کنند.</string>
+    <string name="password_change_failed">رمز عبور تغییر نکرد. فضای ذخیره‌سازی همچنان از رمز عبور قبلی استفاده می‌کند.</string>
+    <string name="integrity_verification_script_ps1">اسکریپت تأیید یکپارچگی.ps1</string>
+    <string name="integrity_verification_script_sh">اسکریپت تأیید یکپارچگی.sh</string>
     <string name="field_exclude">الگوی استثنای فایل:</string>
     <string name="exclude_help">در هر خط یک الگو. نامی مانند bin آن پوشه را رد می‌کند. *.tmp فایل‌های مطابق را رد می‌کند.</string>
     <string name="source_folders">پوشه‌های پشتیبان:</string>

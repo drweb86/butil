@@ -304,6 +304,9 @@ Senaryoya bikaranînê: Hûn daneyan li serverek dûr kopî dikin. Pirsgirêk he
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Skripta pirastina yekitiye.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Skripta pirastina yekitiye.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Tomarkirina skrîptên pirastina yekitiyê</value>
   </data>
@@ -643,6 +646,12 @@ Ji kerema xwe:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Dirêjahiya herî kêm a şîfreyê ya pêşniyarkirî 50 tîp û zêdetir e.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Şîfreya şîfrekirinê were guhertin? Piştgirî dê bi şîfreya nû dîsa were şîfrekirin. Kopiyek ji şîfreya nû li derveyî vê amûrê tomar bike, ger ev amûr xera bibe û tu hewceyî gihîştina daneyên xwe bibî. Amûrên din ên ku vê hilanînê bikar tînin divê heman şîfreyê bikar bînin.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Şîfre nehat guhertin. Hilanîn hîn jî şîfreya berê bikar tîne.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Ev şîfre kopî bike û li cihekî din tomar bike. Ger ev amûr xera bibe an winda bibe, ji bo gihîştina daneyan an vegerandina wan tu dê hewceyî wê kopiyê bibî.</value>

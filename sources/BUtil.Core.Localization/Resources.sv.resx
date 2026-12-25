@@ -304,6 +304,9 @@ Användningsscenario: Du kopierar data till en fjärrserver. Det finns ett probl
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Integritetsverifieringsskript.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Integritetsverifieringsskript.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Sparar integritetsverifieringsskript</value>
   </data>
@@ -642,6 +645,12 @@ Vänligen välj:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Rekommenderad minsta lösenordslängd är 50 tecken eller mer.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Ändra krypteringslösenordet? Säkerhetskopian krypteras om med det nya lösenordet. Spara en kopia av det nya lösenordet utanför den här enheten, ifall den här enheten går sönder och du behöver komma åt dina data. Andra enheter som använder den här lagringen måste använda samma lösenord.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Lösenordet kunde inte ändras. Lagringen använder fortfarande det tidigare lösenordet.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Kopiera det här lösenordet och spara det någon annanstans. Om den här enheten går sönder eller försvinner behöver du den kopian för att komma åt eller återställa dina data.</value>

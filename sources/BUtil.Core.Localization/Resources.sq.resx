@@ -304,6 +304,9 @@ Skenari i përdorimit: Ju kopjoni të dhëna në një server të largët. Ka nj�
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Skripti i verifikimit te integritetit.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Skripti i verifikimit te integritetit.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Ruajtja e skripteve të verifikimit të integritetit</value>
   </data>
@@ -642,6 +645,12 @@ Ju lutem bëni njërën nga këto:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Gjatësia minimale e rekomanduar e fjalëkalimit është 50 karaktere ose më shumë.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Të ndryshohet fjalëkalimi i enkriptimit? Kopja rezervë do të rishifrohet me fjalëkalimin e ri. Ruani një kopje të fjalëkalimit të ri jashtë kësaj pajisjeje, në rast se kjo pajisje prishet dhe ju duhet të hyni te të dhënat. Pajisjet e tjera që përdorin këtë hapësirë ruajtjeje duhet të përdorin të njëjtin fjalëkalim.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Fjalëkalimi nuk mund të ndryshohej. Hapësira e ruajtjes ende përdor fjalëkalimin e mëparshëm.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Kopjoni këtë fjalëkalim dhe ruajeni diku tjetër. Nëse kjo pajisje prishet ose humbet, do t’ju duhet ajo kopje për të hyrë te të dhënat ose për t’i rikthyer.</value>

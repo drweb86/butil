@@ -8,13 +8,13 @@ During incremented backup we do:
 - calculate difference between files in storage and file states (difference is separately calculated for each storage);
 - upload files;
 - upload version state;
-- upload verification script.
+- upload verification scripts.
 
 ## Compressed
 
 Structure of files in storage:
 - State file;
-- Verification script;
+- Verification scripts;
 - Folder with version;
 - Folder with version contains files with random guids instead of names in .aes256 format.
 

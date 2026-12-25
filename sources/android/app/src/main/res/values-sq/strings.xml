@@ -86,7 +86,13 @@
     <string name="incremental_storage_help">Tregoni një depozitë të veçantë ku ruhen versionet e kopjes.</string>
     <string name="field_password">Fjalëkalimi:</string>
     <string name="button_copy">Kopjo</string>
+    <string name="password_generate">Gjenero fjalëkalim…</string>
+    <string name="password_help">Gjatësia minimale e rekomanduar e fjalëkalimit është 50 karaktere ose më shumë.</string>
     <string name="password_save_copy_help">Kopjoni këtë fjalëkalim dhe ruajeni diku tjetër. Nëse kjo pajisje prishet ose humbet, do t’ju duhet ajo kopje për të hyrë te të dhënat ose për t’i rikthyer.</string>
+    <string name="password_change_confirm">Të ndryshohet fjalëkalimi i enkriptimit? Kopja rezervë do të rishifrohet me fjalëkalimin e ri. Ruani një kopje të fjalëkalimit të ri jashtë kësaj pajisjeje, në rast se kjo pajisje prishet dhe ju duhet të hyni te të dhënat. Pajisjet e tjera që përdorin këtë hapësirë ruajtjeje duhet të përdorin të njëjtin fjalëkalim.</string>
+    <string name="password_change_failed">Fjalëkalimi nuk mund të ndryshohej. Hapësira e ruajtjes ende përdor fjalëkalimin e mëparshëm.</string>
+    <string name="integrity_verification_script_ps1">Skripti i verifikimit te integritetit.ps1</string>
+    <string name="integrity_verification_script_sh">Skripti i verifikimit te integritetit.sh</string>
     <string name="field_exclude">Modeli i përjashtimit të skedarëve:</string>
     <string name="exclude_help">Një model për rresht. Një emër si bin e kapërcen atë dosje. *.tmp i kapërcen skedarët që përputhen.</string>
     <string name="source_folders">Dosjet për kopje rezervë:</string>

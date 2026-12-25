@@ -87,7 +87,13 @@
     <string name="incremental_storage_help">Indiqueu un emmagatzematge propi on es desaran les versions de la còpia.</string>
     <string name="field_password">Contrasenya:</string>
     <string name="button_copy">Còpia</string>
+    <string name="password_generate">Genera contrasenya…</string>
+    <string name="password_help">La longitud mínima recomanada de la contrasenya és de 50 caràcters o més.</string>
     <string name="password_save_copy_help">Copieu aquesta contrasenya i deseu-la en un altre lloc. Si aquest dispositiu falla o es perd, necessitareu aquesta còpia per accedir a les dades o restaurar-les.</string>
+    <string name="password_change_confirm">Voleu canviar la contrasenya de xifratge? La còpia de seguretat es tornarà a xifrar amb la contrasenya nova. Deseu una còpia de la contrasenya nova fora d\'aquest dispositiu, per si aquest dispositiu falla i necessiteu accedir a les dades. Els altres dispositius que utilitzen aquest emmagatzematge han d\'utilitzar la mateixa contrasenya.</string>
+    <string name="password_change_failed">No s\'ha pogut canviar la contrasenya. L\'emmagatzematge encara utilitza la contrasenya anterior.</string>
+    <string name="integrity_verification_script_ps1">Integrity verification script.ps1</string>
+    <string name="integrity_verification_script_sh">Integrity verification script.sh</string>
     <string name="field_exclude">Patró d\'exclusió de fitxers:</string>
     <string name="exclude_help">Un patró per línia. Un nom com bin omet aquesta carpeta. *.tmp omet els fitxers coincidents.</string>
     <string name="source_folders">Carpetes per copiar:</string>

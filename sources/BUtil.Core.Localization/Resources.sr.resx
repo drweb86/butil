@@ -304,6 +304,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Скрипта за проверу интегритета.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Скрипта за проверу интегритета.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Чување скрипти за проверу интегритета</value>
   </data>
@@ -642,6 +645,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Препоручена минимална дужина лозинке је 50 знакова или више.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Променити лозинку за шифровање? Резервна копија ће бити поново шифрована новом лозинком. Сачувајте копију нове лозинке ван овог уређаја, у случају да овај уређај откаже и требате приступити подацима. Други уређаји који користе ово складиште морају користити исту лозинку.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Лозинка није могла бити промењена. Складиште и даље користи претходну лозинку.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Копирајте ову лозинку и сачувајте је на другом месту. Ако овај уређај откаже или се изгуби, та копија ће вам требати да приступите подацима или их вратите.</value>

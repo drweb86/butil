@@ -304,6 +304,9 @@ Senario penggunaan: Anda menyalin data ke pelayan jauh. Terdapat masalah: ISP me
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Skrip pengesahan integriti.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Skrip pengesahan integriti.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Menyimpan skrip pengesahan integriti</value>
   </data>
@@ -642,6 +645,12 @@ Sila lakukan salah satu:
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Panjang minimum kata laluan yang disyorkan ialah 50 aksara atau lebih.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Tukar kata laluan penyulitan? Sandaran akan disulitkan semula dengan kata laluan baharu. Simpan salinan kata laluan baharu di luar peranti ini, sekiranya peranti ini rosak dan anda perlu mengakses data anda. Peranti lain yang menggunakan storan ini mesti menggunakan kata laluan yang sama.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Kata laluan tidak dapat ditukar. Storan masih menggunakan kata laluan sebelumnya.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Salin kata laluan ini dan simpan di tempat lain. Jika peranti ini rosak atau hilang, anda memerlukan salinan itu untuk mengakses atau memulihkan data anda.</value>

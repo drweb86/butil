@@ -304,6 +304,9 @@
   <data name="File_IntegrityVerificationScript_Ps1" xml:space="preserve">
     <value>Скрипт перевірки цілісності.ps1</value>
   </data>
+  <data name="File_IntegrityVerificationScript_Sh1" xml:space="preserve">
+    <value>Скрипт перевірки цілісності.sh</value>
+  </data>
   <data name="File_IntegrityVerificationScript_Saving" xml:space="preserve">
     <value>Збереження скриптів перевірки цілісності</value>
   </data>
@@ -643,6 +646,12 @@
   </data>
   <data name="Password_Help" xml:space="preserve">
     <value>Рекомендована мінімальна довжина пароля - 50 символів.</value>
+  </data>
+  <data name="Password_Change_Confirm" xml:space="preserve">
+    <value>Змінити пароль шифрування? Резервну копію буде повторно зашифровано новим паролем. Збережіть копію нового пароля поза цим пристроєм на випадок, якщо цей пристрій вийде з ладу і вам знадобиться доступ до даних. Інші пристрої, які використовують це сховище, мають використовувати той самий пароль.</value>
+  </data>
+  <data name="Password_Change_Failed" xml:space="preserve">
+    <value>Не вдалося змінити пароль. Сховище й надалі використовує попередній пароль.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Скопіюйте цей пароль і збережіть його в іншому місці. Якщо цей пристрій вийде з ладу або буде втрачено, ця копія знадобиться, щоб отримати доступ до даних або відновити їх.</value>

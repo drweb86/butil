@@ -86,7 +86,13 @@
     <string name="incremental_storage_help">Посочете отделно хранилище, където да се пазят версиите на копието.</string>
     <string name="field_password">Парола:</string>
     <string name="button_copy">Копиране</string>
+    <string name="password_generate">Генериране на парола…</string>
+    <string name="password_help">Препоръчителната минимална дължина на паролата е 50 символа или повече.</string>
     <string name="password_save_copy_help">Копирайте тази парола и я запазете другаде. Ако това устройство се повреди или бъде изгубено, ще ви трябва това копие, за да получите достъп до данните или да ги възстановите.</string>
+    <string name="password_change_confirm">Да се промени ли паролата за шифроване? Архивът ще бъде шифрован отново с новата парола. Запазете копие на новата парола извън това устройство, в случай че устройството се повреди и ви е нужен достъп до данните. Другите устройства, които използват това хранилище, трябва да използват същата парола.</string>
+    <string name="password_change_failed">Паролата не можа да бъде променена. Хранилището все още използва предишната парола.</string>
+    <string name="integrity_verification_script_ps1">Скрипт за проверка на целостта.ps1</string>
+    <string name="integrity_verification_script_sh">Скрипт за проверка на целостта.sh</string>
     <string name="field_exclude">Шаблон за изключване на файлове:</string>
     <string name="exclude_help">По един шаблон на ред. Име като bin пропуска тази папка. *.tmp пропуска съвпадащите файлове.</string>
     <string name="source_folders">Папки за резервно копие:</string>
