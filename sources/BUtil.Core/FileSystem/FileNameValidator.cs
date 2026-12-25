@@ -32,7 +32,11 @@ public static class FileNameValidator
 
     private static bool IsAllowedRune(Rune rune)
     {
-        if (rune.Value is ' ' or '.' or '_' or '-' or '(' or ')')
+        // Icon characters from help/Icons.md: emoji, ZWJ sequences, skin tones, and ‼ ⁉.
+        if (rune.Value is ' ' or '.' or '_' or '-' or '(' or ')' or 0x200D or 0x203C or 0x2049)
+            return true;
+
+        if (rune.Value is >= 0x1F3FB and <= 0x1F3FF)
             return true;
 
         if (Rune.IsLetter(rune) || Rune.IsDigit(rune))
@@ -42,6 +46,7 @@ public static class FileNameValidator
         return category is
             UnicodeCategory.NonSpacingMark or
             UnicodeCategory.SpacingCombiningMark or
-            UnicodeCategory.EnclosingMark;
+            UnicodeCategory.EnclosingMark or
+            UnicodeCategory.OtherSymbol;
     }
 }

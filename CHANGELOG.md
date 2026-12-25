@@ -10,6 +10,7 @@
 - Desktop: a rejected FTPS certificate shows the trust message instead of the raw certificate callback error.
 - Android: incremental backup and synchronization write and update the PowerShell integrity verification script, matching the desktop app.
 - Desktop and Android: integrity verification script comments describe the current way to run the PowerShell script, without changing the system execution policy.
+- Desktop and Android: task names accept the icon characters recommended on the Icons help page again. Existing tasks with those names show in the task list.
 
 ## Security Audit Fixes
 - Desktop: FTPS certificate pins are compared as bytes without regard to hex case. Autodetect keeps the received certificate aside until the rejected connection ends, then fills the UI field.
@@ -32,7 +33,7 @@
 - Desktop: S3 and Azure listing and folder delete use only keys that start with the requested prefix.
 - Desktop and Android: WebDAV listing and requests reject `..`, `.`, and names outside the configured base path.
 - Desktop and Android: S3 bucket names, regions and service URLs are validated before the endpoint is built, so a crafted task file cannot change the host that receives signed requests.
-- Desktop and Android: task names allow letters, digits, spaces and `. _ - ( )` only, so a crafted name cannot run extra shell commands from a Linux cron job.
+- Desktop and Android: task names allow letters, digits, spaces, `. _ - ( )`, and the icon characters from the Icons help page. Shell and path characters stay blocked, so a crafted name cannot run extra shell commands from a Linux cron job.
 - Linux: task secrets are encrypted with a per-user key file instead of a key derived from world-readable machine-id. Existing tasks are reencrypted on first launch after the update.
 - Linux source installer: uses a private temp directory, validates the release version, builds as the invoking user, and installs the published files with sudo.
 - Android: the scheduled-task receiver is not exported, and task names from that receiver are validated before they are used in file paths.

