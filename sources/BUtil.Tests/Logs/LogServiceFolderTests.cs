@@ -23,6 +23,12 @@ public class LogServiceFolderTests
         Assert.AreEqual(LogService.GetTaskLogsFolder(taskName), Path.GetDirectoryName(path));
         Assert.IsTrue(Directory.Exists(Path.GetDirectoryName(path)));
         Assert.IsTrue(path.StartsWith(Directories.LogsFolder, StringComparison.OrdinalIgnoreCase));
+        if (!OperatingSystem.IsWindows())
+        {
+            Assert.AreEqual(
+                UnixFileMode.UserRead | UnixFileMode.UserWrite | UnixFileMode.UserExecute,
+                File.GetUnixFileMode(Path.GetDirectoryName(path)!));
+        }
 
         try
         {

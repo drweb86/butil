@@ -43,6 +43,7 @@ public class TaskStore: ITaskStore
             folderName += " - Screenshots";
         _folder = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), folderName);
         _fileSystem.EnsureFolderCreated(_folder);
+        PrivateStorage.RestrictDirectory(_folder);
     }
 
     public TaskV2? Load(string name)

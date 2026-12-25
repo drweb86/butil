@@ -2,6 +2,7 @@ using Amazon;
 using Amazon.S3;
 using Amazon.S3.Model;
 using BUtil.Core.FileSystem;
+using BUtil.Core.Misc;
 using BUtil.Interop.Logs;
 using BUtil.Core.Storages;
 using System;
@@ -94,7 +95,7 @@ class S3Storage : StorageBase<S3StorageSettingsV2>
         }
         catch (Exception e)
         {
-            return e.Message;
+            return ExceptionHelper.ToLogString(e);
         }
     }
 

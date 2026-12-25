@@ -2,6 +2,7 @@ using BUtil.Interop.Tasks;
 using BUtil.Tasks.IncrementalBackup;
 using BUtil.Interop.Tasks.Events;
 using BUtil.Core.Localization;
+using BUtil.Core.Misc;
 using BUtil.Interop.Logs;
 using BUtil.Core.Services;
 using BUtil.Interop.Tasks.Core;
@@ -56,7 +57,7 @@ class IncrementalBackupRootTask : SequentialBuTask
         catch (Exception ex)
         {
             IsSuccess = false;
-            LogError($"Disposal failed for {serviceName}. {ex}");
+            LogError($"Disposal failed for {serviceName}. {ExceptionHelper.ToLogString(ex)}");
         }
     }
 }

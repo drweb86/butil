@@ -170,7 +170,7 @@ internal class CachedHashService : ICachedHashService
         try
         {
             var tempFile = $"{file}.tmp";
-            using (var stream = new FileStream(tempFile, FileMode.Create, FileAccess.Write, FileShare.None))
+            using (var stream = PrivateStorage.CreateFile(tempFile))
             {
                 using var writer = new Utf8JsonWriter(stream, new JsonWriterOptions { Indented = true });
                 JsonSerializer.Serialize(writer, storeItems);
@@ -186,6 +186,8 @@ internal class CachedHashService : ICachedHashService
             {
                 File.Move(tempFile, file);
             }
+
+            PrivateStorage.RestrictFile(file);
         }
         catch (IOException)
         {

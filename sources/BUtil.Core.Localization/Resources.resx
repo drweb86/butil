@@ -495,7 +495,7 @@ See application web-site for documentation how to setup file transmission via WI
   <data name="ImproveIt_Message" xml:space="preserve">
     <value>An unexpected error occurred.
 
-Please contact the developers with information saved on your desktop in
+Please contact the developers with information saved in
 "{0}"
 
 Application will now close.</value>

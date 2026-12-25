@@ -92,6 +92,8 @@ public class WindowsSupportManager : ISupportManager
             out var returnCode);
 
         var isSuccess = returnCode == 0;
+        stdOutput = LogSanitizer.Redact(stdOutput, forbiddenForLogs);
+        stdError = LogSanitizer.Redact(stdError, forbiddenForLogs);
         if (!string.IsNullOrWhiteSpace(stdOutput))
             log.LogProcessOutput(stdOutput, isSuccess);
         if (!string.IsNullOrWhiteSpace(stdError))

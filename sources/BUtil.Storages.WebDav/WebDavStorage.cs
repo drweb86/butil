@@ -1,4 +1,5 @@
 using BUtil.Core.FileSystem;
+using BUtil.Core.Misc;
 using BUtil.Interop.Logs;
 using BUtil.Core.Storages;
 using System;
@@ -218,7 +219,7 @@ class WebDavStorage : StorageBase<WebDavStorageSettingsV2>
         }
         catch (Exception e)
         {
-            return e.Message;
+            return ExceptionHelper.ToLogString(e);
         }
     }
 

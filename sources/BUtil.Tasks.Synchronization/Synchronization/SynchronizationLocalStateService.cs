@@ -24,7 +24,7 @@ class SynchronizationLocalStateService(string taskName, string localFolder, stri
         var directory = Path.GetDirectoryName(fileName);
         if (directory != null)
         {
-            FileHelper.EnsureFolderCreated(directory);
+            PrivateStorage.EnsurePrivateDirectory(directory);
         }
 
         if (!File.Exists(fileName))
@@ -49,7 +49,7 @@ class SynchronizationLocalStateService(string taskName, string localFolder, stri
         var directory = Path.GetDirectoryName(fileName);
         if (directory != null)
         {
-            FileHelper.EnsureFolderCreated(directory);
+            PrivateStorage.EnsurePrivateDirectory(directory);
         }
 
         if (File.Exists(fileName))
@@ -63,6 +63,6 @@ class SynchronizationLocalStateService(string taskName, string localFolder, stri
         };
 
 
-        File.WriteAllText(fileName, JsonSerializer.Serialize(wrapper, _jsonSerializerOptions));
+        PrivateStorage.WriteAllText(fileName, JsonSerializer.Serialize(wrapper, _jsonSerializerOptions));
     }
 }

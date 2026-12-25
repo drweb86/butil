@@ -50,7 +50,9 @@ public static class ImproveIt
                 }
             }
 
-            File.AppendAllText(Files.BugReportFile, builder.ToString());
+            PrivateStorage.EnsurePrivateDirectory(Directories.UserDataFolder);
+            var existing = File.Exists(Files.BugReportFile) ? File.ReadAllText(Files.BugReportFile) : string.Empty;
+            PrivateStorage.WriteAllText(Files.BugReportFile, existing + builder.ToString());
 
             try
             {

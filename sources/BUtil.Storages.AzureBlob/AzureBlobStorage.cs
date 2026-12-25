@@ -2,6 +2,7 @@ using Azure.Storage;
 using Azure.Storage.Blobs;
 using Azure.Storage.Blobs.Models;
 using BUtil.Core.FileSystem;
+using BUtil.Core.Misc;
 using BUtil.Interop.Logs;
 using BUtil.Core.Storages;
 using System;
@@ -68,7 +69,7 @@ class AzureBlobStorage : StorageBase<AzureBlobStorageSettingsV2>
         }
         catch (Exception e)
         {
-            return e.Message;
+            return ExceptionHelper.ToLogString(e);
         }
     }
 

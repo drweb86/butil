@@ -52,7 +52,7 @@ public class FolderStorage : StorageBase<FolderStorageSettingsV2>
         if (!string.IsNullOrWhiteSpace(this.Settings.MountPowershellScript))
         {
             if (PlatformSpecificExperience.Instance.SupportManager.CanLaunchScripts &&
-                !PlatformSpecificExperience.Instance.SupportManager.LaunchScript(Log, this.Settings.MountPowershellScript, "***"))
+                !PlatformSpecificExperience.Instance.SupportManager.LaunchScript(Log, this.Settings.MountPowershellScript, string.Empty))
                 throw new InvalidOperationException($"Cannot mount");
         }
     }
@@ -63,7 +63,7 @@ public class FolderStorage : StorageBase<FolderStorageSettingsV2>
         if (!string.IsNullOrWhiteSpace(this.Settings.UnmountPowershellScript))
         {
             if (PlatformSpecificExperience.Instance.SupportManager.CanLaunchScripts &&
-                !PlatformSpecificExperience.Instance.SupportManager.LaunchScript(Log, this.Settings.UnmountPowershellScript, "***"))
+                !PlatformSpecificExperience.Instance.SupportManager.LaunchScript(Log, this.Settings.UnmountPowershellScript, string.Empty))
                 throw new InvalidOperationException($"Cannot unmount");
         }
     }
@@ -151,7 +151,7 @@ public class FolderStorage : StorageBase<FolderStorageSettingsV2>
             }
             catch (Exception cleanupError)
             {
-                Log.WriteLine(LoggingEvent.Error, $"Failed to cleanup partially copied file \"{temporaryFilePath}\": {cleanupError}");
+                Log.WriteLine(LoggingEvent.Error, $"Failed to cleanup partially copied file \"{temporaryFilePath}\": {ExceptionHelper.ToLogString(cleanupError)}");
             }
             throw;
         }

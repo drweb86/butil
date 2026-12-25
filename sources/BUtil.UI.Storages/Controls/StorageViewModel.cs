@@ -148,6 +148,22 @@ public class StorageViewModel : ObservableObject
         Error = null;
     }
 
+    private string GetForbiddenForLogs()
+    {
+        if (_selectedProvider == null)
+            return string.Empty;
+
+        foreach (var key in _selectedProvider.Entry.Provider.SecretSettingsProperties)
+        {
+            var field = Fields.FirstOrDefault(f => f.Descriptor.Key == key);
+            var value = field?.GetValue();
+            if (!string.IsNullOrEmpty(value))
+                return value;
+        }
+
+        return string.Empty;
+    }
+
     public string? ApplyDetectedConnectionTrustAndBuildInfo(IStorageSettingsV2 testedSettings)
     {
         var currentValues = Fields.ToDictionary(f => f.Descriptor.Key, f => f.GetValue());
@@ -174,7 +190,7 @@ public class StorageViewModel : ObservableObject
         if (string.IsNullOrWhiteSpace(MountScript)) return Task.CompletedTask;
         if (!PlatformSpecificExperience.Instance.SupportManager.CanLaunchScripts) return Task.CompletedTask;
         var memoryLog = new MemoryLog();
-        if (PlatformSpecificExperience.Instance.SupportManager.LaunchScript(memoryLog, MountScript, "***"))
+        if (PlatformSpecificExperience.Instance.SupportManager.LaunchScript(memoryLog, MountScript, GetForbiddenForLogs()))
         {
             MountScriptMessageKind = MessageBarKind.Success;
             MountScriptMessage = Resources.DataStorage_Field_DisconnectionScript_Ok;
@@ -192,7 +208,7 @@ public class StorageViewModel : ObservableObject
         if (string.IsNullOrWhiteSpace(UnmountScript)) return Task.CompletedTask;
         if (!PlatformSpecificExperience.Instance.SupportManager.CanLaunchScripts) return Task.CompletedTask;
         var memoryLog = new MemoryLog();
-        if (PlatformSpecificExperience.Instance.SupportManager.LaunchScript(memoryLog, UnmountScript, "***"))
+        if (PlatformSpecificExperience.Instance.SupportManager.LaunchScript(memoryLog, UnmountScript, GetForbiddenForLogs()))
         {
             UnmountScriptMessageKind = MessageBarKind.Success;
             UnmountScriptMessage = Resources.DataStorage_Field_DisconnectionScript_Ok;

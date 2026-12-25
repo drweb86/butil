@@ -38,7 +38,7 @@ public class StorageFactory
         }
         catch (Exception ex)
         {
-            return ExceptionHelper.ToString(ex);
+            return ExceptionHelper.ToLogString(ex);
         }
     }
 }

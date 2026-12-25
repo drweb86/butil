@@ -1149,7 +1149,7 @@ namespace BUtil.Core.Localization {
         /// <summary>
         ///   Looks up a localized string similar to An unexpected error occurred.
         ///
-        ///Please contact the developers with information saved on your desktop in
+        ///Please contact the developers with information saved in
         ///&quot;{0}&quot;
         ///
         ///Application will now close..

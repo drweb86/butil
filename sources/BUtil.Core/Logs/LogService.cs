@@ -12,13 +12,14 @@ public class LogService
     private const string _dateMask = "yyyy-MM-dd HH-mm-ss";
 
     public static string GetTaskLogsFolder(string taskName) =>
-        Path.Combine(Directories.LogsFolder, taskName);
+        Path.Combine(Directories.LogsFolder, RequireValidTaskName(taskName));
 
     public static string GetFileName(string taskName, DateTime _dateTime, bool? isSuccess)
     {
+        taskName = RequireValidTaskName(taskName);
         var postfix = isSuccess.HasValue ? (isSuccess.Value ? BUtil.Core.Localization.Resources.LogFile_Marker_Successful : BUtil.Core.Localization.Resources.LogFile_Marker_Errors) : BUtil.Core.Localization.Resources.Task_Status_Unknown;
         var folder = GetTaskLogsFolder(taskName);
-        FileHelper.EnsureFolderCreated(folder);
+        PrivateStorage.EnsurePrivateDirectory(folder);
         return Path.Combine(folder,
             $"{_dateTime.ToString(_dateMask, CultureInfo.CurrentUICulture)} {taskName} ({postfix}).txt");
     }
@@ -39,6 +40,8 @@ public class LogService
 
     public static void MoveLogs(string oldTaskName, string newTaskName)
     {
+        oldTaskName = RequireValidTaskName(oldTaskName);
+        newTaskName = RequireValidTaskName(newTaskName);
         if (oldTaskName.Cmp(newTaskName))
             return;
 
@@ -58,6 +61,7 @@ public class LogService
 
     public static void DeleteLogs(string taskName)
     {
+        taskName = RequireValidTaskName(taskName);
         var taskFolder = GetTaskLogsFolder(taskName);
         if (Directory.Exists(taskFolder))
             Directory.Delete(taskFolder, recursive: true);
@@ -102,10 +106,19 @@ public class LogService
         if (oldFile.Cmp(newFile))
             return;
 
-        FileHelper.EnsureFolderCreatedForFile(newFile);
+        PrivateStorage.EnsurePrivateDirectory(Path.GetDirectoryName(newFile)!);
+        PrivateStorage.RestrictFile(oldFile);
         if (File.Exists(newFile))
             File.Delete(newFile);
         File.Move(oldFile, newFile);
+        PrivateStorage.RestrictFile(newFile);
+    }
+
+    private static string RequireValidTaskName(string taskName)
+    {
+        if (!FileNameValidator.IsValid(taskName))
+            throw new ArgumentException("Invalid task name.", nameof(taskName));
+        return taskName;
     }
 
     private static void DeleteEmptyDirectories(string root)

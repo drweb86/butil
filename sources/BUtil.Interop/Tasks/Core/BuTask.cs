@@ -1,3 +1,4 @@
+using BUtil.Core.Misc;
 using BUtil.Interop.Logs;
 using BUtil.Interop.Tasks.Events;
 
@@ -45,10 +46,11 @@ public abstract class BuTask(ILog log, TaskEvents events, string title)
     {
         var lines = message
             .Replace("\r\n", "\n")
-            .Split("\n", StringSplitOptions.RemoveEmptyEntries);
+            .Replace('\r', '\n')
+            .Split('\n', StringSplitOptions.RemoveEmptyEntries);
         foreach (var line in lines)
             if (!string.IsNullOrWhiteSpace(line))
-                Log.WriteLine(logEvent, $"{Title}: {line}");
+                Log.WriteLine(logEvent, LogSanitizer.Sanitize($"{Title}: {line}"));
     }
 
     public bool IsSuccess { get; protected set; }
@@ -79,7 +81,7 @@ public abstract class BuTaskV2(ILog log, TaskEvents events, string title) : BuTa
         }
         catch (Exception ex)
         {
-            LogError(ex.ToString());
+            LogError(ExceptionHelper.ToLogString(ex));
             UpdateStatus(ProcessingStatus.FinishedWithErrors);
         }
     }

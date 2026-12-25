@@ -5,6 +5,7 @@
 - Desktop: a rejected FTPS certificate shows the trust message instead of the raw certificate callback error.
 
 ## Security Audit Fixes
+- Desktop: log messages replace line breaks and control characters, script output redacts storage secrets, exception logs keep the type and message, crash reports go to the private application data folder, and Linux task, state, and log files are owner-only.
 - Android: WebDAV checks that the TLS certificate matches the configured host before sending credentials.
 - Android: FTPS accepts a system-trusted certificate only when it matches the configured host. A pinned certificate is still accepted for a self-signed server.
 - Desktop: backup-encryption and AES-tool passwords are masked. Incremental backup and synchronization keep a Copy button and a warning to save the password on another device. Android backup and synchronization show the same Copy button and warning.

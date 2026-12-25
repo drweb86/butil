@@ -69,7 +69,7 @@ public sealed class ProgressConsoleLog : LogBase
             ClearLine();
             var previousColor = Console.ForegroundColor;
             Console.ForegroundColor = ConsoleColor.Red;
-            Console.Error.WriteLine(message);
+            Console.Error.WriteLine(LogSanitizer.Sanitize(message));
             Console.ForegroundColor = previousColor;
             _lastRenderedLine = string.Empty;
         }

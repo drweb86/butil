@@ -13,12 +13,12 @@ public class ConsoleLog : LogBase
             FastStdConsole.Flush();
             ConsoleColor previousColor = Console.ForegroundColor;
             Console.ForegroundColor = ConsoleColor.Red;
-            Console.Error.WriteLine(message);
+            Console.Error.WriteLine(LogSanitizer.Sanitize(message));
             Console.ForegroundColor = previousColor;
         }
         else
         {
-            FastStdConsole.WriteLine(message);
+            FastStdConsole.WriteLine(LogSanitizer.Sanitize(message));
         }
     }
 
@@ -35,12 +35,12 @@ public class NormalConsoleLog : LogBase
         {
             ConsoleColor previousColor = Console.ForegroundColor;
             Console.ForegroundColor = ConsoleColor.Red;
-            Console.Error.WriteLine(message);
+            Console.Error.WriteLine(LogSanitizer.Sanitize(message));
             Console.ForegroundColor = previousColor;
         }
         else
         {
-            Console.WriteLine(message);
+            Console.WriteLine(LogSanitizer.Sanitize(message));
         }
     }
 

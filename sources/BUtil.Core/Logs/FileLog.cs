@@ -1,4 +1,5 @@
 
+using BUtil.Core.FileSystem;
 using BUtil.Core.Localization;
 using BUtil.Core.Misc;
 using BUtil.Interop.Logs;
@@ -28,7 +29,7 @@ public class FileLog : LogBase
 
         try
         {
-            WriteInFile(logFile, "Memory leak " + new Exception().StackTrace);
+            WriteInFile(logFile, "Memory leak");
         }
         catch
         {
@@ -74,12 +75,12 @@ public class FileLog : LogBase
     {
         try
         {
-            File.WriteAllText(
+            PrivateStorage.WriteAllText(
                 _fileName,
                 @$"{_dateTime.ToString("f", CultureInfo.CurrentUICulture)} {ProcessingStatusFormatter.ToSymbol(ProcessingStatus.FinishedSuccesfully)}{ProcessingStatusFormatter.ToSymbol(ProcessingStatus.FinishedWithErrors)}{ProcessingStatusFormatter.ToSymbol(ProcessingStatus.Skipped)}" + Environment.NewLine);
             lock (_sync)
             {
-                _logFile = File.AppendText(_fileName);
+                _logFile = PrivateStorage.AppendText(_fileName);
             }
         }
         catch (Exception e)
@@ -140,7 +141,7 @@ public class FileLog : LogBase
         var information = string.Format(CultureInfo.CurrentUICulture,
                         "{0:HH:mm} {1}",
                         DateTime.Now,
-                        message);
+                        LogSanitizer.Sanitize(message));
 
         if (loggingEvent == LoggingEvent.Error)
             return $"⛔ERROR {information}";
@@ -177,6 +178,7 @@ public class FileLog : LogBase
             var oldFileName = GetCurrentFileName();
             var fileNameUpdated = GetFileName(isSuccess);
             File.Move(oldFileName, fileNameUpdated);
+            PrivateStorage.RestrictFile(fileNameUpdated);
             SetCurrentFileName(fileNameUpdated);
         }
         catch (Exception e)

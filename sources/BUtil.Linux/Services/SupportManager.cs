@@ -110,7 +110,7 @@ public class SupportManager : ISupportManager
 
     public string ScriptEngineName => "Bash";
 
-    public bool LaunchScript(ILog log, string script, string _)
+    public bool LaunchScript(ILog log, string script, string forbiddenForLogs)
     {
         script = script.Replace("\r", string.Empty);
 
@@ -131,6 +131,8 @@ public class SupportManager : ISupportManager
             out var stdError,
             out var returnCode);
         var isSuccess = returnCode == 0;
+        stdOutput = LogSanitizer.Redact(stdOutput, forbiddenForLogs);
+        stdError = LogSanitizer.Redact(stdError, forbiddenForLogs);
         if (!string.IsNullOrWhiteSpace(stdOutput))
             log.LogProcessOutput(stdOutput, isSuccess);
         if (!string.IsNullOrWhiteSpace(stdError))
@@ -150,6 +152,8 @@ public class SupportManager : ISupportManager
             out returnCode);
 
         isSuccess = returnCode == 0;
+        stdOutput = LogSanitizer.Redact(stdOutput, forbiddenForLogs);
+        stdError = LogSanitizer.Redact(stdError, forbiddenForLogs);
         if (!string.IsNullOrWhiteSpace(stdOutput))
             log.LogProcessOutput(stdOutput, isSuccess);
         if (!string.IsNullOrWhiteSpace(stdError))

@@ -88,7 +88,7 @@ class SftpStorage : StorageBase<SftpStorageSettingsV2>
         if (!string.IsNullOrWhiteSpace(this.Settings.MountPowershellScript))
         {
             if (PlatformSpecificExperience.Instance.SupportManager.CanLaunchScripts &&
-                !PlatformSpecificExperience.Instance.SupportManager.LaunchScript(Log, this.Settings.MountPowershellScript, "***"))
+                !PlatformSpecificExperience.Instance.SupportManager.LaunchScript(Log, this.Settings.MountPowershellScript, Settings.Password ?? string.Empty))
                 throw new InvalidOperationException($"Cannot mount");
         }
 
@@ -141,7 +141,7 @@ class SftpStorage : StorageBase<SftpStorageSettingsV2>
         if (!string.IsNullOrWhiteSpace(this.Settings.UnmountPowershellScript))
         {
             if (PlatformSpecificExperience.Instance.SupportManager.CanLaunchScripts &&
-                !PlatformSpecificExperience.Instance.SupportManager.LaunchScript(Log, this.Settings.UnmountPowershellScript, "***"))
+                !PlatformSpecificExperience.Instance.SupportManager.LaunchScript(Log, this.Settings.UnmountPowershellScript, Settings.Password ?? string.Empty))
                 throw new InvalidOperationException($"Cannot unmount");
         }
     }
@@ -160,7 +160,7 @@ class SftpStorage : StorageBase<SftpStorageSettingsV2>
             }
             catch (Exception e)
             {
-                return ExceptionHelper.ToString(e);
+                return ExceptionHelper.ToLogString(e);
             }
         }
         return null;

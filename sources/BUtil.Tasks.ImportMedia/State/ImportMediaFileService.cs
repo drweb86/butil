@@ -49,7 +49,7 @@ public class ImportMediaFileService
         var json = JsonSerializer.Serialize(task, _jsonSerializerOptions);
         if (File.Exists(fileName))
             File.Delete(fileName);
-        File.WriteAllText(fileName, json);
+        PrivateStorage.WriteAllText(fileName, json);
     }
 
     private static string GetFileName(string name)

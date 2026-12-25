@@ -1,4 +1,6 @@
+using BUtil.Core.FileSystem;
 using BUtil.Core.Logs;
+using BUtil.Core.Misc;
 using BUtil.Interop.Logs;
 using System.Reflection;
 
@@ -38,6 +40,93 @@ public class LogHardeningTests
                 File.Delete(sourceFile);
             if (File.Exists(occupiedTarget))
                 File.Delete(occupiedTarget);
+        }
+    }
+
+    [TestMethod]
+    public void FileLog_WriteLine_SanitizesNewlinesSoMessagesCannotForgeLogLines()
+    {
+        var taskName = "log-sanitize-" + Guid.NewGuid().ToString("N");
+        var log = new FileLog(taskName);
+        log.Open();
+        log.WriteLine(LoggingEvent.Debug, "remote-file\n⛔ERROR forged-line\rsecond");
+        log.Close(true);
+
+        try
+        {
+            var lines = File.ReadAllLines(log.LogFilename);
+            Assert.IsFalse(lines.Any(line => line.Contains("forged-line", StringComparison.Ordinal) && line.StartsWith("⛔ERROR", StringComparison.Ordinal)));
+            Assert.IsTrue(lines.Any(line => line.Contains("remote-file", StringComparison.Ordinal) && line.Contains("forged-line", StringComparison.Ordinal)));
+        }
+        finally
+        {
+            LogService.DeleteLogs(taskName);
+        }
+    }
+
+    [TestMethod]
+    public void LogService_RejectsTaskNamesThatAreNotValidFileNames()
+    {
+        _ = Assert.ThrowsExactly<ArgumentException>(() => LogService.GetTaskLogsFolder("../escape"));
+        _ = Assert.ThrowsExactly<ArgumentException>(() => LogService.DeleteLogs("a/b"));
+        _ = Assert.ThrowsExactly<ArgumentException>(() => LogService.MoveLogs("ok-name", ".."));
+    }
+
+    [TestMethod]
+    public void LogSanitizer_RedactsForbiddenSecret()
+    {
+        Assert.AreEqual("token *** done", LogSanitizer.Redact("token s3cret done", "s3cret"));
+        Assert.AreEqual("plain", LogSanitizer.Redact("plain", string.Empty));
+    }
+
+    [TestMethod]
+    public void ExceptionHelper_ToLogString_UsesTypeAndMessageWithoutStackTrace()
+    {
+        var exception = new InvalidOperationException("https://user:pass@example.test/path?sig=abc Authorization: Bearer secret");
+        var logged = ExceptionHelper.ToLogString(exception);
+
+        StringAssert.Contains(logged, "InvalidOperationException");
+        StringAssert.Contains(logged, "https://***:***@example.test/path?[query]");
+        Assert.IsFalse(logged.Contains("Bearer secret", StringComparison.Ordinal));
+        Assert.IsFalse(logged.Contains("   at ", StringComparison.Ordinal));
+    }
+
+    [TestMethod]
+    public void BugReportFile_IsStoredInPrivateUserDataFolder()
+    {
+        Assert.AreEqual(
+            Path.Combine(Directories.UserDataFolder, "BUtil BUG report.txt"),
+            Files.BugReportFile);
+        Assert.IsFalse(Files.BugReportFile.Contains("Desktop", StringComparison.OrdinalIgnoreCase));
+    }
+
+    [TestMethod]
+    public void PrivateStorage_OnUnix_CreatesOwnerOnlyDirectoryAndFile()
+    {
+        if (OperatingSystem.IsWindows())
+        {
+            Assert.Inconclusive("Unix file modes are not available on Windows.");
+            return;
+        }
+
+        var folder = Path.Combine(Path.GetTempPath(), "butil-private-" + Guid.NewGuid().ToString("N"));
+        var file = Path.Combine(folder, "secret.txt");
+        try
+        {
+            PrivateStorage.EnsurePrivateDirectory(folder);
+            PrivateStorage.WriteAllText(file, "secret");
+
+            Assert.AreEqual(
+                UnixFileMode.UserRead | UnixFileMode.UserWrite | UnixFileMode.UserExecute,
+                File.GetUnixFileMode(folder));
+            Assert.AreEqual(
+                UnixFileMode.UserRead | UnixFileMode.UserWrite,
+                File.GetUnixFileMode(file));
+        }
+        finally
+        {
+            if (Directory.Exists(folder))
+                Directory.Delete(folder, true);
         }
     }
 

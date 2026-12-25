@@ -84,7 +84,7 @@ class FtpsStorage : StorageBase<FtpsStorageSettingsV2>
         if (!string.IsNullOrWhiteSpace(this.Settings.MountPowershellScript))
         {
             if (PlatformSpecificExperience.Instance.SupportManager.CanLaunchScripts &&
-                !PlatformSpecificExperience.Instance.SupportManager.LaunchScript(Log, this.Settings.MountPowershellScript, "***"))
+                !PlatformSpecificExperience.Instance.SupportManager.LaunchScript(Log, this.Settings.MountPowershellScript, Settings.Password))
                 throw new InvalidOperationException($"Cannot mount");
         }
 
@@ -115,8 +115,7 @@ class FtpsStorage : StorageBase<FtpsStorageSettingsV2>
         if (_autodetectConnectionSettings)
         {
             Settings.TrustedCertificate = receivedCertificate;
-            Log.WriteLine(LoggingEvent.Error, $"FTPS server certificate (raw hex): {receivedCertificate}");
-            Log.WriteLine(LoggingEvent.Error, "Certificate has been filled in the UI. Verify it out-of-band and click Save if trusted.");
+            Log.WriteLine(LoggingEvent.Error, "FTPS server certificate was received and filled in the UI. Verify it out-of-band and click Save if trusted.");
         }
 
         var message = string.Format(BUtil.Core.Localization.Resources.Ftps_CertificateRejected, e.PolicyErrors);
@@ -146,7 +145,7 @@ class FtpsStorage : StorageBase<FtpsStorageSettingsV2>
         if (!string.IsNullOrWhiteSpace(this.Settings.UnmountPowershellScript))
         {
             if (PlatformSpecificExperience.Instance.SupportManager.CanLaunchScripts &&
-                !PlatformSpecificExperience.Instance.SupportManager.LaunchScript(Log, this.Settings.UnmountPowershellScript, "***"))
+                !PlatformSpecificExperience.Instance.SupportManager.LaunchScript(Log, this.Settings.UnmountPowershellScript, Settings.Password))
                 throw new InvalidOperationException($"Cannot unmount");
         }
     }
@@ -165,7 +164,7 @@ class FtpsStorage : StorageBase<FtpsStorageSettingsV2>
             }
             catch (Exception e)
             {
-                return ExceptionHelper.ToString(e);
+                return ExceptionHelper.ToLogString(e);
             }
         }
         return null;

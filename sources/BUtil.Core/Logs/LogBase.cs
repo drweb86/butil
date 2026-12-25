@@ -13,7 +13,7 @@ public abstract class LogBase : ILog
         consoleOutput
             .Split(_separator, StringSplitOptions.RemoveEmptyEntries)
             .ToList()
-            .ForEach(x => WriteLine(finishedSuccessfully ? LoggingEvent.Debug : LoggingEvent.Error, x));
+            .ForEach(x => WriteLine(finishedSuccessfully ? LoggingEvent.Debug : LoggingEvent.Error, LogSanitizer.Sanitize(x)));
     }
 
     public abstract void Open();

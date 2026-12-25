@@ -71,7 +71,7 @@ class WindowsSambaStorage : StorageBase<SambaStorageSettingsV2>
         if (!string.IsNullOrWhiteSpace(this.Settings.MountPowershellScript))
         {
             if (PlatformSpecificExperience.Instance.SupportManager.CanLaunchScripts &&
-                !PlatformSpecificExperience.Instance.SupportManager.LaunchScript(Log, this.Settings.MountPowershellScript, "***"))
+                !PlatformSpecificExperience.Instance.SupportManager.LaunchScript(Log, this.Settings.MountPowershellScript, Settings.Password ?? string.Empty))
                 throw new InvalidOperationException($"Cannot mount");
         }
 
@@ -107,7 +107,7 @@ class WindowsSambaStorage : StorageBase<SambaStorageSettingsV2>
         if (!string.IsNullOrWhiteSpace(this.Settings.UnmountPowershellScript))
         {
             if (PlatformSpecificExperience.Instance.SupportManager.CanLaunchScripts &&
-                !PlatformSpecificExperience.Instance.SupportManager.LaunchScript(Log, this.Settings.UnmountPowershellScript, "***"))
+                !PlatformSpecificExperience.Instance.SupportManager.LaunchScript(Log, this.Settings.UnmountPowershellScript, Settings.Password ?? string.Empty))
                 throw new InvalidOperationException($"Cannot unmount");
         }
     }

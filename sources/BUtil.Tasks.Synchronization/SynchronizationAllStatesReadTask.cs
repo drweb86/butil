@@ -79,7 +79,7 @@ internal class SynchronizationAllStatesReadTask : SequentialBuTask
         }
         catch (Exception ex)
         {
-            LogError(ex.ToString());
+            LogError(ExceptionHelper.ToLogString(ex));
             UpdateStatus(ProcessingStatus.FinishedWithErrors);
         }
     }

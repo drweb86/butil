@@ -46,20 +46,25 @@ public static class Directories
 
     static Directories()
     {
-        FileHelper.EnsureFolderCreated(_userDataFolder);
+        PrivateStorage.EnsurePrivateDirectory(_userDataFolder);
 #if DEBUG
         var logsAppFolder = "BUtil-Development";
 #else
         var logsAppFolder = "BUtil";
 #endif
-        LogsFolder = Path.Combine(_localApplicationDataFolder, logsAppFolder, "logs", "v4");
-        FileHelper.EnsureFolderCreated(LogsFolder);
-        FileHelper.EnsureFolderCreated(StateFolder);
+        var logsAppRoot = Path.Combine(_localApplicationDataFolder, logsAppFolder);
+        PrivateStorage.EnsurePrivateDirectory(logsAppRoot);
+        PrivateStorage.EnsurePrivateDirectory(Path.Combine(logsAppRoot, "logs"));
+        LogsFolder = Path.Combine(logsAppRoot, "logs", "v4");
+        PrivateStorage.EnsurePrivateDirectory(LogsFolder);
+        PrivateStorage.EnsurePrivateDirectory(StateFolder);
+        PrivateStorage.EnsurePrivateDirectory(Path.Combine(_userDataFolder, "Settings"));
+        PrivateStorage.EnsurePrivateDirectory(_settingsDir);
 #if DEBUG
         ImportStateFolder = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "BUtil Backup Tasks - DEBUG - States");
 #else
         ImportStateFolder = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "BUtil Backup Tasks - States");
 #endif
-        FileHelper.EnsureFolderCreated(ImportStateFolder);
+        PrivateStorage.EnsurePrivateDirectory(ImportStateFolder);
     }
 }

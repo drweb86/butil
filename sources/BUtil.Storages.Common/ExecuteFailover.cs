@@ -23,7 +23,7 @@ public class ExecuteFailover
                     throw;
 
                 lastError = e;
-                logError(e.ToString());
+                logError(ExceptionHelper.ToLogString(e));
                 if (--times <= 0)
                     throw new InvalidOperationException("No more attempts left", lastError);
                 logError("Retrying in 30 seconds");
@@ -50,7 +50,7 @@ public class ExecuteFailover
                     throw;
 
                 lastError = e;
-                logError(e.ToString());
+                logError(ExceptionHelper.ToLogString(e));
                 if (--times <= 0)
                     throw new InvalidOperationException("No more attempts left", lastError);
                 logError("Retrying in 30 seconds");

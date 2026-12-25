@@ -86,7 +86,7 @@ internal class WriteSourceFileToStorageTask : BuTaskV2
         }
         catch (Exception e)
         {
-            LogError(e.ToString());
+            LogError(ExceptionHelper.ToLogString(e));
             IsSkipped = true; // because some files can be locked
         }
     }

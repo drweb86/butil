@@ -11,8 +11,8 @@ public static class Files
     public static readonly string LinuxExperience =
         Path.Combine(Directories.BinariesDir, "BUtil.Linux.dll");
 
-    public static readonly string BugReportFile =
-        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory), "BUtil BUG report.txt");
+    public static string BugReportFile =>
+        Path.Combine(Directories.UserDataFolder, "BUtil BUG report.txt");
 
     public static string GetTaskShortcutName(string applicationName, string taskName) =>
         GetDeveloperPrefix() + applicationName + " - " + taskName;

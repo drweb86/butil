@@ -21,7 +21,7 @@ public class MemoryLog : ILog
     {
         lock (_sync)
         {
-            _log.AppendLine(consoleOutput);
+            _log.AppendLine(LogSanitizer.Sanitize(consoleOutput));
             _log.AppendLine(finishedSuccessfully.ToString());
         }
     }
@@ -33,7 +33,7 @@ public class MemoryLog : ILog
             _log
                 .Append(loggingEvent.ToString())
                 .Append(' ')
-                .AppendLine(message);
+                .AppendLine(LogSanitizer.Sanitize(message));
         }
     }
 
