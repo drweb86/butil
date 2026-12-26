@@ -11,7 +11,7 @@ object StorageFactory {
         return when (settings) {
             is FolderSettings -> LocalFolder.storage(context, settings)
             is FtpsSettings -> FtpsStorage(context, settings, autodetect)
-            is SftpSettings -> SftpStorage(context, settings, autodetect, materializeKey(context, settings.keyFile))
+            is SftpSettings -> openSftp(context, settings, autodetect)
             is WebDavSettings -> WebDavStorage(context, settings)
             is S3Settings -> S3Storage(settings)
             is AzureBlobSettings -> AzureBlobStorage(settings)
@@ -42,15 +42,45 @@ object StorageFactory {
         storage.deleteFolder(folder)
     }
 
-    private fun materializeKey(context: Context, location: String?): String? {
-        if (location.isNullOrBlank()) return null
-        if (!location.startsWith("content:")) return location
+    private fun openSftp(context: Context, settings: SftpSettings, autodetect: Boolean): Storage {
+        val key = materializeKey(context, settings.keyFile)
+        try {
+            // SSHJ reads the key file during authentication in the SftpStorage constructor.
+            return SftpStorage(context, settings, autodetect, key.path)
+        } finally {
+            key.deleteTemporaryFile()
+        }
+    }
+
+    private fun materializeKey(context: Context, location: String?): MaterializedSftpKey {
+        if (location.isNullOrBlank()) return MaterializedSftpKey(null, null)
+        if (!location.startsWith("content:")) return MaterializedSftpKey(location, null)
         val uri = Uri.parse(location)
-        val target = File(context.cacheDir, "sftp-" + uri.hashCode().toUInt().toString(16) + ".key")
-        context.contentResolver.openInputStream(uri)?.use { input ->
-            target.outputStream().use { output -> StorageIo.copy(input, output) }
-        } ?: throw IllegalArgumentException("Key file cannot be read.")
-        return target.absolutePath
+        val target = createSftpTempKeyFile(context.cacheDir)
+        try {
+            context.contentResolver.openInputStream(uri)?.use { input ->
+                target.outputStream().use { output -> StorageIo.copy(input, output) }
+            } ?: throw IllegalArgumentException("Key file cannot be read.")
+            return MaterializedSftpKey(target.absolutePath, target)
+        } catch (error: Exception) {
+            deleteSftpTempKeyFile(target)
+            throw error
+        }
+    }
+}
+
+internal data class MaterializedSftpKey(val path: String?, val temporaryFile: File?) {
+    fun deleteTemporaryFile() {
+        deleteSftpTempKeyFile(temporaryFile)
+    }
+}
+
+internal fun createSftpTempKeyFile(cacheDir: File): File =
+    File.createTempFile("sftp-", ".key", cacheDir)
+
+internal fun deleteSftpTempKeyFile(file: File?) {
+    if (file != null && file.exists() && !file.delete()) {
+        file.deleteOnExit()
     }
 }
 
