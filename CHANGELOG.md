@@ -57,6 +57,7 @@ Also be aware about possibility to update password for storage. Now its possible
 - Desktop: launching a task requires the `Task=` argument prefix. Opening a backup state file uses the canonical folder of that file as the restore storage root.
 - Desktop and Android: backup, synchronization, import, and folder listing skip nested symbolic links and junctions, so a link inside a selected folder cannot pull in files from outside that folder or recurse through a link cycle.
 - Desktop: folder and Samba storage, restore, and synchronization keep resolved paths inside the destination root. Nested symbolic links and junctions are rejected, `.` is not treated as a file path, and Windows alternate data streams and device names are rejected.
+- Desktop and Android: S3 Access Key is stored with the same secret protection as Secret Key. Existing task files with a plaintext Access Key still open, and the next save writes the protected value.
 
 ## Changes
 - Desktop uses Avalonia 12.2.2 and the Fluent2 theme. SkiaSharp stays on 3.119.4, which is the version Avalonia 12.2.2 is built against. The AWS S3 SDK is 4.1.100. Microsoft.Extensions.FileSystemGlobbing and System.Security.Cryptography.ProtectedData are 11.0.1. Tests use Microsoft.NET.Test.Sdk 18.13.0.

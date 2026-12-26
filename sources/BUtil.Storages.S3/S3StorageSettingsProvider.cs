@@ -256,7 +256,7 @@ public class S3StorageSettingsProvider : IStorageSettingsProvider
         },
     ];
 
-    public IReadOnlyList<string> SecretSettingsProperties { get; } = ["secretKey"];
+    public IReadOnlyList<string> SecretSettingsProperties { get; } = ["secretKey", "accessKey"];
 
 
     public IStorageSettingsV2 GetSettings(

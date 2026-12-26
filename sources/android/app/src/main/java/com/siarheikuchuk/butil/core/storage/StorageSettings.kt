@@ -89,8 +89,11 @@ data class S3Settings(
     override var unmountScript: String? = null,
 ) : StorageSettings {
     override val jsonType: String = "S3"
-    override fun secretFields() = mapOf("SecretKey" to secretKey)
-    override fun withSecrets(updated: Map<String, String>) = copy(secretKey = updated["SecretKey"] ?: secretKey)
+    override fun secretFields() = mapOf("AccessKey" to accessKey, "SecretKey" to secretKey)
+    override fun withSecrets(updated: Map<String, String>) = copy(
+        accessKey = updated["AccessKey"] ?: accessKey,
+        secretKey = updated["SecretKey"] ?: secretKey,
+    )
 }
 
 data class AzureBlobSettings(

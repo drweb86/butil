@@ -247,7 +247,7 @@ public class TaskV2StoreServiceRoundTripTests
                 MountPowershellScript = "mount-s3",
                 UnmountPowershellScript = "unmount-s3",
             },
-            new[] { "s3-secret-key" }
+            new[] { "s3-access-key", "s3-secret-key" }
         ];
 
         yield return
@@ -324,6 +324,45 @@ public class TaskV2StoreServiceRoundTripTests
         AssertProtected(rawJson, "storage-test-task-password");
         foreach (var secretValue in secretValues)
             AssertProtected(rawJson, secretValue);
+    }
+
+    [TestMethod]
+    public void Load_S3TaskWithPlaintextAccessKey_StillOpens()
+    {
+        var fs = new InMemoryFileSystem();
+        var expected = new TaskV2
+        {
+            Name = "s3-plaintext-access-key",
+            Model = new IncrementalBackupModelOptionsV2
+            {
+                To = new S3StorageSettingsV2
+                {
+                    Provider = "Custom",
+                    ServiceUrl = "https://s3.example.test",
+                    Region = "test-region-1",
+                    AccessKey = "s3-access-key",
+                    SecretKey = "s3-secret-key",
+                    BucketName = "backup-bucket",
+                    PathPrefix = "machine-a",
+                },
+                Items = [],
+                FileExcludePatterns = [],
+                Password = "storage-test-task-password",
+            },
+        };
+        var store = new TaskStore(fs);
+        store.Save(expected);
+
+        var fileName = expected.Name + ExtV3;
+        var protectedAccessKey = "enc::" + Convert.ToBase64String(System.Text.Encoding.UTF8.GetBytes("s3-access-key"));
+        fs.Files[fileName] = fs.Files[fileName].Replace(protectedAccessKey, "s3-access-key", StringComparison.Ordinal);
+
+        var loaded = store.Load(expected.Name);
+
+        Assert.IsNotNull(loaded);
+        var loadedSettings = (S3StorageSettingsV2)((IncrementalBackupModelOptionsV2)loaded.Model).To;
+        Assert.AreEqual("s3-access-key", loadedSettings.AccessKey);
+        Assert.AreEqual("s3-secret-key", loadedSettings.SecretKey);
     }
 
     private static FolderStorageSettingsV2 FolderStorage(string destinationFolder) => new()
