@@ -26,7 +26,7 @@ internal object TlsTrust {
         val combined = buildTrustManager(system?.acceptedIssuers.orEmpty().toList() + extraRoots)
         if (combined != null) return combined
 
-        // Some platforms cannot load GOST anchors into the default PKIX store.
+        // Some platforms cannot load GOST or SM2 anchors into the default PKIX store.
         // Keep RSA and ECDSA extra roots, which cover ordinary TLS servers.
         val supported = extraRoots.filter(::isSupportedTlsAnchor)
         if (supported.size != extraRoots.size) {
@@ -52,6 +52,8 @@ internal object TlsTrust {
     }
 
     private fun isSupportedTlsAnchor(certificate: X509Certificate): Boolean {
+        if (certificate.sigAlgOID.startsWith("1.2.156.10197."))
+            return false
         val algorithm = certificate.publicKey.algorithm
         return algorithm.equals("RSA", ignoreCase = true) ||
             algorithm.equals("EC", ignoreCase = true) ||
