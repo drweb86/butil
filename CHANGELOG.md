@@ -12,6 +12,7 @@ Be mindful that Android application updates review process takes time from 3 day
 Also be aware about possibility to update password for storage. Now its possible. So if you have short or human craftable password - which are vulnerable - its a good time to update it to truly random one.
 
 ## New Features
+- FTPS fully support Russian certificates.
 - Desktop and Android: backup and synchronization task editing can change the encryption password. The app asks for confirmation, then re-encrypts the storage state with the new password.
 - Android: backup and synchronization password fields have a Generate password button, matching the desktop app.
 - Desktop and Android: backup and synchronization also write a Linux `.sh` integrity verification script next to the PowerShell script.

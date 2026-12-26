@@ -3,6 +3,7 @@ package com.siarheikuchuk.butil.core.storage
 import android.content.Context
 import android.util.Log
 import com.siarheikuchuk.butil.R
+import com.siarheikuchuk.butil.core.tls.TlsTrust
 import org.apache.commons.net.ftp.FTP
 import org.apache.commons.net.ftp.FTPReply
 import org.apache.commons.net.ftp.FTPSClient
@@ -21,7 +22,6 @@ import javax.net.ssl.SSLEngine
 import javax.net.ssl.SSLEngineResult
 import javax.net.ssl.SSLSession
 import javax.net.ssl.SSLSocket
-import javax.net.ssl.TrustManagerFactory
 import javax.net.ssl.X509ExtendedTrustManager
 import javax.net.ssl.X509TrustManager
 import javax.security.auth.x500.X500Principal
@@ -193,7 +193,7 @@ internal class FtpsStorage(
 internal class PinningTrustManager(
     private val settings: FtpsSettings,
     private val autodetect: Boolean,
-    private val system: X509TrustManager? = systemTrust(),
+    private val system: X509TrustManager? = TlsTrust.trustManager(),
 ) : X509ExtendedTrustManager() {
     override fun checkClientTrusted(chain: Array<out X509Certificate>?, authType: String?) = Unit
 
@@ -375,12 +375,6 @@ private fun trustedBySystem(
     } catch (_: CertificateException) {
         false
     }
-}
-
-private fun systemTrust(): X509TrustManager? {
-    val factory = TrustManagerFactory.getInstance(TrustManagerFactory.getDefaultAlgorithm())
-    factory.init(null as java.security.KeyStore?)
-    return factory.trustManagers.filterIsInstance<X509TrustManager>().firstOrNull()
 }
 
 /**

@@ -105,6 +105,9 @@ android {
     // The project-page button, its label, and the code that opens it are compiled
     // only into F-Droid, Google, and RuStore. The Huawei source set supplies an empty stub.
     sourceSets {
+        getByName("main") {
+            resources.directories.add(rootProject.projectDir.resolve("../../certs").canonicalPath)
+        }
         listOf("fdroid", "google", "rustore").forEach { flavor ->
             getByName(flavor) {
                 kotlin.directories.add("src/projectPage/java")

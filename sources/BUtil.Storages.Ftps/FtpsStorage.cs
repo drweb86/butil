@@ -4,6 +4,7 @@ using BUtil.Core.FileSystem;
 using BUtil.Interop.Logs;
 using BUtil.Core.Misc;
 using BUtil.Core.Storages;
+using BUtil.Tls;
 using FluentFTP;
 using System;
 using System.IO;
@@ -109,6 +110,12 @@ class FtpsStorage : StorageBase<FtpsStorageSettingsV2>
     private void OnClientValidateCertificate(FluentFTP.Client.BaseClient.BaseFtpClient control, FtpSslValidationEventArgs e)
     {
         if (e.PolicyErrors == SslPolicyErrors.None)
+        {
+            e.Accept = true;
+            return;
+        }
+
+        if (ServerCertificateTrust.IsTrustedByExtraRoots(e.Certificate, e.Chain, Settings.Host))
         {
             e.Accept = true;
             return;
