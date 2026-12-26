@@ -1,8 +1,12 @@
 package com.siarheikuchuk.butil.core.storage
 
 import net.schmizz.sshj.SSHClient
+import net.schmizz.sshj.sftp.FileAttributes
+import net.schmizz.sshj.sftp.FileMode
 import net.schmizz.sshj.sftp.OpenMode
+import net.schmizz.sshj.sftp.Response
 import net.schmizz.sshj.sftp.SFTPClient
+import net.schmizz.sshj.sftp.SFTPException
 import net.schmizz.sshj.transport.verification.HostKeyVerifier
 import net.schmizz.sshj.userauth.keyprovider.KeyProvider
 import net.schmizz.sshj.userauth.method.AuthMethod
@@ -48,14 +52,21 @@ internal class SftpStorage(
     }
 
     override fun exists(relativeFileName: String): Boolean {
-        return sftp.statExistence(remote(relativeFileName)) != null
+        val path = remote(relativeFileName)
+        ensureParentsDoNotFollowSymlinks(path)
+        return lstatOrNull(path) != null
     }
 
     override fun upload(relativeFileName: String, length: Long, open: () -> InputStream) {
         val path = remote(relativeFileName)
+        ensureParentsDoNotFollowSymlinks(path)
+        val existing = lstatOrNull(path)
+        if (existing?.type == FileMode.Type.SYMLINK) {
+            throw IllegalArgumentException("SFTP path is a symbolic link.")
+        }
         val parent = path.substringBeforeLast('/', "")
-        if (parent.isNotEmpty()) sftp.mkdirs(parent)
-        if (exists(relativeFileName)) sftp.rm(path)
+        if (parent.isNotEmpty()) mkdirsWithoutFollowingSymlinks(parent)
+        if (existing != null) sftp.rm(path)
         sftp.open(path, EnumSet.of(OpenMode.WRITE, OpenMode.CREAT, OpenMode.TRUNC)).use { file ->
             open().use { input ->
                 val buffer = ByteArray(1024 * 128)
@@ -71,13 +82,16 @@ internal class SftpStorage(
     }
 
     override fun deleteFolder(relativeFolderName: String) {
-        deleteRecursive(remote(relativeFolderName))
+        val path = remote(relativeFolderName)
+        ensureDoesNotFollowSymlinks(path)
+        deleteRecursive(path)
     }
 
     override fun download(relativeFileName: String): InputStream {
         val path = remote(relativeFileName)
+        ensureDoesNotFollowSymlinks(path)
         val file = sftp.open(path, EnumSet.of(OpenMode.READ))
-        val size = sftp.stat(path).size
+        val size = sftp.lstat(path).size
         return object : InputStream() {
             private var offset = 0L
             override fun read(): Int {
@@ -102,7 +116,8 @@ internal class SftpStorage(
 
     override fun delete(relativeFileName: String) {
         val path = remote(relativeFileName)
-        if (sftp.statExistence(path) != null) sftp.rm(path)
+        ensureParentsDoNotFollowSymlinks(path)
+        if (lstatOrNull(path) != null) sftp.rm(path)
     }
 
     override fun listFiles(): List<RemoteFile> {
@@ -115,7 +130,7 @@ internal class SftpStorage(
     override fun listFolders(): List<String> {
         val root = settings.folder.trim().trimEnd('/').ifBlank { "/" }
         return sftp.ls(root)
-            .filter { it.isDirectory && it.name != "." && it.name != ".." }
+            .filter { it.isDirectory && it.attributes.type != FileMode.Type.SYMLINK && it.name != "." && it.name != ".." }
             .map { it.name }
             .sorted()
     }
@@ -130,7 +145,9 @@ internal class SftpStorage(
             if (entry.name == "." || entry.name == "..") continue
             val childRelative = if (relative.isEmpty()) entry.name else "$relative/${entry.name}"
             val childAbsolute = if (absolute.endsWith("/")) absolute + entry.name else "$absolute/${entry.name}"
-            if (entry.isDirectory) {
+            if (entry.attributes.type == FileMode.Type.SYMLINK) {
+                continue
+            } else if (entry.isDirectory) {
                 walk(childAbsolute, childRelative, into)
             } else {
                 val modified = entry.attributes.mtime * 1000L
@@ -230,9 +247,66 @@ internal class SftpStorage(
         for (entry in entries) {
             if (entry.name == "." || entry.name == "..") continue
             val child = if (path.endsWith("/")) path + entry.name else "$path/${entry.name}"
-            if (entry.isDirectory) deleteRecursive(child) else sftp.rm(child)
+            when {
+                entry.attributes.type == FileMode.Type.SYMLINK -> sftp.rm(child)
+                entry.isDirectory -> deleteRecursive(child)
+                else -> sftp.rm(child)
+            }
         }
         sftp.rmdir(path)
+    }
+
+    private fun mkdirsWithoutFollowingSymlinks(path: String) {
+        val root = configuredRoot()
+        if (path == root) return
+        ensureParentsDoNotFollowSymlinks(path)
+        val existing = lstatOrNull(path)
+        if (existing != null) {
+            if (existing.type == FileMode.Type.SYMLINK) {
+                throw IllegalArgumentException("SFTP path is a symbolic link.")
+            }
+            return
+        }
+        val parent = path.substringBeforeLast('/', "")
+        if (parent.isNotEmpty() && parent != path) mkdirsWithoutFollowingSymlinks(parent)
+        sftp.mkdir(path)
+    }
+
+    private fun ensureDoesNotFollowSymlinks(path: String) {
+        walkPathComponents(path, includeLast = true)
+    }
+
+    private fun ensureParentsDoNotFollowSymlinks(path: String) {
+        walkPathComponents(path, includeLast = false)
+    }
+
+    private fun walkPathComponents(path: String, includeLast: Boolean) {
+        val root = configuredRoot()
+        if (path == root) return
+        val prefix = "$root/"
+        if (!path.startsWith(prefix)) {
+            throw IllegalArgumentException("Relative path escapes the destination folder.")
+        }
+        val parts = path.removePrefix(prefix).split('/').filter { it.isNotEmpty() }
+        val lastIndex = if (includeLast) parts.size else parts.size - 1
+        var current = root
+        for (index in 0 until lastIndex) {
+            current = "$current/${parts[index]}"
+            val attributes = lstatOrNull(current) ?: return
+            if (attributes.type == FileMode.Type.SYMLINK) {
+                throw IllegalArgumentException("SFTP path is a symbolic link.")
+            }
+        }
+    }
+
+    private fun configuredRoot(): String = settings.folder.replace('\\', '/').trim().trim('/')
+
+    private fun lstatOrNull(path: String): FileAttributes? {
+        return try {
+            sftp.lstat(path)
+        } catch (error: SFTPException) {
+            if (error.statusCode == Response.StatusCode.NO_SUCH_FILE) null else throw error
+        }
     }
 
     companion object {

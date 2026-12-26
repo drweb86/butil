@@ -4,11 +4,15 @@ using BUtil.Interop.Logs;
 using BUtil.Core.Misc;
 using BUtil.Core.Storages;
 using Renci.SshNet;
+using Renci.SshNet.Common;
 using Renci.SshNet.Sftp;
 using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using System.Reflection;
+using System.Runtime.ExceptionServices;
+using System.Security;
 using System.Threading;
 
 namespace BUtil.Storages.Sftp;
@@ -16,6 +20,10 @@ namespace BUtil.Storages.Sftp;
 class SftpStorage : StorageBase<SftpStorageSettingsV2>
 {
     public static readonly int DefaultPort = 22;
+    private static readonly PropertyInfo SftpSessionProperty =
+        typeof(SftpClient).GetProperty("SftpSession", BindingFlags.Instance | BindingFlags.NonPublic)
+        ?? throw new InvalidOperationException("SSH.NET SFTP session is unavailable.");
+
     private readonly SftpClient _client;
 
     internal SftpStorage(ILog log, SftpStorageSettingsV2 settings, bool testingConnection)
@@ -53,14 +61,19 @@ class SftpStorage : StorageBase<SftpStorageSettingsV2>
     {
         lock (_uploadLock) // because we're limited by upload speed by Server and Internet
         {
-            if (Exists(relativeFileName))
-                Delete(relativeFileName);
+            var remotePath = GetRemoteNotNullablePath(relativeFileName);
+            EnsureParentPathDoesNotFollowSymlinks(remotePath);
+            if (TryLStat(remotePath, out var existing))
+            {
+                if (existing.IsSymbolicLink)
+                    throw new SecurityException($"SFTP path \"{remotePath}\" is a symbolic link.");
+                RemoveFile(remotePath);
+            }
 
             var destinationDirectory = Path.GetDirectoryName(relativeFileName) ?? string.Empty;
             if (destinationDirectory != string.Empty)
                 CreateDirectory(destinationDirectory);
 
-            var remotePath = GetRemoteNotNullablePath(relativeFileName);
             using (FileStream fs = File.OpenRead(sourceFile))
             {
                 _client.UploadFile(fs, remotePath);
@@ -77,6 +90,7 @@ class SftpStorage : StorageBase<SftpStorageSettingsV2>
     public override void DeleteFolder(string relativeFolderName)
     {
         var remotePath = GetRemoteNotNullablePath(relativeFolderName);
+        EnsurePathDoesNotFollowSymlinks(remotePath);
         DeleteDirectoryRecursive(remotePath);
     }
 
@@ -169,7 +183,8 @@ class SftpStorage : StorageBase<SftpStorageSettingsV2>
     public override bool Exists(string relativeFileName)
     {
         var remotePath = GetRemoteNotNullablePath(relativeFileName);
-        return _client.Exists(remotePath);
+        EnsureParentPathDoesNotFollowSymlinks(remotePath);
+        return TryLStat(remotePath, out _);
     }
 
     private void CreateDirectory(string relativeFileName)
@@ -181,12 +196,14 @@ class SftpStorage : StorageBase<SftpStorageSettingsV2>
     public override void Delete(string relativeFileName)
     {
         var remotePath = GetRemoteNotNullablePath(relativeFileName);
-        _client.DeleteFile(remotePath);
+        EnsureParentPathDoesNotFollowSymlinks(remotePath);
+        RemoveFile(remotePath);
     }
 
     public override void Download(string relativeFileName, string targetFileName)
     {
         var remotePath = GetRemoteNotNullablePath(relativeFileName);
+        EnsurePathDoesNotFollowSymlinks(remotePath);
         var targetFolder = Path.GetDirectoryName(targetFileName);
         if (!string.IsNullOrWhiteSpace(targetFolder))
             Directory.CreateDirectory(targetFolder);
@@ -232,6 +249,8 @@ class SftpStorage : StorageBase<SftpStorageSettingsV2>
                 continue;
             if (sftpFile.Name == ".")
                 continue;
+            if (sftpFile.IsSymbolicLink)
+                continue;
 
             if (sftpFile.IsDirectory)
             {
@@ -249,6 +268,7 @@ class SftpStorage : StorageBase<SftpStorageSettingsV2>
     {
         var files = new List<string>();
         var remoteFolder = GetRemotePath(relativeFolderName, true)!;
+        EnsurePathDoesNotFollowSymlinks(remoteFolder);
         GetFilesInternal(remoteFolder, files, option);
         return [.. files
             .Select(x => x[Settings.Folder.Length..])
@@ -259,10 +279,11 @@ class SftpStorage : StorageBase<SftpStorageSettingsV2>
     {
         var directories = new List<string>();
         var remoteFolder = GetRemotePath(relativeFolderName, true)!;
+        EnsurePathDoesNotFollowSymlinks(remoteFolder);
 
         foreach (SftpFile sftpFile in _client.ListDirectory(remoteFolder))
         {
-            if (!sftpFile.IsDirectory)
+            if (sftpFile.IsSymbolicLink || !sftpFile.IsDirectory)
                 continue;
             if (sftpFile.Name == "..")
                 continue;
@@ -280,13 +301,19 @@ class SftpStorage : StorageBase<SftpStorageSettingsV2>
     public override DateTime GetModifiedTime(string relativeFileName)
     {
         var remotePath = GetRemoteNotNullablePath(relativeFileName);
+        EnsurePathDoesNotFollowSymlinks(remotePath);
         return _client.GetLastWriteTimeUtc(remotePath);
     }
 
     private void EnsureDirectoryExistsRecursive(string remotePath)
     {
-        if (_client.Exists(remotePath))
+        EnsureParentPathDoesNotFollowSymlinks(remotePath);
+        if (TryLStat(remotePath, out var existing))
+        {
+            if (existing.IsSymbolicLink)
+                throw new SecurityException($"SFTP path \"{remotePath}\" is a symbolic link.");
             return;
+        }
 
         var parts = remotePath
             .Split('/', StringSplitOptions.RemoveEmptyEntries)
@@ -296,8 +323,14 @@ class SftpStorage : StorageBase<SftpStorageSettingsV2>
         foreach (var part in parts)
         {
             current = current == "/" ? "/" + part : string.IsNullOrWhiteSpace(current) ? part : current + "/" + part;
-            if (!_client.Exists(current))
-                _client.CreateDirectory(current);
+            if (TryLStat(current, out var attributes))
+            {
+                if (attributes.IsSymbolicLink)
+                    throw new SecurityException($"SFTP path \"{current}\" is a symbolic link.");
+                continue;
+            }
+
+            _client.CreateDirectory(current);
         }
     }
 
@@ -308,17 +341,102 @@ class SftpStorage : StorageBase<SftpStorageSettingsV2>
             if (entry.Name == "." || entry.Name == "..")
                 continue;
 
-            if (entry.IsDirectory)
+            if (entry.IsSymbolicLink)
+            {
+                RemoveFile(entry.FullName);
+            }
+            else if (entry.IsDirectory)
             {
                 DeleteDirectoryRecursive(entry.FullName);
             }
             else
             {
-                _client.DeleteFile(entry.FullName);
+                RemoveFile(entry.FullName);
             }
         }
 
-        _client.DeleteDirectory(remotePath);
+        RemoveDirectory(remotePath);
+    }
+
+    private void EnsurePathDoesNotFollowSymlinks(string remotePath)
+    {
+        WalkPathComponents(remotePath, includeLast: true);
+    }
+
+    private void EnsureParentPathDoesNotFollowSymlinks(string remotePath)
+    {
+        WalkPathComponents(remotePath, includeLast: false);
+    }
+
+    private void WalkPathComponents(string remotePath, bool includeLast)
+    {
+        var root = Settings.Folder!;
+        if (remotePath == root)
+            return;
+
+        var prefix = root + "/";
+        if (!remotePath.StartsWith(prefix, StringComparison.Ordinal))
+            throw new SecurityException("Remote path escapes the configured SFTP folder.");
+
+        var parts = remotePath[prefix.Length..]
+            .Split('/', StringSplitOptions.RemoveEmptyEntries);
+        var lastIndex = includeLast ? parts.Length : parts.Length - 1;
+        var current = root;
+        for (var i = 0; i < lastIndex; i++)
+        {
+            current += "/" + parts[i];
+            if (!TryLStat(current, out var attributes))
+                return;
+            if (attributes.IsSymbolicLink)
+                throw new SecurityException($"SFTP path \"{current}\" is a symbolic link.");
+        }
+    }
+
+    private bool TryLStat(string remotePath, out SftpFileAttributes attributes)
+    {
+        try
+        {
+            attributes = InvokeSession<SftpFileAttributes>("RequestLStat", remotePath);
+            return true;
+        }
+        catch (SftpPathNotFoundException)
+        {
+            attributes = null!;
+            return false;
+        }
+    }
+
+    private void RemoveFile(string remotePath)
+    {
+        InvokeSession("RequestRemove", remotePath);
+    }
+
+    private void RemoveDirectory(string remotePath)
+    {
+        InvokeSession("RequestRmDir", remotePath);
+    }
+
+    private T InvokeSession<T>(string methodName, string remotePath)
+    {
+        var result = InvokeSession(methodName, remotePath);
+        return (T)result!;
+    }
+
+    private object? InvokeSession(string methodName, string remotePath)
+    {
+        var session = SftpSessionProperty.GetValue(_client)
+            ?? throw new InvalidOperationException("SFTP session is not available.");
+        var method = session.GetType().GetMethod(methodName, [typeof(string)])
+            ?? throw new InvalidOperationException($"SFTP session method {methodName} is unavailable.");
+        try
+        {
+            return method.Invoke(session, [remotePath]);
+        }
+        catch (TargetInvocationException ex) when (ex.InnerException != null)
+        {
+            ExceptionDispatchInfo.Capture(ex.InnerException).Throw();
+            throw;
+        }
     }
 
     public override void Dispose()
@@ -330,9 +448,13 @@ class SftpStorage : StorageBase<SftpStorageSettingsV2>
     {
         var fromRemotePath = GetRemoteNotNullablePath(fromRelativeFileName);
         var toRemotePath = GetRemoteNotNullablePath(toRelativeFileName);
+        EnsurePathDoesNotFollowSymlinks(fromRemotePath);
+        EnsureParentPathDoesNotFollowSymlinks(toRemotePath);
+        if (TryLStat(toRemotePath, out var destination) && destination.IsSymbolicLink)
+            throw new SecurityException($"SFTP path \"{toRemotePath}\" is a symbolic link.");
 
         var dir = Path.GetDirectoryName(toRemotePath);
-        if (!string.IsNullOrWhiteSpace(dir) && !_client.Exists(dir))
+        if (!string.IsNullOrWhiteSpace(dir) && !TryLStat(dir, out _))
             _client.CreateDirectory(dir);
 
         _client.RenameFile(fromRemotePath, toRemotePath);
