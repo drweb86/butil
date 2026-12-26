@@ -52,12 +52,28 @@ public class LinuxTaskSchedulerService : ITaskSchedulerService
 
     private static string GetCurrentCrontab()
     {
-        ProcessHelper.Execute("crontab", "-l", null, false, System.Diagnostics.ProcessPriorityClass.Normal,
-            out var stdOutput, out _, out var returnCode);
-        // crontab -l exits with 1 when no crontab exists
-        if (returnCode != 0)
+        int returnCode;
+        string stdOutput;
+        string stdError;
+        try
+        {
+            ExecuteCrontab(["-l"], out stdOutput, out stdError, out returnCode);
+        }
+        catch (Exception ex)
+        {
+            throw new InvalidOperationException("Unable to read the current crontab.", ex);
+        }
+
+        if (returnCode == 0)
+            return stdOutput ?? string.Empty;
+
+        // Only the documented "this user has no crontab" case is treated as empty.
+        // Any other read failure must abort so Schedule/Unschedule cannot rewrite
+        // the user's crontab from a blank slate.
+        if (IsMissingUserCrontab(stdOutput, stdError))
             return string.Empty;
-        return stdOutput ?? string.Empty;
+
+        throw new InvalidOperationException(BuildCrontabError("Unable to read the current crontab", returnCode, stdError));
     }
 
     private static void SetCrontab(string content)
@@ -66,13 +82,60 @@ public class LinuxTaskSchedulerService : ITaskSchedulerService
         try
         {
             PlatformSpecificExperience.Instance.FilePermissionsService.WriteAllTextOwnerOnly(tempPath, content);
-            ProcessHelper.Execute("crontab", tempPath, null, false, System.Diagnostics.ProcessPriorityClass.Normal,
-                out _, out _, out _);
+            int returnCode;
+            string stdError;
+            try
+            {
+                ExecuteCrontab([tempPath], out _, out stdError, out returnCode);
+            }
+            catch (Exception ex)
+            {
+                throw new InvalidOperationException("Unable to install the crontab.", ex);
+            }
+
+            if (returnCode != 0)
+                throw new InvalidOperationException(BuildCrontabError("Unable to install the crontab", returnCode, stdError));
         }
         finally
         {
             try { File.Delete(tempPath); } catch { /* best effort */ }
         }
+    }
+
+    private static void ExecuteCrontab(string[] crontabArguments, out string stdOutput, out string stdError, out int returnCode)
+    {
+        // Force C locale so empty-crontab detection does not depend on translated stderr.
+        var arguments = new string[crontabArguments.Length + 4];
+        arguments[0] = "LC_ALL=C";
+        arguments[1] = "LANG=C";
+        arguments[2] = "LANGUAGE=C";
+        arguments[3] = "crontab";
+        crontabArguments.CopyTo(arguments, 4);
+        ProcessHelper.Execute("env", arguments, null, false, System.Diagnostics.ProcessPriorityClass.Normal,
+            out stdOutput, out stdError, out returnCode);
+    }
+
+    private static bool IsMissingUserCrontab(string? stdOutput, string? stdError)
+    {
+        if (!string.IsNullOrWhiteSpace(stdOutput))
+            return false;
+
+        var error = stdError ?? string.Empty;
+        // cronie, Vixie cron, and Debian cron: "no crontab for <user>"
+        if (error.Contains("no crontab", StringComparison.OrdinalIgnoreCase))
+            return true;
+
+        // BusyBox: "crontab: can't open '<spool>': No such file or directory"
+        return error.Contains("can't open", StringComparison.OrdinalIgnoreCase)
+            && error.Contains("No such file or directory", StringComparison.OrdinalIgnoreCase);
+    }
+
+    private static string BuildCrontabError(string prefix, int returnCode, string? stdError)
+    {
+        var detail = (stdError ?? string.Empty).Trim();
+        return string.IsNullOrEmpty(detail)
+            ? $"{prefix} (exit {returnCode})."
+            : $"{prefix} (exit {returnCode}): {detail}";
     }
 
     private static string RemoveTaskFromCrontab(string crontab, string taskName)

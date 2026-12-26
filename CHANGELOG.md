@@ -51,6 +51,7 @@ Also be aware about possibility to update password for storage. Now its possible
 - Linux source installer: uses a private temp directory, validates the release version, builds as the invoking user, and installs the published files with sudo.
 - Android: the scheduled-task receiver is not exported, and task names from that receiver are validated before they are used in file paths.
 - Desktop: temporary folders for decrypted backup data, state, and scripts are created owner-only. Linux crontab updates use an owner-only temp file.
+- Linux: a failed crontab read no longer replaces the user's other cron jobs. Schedule changes stop if the current crontab cannot be read or the new crontab cannot be installed.
 - Desktop and Android: AES-256 decryption writes a temporary file and replaces the destination only after the password and padding check succeed. A failed decrypt leaves the destination unchanged, deletes leftover output, and reports one generic error.
 - Desktop: import-media transform validation rejects `..`, rooted paths, and `:`, and no longer creates directories while checking the pattern. Import also refuses a destination path that would leave the output folder.
 - Desktop: launching a task requires the `Task=` argument prefix. Opening a backup state file uses the canonical folder of that file as the restore storage root.
