@@ -3098,6 +3098,15 @@ namespace BUtil.Core.Localization {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Server certificate detected during test..
+        /// </summary>
+        public static string TrustDetected_Certificate_Title {
+            get {
+                return ResourceManager.GetString("TrustDetected_Certificate_Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Verify certificate identity out-of-band, then click Save again to store it..
         /// </summary>
         public static string TrustDetected_Ftps_Instruction {

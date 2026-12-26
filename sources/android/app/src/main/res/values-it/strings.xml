@@ -165,6 +165,7 @@
     <string name="import_example">Esempio:\n	l\'immagina deve contenere  il file %1$s (modificato in %2$s).\n	Con questa cartella e il file stringa della maschera verrà archiviato come:\n	%3$s</string>
     <string name="trust_sftp_title">Informazioni sull\'attendibilità del server SFTP rilevate durante il test.</string>
     <string name="trust_sftp_instruction">Verifica la firma digitale, quindi per memorizzarla seleziona di nuovo \"Salva\".</string>
+    <string name="trust_certificate_title">Certificato del server rilevato durante il test.</string>
     <string name="trust_ftps_title">Certificato server FTPS rilevato durante il test..</string>
     <string name="trust_ftps_instruction">Verifica l\'identità del certificato, quindi per memorizzarlo seleziona nuovamente \"Salva\".</string>
     <string name="trust_ftps_self_signed">Durante il test della connessione è stato trovato un certificato autofirmato.</string>

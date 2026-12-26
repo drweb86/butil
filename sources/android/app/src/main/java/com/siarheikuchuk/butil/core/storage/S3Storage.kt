@@ -1,5 +1,6 @@
 package com.siarheikuchuk.butil.core.storage
 
+import com.siarheikuchuk.butil.core.tls.TlsCertificatePin
 import java.io.InputStream
 import java.net.URI
 import java.time.Instant
@@ -8,8 +9,16 @@ import java.time.format.DateTimeFormatter
 
 private val ENDPOINT_HOST = Regex("^[A-Za-z0-9.\\[\\]:-]+$")
 
-internal class S3Storage(private val settings: S3Settings) : Storage {
+internal class S3Storage(
+    private val settings: S3Settings,
+    autodetect: Boolean = false,
+) : Storage {
     private val endpoint: Endpoint
+    private val pin = TlsCertificatePin(
+        trustedCertificate = { settings.trustedCertificate },
+        remember = { settings.trustedCertificate = it },
+        autodetect = autodetect,
+    )
 
     init {
         if (settings.accessKey.isBlank()) throw IllegalArgumentException("Access key is not specified.")
@@ -127,7 +136,7 @@ internal class S3Storage(private val settings: S3Settings) : Storage {
             payloadHash = HttpStreams.sha256(ByteArray(0)),
             amzDate = amzDate,
         )
-        return HttpStreams.openBody(method, endpoint.url(objectKey, query), headers)
+        return HttpStreams.openBody(method, endpoint.url(objectKey, query), headers, pin = pin)
     }
 
     private fun openDownload(method: String, objectKey: String, query: String): InputStream {
@@ -145,7 +154,7 @@ internal class S3Storage(private val settings: S3Settings) : Storage {
             payloadHash = HttpStreams.sha256(ByteArray(0)),
             amzDate = amzDate,
         )
-        return HttpStreams.openDownload(method, endpoint.url(objectKey, query), headers)
+        return HttpStreams.openDownload(method, endpoint.url(objectKey, query), headers, pin)
     }
 
     override fun deleteFolder(relativeFolderName: String) {
@@ -203,7 +212,7 @@ internal class S3Storage(private val settings: S3Settings) : Storage {
             amzDate = amzDate,
         )
         val url = endpoint.url(objectKey, query)
-        return HttpStreams.open(method, url, headers, streamBody = body, streamLength = length)
+        return HttpStreams.open(method, url, headers, streamBody = body, streamLength = length, pin = pin)
     }
 
     internal data class Endpoint(

@@ -181,6 +181,7 @@
     <string name="import_example">उदाहरण:\nमान लीजिए आपके पास %1$s फ़ाइल (परिवर्तित %2$s पर) है।\nइस निर्देशिका और टेम्पलेट स्ट्रिंग के साथ फ़ाइल को इस प्रकार सहेजा जाएगा:\n%3$s</string>
     <string name="trust_sftp_title">परीक्षण के दौरान SFTP सर्वर ट्रस्ट जानकारी का पता चला।</string>
     <string name="trust_sftp_instruction">इस फिंगरप्रिंट को आउट-ऑफ-बैंड सत्यापित करें, फिर इसे स्टोर करने के लिए सहेजें पर फिर से क्लिक करें।</string>
+    <string name="trust_certificate_title">परीक्षण के दौरान सर्वर प्रमाणपत्र का पता चला।</string>
     <string name="trust_ftps_title">परीक्षण के दौरान FTPS सर्वर प्रमाणपत्र का पता चला।</string>
     <string name="trust_ftps_instruction">प्रमाणपत्र की पहचान आउट-ऑफ-बैंड सत्यापित करें, फिर इसे स्टोर करने के लिए सहेजें पर फिर से क्लिक करें।</string>
     <string name="trust_ftps_self_signed">कनेक्शन की जाँच के दौरान एक स्व-हस्ताक्षरित प्रमाणपत्र मिला।</string>

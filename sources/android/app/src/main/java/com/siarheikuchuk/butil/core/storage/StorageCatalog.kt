@@ -79,6 +79,7 @@ object StorageCatalog {
             "basePath" to settings.basePath,
             "user" to settings.user,
             "password" to settings.password,
+            "certificate" to settings.trustedCertificate,
         )
         is S3Settings -> mapOf(
             "provider" to settings.provider,
@@ -88,12 +89,14 @@ object StorageCatalog {
             "secretKey" to settings.secretKey,
             "bucket" to settings.bucketName,
             "pathPrefix" to settings.pathPrefix,
+            "certificate" to settings.trustedCertificate,
         )
         is AzureBlobSettings -> mapOf(
             "accountName" to settings.accountName,
             "accountKey" to settings.accountKey,
             "container" to settings.containerName,
             "pathPrefix" to settings.pathPrefix,
+            "certificate" to settings.trustedCertificate,
         )
         is SambaSettings -> mapOf(
             "url" to settings.url,
@@ -136,6 +139,7 @@ object StorageCatalog {
                 accountKey = values["accountKey"].orEmpty(),
                 containerName = values["container"].orEmpty(),
                 pathPrefix = values["pathPrefix"].orEmpty(),
+                trustedCertificate = values["certificate"].orEmpty(),
             )
             "Samba" -> SambaSettings(
                 url = values["url"].orEmpty(),
@@ -165,6 +169,7 @@ object StorageCatalog {
             basePath = values["basePath"].orEmpty(),
             user = values["user"].orEmpty(),
             password = values["password"].orEmpty(),
+            trustedCertificate = values["certificate"].orEmpty(),
         )
         return WebDavStorage.resolve(draft)
     }
@@ -193,6 +198,7 @@ object StorageCatalog {
             secretKey = values["secretKey"].orEmpty(),
             bucketName = values["bucket"].orEmpty(),
             pathPrefix = values["pathPrefix"].orEmpty(),
+            trustedCertificate = values["certificate"].orEmpty(),
         )
     }
 
@@ -238,6 +244,7 @@ object StorageCatalog {
         StorageFieldSpec("accountKey", "Account Key:", StorageFieldKind.PASSWORD, labelRes = R.string.storage_account_key),
         StorageFieldSpec("container", "Container:", StorageFieldKind.TEXT, "backups", labelRes = R.string.storage_container),
         StorageFieldSpec("pathPrefix", "Path Prefix:", StorageFieldKind.TEXT, "my-pc", optional = true, labelRes = R.string.storage_path_prefix),
+        StorageFieldSpec("certificate", "Trusted certificate (hex):", StorageFieldKind.TEXT, optional = true, labelRes = R.string.storage_trusted_certificate),
     )
 
     private fun sambaFields() = listOf(
@@ -315,6 +322,7 @@ object StorageCatalog {
             StorageFieldSpec("basePath", "Base Path:", StorageFieldKind.TEXT, "/remote.php/dav/files/user/Backups", optional = true, labelRes = R.string.storage_base_path),
             StorageFieldSpec("user", "User:", StorageFieldKind.TEXT, optional = true, labelRes = R.string.ftps_user),
             StorageFieldSpec("password", "Password / OAuth Token:", StorageFieldKind.PASSWORD, labelRes = R.string.storage_password_or_token),
+            StorageFieldSpec("certificate", "Trusted certificate (hex):", StorageFieldKind.TEXT, optional = true, labelRes = R.string.storage_trusted_certificate),
         )
     }
 
@@ -384,6 +392,7 @@ object StorageCatalog {
             StorageFieldSpec("accessKey", "Access Key:", StorageFieldKind.TEXT, labelRes = R.string.storage_access_key),
             StorageFieldSpec("secretKey", "Secret Key:", StorageFieldKind.PASSWORD, labelRes = R.string.storage_secret_key),
             StorageFieldSpec("pathPrefix", "Path Prefix:", StorageFieldKind.TEXT, "backups/my-pc", optional = true, labelRes = R.string.storage_path_prefix),
+            StorageFieldSpec("certificate", "Trusted certificate (hex):", StorageFieldKind.TEXT, optional = true, labelRes = R.string.storage_trusted_certificate),
         )
     }
 }

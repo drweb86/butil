@@ -178,6 +178,7 @@
     <string name="import_example">Ejemplo:\nImagina que tienes el archivo %1$s (modificado en %2$s).\nCon este directorio y cadena de plantilla el archivo se almacenará como:\n%3$s</string>
     <string name="trust_sftp_title">Información de confianza del servidor SFTP detectada durante la prueba.</string>
     <string name="trust_sftp_instruction">Verifique esta huella fuera de banda, luego haga clic en Guardar nuevamente para almacenarla.</string>
+    <string name="trust_certificate_title">Certificado del servidor detectado durante la prueba.</string>
     <string name="trust_ftps_title">Certificado del servidor FTPS detectado durante la prueba.</string>
     <string name="trust_ftps_instruction">Verifique la identidad del certificado fuera de banda, luego haga clic en Guardar nuevamente para almacenarlo.</string>
     <string name="trust_ftps_self_signed">Al probar la conexión, se encontró un certificado autofirmado.</string>

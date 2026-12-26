@@ -13,6 +13,7 @@ BUtil supports any S3-compatible object storage. One protocol covers a large eco
 | **Secret Key** | Your secret access key / application key. |
 | **Bucket** | The bucket name. Create it in advance in your provider's console. |
 | **Path Prefix** | Optional prefix inside the bucket (e.g. `backups/laptop`). Useful when sharing one bucket across multiple machines. |
+| **Trusted certificate (hex)** | Optional. Used for HTTPS endpoints. Filled in when a test sees an untrusted server certificate. Verify the fingerprints, then save. The next connection accepts that exact certificate. |
 
 ---
 
@@ -332,3 +333,4 @@ Example: `https://tos-s3-cn-beijing.volces.com`
 - **NoSuchBucket** — the bucket name is misspelled or the bucket doesn't exist yet.
 - **Connection refused / timeout** — the Service URL is wrong or the server is unreachable. Verify you can reach it from a browser.
 - **Region mismatch** (AWS only) — the bucket region and the Region field must match.
+- **SSL / certificate errors** — for an HTTPS endpoint with a self-signed certificate, the first test fills the trusted-certificate field and still fails. Verify the fingerprints out-of-band, save, and test again.

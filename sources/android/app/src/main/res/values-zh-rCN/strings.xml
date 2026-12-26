@@ -181,6 +181,7 @@
     <string name="import_example">例子:\n假设您有文件 %1$s（修改于 %2$s）。\n使用此目录和模板字符串文件将存储为:\n%3$s</string>
     <string name="trust_sftp_title">测试期间检测到 SFTP 服务器信任信息。</string>
     <string name="trust_sftp_instruction">请通过带外方式验证此指纹，然后再次点击\"保存\"以存储。</string>
+    <string name="trust_certificate_title">测试期间检测到服务器证书。</string>
     <string name="trust_ftps_title">测试期间检测到 FTPS 服务器证书。</string>
     <string name="trust_ftps_instruction">请通过带外方式验证证书身份，然后再次点击\"保存\"以存储。</string>
     <string name="trust_ftps_self_signed">测试连接时发现了自签名证书。</string>

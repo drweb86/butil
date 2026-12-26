@@ -179,6 +179,7 @@
     <string name="import_example">Døme:\nTenk deg at du har fila %1$s (endra %2$s).\nMed denne katalogen og malstrengen vert fila lagra som:\n%3$s</string>
     <string name="trust_sftp_title">Tillitsinformasjon for SFTP-tenar oppdaga under test.</string>
     <string name="trust_sftp_instruction">Verifiser dette fingeravtrykket utanfor bandet, klikk deretter Lagre igjen.</string>
+    <string name="trust_certificate_title">Tenarsertifikat oppdaga under test.</string>
     <string name="trust_ftps_title">FTPS-tenarsertifikat oppdaga under test.</string>
     <string name="trust_ftps_instruction">Verifiser sertifikatidentiteten utanfor bandet, klikk deretter Lagre igjen.</string>
     <string name="trust_ftps_self_signed">Under testing av tilkoplinga blei det funne eit sjølvsignert sertifikat.</string>

@@ -183,6 +183,7 @@
     <string name="import_example">Piemērs:\nIedomājieties, ka jums ir fails %1$s (modificēts %2$s).\nAr šo direktoriju un veidnes virkni fails tiks saglabāts kā:\n%3$s</string>
     <string name="trust_sftp_title">SFTP servera uzticamības informācija atklāta testēšanas laikā.</string>
     <string name="trust_sftp_instruction">Pārbaudiet šo pirkstu nospiedumu ārpus kanāla, pēc tam vēlreiz noklikšķiniet uz Saglabāt, lai to saglabātu.</string>
+    <string name="trust_certificate_title">Servera sertifikāts atklāts testēšanas laikā.</string>
     <string name="trust_ftps_title">FTPS servera sertifikāts atklāts testēšanas laikā.</string>
     <string name="trust_ftps_instruction">Pārbaudiet sertifikāta identitāti ārpus kanāla, pēc tam vēlreiz noklikšķiniet uz Saglabāt, lai to saglabātu.</string>
     <string name="trust_ftps_self_signed">Savienojuma pārbaudes laikā tika atrasts pašparakstīts sertifikāts.</string>

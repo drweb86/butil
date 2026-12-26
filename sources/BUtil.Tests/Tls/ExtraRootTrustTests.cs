@@ -91,6 +91,55 @@ public class ExtraRootTrustTests
     }
 
     [TestMethod]
+    public void CertificatePin_MatchesHexCaseInsensitively()
+    {
+        Assert.IsTrue(CertificatePin.Matches("aabbcc", "AABBCC"));
+        Assert.IsFalse(CertificatePin.Matches("aabbcc", "aabbcd"));
+        Assert.IsFalse(CertificatePin.Matches("not-hex", "aabbcc"));
+        Assert.IsFalse(CertificatePin.Matches("", "aabbcc"));
+    }
+
+    [TestMethod]
+    public void HttpCertificateTrust_AcceptsPinnedLeafWithoutHostnameMatch()
+    {
+        using var authority = CreateAuthority("BUtil Extra Root");
+        using var leaf = CreateLeaf(authority, "nas.example.com");
+        var trust = new HttpCertificateTrust(leaf.GetRawCertDataString(), autodetect: false);
+        using var request = new HttpRequestMessage(HttpMethod.Get, "https://other.example.com/");
+
+        Assert.IsTrue(trust.ValidateHttp(request, leaf, chain: null, SslPolicyErrors.RemoteCertificateChainErrors | SslPolicyErrors.RemoteCertificateNameMismatch));
+        Assert.IsNull(trust.DetectedCertificate);
+    }
+
+    [TestMethod]
+    public void HttpCertificateTrust_AutodetectRemembersLeafAndRejects()
+    {
+        using var authority = CreateAuthority("BUtil Extra Root");
+        using var leaf = CreateLeaf(authority, "nas.example.com");
+        var trust = new HttpCertificateTrust(trustedCertificate: null, autodetect: true);
+        using var request = new HttpRequestMessage(HttpMethod.Get, "https://nas.example.com/");
+
+        Assert.IsFalse(trust.ValidateHttp(request, leaf, chain: null, SslPolicyErrors.RemoteCertificateChainErrors));
+        Assert.AreEqual(leaf.GetRawCertDataString(), trust.DetectedCertificate);
+
+        var applied = string.Empty;
+        trust.ApplyDetected(hex => applied = hex);
+        Assert.AreEqual(leaf.GetRawCertDataString(), applied);
+    }
+
+    [TestMethod]
+    public void HttpCertificateTrust_RejectsUntrustedCertificateWithoutPin()
+    {
+        using var authority = CreateAuthority("BUtil Extra Root");
+        using var leaf = CreateLeaf(authority, "nas.example.com");
+        var trust = new HttpCertificateTrust(trustedCertificate: "AABBCC", autodetect: false);
+        using var request = new HttpRequestMessage(HttpMethod.Get, "https://nas.example.com/");
+
+        Assert.IsFalse(trust.ValidateHttp(request, leaf, chain: null, SslPolicyErrors.RemoteCertificateChainErrors));
+        Assert.IsNull(trust.DetectedCertificate);
+    }
+
+    [TestMethod]
     public void ExtraRoots_AcceptChainForMatchingHost()
     {
         using var authority = CreateAuthority("BUtil Extra Root");

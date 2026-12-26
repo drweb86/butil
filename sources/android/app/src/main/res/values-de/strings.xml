@@ -173,6 +173,7 @@
     <string name="import_example">Beispiel:\nStellen Sie sich vor, Sie haben die Datei %1$s (geändert am %2$s).\nMit diesem Verzeichnis und dem Template-String wird die Datei wie folgt gespeichert:\n%3$s</string>
     <string name="trust_sftp_title">SFTP-Server-Vertrauensinformationen während des Tests erkannt.</string>
     <string name="trust_sftp_instruction">Überprüfen Sie diesen Fingerabdruck außerhalb des Bandes, dann klicken Sie erneut auf Speichern.</string>
+    <string name="trust_certificate_title">Server-Zertifikat während des Tests erkannt.</string>
     <string name="trust_ftps_title">FTPS-Server-Zertifikat während des Tests erkannt.</string>
     <string name="trust_ftps_instruction">Überprüfen Sie die Zertifikatsidentität außerhalb des Bandes, dann klicken Sie erneut auf Speichern.</string>
     <string name="trust_ftps_self_signed">Beim Testen der Verbindung wurde ein selbstsigniertes Zertifikat gefunden.</string>

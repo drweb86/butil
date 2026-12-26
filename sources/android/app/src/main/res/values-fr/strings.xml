@@ -178,6 +178,7 @@
     <string name="import_example">Exemple : \nImaginez que vous ayez le fichier %1$s (modifié le %2$s). \nAvec ce répertoire et cette chaîne de modèle, le fichier sera stocké sous : %3$s</string>
     <string name="trust_sftp_title">Informations de confiance du serveur SFTP détectées lors du test.</string>
     <string name="trust_sftp_instruction">Vérifiez cette empreinte hors bande, puis cliquez à nouveau sur Enregistrer pour la stocker.</string>
+    <string name="trust_certificate_title">Certificat du serveur détecté lors du test.</string>
     <string name="trust_ftps_title">Certificat du serveur FTPS détecté lors du test.</string>
     <string name="trust_ftps_instruction">Vérifiez l\'identité du certificat hors bande, puis cliquez à nouveau sur Enregistrer pour le stocker.</string>
     <string name="trust_ftps_self_signed">Lors du test de la connexion, un certificat auto-signé a été trouvé.</string>

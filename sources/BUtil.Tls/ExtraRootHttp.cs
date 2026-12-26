@@ -16,6 +16,11 @@ public static class ExtraRootHttp
         ServerCertificateCustomValidationCallback = Validate,
     };
 
+    public static HttpClientHandler CreateHandler(HttpCertificateTrust trust) => new()
+    {
+        ServerCertificateCustomValidationCallback = trust.ValidateHttp,
+    };
+
     public static bool Validate(
         HttpRequestMessage request,
         X509Certificate2? certificate,

@@ -178,6 +178,7 @@
     <string name="import_example">Eisimpleir:\nSmaoinich gu bheil faidhle %1$s agad (atharraichte aig %2$s).\nLeis an eòlaire seo agus thèid faidhle sreang teamplaid a stòradh mar:\n%3$s</string>
     <string name="trust_sftp_title">Fiosrachadh earbsa frithealaiche SFTP a chaidh a lorg rè deuchainn.</string>
     <string name="trust_sftp_instruction">Dearbhaich an lorgan-meòir seo a-mach às a’ chòmhlan, agus an uairsin cliog air Sàbhail a-rithist gus a stòradh.</string>
+    <string name="trust_certificate_title">Teisteanas an fhrithealaiche air a lorg rè deuchainn.</string>
     <string name="trust_ftps_title">Teisteanas frithealaiche FTPS air a lorg rè deuchainn.</string>
     <string name="trust_ftps_instruction">Dearbhaich dearbh-aithne teisteanais taobh a-muigh a’ chòmhlan, agus an uairsin cliog air Sàbhail a-rithist gus a stòradh.</string>
     <string name="trust_ftps_self_signed">Fhad \'s a thathar a\' feuchainn a\' cheangail, chaidh teisteanas fèin-shoidhnichte a lorg.</string>

@@ -13,6 +13,7 @@ Also be aware about possibility to update password for storage. Now its possible
 
 ## New Features
 - FTPS, WebDAV, S3, and Azure Blob Storage fully support Russian and China certificates.
+- WebDAV, S3, and Azure Blob Storage support FTPS-style certificate pinning.
 - Desktop and Android: backup and synchronization task editing can change the encryption password. The app asks for confirmation, then re-encrypts the storage state with the new password.
 - Android: backup and synchronization password fields have a Generate password button, matching the desktop app.
 - Desktop and Android: backup and synchronization also write a Linux `.sh` integrity verification script next to the PowerShell script.

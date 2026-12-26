@@ -182,6 +182,7 @@
     <string name="import_example">Dæmi:\nÍmyndaðu þér að þú hafir skrána %1$s (breytt %2$s).\nMeð þessari möppu og sniðstreng verður skráin vistuð sem:\n%3$s</string>
     <string name="trust_sftp_title">Trúnaðarupplýsingar SFTP þjóns greindust við prófun.</string>
     <string name="trust_sftp_instruction">Staðfestu þetta fingrafar utan rásarinnar, smelltu síðan á Vista aftur til að geyma það.</string>
+    <string name="trust_certificate_title">Þjónsvottorð greindist við prófun.</string>
     <string name="trust_ftps_title">FTPS þjónsvottorð greindist við prófun.</string>
     <string name="trust_ftps_instruction">Staðfestu auðkenni vottorðs utan rásarinnar, smelltu síðan á Vista aftur til að geyma það.</string>
     <string name="trust_ftps_self_signed">Við prófun tengingarinnar fannst sjálfundirritað vottorð.</string>

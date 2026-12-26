@@ -172,6 +172,7 @@
     <string name="import_example">Exemplu:\nImaginați-vă că aveți fișierul %1$s (modificat la %2$s).\nCu acest director și șir de șablon, fișierul va fi stocat ca:\n%3$s</string>
     <string name="trust_sftp_title">Informații de încredere server SFTP detectate în timpul testului.</string>
     <string name="trust_sftp_instruction">Verificați această amprentă prin alt canal, apoi faceți clic pe Salvare din nou pentru a o stoca.</string>
+    <string name="trust_certificate_title">Certificat server detectat în timpul testului.</string>
     <string name="trust_ftps_title">Certificat server FTPS detectat în timpul testului.</string>
     <string name="trust_ftps_instruction">Verificați identitatea certificatului prin alt canal, apoi faceți clic pe Salvare din nou pentru a-l stoca.</string>
     <string name="trust_ftps_self_signed">În timpul testării conexiunii a fost găsit un certificat autosemnat.</string>

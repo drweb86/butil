@@ -11,6 +11,6 @@ public static class WebDavStoragePlugin
             "WebDAV",
             new WebDavStorageSettingsProvider(),
             typeof(WebDavStorageSettingsV2),
-            (log, s, _) => new WebDavStorage(log, (WebDavStorageSettingsV2)s));
+            (log, s, autodetect) => new WebDavStorage(log, (WebDavStorageSettingsV2)s, autodetect));
     }
 }

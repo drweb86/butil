@@ -11,6 +11,6 @@ public static class S3StoragePlugin
             "S3",
             new S3StorageSettingsProvider(),
             typeof(S3StorageSettingsV2),
-            (log, s, _) => new S3Storage(log, (S3StorageSettingsV2)s));
+            (log, s, autodetect) => new S3Storage(log, (S3StorageSettingsV2)s, autodetect));
     }
 }

@@ -181,6 +181,7 @@
     <string name="import_example">بېلګه:\nتصور وکړئ چې تاسو فایل لرئ %1$s (په %2$s کې تعدیل شوی).\nد دې ډایرکټر سره او د ټیمپلیټ سټینګ فایل به په لاندې ډول زیرمه شي:\n%3$s</string>
     <string name="trust_sftp_title">د SFTP سرور باور معلومات د ازموینې پرمهال کشف شوي.</string>
     <string name="trust_sftp_instruction">د دې ګوتې نښه د بینډ څخه بهر تایید کړئ، بیا د ذخیره کولو لپاره بیا خوندي کلیک وکړئ.</string>
+    <string name="trust_certificate_title">د سرور سند د ازموینې پرمهال کشف شو.</string>
     <string name="trust_ftps_title">د FTPS سرور سند د ازموینې پرمهال کشف شو.</string>
     <string name="trust_ftps_instruction">د بانډ څخه بهر د سند پیژندنه تایید کړئ ، بیا د ذخیره کولو لپاره بیا خوندي کلیک وکړئ.</string>
     <string name="trust_ftps_self_signed">د اتصال د ازموینې پر مهال یو پخپله لاسلیک شوی سند وموندل شو.</string>

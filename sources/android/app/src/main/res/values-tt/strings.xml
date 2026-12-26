@@ -183,6 +183,7 @@
     <string name="error_import_too_broad">Выбранная папка похожа на корень устройства или домашний каталог, так как содержит несколько известных медиапапок (%1$s). Укажите более конкретную папку, например \"%2$s\".</string>
     <string name="trust_sftp_title">SFTP серверның ышаныч мәгълүматлары сынау вакытында ачыкланды.</string>
     <string name="trust_sftp_instruction">Бу бармак эзен тикшерегез, аннары саклау өчен кабат Саклагыз.</string>
+    <string name="trust_certificate_title">Тест вакытында сервер сертификаты ачыкланды.</string>
     <string name="trust_ftps_title">Тест вакытында FTPS сервер сертификаты ачыкланды.</string>
     <string name="trust_ftps_instruction">Сертификатның шәхесен тикшерегез, аннары саклау өчен кабат Саклагыз.</string>
     <string name="trust_ftps_self_signed">Тоташуны тикшергәндә үзе имзаланган сертификат табылды.</string>

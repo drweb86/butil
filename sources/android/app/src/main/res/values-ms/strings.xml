@@ -176,6 +176,7 @@
     <string name="import_example">Contoh:\nBayangkan anda mempunyai fail %1$s (diubah suai pada %2$s).\nDengan direktori ini dan rentetan templat, fail akan disimpan sebagai:\n%3$s</string>
     <string name="trust_sftp_title">Maklumat kepercayaan pelayan SFTP dikesan semasa ujian.</string>
     <string name="trust_sftp_instruction">Sahkan cap jari ini di luar jalur, kemudian klik Simpan semula untuk menyimpannya.</string>
+    <string name="trust_certificate_title">Sijil pelayan dikesan semasa ujian.</string>
     <string name="trust_ftps_title">Sijil pelayan FTPS dikesan semasa ujian.</string>
     <string name="trust_ftps_instruction">Sahkan identiti sijil di luar jalur, kemudian klik Simpan semula untuk menyimpannya.</string>
     <string name="trust_ftps_self_signed">Semasa menguji sambungan, sijil yang ditandatangani sendiri ditemui.</string>

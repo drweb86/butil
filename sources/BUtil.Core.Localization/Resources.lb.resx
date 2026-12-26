@@ -1174,6 +1174,9 @@ See detailed description in the following link.</value>
   <data name="TrustDetected_CertificateParseWarning" xml:space="preserve">
     <value>Certificate Parse Warnung: {0}</value>
   </data>
+  <data name="TrustDetected_Certificate_Title" xml:space="preserve">
+    <value>Server Zertifikat entdeckt während Test.</value>
+  </data>
   <data name="TrustDetected_Ftps_Instruction" xml:space="preserve">
     <value>Verifizéiert Zertifika Identitéit ausserhalb vun der Band, klickt dann nach eng Kéier op Späicheren fir se ze späicheren.</value>
   </data>

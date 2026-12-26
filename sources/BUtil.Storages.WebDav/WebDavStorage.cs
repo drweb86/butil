@@ -19,8 +19,9 @@ class WebDavStorage : StorageBase<WebDavStorageSettingsV2>
 {
     private readonly WebDavClient _client;
     private readonly string _basePath;
+    private readonly HttpCertificateTrust _trust;
 
-    internal WebDavStorage(ILog log, WebDavStorageSettingsV2 settings)
+    internal WebDavStorage(ILog log, WebDavStorageSettingsV2 settings, bool autodetectConnectionSettings = false)
         : base(log, settings)
     {
         if (string.IsNullOrWhiteSpace(Settings.Host))
@@ -39,7 +40,11 @@ class WebDavStorage : StorageBase<WebDavStorageSettingsV2>
 
         _basePath = "/" + Settings.BasePath.Trim('/');
 
-        var httpClient = new HttpClient(ExtraRootHttp.CreateHandler())
+        _trust = new HttpCertificateTrust(
+            Settings.TrustedCertificate,
+            autodetectConnectionSettings,
+            message => Log.WriteLine(LoggingEvent.Error, message));
+        var httpClient = new HttpClient(ExtraRootHttp.CreateHandler(_trust))
         {
             BaseAddress = new Uri($"https://{Settings.Host}{portPart}"),
         };
@@ -224,6 +229,10 @@ class WebDavStorage : StorageBase<WebDavStorageSettingsV2>
         catch (Exception e)
         {
             return ExceptionHelper.ToLogString(e);
+        }
+        finally
+        {
+            _trust.ApplyDetected(hex => Settings.TrustedCertificate = hex);
         }
     }
 

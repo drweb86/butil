@@ -182,6 +182,7 @@
     <string name="import_example">Voorbeeld:\nStel jou voor jy het lêer %1$s (gewysig by %2$s).\nMet hierdie gids en sjabloon sal string lêer gestoor word as:\n%3$s</string>
     <string name="trust_sftp_title">SFTP-bediener vertroue inligting bespeur tydens toets.</string>
     <string name="trust_sftp_instruction">Verifieer hierdie vingerafdruk buite band en klik dan weer Stoor om dit te stoor.</string>
+    <string name="trust_certificate_title">Bedienersertifikaat tydens toets bespeur.</string>
     <string name="trust_ftps_title">FTPS-bedienersertifikaat tydens toets bespeur.</string>
     <string name="trust_ftps_instruction">Verifieer sertifikaat-identiteit buite-band, klik dan weer Stoor om dit te stoor.</string>
     <string name="trust_ftps_self_signed">Tydens die toets van die verbinding is \'n selfondertekende sertifikaat gevind.</string>

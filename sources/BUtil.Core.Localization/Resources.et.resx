@@ -1174,6 +1174,9 @@ Vaadake üksikasjalikku kirjeldust järgmisel lingil.</value>
   <data name="TrustDetected_CertificateParseWarning" xml:space="preserve">
     <value>Sertifikaadi sõelumise hoiatus: {0}</value>
   </data>
+  <data name="TrustDetected_Certificate_Title" xml:space="preserve">
+    <value>Testi käigus tuvastati serveri sertifikaat.</value>
+  </data>
   <data name="TrustDetected_Ftps_Instruction" xml:space="preserve">
     <value>Kontrollige sertifikaadi identiteeti väljaspool ribaühendust, seejärel klõpsake uuesti Salvesta.</value>
   </data>

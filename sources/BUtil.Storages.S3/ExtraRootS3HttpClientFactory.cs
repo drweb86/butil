@@ -2,8 +2,6 @@ using Amazon.Runtime;
 using BUtil.Tls;
 using System.Net;
 using System.Net.Http;
-using System.Net.Security;
-using System.Security.Cryptography.X509Certificates;
 
 namespace BUtil.Storages.S3;
 
@@ -13,6 +11,13 @@ namespace BUtil.Storages.S3;
 /// </summary>
 internal sealed class ExtraRootS3HttpClientFactory : HttpClientFactory
 {
+    private readonly HttpCertificateTrust _trust;
+
+    public ExtraRootS3HttpClientFactory(HttpCertificateTrust trust)
+    {
+        _trust = trust;
+    }
+
     public override HttpClient CreateHttpClient(IClientConfig clientConfig)
     {
         var handler = new SocketsHttpHandler
@@ -33,24 +38,11 @@ internal sealed class ExtraRootS3HttpClientFactory : HttpClientFactory
         if (handler.Proxy != null && clientConfig.ProxyCredentials != null)
             handler.Proxy.Credentials = clientConfig.ProxyCredentials;
 
-        handler.SslOptions.RemoteCertificateValidationCallback = Validate;
+        handler.SslOptions.RemoteCertificateValidationCallback = _trust.ValidateSsl;
 
         var client = new HttpClient(handler);
         if (clientConfig.Timeout.HasValue)
             client.Timeout = clientConfig.Timeout.Value;
         return client;
-    }
-
-    private static bool Validate(
-        object sender,
-        X509Certificate? certificate,
-        X509Chain? chain,
-        SslPolicyErrors errors)
-    {
-        if (ServerCertificateTrust.IsTrustedByOperatingSystem(errors))
-            return true;
-
-        var host = sender is SslStream ssl ? ssl.TargetHostName : null;
-        return ServerCertificateTrust.IsTrustedByExtraRoots(certificate, chain, host);
     }
 }

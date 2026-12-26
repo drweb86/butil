@@ -181,6 +181,7 @@
     <string name="import_example">Sampla:\nSamhlaigh go bhfuil comhad %1$s agat (athraithe ag %2$s).\nLeis an eolaire seo agus stórálfar comhad teaghrán teimpléad mar:\n%3$s</string>
     <string name="trust_sftp_title">Braitheadh ​​faisnéis muiníne freastalaí SFTP le linn na tástála.</string>
     <string name="trust_sftp_instruction">Fíoraigh an t-as-bhanda seo méarloirg, ansin cliceáil ar Sábháil arís chun é a stóráil.</string>
+    <string name="trust_certificate_title">Braitheadh teastas an fhreastalaí le linn tástála.</string>
     <string name="trust_ftps_title">Braitheadh ​​teastas freastalaí FTPS le linn tástála.</string>
     <string name="trust_ftps_instruction">Fíoraigh aitheantas teastas lasmuigh den bhanda, ansin cliceáil Sábháil arís chun é a stóráil.</string>
     <string name="trust_ftps_self_signed">Agus an nasc á thástáil, fuarthas teastas féinsínithe.</string>

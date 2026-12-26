@@ -12,6 +12,7 @@ WebDAV is a widely supported protocol for remote file access. It is the transpor
 | **Base Path** | The URL path to the folder used for backups. See per-server examples below. |
 | **User** | Username / account name. |
 | **Password** | Password or app-specific password. |
+| **Trusted certificate (hex)** | Optional. Filled in when a test sees an untrusted server certificate. Verify the fingerprints, then save. The next connection accepts that exact certificate. |
 
 ---
 
@@ -85,5 +86,5 @@ Use whatever path the server exposes. A quick test: open `https://<host>/<base-p
 
 - **401 Unauthorized** — wrong username or password. Try an app password if the server supports 2FA.
 - **404 Not Found** — the Base Path is wrong. Check that the folder exists and the path matches exactly (case-sensitive on Linux servers).
-- **SSL / certificate errors** — if the server uses a self-signed certificate, the connection will fail. Use a trusted certificate or a reverse proxy with a valid certificate (e.g. Let's Encrypt). Russian and Chinese national roots bundled with BUtil are accepted.
+- **SSL / certificate errors** — if the server uses a self-signed certificate, the first test fills the trusted-certificate field and still fails. Verify the fingerprints out-of-band, save, and test again. Russian and Chinese national roots bundled with BUtil are accepted.
 - **Slow uploads** — WebDAV upload speed is bounded by the server's bandwidth. No parallel uploads are used for correctness.

@@ -2,6 +2,7 @@ package com.siarheikuchuk.butil.core.storage
 
 import android.content.Context
 import com.siarheikuchuk.butil.R
+import com.siarheikuchuk.butil.core.tls.TlsCertificatePin
 import com.siarheikuchuk.butil.core.tls.TlsTrust
 import java.io.ByteArrayOutputStream
 import java.io.InputStream
@@ -12,8 +13,17 @@ import java.util.Base64
 import javax.net.ssl.SSLSocket
 import javax.net.ssl.SSLSocketFactory
 
-internal class WebDavStorage(private val context: Context, settings: WebDavSettings) : Storage {
+internal class WebDavStorage(
+    private val context: Context,
+    private val settings: WebDavSettings,
+    private val autodetect: Boolean = false,
+) : Storage {
     private val resolved = resolve(settings)
+    private val pin = TlsCertificatePin(
+        trustedCertificate = { settings.trustedCertificate },
+        remember = { settings.trustedCertificate = it },
+        autodetect = autodetect,
+    )
     private val origin: String
     private val basePath: String
 
@@ -227,7 +237,7 @@ internal class WebDavStorage(private val context: Context, settings: WebDavSetti
         val socket: Socket = if (!https) {
             raw
         } else {
-            startWebDavTls(raw, target.host, port)
+            startWebDavTls(raw, target.host, port, TlsTrust.sslSocketFactory(pin), pin)
         }
         val path = (target.rawPath?.takeIf { it.isNotEmpty() } ?: "/") +
             (target.rawQuery?.let { "?$it" } ?: "")
@@ -375,13 +385,24 @@ internal fun startWebDavTls(
     host: String,
     port: Int,
     factory: SSLSocketFactory = TlsTrust.sslSocketFactory(),
+    pin: TlsCertificatePin? = null,
 ): SSLSocket {
     val ssl = factory.createSocket(raw, host, port, true) as SSLSocket
-    ssl.sslParameters = ssl.sslParameters.apply {
-        endpointIdentificationAlgorithm = "HTTPS"
+    if (pin == null) {
+        ssl.sslParameters = ssl.sslParameters.apply {
+            endpointIdentificationAlgorithm = "HTTPS"
+        }
     }
     try {
         ssl.startHandshake()
+        if (pin != null) {
+            val cert = ssl.session.peerCertificates.firstOrNull() as? java.security.cert.X509Certificate
+            if (cert == null || !pin.matches(cert)) {
+                if (!ftpsHostnameMatches(host, ssl.session)) {
+                    throw javax.net.ssl.SSLPeerUnverifiedException("Certificate for <$host> doesn't match any of the subject alternative names.")
+                }
+            }
+        }
     } catch (error: Exception) {
         ssl.close()
         throw error

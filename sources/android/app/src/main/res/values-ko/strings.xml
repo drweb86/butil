@@ -179,6 +179,7 @@
     <string name="import_example">예:\n파일 %1$s(수정 날짜 %2$s)이 있다고 가정합니다.\n이 디렉터리와 템플릿 문자열로 파일은 다음과 같이 저장됩니다:\n%3$s</string>
     <string name="trust_sftp_title">테스트 중 SFTP 서버 신뢰 정보가 감지되었습니다.</string>
     <string name="trust_sftp_instruction">대역 외에서 이 지문을 확인한 후 저장을 다시 클릭하여 저장하세요.</string>
+    <string name="trust_certificate_title">테스트 중 서버 인증서가 감지되었습니다.</string>
     <string name="trust_ftps_title">테스트 중 FTPS 서버 인증서가 감지되었습니다.</string>
     <string name="trust_ftps_instruction">대역 외에서 인증서 ID를 확인한 후 저장을 다시 클릭하여 저장하세요.</string>
     <string name="trust_ftps_self_signed">연결을 테스트하는 동안 자체 서명된 인증서를 찾았습니다.</string>

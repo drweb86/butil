@@ -37,6 +37,13 @@ public class AzureBlobStorageSettingsProvider : IStorageSettingsProvider
             Placeholder = "my-pc",
             IsOptional = true,
         },
+        new StorageFieldDescriptor
+        {
+            Key = "certificate",
+            Label = Resources.TrustedCertificate_Field,
+            Type = StorageFieldType.Text,
+            IsOptional = true,
+        },
     ];
 
     public IReadOnlyList<string> SecretSettingsProperties { get; } = ["accountKey"];
@@ -56,6 +63,7 @@ public class AzureBlobStorageSettingsProvider : IStorageSettingsProvider
             AccountKey = fieldValues.GetValueOrDefault("accountKey") ?? string.Empty,
             ContainerName = fieldValues.GetValueOrDefault("container") ?? string.Empty,
             PathPrefix = fieldValues.GetValueOrDefault("pathPrefix") ?? string.Empty,
+            TrustedCertificate = fieldValues.GetValueOrDefault("certificate") ?? string.Empty,
         };
 
     public IReadOnlyDictionary<string, string?> GetFieldValues(IStorageSettingsV2 settings)
@@ -67,6 +75,7 @@ public class AzureBlobStorageSettingsProvider : IStorageSettingsProvider
             ["accountKey"] = s.AccountKey,
             ["container"] = s.ContainerName,
             ["pathPrefix"] = s.PathPrefix,
+            ["certificate"] = s.TrustedCertificate,
         };
     }
 
@@ -75,7 +84,9 @@ public class AzureBlobStorageSettingsProvider : IStorageSettingsProvider
         IReadOnlyDictionary<string, string?> currentValues,
         out IReadOnlyDictionary<string, string?>? updatedValues)
     {
-        updatedValues = null;
-        return null;
+        return DetectedCertificateTrust.TryApply(
+            (testedSettings as AzureBlobStorageSettingsV2)?.TrustedCertificate,
+            currentValues,
+            out updatedValues);
     }
 }

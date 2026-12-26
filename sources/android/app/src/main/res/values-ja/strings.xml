@@ -179,6 +179,7 @@
     <string name="import_example">例:\nファイル %1$s（%2$s に変更された）を想像してください。\nこのディレクトリとテンプレートを使用すると、ファイルは以下のように保存されます:\n%3$s</string>
     <string name="trust_sftp_title">テスト中にSFTPサーバーの信頼情報が検出されました。</string>
     <string name="trust_sftp_instruction">このフィンガープリントを帯域外で確認してから、保存ボタンをもう一度クリックして保存してください。</string>
+    <string name="trust_certificate_title">テスト中にサーバー証明書が検出されました。</string>
     <string name="trust_ftps_title">テスト中にFTPSサーバー証明書が検出されました。</string>
     <string name="trust_ftps_instruction">証明書のIDを帯域外で確認してから、保存ボタンをもう一度クリックして保存してください。</string>
     <string name="trust_ftps_self_signed">接続のテスト中に、自己署名証明書が見つかりました。</string>

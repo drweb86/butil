@@ -125,6 +125,7 @@ object TaskCodec {
                 json.put("BasePath", settings.basePath)
                 json.put("User", settings.user)
                 json.put("Password", settings.password)
+                json.put("TrustedCertificate", settings.trustedCertificate)
             }
             is S3Settings -> {
                 json.put("Provider", settings.provider)
@@ -134,12 +135,14 @@ object TaskCodec {
                 json.put("SecretKey", settings.secretKey)
                 json.put("BucketName", settings.bucketName)
                 json.put("PathPrefix", settings.pathPrefix)
+                json.put("TrustedCertificate", settings.trustedCertificate)
             }
             is AzureBlobSettings -> {
                 json.put("AccountName", settings.accountName)
                 json.put("AccountKey", settings.accountKey)
                 json.put("ContainerName", settings.containerName)
                 json.put("PathPrefix", settings.pathPrefix)
+                json.put("TrustedCertificate", settings.trustedCertificate)
             }
             is SambaSettings -> {
                 json.put("Url", settings.url)
@@ -188,6 +191,7 @@ object TaskCodec {
                 basePath = json.optString("BasePath"),
                 user = json.optString("User"),
                 password = json.optString("Password"),
+                trustedCertificate = json.optString("TrustedCertificate"),
             )
             "S3" -> S3Settings(
                 provider = json.optString("Provider", "Custom").ifBlank { "Custom" },
@@ -197,12 +201,14 @@ object TaskCodec {
                 secretKey = json.optString("SecretKey"),
                 bucketName = json.optString("BucketName"),
                 pathPrefix = json.optString("PathPrefix"),
+                trustedCertificate = json.optString("TrustedCertificate"),
             )
             "AzureBlob" -> AzureBlobSettings(
                 accountName = json.optString("AccountName"),
                 accountKey = json.optString("AccountKey"),
                 containerName = json.optString("ContainerName"),
                 pathPrefix = json.optString("PathPrefix"),
+                trustedCertificate = json.optString("TrustedCertificate"),
             )
             "Samba" -> SambaSettings(
                 url = json.optString("Url"),

@@ -1174,6 +1174,9 @@ bin.
   <data name="TrustDetected_CertificateParseWarning" xml:space="preserve">
     <value>სერტიფიკატის ანალიზის გაფრთხილება: {0}</value>
   </data>
+  <data name="TrustDetected_Certificate_Title" xml:space="preserve">
+    <value>სერვერის სერტიფიკატი აღმოჩენილია ტესტის დროს.</value>
+  </data>
   <data name="TrustDetected_Ftps_Instruction" xml:space="preserve">
     <value>შეამოწმეთ სერტიფიკატის იდენტობა გარე არხით, შემდეგ კვლავ დააჭირეთ შენახვას.</value>
   </data>

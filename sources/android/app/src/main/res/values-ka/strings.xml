@@ -183,6 +183,7 @@
     <string name="import_example">მაგალითი:\nწარმოიდგინეთ, რომ გაქვთ ფაილი %1$s (შეცვლილი %2$s).\nამ დირექტორიით და შაბლონის სტრიქონით ფაილი შეინახება როგორც:\n%3$s</string>
     <string name="trust_sftp_title">SFTP სერვერის ნდობის ინფორმაცია აღმოჩენილია ტესტის დროს.</string>
     <string name="trust_sftp_instruction">შეამოწმეთ ეს თითის ანაბეჭდი გარე არხით, შემდეგ კვლავ დააჭირეთ შენახვას.</string>
+    <string name="trust_certificate_title">სერვერის სერტიფიკატი აღმოჩენილია ტესტის დროს.</string>
     <string name="trust_ftps_title">FTPS სერვერის სერტიფიკატი აღმოჩენილია ტესტის დროს.</string>
     <string name="trust_ftps_instruction">შეამოწმეთ სერტიფიკატის იდენტობა გარე არხით, შემდეგ კვლავ დააჭირეთ შენახვას.</string>
     <string name="trust_ftps_self_signed">კავშირის შემოწმებისას ნაპოვნია თვითხელმოწერილი სერტიფიკატი.</string>

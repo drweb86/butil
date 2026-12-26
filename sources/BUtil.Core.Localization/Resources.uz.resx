@@ -1175,6 +1175,9 @@ Batafsil tavsifni quyidagi havoladan ko'ring.</value>
   <data name="TrustDetected_CertificateParseWarning" xml:space="preserve">
     <value>Sertifikatni tahlil qilish ogohlantirilshi: {0}</value>
   </data>
+  <data name="TrustDetected_Certificate_Title" xml:space="preserve">
+    <value>Test davomida server sertifikati aniqlandi.</value>
+  </data>
   <data name="TrustDetected_Ftps_Instruction" xml:space="preserve">
     <value>Sertifikat identifikatsiyasini tashqi kanal orqali tekshiring, so'ngra Saqlash tugmasini qayta bosing.</value>
   </data>

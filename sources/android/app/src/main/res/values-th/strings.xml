@@ -180,6 +180,7 @@
     <string name="import_example">ตัวอย่าง:\nสมมติว่าคุณมีไฟล์ %1$s (แก้ไขเมื่อ %2$s)\nด้วยไดเรกทอรีและสตริงเทมเพลตนี้ ไฟล์จะถูกจัดเก็บเป็น:\n%3$s</string>
     <string name="trust_sftp_title">ตรวจพบข้อมูลความน่าเชื่อถือของเซิร์ฟเวอร์ SFTP ระหว่างการทดสอบ</string>
     <string name="trust_sftp_instruction">ตรวจสอบลายนิ้วมือนี้นอกช่องทาง จากนั้นคลิกบันทึกอีกครั้งเพื่อจัดเก็บ</string>
+    <string name="trust_certificate_title">ตรวจพบใบรับรองเซิร์ฟเวอร์ระหว่างการทดสอบ</string>
     <string name="trust_ftps_title">ตรวจพบใบรับรองเซิร์ฟเวอร์ FTPS ระหว่างการทดสอบ</string>
     <string name="trust_ftps_instruction">ตรวจสอบตัวตนใบรับรองนอกช่องทาง จากนั้นคลิกบันทึกอีกครั้งเพื่อจัดเก็บ</string>
     <string name="trust_ftps_self_signed">ระหว่างทดสอบการเชื่อมต่อ พบใบรับรองที่ลงนามเอง</string>

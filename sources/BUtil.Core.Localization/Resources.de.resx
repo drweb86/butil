@@ -1174,6 +1174,9 @@ Siehe detaillierte Beschreibung im folgenden Link.</value>
   <data name="TrustDetected_CertificateParseWarning" xml:space="preserve">
     <value>Zertifikat-Parse-Warnung: {0}</value>
   </data>
+  <data name="TrustDetected_Certificate_Title" xml:space="preserve">
+    <value>Server-Zertifikat während des Tests erkannt.</value>
+  </data>
   <data name="TrustDetected_Ftps_Instruction" xml:space="preserve">
     <value>Überprüfen Sie die Zertifikatsidentität außerhalb des Bandes, dann klicken Sie erneut auf Speichern.</value>
   </data>

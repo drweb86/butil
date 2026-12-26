@@ -1173,6 +1173,9 @@ bin。
   <data name="TrustDetected_CertificateParseWarning" xml:space="preserve">
     <value>证书解析警告：{0}</value>
   </data>
+  <data name="TrustDetected_Certificate_Title" xml:space="preserve">
+    <value>测试期间检测到服务器证书。</value>
+  </data>
   <data name="TrustDetected_Ftps_Instruction" xml:space="preserve">
     <value>请通过带外方式验证证书身份，然后再次点击"保存"以存储。</value>
   </data>

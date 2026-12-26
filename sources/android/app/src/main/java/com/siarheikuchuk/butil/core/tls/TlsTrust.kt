@@ -3,6 +3,7 @@ package com.siarheikuchuk.butil.core.tls
 import java.net.HttpURLConnection
 import java.security.KeyStore
 import java.security.cert.X509Certificate
+import javax.net.ssl.HostnameVerifier
 import javax.net.ssl.HttpsURLConnection
 import javax.net.ssl.SSLContext
 import javax.net.ssl.SSLSocketFactory
@@ -23,16 +24,31 @@ internal object TlsTrust {
     fun trustManager(): X509TrustManager? =
         trustManagerWithExtraRoots(ExtraRootCertificates.all()) ?: systemTrustManager()
 
-    fun sslSocketFactory(): SSLSocketFactory {
-        val trust = trustManager() ?: return SSLSocketFactory.getDefault() as SSLSocketFactory
+    fun sslSocketFactory(): SSLSocketFactory = sslSocketFactory(pin = null)
+
+    fun sslSocketFactory(pin: TlsCertificatePin?): SSLSocketFactory {
+        val trust = if (pin == null) {
+            trustManager() ?: return SSLSocketFactory.getDefault() as SSLSocketFactory
+        } else {
+            PinningTrustManager(trustManager(), pin)
+        }
         return SSLContext.getInstance("TLS").apply {
             init(null, arrayOf(trust), null)
         }.socketFactory
     }
 
-    fun apply(connection: HttpURLConnection) {
+    fun apply(connection: HttpURLConnection) = apply(connection, pin = null)
+
+    fun apply(connection: HttpURLConnection, pin: TlsCertificatePin?) {
         val https = connection as? HttpsURLConnection ?: return
-        https.sslSocketFactory = sslSocketFactory()
+        https.sslSocketFactory = sslSocketFactory(pin)
+        if (pin == null) return
+        val defaultVerifier = HttpsURLConnection.getDefaultHostnameVerifier()
+        https.hostnameVerifier = HostnameVerifier { hostname, session ->
+            val cert = session.peerCertificates.firstOrNull() as? X509Certificate
+            if (cert != null && pin.matches(cert)) true
+            else defaultVerifier.verify(hostname, session)
+        }
     }
 
     fun trustManagerWithExtraRoots(extraRoots: List<X509Certificate>): X509TrustManager? {

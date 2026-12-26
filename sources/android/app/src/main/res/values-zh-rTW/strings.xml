@@ -185,6 +185,7 @@
     <string name="import_example">範例：\n假設您有檔案 %1$s（修改於 %2$s）。\n使用此目錄和範本字串，檔案將儲存為：\n%3$s</string>
     <string name="trust_sftp_title">測試期間偵測到 SFTP 伺服器信任資訊。</string>
     <string name="trust_sftp_instruction">請透過頻外方式驗證此指紋，然後再次按一下儲存以進行存放。</string>
+    <string name="trust_certificate_title">測試期間偵測到伺服器憑證。</string>
     <string name="trust_ftps_title">測試期間偵測到 FTPS 伺服器憑證。</string>
     <string name="trust_ftps_instruction">請透過頻外方式驗證憑證身分，然後再次按一下儲存以進行存放。</string>
     <string name="trust_ftps_self_signed">測試連線時發現了自我簽署的憑證。</string>

@@ -1167,6 +1167,9 @@
   <data name="TrustDetected_CertificateParseWarning" xml:space="preserve">
     <value>సర్టిఫికేట్ పార్స్ హెచ్చరిక: {0}</value>
   </data>
+  <data name="TrustDetected_Certificate_Title" xml:space="preserve">
+    <value>పరీక్ష సమయంలో సర్వర్ సర్టిఫికేట్ గుర్తించబడింది.</value>
+  </data>
   <data name="TrustDetected_Ftps_Instruction" xml:space="preserve">
     <value>సర్టిఫికేట్ గుర్తింపును బ్యాండ్ వెలుపల ధృవీకరించండి, తర్వాత దాన్ని నిల్వ చేయడానికి మళ్ళీ సేవ్ క్లిక్ చేయండి.</value>
   </data>

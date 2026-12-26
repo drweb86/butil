@@ -181,6 +181,7 @@
     <string name="import_example">Mînak:\nBifikirin ku pela we %1$s heye (hatiye guhertin di %2$s).\nBi vê peldankê û rêza şablonê pel dê wekî vê were tomarkirin:\n%3$s</string>
     <string name="trust_sftp_title">Di dema ceribandinê de agahdariya pêbaweriya servera SFTP hat dîtin.</string>
     <string name="trust_sftp_instruction">Vê şopa tiliyê ji derveyî bandê verast bikin, paşê dîsa Tomar bike bikirtînin.</string>
+    <string name="trust_certificate_title">Di dema ceribandinê de sertîfîkaya serverê hat dîtin.</string>
     <string name="trust_ftps_title">Di dema ceribandinê de sertîfîkaya servera FTPS hat dîtin.</string>
     <string name="trust_ftps_instruction">Nasnameya sertîfîkayê ji derveyî bandê verast bikin, paşê dîsa Tomar bike bikirtînin.</string>
     <string name="trust_ftps_self_signed">Di dema ceribandina girêdanê de sertîfîkayeke xwe-îmzekirî hat dîtin.</string>

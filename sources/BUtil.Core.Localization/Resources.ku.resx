@@ -1175,6 +1175,9 @@ Ji bo danasîna berfireh lînka jêrîn bibînin.</value>
   <data name="TrustDetected_CertificateParseWarning" xml:space="preserve">
     <value>Hişyariya parskirina sertîfîkayê: {0}</value>
   </data>
+  <data name="TrustDetected_Certificate_Title" xml:space="preserve">
+    <value>Di dema ceribandinê de sertîfîkaya serverê hat dîtin.</value>
+  </data>
   <data name="TrustDetected_Ftps_Instruction" xml:space="preserve">
     <value>Nasnameya sertîfîkayê ji derveyî bandê verast bikin, paşê dîsa Tomar bike bikirtînin.</value>
   </data>

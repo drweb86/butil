@@ -73,6 +73,7 @@
     <string name="import_example">Example:\n    Imagine say you get file %1$s (modified at %2$s).\n    With this directory and template string file go dey stored as:\n    %3$s</string>
     <string name="trust_sftp_title">SFTP server trust information don detect during test.</string>
     <string name="trust_sftp_instruction">Check dis fingerprint outside band, den click Save again to store am.</string>
+    <string name="trust_certificate_title">Server certificate don detect during test.</string>
     <string name="trust_ftps_title">FTPS server certificate don detect during test.</string>
     <string name="trust_ftps_instruction">Check certificate identity outside band, den click Save again to store am.</string>
     <string name="trust_ftps_self_signed">Wen dem test di connection, dem find one certificate wey sign imself.</string>

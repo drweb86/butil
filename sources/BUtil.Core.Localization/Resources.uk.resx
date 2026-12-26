@@ -1175,6 +1175,9 @@ bin.
   <data name="TrustDetected_CertificateParseWarning" xml:space="preserve">
     <value>Попередження про розбір сертифіката: {0}</value>
   </data>
+  <data name="TrustDetected_Certificate_Title" xml:space="preserve">
+    <value>Сертифікат сервера виявлено під час тесту.</value>
+  </data>
   <data name="TrustDetected_Ftps_Instruction" xml:space="preserve">
     <value>Перевірте ідентичність сертифіката поза каналом, потім натисніть «Зберегти» ще раз, щоб зберегти його.</value>
   </data>

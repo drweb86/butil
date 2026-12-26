@@ -174,6 +174,7 @@
     <string name="import_example">Voorbeeld:\nStel dat u het bestand %1$s heeft (gewijzigd op %2$s).\nMet deze map en sjabloonreeks wordt het bestand opgeslagen als:\n%3$s</string>
     <string name="trust_sftp_title">SFTP-server vertrouwensinformatie gedetecteerd tijdens test.</string>
     <string name="trust_sftp_instruction">Verifieer deze vingerafdruk out-of-band en klik vervolgens opnieuw op Opslaan om het op te slaan.</string>
+    <string name="trust_certificate_title">Servercertificaat gedetecteerd tijdens test.</string>
     <string name="trust_ftps_title">FTPS-servercertificaat gedetecteerd tijdens test.</string>
     <string name="trust_ftps_instruction">Verifieer de certificaatidentiteit out-of-band en klik vervolgens opnieuw op Opslaan om het op te slaan.</string>
     <string name="trust_ftps_self_signed">Tijdens het testen van de verbinding is een zelfondertekend certificaat gevonden.</string>

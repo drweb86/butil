@@ -10,6 +10,7 @@ BUtil supports **Azure Blob Storage** using Shared Key authentication (account n
 | **Account Key** | One of the two 512-bit access keys for the storage account. |
 | **Container** | The blob container name. Create it in advance in the Azure portal. |
 | **Path Prefix** | Optional prefix inside the container (e.g. `backups/laptop`). Useful when sharing one container across multiple machines. |
+| **Trusted certificate (hex)** | Optional. Filled in when a test sees an untrusted server certificate. Verify the fingerprints, then save. The next connection accepts that exact certificate. |
 
 ---
 
@@ -40,3 +41,4 @@ Shared Key gives full access to the storage account. For a more restricted setup
 - **ContainerNotFound** — the container name is misspelled or the container does not exist. Create it manually in the portal first.
 - **The specified resource does not exist** — the blob or path does not exist yet; this is expected on the first backup run.
 - **Connection timeout** — verify network connectivity and that no firewall is blocking outbound HTTPS to `*.blob.core.windows.net`.
+- **SSL / certificate errors** — if a test sees an untrusted certificate, it fills the trusted-certificate field and still fails. Verify the fingerprints out-of-band, save, and test again.

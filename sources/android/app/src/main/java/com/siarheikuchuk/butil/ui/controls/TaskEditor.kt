@@ -65,6 +65,7 @@ import com.siarheikuchuk.butil.core.storage.StorageFactory
 import com.siarheikuchuk.butil.core.storage.StorageFieldKind
 import com.siarheikuchuk.butil.core.storage.StorageFieldSpec
 import com.siarheikuchuk.butil.core.storage.StorageSettings
+import com.siarheikuchuk.butil.core.storage.WebDavSettings
 import com.siarheikuchuk.butil.core.tasks.AppTask
 import com.siarheikuchuk.butil.core.tasks.BackupClock
 import com.siarheikuchuk.butil.core.tasks.FtpsServerTask
@@ -621,7 +622,7 @@ private class TaskDraft(store: UploadFolderStore, private val kind: String, exis
     fun test(context: android.content.Context): TaskTestResult {
         val settings = if (kind == "BUtilServer") null else storageDraft().settings()
         if (settings != null) {
-            val beforeCertificate = (settings as? FtpsSettings)?.trustedCertificate.orEmpty()
+            val beforeCertificate = settings.trustedCertificateOrEmpty()
             val beforeFingerprint = (settings as? SftpSettings)?.fingerPrintSha256.orEmpty()
             val error = StorageFactory.test(context, settings)
             val trust = detectedTrustMessage(context, settings, beforeCertificate, beforeFingerprint)
@@ -757,7 +758,7 @@ private class TaskTestResult(
 private data class TrustProbe(val trust: String?, val error: String?)
 
 private fun probeTrust(context: android.content.Context, settings: StorageSettings): TrustProbe {
-    val beforeCertificate = (settings as? FtpsSettings)?.trustedCertificate.orEmpty()
+    val beforeCertificate = settings.trustedCertificateOrEmpty()
     val beforeFingerprint = (settings as? SftpSettings)?.fingerPrintSha256.orEmpty()
     val error = try {
         StorageFactory.open(context, settings, autodetect = true).use { it.test() }
@@ -850,7 +851,9 @@ fun RestorePage(onClose: () -> Unit, modifier: Modifier = Modifier, taskName: St
                 message = null
                 scope.launch {
                     val settings = draft.settings()
-                    if (settings is FtpsSettings || settings is SftpSettings) {
+                    if (settings is FtpsSettings || settings is SftpSettings ||
+                        settings is WebDavSettings || settings is S3Settings || settings is AzureBlobSettings
+                    ) {
                         val probe = withContext(Dispatchers.IO) { probeTrust(context, settings) }
                         if (probe.trust != null) {
                             draft.applyDetected(settings)

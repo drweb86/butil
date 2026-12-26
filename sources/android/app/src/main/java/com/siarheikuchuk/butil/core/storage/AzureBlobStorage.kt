@@ -1,12 +1,21 @@
 package com.siarheikuchuk.butil.core.storage
 
+import com.siarheikuchuk.butil.core.tls.TlsCertificatePin
 import java.io.InputStream
 import java.time.Instant
 import java.time.ZoneOffset
 import java.time.format.DateTimeFormatter
 import java.util.Base64
 
-internal class AzureBlobStorage(private val settings: AzureBlobSettings) : Storage {
+internal class AzureBlobStorage(
+    private val settings: AzureBlobSettings,
+    autodetect: Boolean = false,
+) : Storage {
+    private val pin = TlsCertificatePin(
+        trustedCertificate = { settings.trustedCertificate },
+        remember = { settings.trustedCertificate = it },
+        autodetect = autodetect,
+    )
     init {
         if (settings.accountName.isBlank()) throw IllegalArgumentException("Account name is not specified.")
         if (!ACCOUNT_NAME.matches(settings.accountName)) throw IllegalArgumentException("Account name is invalid.")
@@ -103,12 +112,12 @@ internal class AzureBlobStorage(private val settings: AzureBlobSettings) : Stora
 
     private fun callBody(method: String, blob: String, query: Map<String, String>): HttpResult {
         val signed = signedCall(method, blob, query, null, null, emptyMap())
-        return HttpStreams.openBody(method, signed.url, signed.headers)
+        return HttpStreams.openBody(method, signed.url, signed.headers, pin = pin)
     }
 
     private fun openDownload(method: String, blob: String): InputStream {
         val signed = signedCall(method, blob, emptyMap(), null, null, emptyMap())
-        return HttpStreams.openDownload(method, signed.url, signed.headers)
+        return HttpStreams.openDownload(method, signed.url, signed.headers, pin)
     }
 
     override fun deleteFolder(relativeFolderName: String) {
@@ -223,7 +232,7 @@ internal class AzureBlobStorage(private val settings: AzureBlobSettings) : Stora
         extra: Map<String, String> = emptyMap(),
     ): HttpResult {
         val signed = signedCall(method, blob, query, contentType, length, extra)
-        return HttpStreams.open(method, signed.url, signed.headers, streamBody = open, streamLength = length ?: -1)
+        return HttpStreams.open(method, signed.url, signed.headers, streamBody = open, streamLength = length ?: -1, pin = pin)
     }
 
     private fun unescape(value: String): String {

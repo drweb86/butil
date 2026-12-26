@@ -11,6 +11,6 @@ public static class AzureBlobStoragePlugin
             "Azure Blob",
             new AzureBlobStorageSettingsProvider(),
             typeof(AzureBlobStorageSettingsV2),
-            (log, s, _) => new AzureBlobStorage(log, (AzureBlobStorageSettingsV2)s));
+            (log, s, autodetect) => new AzureBlobStorage(log, (AzureBlobStorageSettingsV2)s, autodetect));
     }
 }

@@ -181,6 +181,7 @@
     <string name="import_example">উদাহরণ: \n  আপনার কাছে %1$s (যা %2$s এ পরিবর্তিত হয়েছে) ফাইল আছে।\n  এই ডিরেক্টরি এবং টেমপ্লেট স্ট্রিং দিয়ে ফাইলটি হিসাবে সংরক্ষিত হবে:\n  %3$s</string>
     <string name="trust_sftp_title">পরীক্ষার সময় SFTP সার্ভারের বিশ্বাসের তথ্য পাওয়া গেছে।</string>
     <string name="trust_sftp_instruction">এই ফিঙ্গারপ্রিন্টটি আউট-অফ-ব্যান্ডে যাচাই করুন, তারপর সংরক্ষণ করতে আবার Save ক্লিক করুন।</string>
+    <string name="trust_certificate_title">পরীক্ষার সময় সার্ভারের সার্টিফিকেট পাওয়া গেছে।</string>
     <string name="trust_ftps_title">পরীক্ষার সময় FTPS সার্ভারের সার্টিফিকেট পাওয়া গেছে।</string>
     <string name="trust_ftps_instruction">সার্টিফিকেটের পরিচয় আউট-অফ-ব্যান্ডে যাচাই করুন, তারপর সংরক্ষণ করতে আবার Save ক্লিক করুন।</string>
     <string name="trust_ftps_self_signed">সংযোগ পরীক্ষা করার সময় একটি স্ব-স্বাক্ষরিত সার্টিফিকেট পাওয়া গেছে।</string>

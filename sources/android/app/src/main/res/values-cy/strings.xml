@@ -181,6 +181,7 @@
     <string name="import_example">Enghraifft:\nDychmygwch fod gennych ffeil %1$s (addaswyd yn %2$s).\nGyda\'r cyfeiriadur hwn a bydd ffeil llinyn templed yn cael ei storio fel:\n%3$s</string>
     <string name="trust_sftp_title">Gwybodaeth ymddiriedolaeth gweinydd SFTP wedi\'i chanfod yn ystod y prawf.</string>
     <string name="trust_sftp_instruction">Dilyswch yr olion bysedd hwn y tu allan i\'r band, yna cliciwch Cadw eto i\'w storio.</string>
+    <string name="trust_certificate_title">Tystysgrif y gweinydd wedi\'i chanfod yn ystod y prawf.</string>
     <string name="trust_ftps_title">Tystysgrif gweinydd FTPS wedi\'i chanfod yn ystod y prawf.</string>
     <string name="trust_ftps_instruction">Gwiriwch hunaniaeth tystysgrif y tu allan i\'r band, yna cliciwch Cadw eto i\'w storio.</string>
     <string name="trust_ftps_self_signed">Wrth brofi\'r cysylltiad, cafwyd hyd i dystysgrif hunan-lofnodedig.</string>

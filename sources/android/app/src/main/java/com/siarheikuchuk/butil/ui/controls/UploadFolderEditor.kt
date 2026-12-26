@@ -47,7 +47,6 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import com.siarheikuchuk.butil.R
 import com.siarheikuchuk.butil.core.storage.FolderSettings
-import com.siarheikuchuk.butil.core.storage.FtpsSettings
 import com.siarheikuchuk.butil.core.storage.SftpSettings
 import com.siarheikuchuk.butil.core.storage.RemotePaths
 import com.siarheikuchuk.butil.core.storage.StorageCatalog
@@ -522,7 +521,7 @@ private class UploadFolderForm(store: UploadFolderStore, existingName: String?) 
 
     fun testAndDescribe(context: android.content.Context): TestOutcome {
         val settings = currentSettings()
-        val beforeCertificate = (settings as? FtpsSettings)?.trustedCertificate.orEmpty()
+        val beforeCertificate = settings.trustedCertificateOrEmpty()
         val beforeFingerprint = (settings as? SftpSettings)?.fingerPrintSha256.orEmpty()
         val storageError = StorageFactory.test(context, settings)
         val trust = detectedTrustMessage(context, settings, beforeCertificate, beforeFingerprint)

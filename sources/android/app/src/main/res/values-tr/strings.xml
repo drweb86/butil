@@ -179,6 +179,7 @@
     <string name="import_example">Örnek:\n%1$s dosyanız olduğunu varsayın (tarihi %2$s).\nBu dizin ve şablon dizesi ile dosya şu şekilde saklanacaktır:\n%3$s</string>
     <string name="trust_sftp_title">Test sırasında SFTP sunucusu güven bilgisi algılandı.</string>
     <string name="trust_sftp_instruction">Bu parmak izini bant dışı doğrulayın, ardından kaydetmek için Kaydet\'e tekrar tıklayın.</string>
+    <string name="trust_certificate_title">Test sırasında sunucu sertifikası algılandı.</string>
     <string name="trust_ftps_title">Test sırasında FTPS sunucusu sertifikası algılandı.</string>
     <string name="trust_ftps_instruction">Sertifika kimliğini bant dışı doğrulayın, ardından kaydetmek için Kaydet\'e tekrar tıklayın.</string>
     <string name="trust_ftps_self_signed">Bağlantı denenirken kendinden imzalı bir sertifika bulundu.</string>

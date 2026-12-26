@@ -180,6 +180,7 @@
     <string name="import_example">Príklad:\nPredstavte si, že máte súbor %1$s (upravený %2$s).\nS týmto adresárom a šablónou reťazca bude súbor uložený ako:\n%3$s</string>
     <string name="trust_sftp_title">Informácie o dôvere SFTP servera zistené počas testu.</string>
     <string name="trust_sftp_instruction">Overte tento odtlačok mimo pásma, potom znovu kliknite na Uložiť pre jeho uloženie.</string>
+    <string name="trust_certificate_title">Certifikát servera zistený počas testu.</string>
     <string name="trust_ftps_title">Certifikát FTPS servera zistený počas testu.</string>
     <string name="trust_ftps_instruction">Overte identitu certifikátu mimo pásma, potom znovu kliknite na Uložiť pre jeho uloženie.</string>
     <string name="trust_ftps_self_signed">Pri testovaní pripojenia bol nájdený certifikát podpísaný sám sebou.</string>

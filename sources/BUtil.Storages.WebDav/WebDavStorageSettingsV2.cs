@@ -12,6 +12,7 @@ public class WebDavStorageSettingsV2 : IStorageSettingsV2
     public string BasePath { get; set; } = string.Empty;
     public string User { get; set; } = string.Empty;
     public string Password { get; set; } = string.Empty;
+    public string TrustedCertificate { get; set; } = string.Empty;
     public string? MountPowershellScript { get; set; }
     public string? UnmountPowershellScript { get; set; }
 }

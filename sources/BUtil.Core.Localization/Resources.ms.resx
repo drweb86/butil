@@ -1174,6 +1174,9 @@ Lihat penerangan terperinci di pautan berikut.</value>
   <data name="TrustDetected_CertificateParseWarning" xml:space="preserve">
     <value>Amaran penghuraian sijil: {0}</value>
   </data>
+  <data name="TrustDetected_Certificate_Title" xml:space="preserve">
+    <value>Sijil pelayan dikesan semasa ujian.</value>
+  </data>
   <data name="TrustDetected_Ftps_Instruction" xml:space="preserve">
     <value>Sahkan identiti sijil di luar jalur, kemudian klik Simpan semula untuk menyimpannya.</value>
   </data>

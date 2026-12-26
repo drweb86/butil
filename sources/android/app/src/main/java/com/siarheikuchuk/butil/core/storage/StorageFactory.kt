@@ -12,9 +12,9 @@ object StorageFactory {
             is FolderSettings -> LocalFolder.storage(context, settings)
             is FtpsSettings -> FtpsStorage(context, settings, autodetect)
             is SftpSettings -> openSftp(context, settings, autodetect)
-            is WebDavSettings -> WebDavStorage(context, settings)
-            is S3Settings -> S3Storage(settings)
-            is AzureBlobSettings -> AzureBlobStorage(settings)
+            is WebDavSettings -> WebDavStorage(context, settings, autodetect)
+            is S3Settings -> S3Storage(settings, autodetect)
+            is AzureBlobSettings -> AzureBlobStorage(settings, autodetect)
             is SambaSettings -> SambaStorage(context, settings)
             is NfsSettings -> NfsStorage(settings)
         }

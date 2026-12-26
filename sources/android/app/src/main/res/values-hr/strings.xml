@@ -181,6 +181,7 @@
     <string name="import_example">Primjer:\nZamislite da imate datoteku %1$s (izmijenjenu %2$s).\nS ovim direktorijem i predloškom niza datoteka će biti spremljena kao:\n%3$s</string>
     <string name="trust_sftp_title">Informacije o pouzdanosti SFTP poslužitelja otkrivene tijekom testiranja.</string>
     <string name="trust_sftp_instruction">Provjerite ovaj otisak izvan pojasa, zatim ponovno kliknite Spremi da biste ga pohranili.</string>
+    <string name="trust_certificate_title">Certifikat poslužitelja otkriven tijekom testiranja.</string>
     <string name="trust_ftps_title">Certifikat FTPS poslužitelja otkriven tijekom testiranja.</string>
     <string name="trust_ftps_instruction">Provjerite identitet certifikata izvan pojasa, zatim ponovno kliknite Spremi da biste ga pohranili.</string>
     <string name="trust_ftps_self_signed">Tijekom provjere veze pronađen je samopotpisani certifikat.</string>

@@ -16,6 +16,7 @@ public class S3StorageSettingsV2 : IStorageSettingsV2
     public string SecretKey { get; set; } = string.Empty;
     public string BucketName { get; set; } = string.Empty;
     public string PathPrefix { get; set; } = string.Empty;
+    public string TrustedCertificate { get; set; } = string.Empty;
     public string? MountPowershellScript { get; set; }
     public string? UnmountPowershellScript { get; set; }
 }

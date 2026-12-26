@@ -172,6 +172,7 @@
     <string name="import_example">Contoh:\n    Bayangkan Anda memiliki file %1$s (dimodifikasi pada %2$s).\n    Dengan direktori ini dan string template, file akan disimpan sebagai:\n    %3$s</string>
     <string name="trust_sftp_title">Informasi kepercayaan server SFTP terdeteksi saat pengujian.</string>
     <string name="trust_sftp_instruction">Verifikasi sidik jari ini di luar jalur, lalu klik Simpan lagi untuk menyimpannya.</string>
+    <string name="trust_certificate_title">Sertifikat server terdeteksi saat pengujian.</string>
     <string name="trust_ftps_title">Sertifikat server FTPS terdeteksi saat pengujian.</string>
     <string name="trust_ftps_instruction">Verifikasi identitas sertifikat di luar jalur, lalu klik Simpan lagi untuk menyimpannya.</string>
     <string name="trust_ftps_self_signed">Saat menguji koneksi, ditemukan sertifikat yang ditandatangani sendiri.</string>

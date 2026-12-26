@@ -180,6 +180,7 @@
     <string name="import_example">Пример:\nПредставьте, у вас есть файл %1$s (модифицированный в %2$s).\nУчитывая каталог и шаблон, файл будет сохранен в:\n%3$s</string>
     <string name="trust_sftp_title">Информация о доверии к SFTP-серверу обнаружена во время теста.</string>
     <string name="trust_sftp_instruction">Проверьте этот отпечаток вне канала, затем нажмите «Сохранить» ещё раз.</string>
+    <string name="trust_certificate_title">Сертификат сервера обнаружен во время теста.</string>
     <string name="trust_ftps_title">Сертификат FTPS-сервера обнаружен во время теста.</string>
     <string name="trust_ftps_instruction">Проверьте подлинность сертификата вне канала, затем нажмите «Сохранить» ещё раз.</string>
     <string name="trust_ftps_self_signed">При проверке подключения обнаружен самоподписанный сертификат.</string>

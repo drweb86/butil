@@ -175,6 +175,7 @@
     <string name="import_example">Eksempel:\nForestil dig, at du har filen %1$s (ændret den %2$s).\nMed denne mappe og skabelonstreng vil filen blive gemt som:\n%3$s</string>
     <string name="trust_sftp_title">SFTP-server tillidsinformation fundet under test.</string>
     <string name="trust_sftp_instruction">Verificer dette fingeraftryk out-of-band, og klik derefter på Gem igen for at gemme det.</string>
+    <string name="trust_certificate_title">Servercertifikat fundet under test.</string>
     <string name="trust_ftps_title">FTPS-servercertifikat fundet under test.</string>
     <string name="trust_ftps_instruction">Verificer certifikatidentiteten out-of-band, og klik derefter på Gem igen for at gemme det.</string>
     <string name="trust_ftps_self_signed">Under test af forbindelsen blev der fundet et selvsigneret certifikat.</string>

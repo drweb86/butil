@@ -1171,6 +1171,9 @@ Xem mô tả chi tiết trong liên kết sau.</value>
   <data name="TrustDetected_CertificateParseWarning" xml:space="preserve">
     <value>Cảnh báo phân tích chứng chỉ: {0}</value>
   </data>
+  <data name="TrustDetected_Certificate_Title" xml:space="preserve">
+    <value>Chứng chỉ máy chủ được phát hiện trong quá trình kiểm tra.</value>
+  </data>
   <data name="TrustDetected_Ftps_Instruction" xml:space="preserve">
     <value>Xác minh danh tính chứng chỉ ngoài kênh, sau đó nhấp Lưu lại để lưu trữ nó.</value>
   </data>

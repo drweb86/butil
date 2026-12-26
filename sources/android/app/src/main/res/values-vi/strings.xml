@@ -178,6 +178,7 @@
     <string name="import_example">Ví dụ:\nGiả sử bạn có tệp %1$s (đã sửa đổi lúc %2$s).\nVới thư mục và chuỗi mẫu này, tệp sẽ được lưu trữ là:\n%3$s</string>
     <string name="trust_sftp_title">Thông tin tin cậy máy chủ SFTP được phát hiện trong quá trình kiểm tra.</string>
     <string name="trust_sftp_instruction">Xác minh dấu vân tay này ngoài kênh, sau đó nhấp Lưu lại để lưu trữ nó.</string>
+    <string name="trust_certificate_title">Chứng chỉ máy chủ được phát hiện trong quá trình kiểm tra.</string>
     <string name="trust_ftps_title">Chứng chỉ máy chủ FTPS được phát hiện trong quá trình kiểm tra.</string>
     <string name="trust_ftps_instruction">Xác minh danh tính chứng chỉ ngoài kênh, sau đó nhấp Lưu lại để lưu trữ nó.</string>
     <string name="trust_ftps_self_signed">Khi thử kết nối, đã tìm thấy chứng chỉ tự ký.</string>

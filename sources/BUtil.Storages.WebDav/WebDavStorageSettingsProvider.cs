@@ -147,6 +147,13 @@ public class WebDavStorageSettingsProvider : IStorageSettingsProvider
             Label = Resources.Storage_Field_PasswordOrToken,
             Type = StorageFieldType.Password,
         },
+        new StorageFieldDescriptor
+        {
+            Key = "certificate",
+            Label = Resources.TrustedCertificate_Field,
+            Type = StorageFieldType.Text,
+            IsOptional = true,
+        },
     ];
 
     public IReadOnlyList<string> SecretSettingsProperties { get; } = ["password"];
@@ -189,6 +196,7 @@ public class WebDavStorageSettingsProvider : IStorageSettingsProvider
             BasePath = basePath,
             User = fieldValues.GetValueOrDefault("user") ?? string.Empty,
             Password = fieldValues.GetValueOrDefault("password") ?? string.Empty,
+            TrustedCertificate = fieldValues.GetValueOrDefault("certificate") ?? string.Empty,
         };
     }
 
@@ -203,6 +211,7 @@ public class WebDavStorageSettingsProvider : IStorageSettingsProvider
             ["basePath"] = s.BasePath,
             ["user"] = s.User,
             ["password"] = s.Password,
+            ["certificate"] = s.TrustedCertificate,
         };
     }
 
@@ -211,7 +220,9 @@ public class WebDavStorageSettingsProvider : IStorageSettingsProvider
         IReadOnlyDictionary<string, string?> currentValues,
         out IReadOnlyDictionary<string, string?>? updatedValues)
     {
-        updatedValues = null;
-        return null;
+        return DetectedCertificateTrust.TryApply(
+            (testedSettings as WebDavStorageSettingsV2)?.TrustedCertificate,
+            currentValues,
+            out updatedValues);
     }
 }

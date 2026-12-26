@@ -183,6 +183,7 @@
     <string name="import_example">Pavyzdys:\nĮsivaizduokite, kad turite failą %1$s (pakeistą %2$s).\nSu šiuo katalogu ir šablono eilute failas bus išsaugotas kaip:\n%3$s</string>
     <string name="trust_sftp_title">SFTP serverio pasitikėjimo informacija aptikta testavimo metu.</string>
     <string name="trust_sftp_instruction">Patikrinkite šį pirštų atspaudą nepriklausomu kanalu, tada dar kartą paspauskite Išsaugoti.</string>
+    <string name="trust_certificate_title">Serverio sertifikatas aptiktas testavimo metu.</string>
     <string name="trust_ftps_title">FTPS serverio sertifikatas aptiktas testavimo metu.</string>
     <string name="trust_ftps_instruction">Patikrinkite sertifikato tapatybę nepriklausomu kanalu, tada dar kartą paspauskite Išsaugoti.</string>
     <string name="trust_ftps_self_signed">Tikrinant ryšį rastas savarankiškai pasirašytas sertifikatas.</string>

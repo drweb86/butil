@@ -5,6 +5,7 @@ using BUtil.Core.FileSystem;
 using BUtil.Core.Misc;
 using BUtil.Interop.Logs;
 using BUtil.Core.Storages;
+using BUtil.Tls;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -17,8 +18,9 @@ namespace BUtil.Storages.S3;
 class S3Storage : StorageBase<S3StorageSettingsV2>
 {
     private readonly AmazonS3Client _client;
+    private readonly HttpCertificateTrust _trust;
 
-    internal S3Storage(ILog log, S3StorageSettingsV2 settings)
+    internal S3Storage(ILog log, S3StorageSettingsV2 settings, bool autodetectConnectionSettings = false)
         : base(log, settings)
     {
         if (string.IsNullOrWhiteSpace(Settings.AccessKey))
@@ -32,6 +34,10 @@ class S3Storage : StorageBase<S3StorageSettingsV2>
         if (!string.IsNullOrWhiteSpace(Settings.PathPrefix))
             RemotePaths.NormalizeRelative(Settings.PathPrefix);
 
+        _trust = new HttpCertificateTrust(
+            Settings.TrustedCertificate,
+            autodetectConnectionSettings,
+            message => Log.WriteLine(LoggingEvent.Error, message));
         _client = CreateClient();
     }
 
@@ -43,7 +49,7 @@ class S3Storage : StorageBase<S3StorageSettingsV2>
             var config = new AmazonS3Config
             {
                 RegionEndpoint = RegionEndpoint.GetBySystemName(region),
-                HttpClientFactory = new ExtraRootS3HttpClientFactory(),
+                HttpClientFactory = new ExtraRootS3HttpClientFactory(_trust),
             };
             return new AmazonS3Client(Settings.AccessKey, Settings.SecretKey, config);
         }
@@ -56,7 +62,7 @@ class S3Storage : StorageBase<S3StorageSettingsV2>
             {
                 ServiceURL = Settings.ServiceUrl,
                 ForcePathStyle = forcePathStyle,
-                HttpClientFactory = new ExtraRootS3HttpClientFactory(),
+                HttpClientFactory = new ExtraRootS3HttpClientFactory(_trust),
             };
             if (!string.IsNullOrWhiteSpace(Settings.Region))
                 config.AuthenticationRegion = Settings.Region;
@@ -103,6 +109,10 @@ class S3Storage : StorageBase<S3StorageSettingsV2>
         catch (Exception e)
         {
             return ExceptionHelper.ToLogString(e);
+        }
+        finally
+        {
+            _trust.ApplyDetected(hex => Settings.TrustedCertificate = hex);
         }
     }
 

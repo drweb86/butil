@@ -7,6 +7,7 @@ import org.bouncycastle.asn1.x509.GeneralNames
 import org.bouncycastle.cert.jcajce.JcaX509CertificateConverter
 import org.bouncycastle.cert.jcajce.JcaX509v3CertificateBuilder
 import org.bouncycastle.operator.jcajce.JcaContentSignerBuilder
+import com.siarheikuchuk.butil.core.tls.TlsCertificatePin
 import org.junit.Assert.assertThrows
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -29,7 +30,7 @@ import javax.net.ssl.X509TrustManager
 class WebDavTlsTest {
     @Test
     fun handshake_AcceptsCertificateForConfiguredHost() {
-        withTlsServer("webdav.example.com") { port, factory ->
+        withTlsServer("webdav.example.com") { port, factory, _ ->
             Socket().use { raw ->
                 raw.connect(java.net.InetSocketAddress(InetAddress.getByName("127.0.0.1"), port), 5_000)
                 startWebDavTls(raw, "webdav.example.com", port, factory).use { ssl ->
@@ -40,8 +41,22 @@ class WebDavTlsTest {
     }
 
     @Test
+    fun handshake_AcceptsPinnedCertificateForDifferentHost() {
+        withTlsServer("other.example.com") { port, factory, certificate ->
+            Socket().use { raw ->
+                raw.connect(java.net.InetSocketAddress(InetAddress.getByName("127.0.0.1"), port), 5_000)
+                val pinHex = certificate.encoded.joinToString("") { "%02X".format(it) }
+                val pin = TlsCertificatePin({ pinHex }, { }, autodetect = false)
+                startWebDavTls(raw, "webdav.example.com", port, factory, pin).use { ssl ->
+                    assertTrue(ssl.isConnected)
+                }
+            }
+        }
+    }
+
+    @Test
     fun handshake_RejectsCertificateForDifferentHost() {
-        withTlsServer("other.example.com") { port, factory ->
+        withTlsServer("other.example.com") { port, factory, _ ->
             Socket().use { raw ->
                 raw.connect(java.net.InetSocketAddress(InetAddress.getByName("127.0.0.1"), port), 5_000)
                 assertThrows(SSLHandshakeException::class.java) {
@@ -51,7 +66,7 @@ class WebDavTlsTest {
         }
     }
 
-    private fun withTlsServer(dnsName: String, block: (Int, SSLSocketFactory) -> Unit) {
+    private fun withTlsServer(dnsName: String, block: (Int, SSLSocketFactory, X509Certificate) -> Unit) {
         val issued = certificate(dnsName)
         val serverContext = sslContext(issued, trust = null)
         val clientContext = sslContext(issued, trust = issued.certificate)
@@ -66,7 +81,7 @@ class WebDavTlsTest {
         }
         thread.start()
         try {
-            block(server.localPort, clientContext.socketFactory)
+            block(server.localPort, clientContext.socketFactory, issued.certificate)
         } finally {
             server.close()
             thread.join(5_000)

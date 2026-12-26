@@ -1171,6 +1171,9 @@ Aşağıdaki bağlantıda detaylı açıklama bulun.</value>
   <data name="TrustDetected_CertificateParseWarning" xml:space="preserve">
     <value>Sertifika ayrıştırma uyarısı: {0}</value>
   </data>
+  <data name="TrustDetected_Certificate_Title" xml:space="preserve">
+    <value>Test sırasında sunucu sertifikası algılandı.</value>
+  </data>
   <data name="TrustDetected_Ftps_Instruction" xml:space="preserve">
     <value>Sertifika kimliğini bant dışı doğrulayın, ardından kaydetmek için Kaydet'e tekrar tıklayın.</value>
   </data>

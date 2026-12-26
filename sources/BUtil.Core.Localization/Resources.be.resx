@@ -1174,6 +1174,9 @@ bin.
   <data name="TrustDetected_CertificateParseWarning" xml:space="preserve">
     <value>Папярэджанне разбору сертыфіката: {0}</value>
   </data>
+  <data name="TrustDetected_Certificate_Title" xml:space="preserve">
+    <value>Сертыфікат сервера выяўлены падчас тэсту.</value>
+  </data>
   <data name="TrustDetected_Ftps_Instruction" xml:space="preserve">
     <value>Праверце ідэнтычнасць сертыфіката па іншым канале, потым зноў націсніце Захаваць.</value>
   </data>

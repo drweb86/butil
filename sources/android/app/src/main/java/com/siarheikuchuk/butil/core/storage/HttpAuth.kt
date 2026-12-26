@@ -1,5 +1,6 @@
 package com.siarheikuchuk.butil.core.storage
 
+import com.siarheikuchuk.butil.core.tls.TlsCertificatePin
 import com.siarheikuchuk.butil.core.tls.TlsTrust
 import java.io.ByteArrayOutputStream
 import java.io.InputStream
@@ -34,8 +35,9 @@ internal object HttpStreams {
         body: ByteArray? = null,
         streamBody: (() -> InputStream)? = null,
         streamLength: Long = -1,
+        pin: TlsCertificatePin? = null,
     ): HttpResult {
-        val connection = openConnection(url, method, headers)
+        val connection = openConnection(url, method, headers, pin)
         if (body != null) {
             connection.doOutput = true
             connection.outputStream.use { it.write(body) }
@@ -58,8 +60,9 @@ internal object HttpStreams {
         url: String,
         headers: Map<String, String>,
         limit: Int = 8 * 1024 * 1024,
+        pin: TlsCertificatePin? = null,
     ): HttpResult {
-        val connection = openConnection(url, method, headers)
+        val connection = openConnection(url, method, headers, pin)
         val code = connection.responseCode
         val location = connection.getHeaderField("Location")
         val stream = if (code in 200..299) connection.inputStream else connection.errorStream
@@ -68,8 +71,8 @@ internal object HttpStreams {
         return HttpResult(code, payload, location)
     }
 
-    fun openDownload(method: String, url: String, headers: Map<String, String>): InputStream {
-        val connection = openConnection(url, method, headers)
+    fun openDownload(method: String, url: String, headers: Map<String, String>, pin: TlsCertificatePin? = null): InputStream {
+        val connection = openConnection(url, method, headers, pin)
         val code = connection.responseCode
         if (code !in 200..299) {
             val error = connection.errorStream?.use { it.readBytesLimited(4096) }?.toString(Charsets.UTF_8).orEmpty()
@@ -90,7 +93,12 @@ internal object HttpStreams {
         }
     }
 
-    private fun openConnection(url: String, method: String, headers: Map<String, String>): HttpURLConnection {
+    private fun openConnection(
+        url: String,
+        method: String,
+        headers: Map<String, String>,
+        pin: TlsCertificatePin? = null,
+    ): HttpURLConnection {
         val connection = (URL(url).openConnection() as HttpURLConnection).apply {
             requestMethod = method
             instanceFollowRedirects = false
@@ -99,7 +107,7 @@ internal object HttpStreams {
             doInput = true
             headers.forEach { (name, value) -> setRequestProperty(name, value) }
         }
-        TlsTrust.apply(connection)
+        TlsTrust.apply(connection, pin)
         return connection
     }
 

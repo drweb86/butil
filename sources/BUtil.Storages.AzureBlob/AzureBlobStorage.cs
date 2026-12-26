@@ -18,8 +18,9 @@ namespace BUtil.Storages.AzureBlob;
 class AzureBlobStorage : StorageBase<AzureBlobStorageSettingsV2>
 {
     private readonly BlobContainerClient _container;
+    private readonly HttpCertificateTrust _trust;
 
-    internal AzureBlobStorage(ILog log, AzureBlobStorageSettingsV2 settings)
+    internal AzureBlobStorage(ILog log, AzureBlobStorageSettingsV2 settings, bool autodetectConnectionSettings = false)
         : base(log, settings)
     {
         if (string.IsNullOrWhiteSpace(Settings.AccountName))
@@ -35,11 +36,15 @@ class AzureBlobStorage : StorageBase<AzureBlobStorageSettingsV2>
         if (!string.IsNullOrWhiteSpace(Settings.PathPrefix))
             RemotePaths.NormalizeRelative(Settings.PathPrefix);
 
+        _trust = new HttpCertificateTrust(
+            Settings.TrustedCertificate,
+            autodetectConnectionSettings,
+            message => Log.WriteLine(LoggingEvent.Error, message));
         var credential = new StorageSharedKeyCredential(Settings.AccountName, Settings.AccountKey);
         var serviceUri = new Uri($"https://{Settings.AccountName}.blob.core.windows.net");
         _container = new BlobServiceClient(serviceUri, credential, new BlobClientOptions
         {
-            Transport = new HttpClientTransport(ExtraRootHttp.CreateHandler()),
+            Transport = new HttpClientTransport(ExtraRootHttp.CreateHandler(_trust)),
         }).GetBlobContainerClient(Settings.ContainerName);
     }
 
@@ -78,6 +83,10 @@ class AzureBlobStorage : StorageBase<AzureBlobStorageSettingsV2>
         catch (Exception e)
         {
             return ExceptionHelper.ToLogString(e);
+        }
+        finally
+        {
+            _trust.ApplyDetected(hex => Settings.TrustedCertificate = hex);
         }
     }
 

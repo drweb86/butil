@@ -172,6 +172,7 @@
     <string name="import_example">Exempel:\nTänk dig att du har filen %1$s (ändrad %2$s).\nMed denna katalog och mallsträng sparas filen som:\n%3$s</string>
     <string name="trust_sftp_title">SFTP-server förtroendeinformation upptäcktes under test.</string>
     <string name="trust_sftp_instruction">Verifiera detta fingeravtryck out-of-band och klicka sedan på Spara igen för att lagra det.</string>
+    <string name="trust_certificate_title">Servercertifikat upptäcktes under test.</string>
     <string name="trust_ftps_title">FTPS-servercertifikat upptäcktes under test.</string>
     <string name="trust_ftps_instruction">Verifiera certifikatidentiteten out-of-band och klicka sedan på Spara igen för att lagra det.</string>
     <string name="trust_ftps_self_signed">Vid test av anslutningen hittades ett självsignerat certifikat.</string>

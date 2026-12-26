@@ -1158,6 +1158,9 @@ bin.
   <data name="TrustDetected_CertificateParseWarning" xml:space="preserve">
     <value>証明書解析警告: {0}</value>
   </data>
+  <data name="TrustDetected_Certificate_Title" xml:space="preserve">
+    <value>テスト中にサーバー証明書が検出されました。</value>
+  </data>
   <data name="TrustDetected_Ftps_Instruction" xml:space="preserve">
     <value>証明書のIDを帯域外で確認してから、保存ボタンをもう一度クリックして保存してください。</value>
   </data>

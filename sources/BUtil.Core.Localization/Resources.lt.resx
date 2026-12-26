@@ -1174,6 +1174,9 @@ bin.
   <data name="TrustDetected_CertificateParseWarning" xml:space="preserve">
     <value>Sertifikato analizės įspėjimas: {0}</value>
   </data>
+  <data name="TrustDetected_Certificate_Title" xml:space="preserve">
+    <value>Serverio sertifikatas aptiktas testavimo metu.</value>
+  </data>
   <data name="TrustDetected_Ftps_Instruction" xml:space="preserve">
     <value>Patikrinkite sertifikato tapatybę nepriklausomu kanalu, tada dar kartą paspauskite Išsaugoti.</value>
   </data>

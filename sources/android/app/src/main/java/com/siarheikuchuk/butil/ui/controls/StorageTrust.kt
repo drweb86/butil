@@ -2,15 +2,18 @@ package com.siarheikuchuk.butil.ui.controls
 
 import android.content.Context
 import com.siarheikuchuk.butil.R
+import com.siarheikuchuk.butil.core.storage.AzureBlobSettings
 import com.siarheikuchuk.butil.core.storage.FtpsSettings
+import com.siarheikuchuk.butil.core.storage.S3Settings
 import com.siarheikuchuk.butil.core.storage.SftpSettings
 import com.siarheikuchuk.butil.core.storage.StorageSettings
+import com.siarheikuchuk.butil.core.storage.WebDavSettings
 import java.security.MessageDigest
 import java.security.cert.CertificateFactory
 import java.security.cert.X509Certificate
 
 /**
- * First connection to an unknown FTPS certificate or SFTP host key fills the
+ * First connection to an unknown TLS certificate or SFTP host key fills the
  * value into [settings] and returns the message to show. The connection itself
  * stays rejected until the next attempt, when the filled value is accepted.
  */
@@ -20,10 +23,11 @@ internal fun detectedTrustMessage(
     beforeCertificate: String,
     beforeFingerprint: String,
 ): String? {
-    if (settings is FtpsSettings && settings.trustedCertificate.isNotBlank() &&
-        !settings.trustedCertificate.equals(beforeCertificate, ignoreCase = true)
+    val detectedCertificate = settings.trustedCertificateOrEmpty()
+    if (detectedCertificate.isNotBlank() &&
+        !detectedCertificate.equals(beforeCertificate, ignoreCase = true)
     ) {
-        return ftpsTrustText(context, settings)
+        return certificateTrustText(context, detectedCertificate, ftps = settings is FtpsSettings)
     }
     if (settings is SftpSettings && settings.fingerPrintSha256.isNotBlank() &&
         !settings.fingerPrintSha256.equals(beforeFingerprint, ignoreCase = true)
@@ -31,6 +35,14 @@ internal fun detectedTrustMessage(
         return sftpTrustText(context, settings)
     }
     return null
+}
+
+internal fun StorageSettings.trustedCertificateOrEmpty(): String = when (this) {
+    is FtpsSettings -> trustedCertificate
+    is WebDavSettings -> trustedCertificate
+    is S3Settings -> trustedCertificate
+    is AzureBlobSettings -> trustedCertificate
+    else -> ""
 }
 
 private fun sftpTrustText(context: Context, settings: SftpSettings): String {
@@ -47,13 +59,15 @@ private fun sftpTrustText(context: Context, settings: SftpSettings): String {
     ).joinToString("\n")
 }
 
-private fun ftpsTrustText(context: Context, settings: FtpsSettings): String {
-    val cert = parseFtpsCertificate(settings.trustedCertificate)
+private fun certificateTrustText(context: Context, trustedCertificate: String, ftps: Boolean): String {
+    val cert = parseFtpsCertificate(trustedCertificate)
     val lines = mutableListOf<String>()
     if (cert != null && isSelfSigned(cert)) {
         lines += context.getString(R.string.trust_ftps_self_signed)
-    } else {
+    } else if (ftps) {
         lines += context.getString(R.string.trust_ftps_title)
+    } else {
+        lines += context.getString(R.string.trust_certificate_title)
     }
     if (cert != null) {
         lines += ""

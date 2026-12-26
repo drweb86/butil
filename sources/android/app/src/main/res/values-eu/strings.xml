@@ -184,6 +184,7 @@
     <string name="import_example">Adibidea:\nImajinatu %1$s fitxategia duzula (%2$s helbidean aldatua).\nDirektorio honekin eta txantiloiaren kate fitxategia honela gordeko da:\n%3$s</string>
     <string name="trust_sftp_title">SFTP zerbitzariaren konfiantzazko informazioa proban detektatu da.</string>
     <string name="trust_sftp_instruction">Egiaztatu hatz-marka hau bandaz kanpo, eta sakatu Gorde berriro gordetzeko.</string>
+    <string name="trust_certificate_title">Zerbitzariaren ziurtagiria proban hauteman da.</string>
     <string name="trust_ftps_title">FTPS zerbitzariaren ziurtagiria proban hauteman da.</string>
     <string name="trust_ftps_instruction">Egiaztatu ziurtagiriaren identitatea bandaz kanpo, eta sakatu berriro Gorde gordetzeko.</string>
     <string name="trust_ftps_self_signed">Konexioa probatzean, norberak sinatutako ziurtagiri bat aurkitu da.</string>

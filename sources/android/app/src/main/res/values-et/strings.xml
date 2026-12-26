@@ -182,6 +182,7 @@
     <string name="import_example">Näide:\nKujutage ette, et teil on fail %1$s (muudetud %2$s).\nSelle kataloogi ja mallistringiga salvestatakse fail järgmiselt:\n%3$s</string>
     <string name="trust_sftp_title">Testi käigus tuvastati SFTP-serveri usaldusandmed.</string>
     <string name="trust_sftp_instruction">Kontrollige seda sõrmejälge väljaspool ribaühendust, seejärel klõpsake uuesti Salvesta.</string>
+    <string name="trust_certificate_title">Testi käigus tuvastati serveri sertifikaat.</string>
     <string name="trust_ftps_title">Testi käigus tuvastati FTPS-serveri sertifikaat.</string>
     <string name="trust_ftps_instruction">Kontrollige sertifikaadi identiteeti väljaspool ribaühendust, seejärel klõpsake uuesti Salvesta.</string>
     <string name="trust_ftps_self_signed">Ühenduse testimisel leiti iseallkirjastatud sert.</string>

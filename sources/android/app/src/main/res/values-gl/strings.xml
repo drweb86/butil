@@ -183,6 +183,7 @@
     <string name="import_example">Exemplo:\nImaxina que tes o ficheiro %1$s (modificado en %2$s).\nCon este directorio e o ficheiro de cadea de modelo almacenaranse como:\n%3$s</string>
     <string name="trust_sftp_title">Información de confianza do servidor SFTP detectada durante a proba.</string>
     <string name="trust_sftp_instruction">Verifique esta impresión dixital fóra da banda e, a continuación, prema de novo en Gardar para almacenala.</string>
+    <string name="trust_certificate_title">Certificado do servidor detectado durante a proba.</string>
     <string name="trust_ftps_title">Certificado do servidor FTPS detectado durante a proba.</string>
     <string name="trust_ftps_instruction">Verifique a identidade do certificado fóra de banda e prema de novo en Gardar para almacenalo.</string>
     <string name="trust_ftps_self_signed">Ao probar a conexión, atopouse un certificado autofirmado.</string>

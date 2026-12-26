@@ -2,7 +2,7 @@
 
 BUtil ships a small set of TLS root certificates that many operating-system stores still omit. Desktop loads them from `BUtil.Tls`. Android loads the same files from `certs/tls-roots/`. `certs/tls-roots/index.txt` is the catalog: one `region/file.pem` path per line.
 
-FTPS, WebDAV, S3, and Azure Blob Storage use these roots. Operating-system trust stays in place.
+FTPS, WebDAV, S3, and Azure Blob Storage use these roots. Operating-system trust stays in place. Those storages also support FTPS-style certificate pinning: a saved leaf certificate is accepted even when the hostname does not match.
 
 These roots are release data. The app does not download or refresh them at runtime. A root is a trust anchor; fetching it from the network on each launch would let a man-in-the-middle replace the list. Update the files in the repository, then ship a new app version.
 

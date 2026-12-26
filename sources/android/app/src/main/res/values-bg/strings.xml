@@ -183,6 +183,7 @@
     <string name="import_example">Пример:\nПредставете си, че имате файл %1$s (променен на %2$s).\nС тази директория и шаблонен низ файлът ще бъде запазен като:\n%3$s</string>
     <string name="trust_sftp_title">Информация за доверие на SFTP сървър е открита по време на тест.</string>
     <string name="trust_sftp_instruction">Проверете този отпечатък по външен канал, след което натиснете Запазване отново, за да го съхраните.</string>
+    <string name="trust_certificate_title">Сертификат на сървъра е открит по време на тест.</string>
     <string name="trust_ftps_title">Сертификат на FTPS сървър е открит по време на тест.</string>
     <string name="trust_ftps_instruction">Проверете идентичността на сертификата по външен канал, след което натиснете Запазване отново, за да го съхраните.</string>
     <string name="trust_ftps_self_signed">При проверка на връзката беше намерен самоподписан сертификат.</string>

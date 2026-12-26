@@ -254,6 +254,13 @@ public class S3StorageSettingsProvider : IStorageSettingsProvider
             Placeholder = "backups/my-pc",
             IsOptional = true,
         },
+        new StorageFieldDescriptor
+        {
+            Key = "certificate",
+            Label = Resources.TrustedCertificate_Field,
+            Type = StorageFieldType.Text,
+            IsOptional = true,
+        },
     ];
 
     public IReadOnlyList<string> SecretSettingsProperties { get; } = ["secretKey", "accessKey"];
@@ -304,6 +311,7 @@ public class S3StorageSettingsProvider : IStorageSettingsProvider
             SecretKey = fieldValues.GetValueOrDefault("secretKey") ?? string.Empty,
             BucketName = fieldValues.GetValueOrDefault("bucket") ?? string.Empty,
             PathPrefix = fieldValues.GetValueOrDefault("pathPrefix") ?? string.Empty,
+            TrustedCertificate = fieldValues.GetValueOrDefault("certificate") ?? string.Empty,
         };
     }
 
@@ -319,6 +327,7 @@ public class S3StorageSettingsProvider : IStorageSettingsProvider
             ["secretKey"] = s.SecretKey,
             ["bucket"] = s.BucketName,
             ["pathPrefix"] = s.PathPrefix,
+            ["certificate"] = s.TrustedCertificate,
         };
     }
 
@@ -327,7 +336,9 @@ public class S3StorageSettingsProvider : IStorageSettingsProvider
         IReadOnlyDictionary<string, string?> currentValues,
         out IReadOnlyDictionary<string, string?>? updatedValues)
     {
-        updatedValues = null;
-        return null;
+        return DetectedCertificateTrust.TryApply(
+            (testedSettings as S3StorageSettingsV2)?.TrustedCertificate,
+            currentValues,
+            out updatedValues);
     }
 }

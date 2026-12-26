@@ -175,6 +175,7 @@
     <string name="import_example">Esempiu:\nImagine chì avete u schedariu %1$s (modificatu in %2$s).\nCù stu cartulare è u schedariu di stringa di mudellu serà guardatu cum\'è:\n%3$s</string>
     <string name="trust_sftp_title">L\'infurmazione di fiducia di u servitore SFTP rilevata durante a prova.</string>
     <string name="trust_sftp_instruction">Verificate questa impronta digitale fora di a banda, dopu cliccate Salva di novu per guardà.</string>
+    <string name="trust_certificate_title">Certificatu di u servitore rilevatu durante a prova.</string>
     <string name="trust_ftps_title">Certificatu di u servitore FTPS rilevatu durante a prova.</string>
     <string name="trust_ftps_instruction">Verificate l\'identità di u certificatu fora di a banda, dopu cliccate Salva di novu per almacenà lu.</string>
     <string name="trust_ftps_self_signed">Durante a prova di a cunnessione, hè statu trovu un certificatu autofirmatu.</string>

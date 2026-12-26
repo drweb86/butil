@@ -181,6 +181,7 @@
     <string name="import_example">Esimerkki:\nKuvittele, että sinulla on tiedosto %1$s (muokattu %2$s).\nTällä hakemistolla ja mallisarjalla tiedosto tallennetaan nimellä:\n%3$s</string>
     <string name="trust_sftp_title">SFTP-palvelimen luottamustiedot havaittu testin aikana.</string>
     <string name="trust_sftp_instruction">Vahvista tämä sormenjälki erillisesti ja napsauta sitten uudelleen Tallenna tallentaaksesi sen.</string>
+    <string name="trust_certificate_title">Palvelimen varmenne havaittu testin aikana.</string>
     <string name="trust_ftps_title">FTPS-palvelimen varmenne havaittu testin aikana.</string>
     <string name="trust_ftps_instruction">Vahvista varmenteen identiteetti erillisesti ja napsauta sitten uudelleen Tallenna tallentaaksesi sen.</string>
     <string name="trust_ftps_self_signed">Yhteyttä testattaessa löytyi itse allekirjoitettu varmenne.</string>

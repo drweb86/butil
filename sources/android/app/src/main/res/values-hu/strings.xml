@@ -176,6 +176,7 @@
     <string name="import_example">Példa:\nKépzelje el, hogy van egy %1$s fájlja (módosítva: %2$s).\nEzzel a könyvtárral és sablon karakterlánccal a fájl a következőként lesz tárolva:\n%3$s</string>
     <string name="trust_sftp_title">A teszt során SFTP kiszolgálói megbízhatósági információk észlelve.</string>
     <string name="trust_sftp_instruction">Ellenőrizze ezt az ujjlenyomatot sávon kívül, majd kattintson újra a Mentés gombra a tároláshoz.</string>
+    <string name="trust_certificate_title">A teszt során kiszolgálói tanúsítvány észlelve.</string>
     <string name="trust_ftps_title">A teszt során FTPS kiszolgálói tanúsítvány észlelve.</string>
     <string name="trust_ftps_instruction">Ellenőrizze a tanúsítvány identitását sávon kívül, majd kattintson újra a Mentés gombra a tároláshoz.</string>
     <string name="trust_ftps_self_signed">A kapcsolat tesztelése közben önaláírt tanúsítványt találtunk.</string>

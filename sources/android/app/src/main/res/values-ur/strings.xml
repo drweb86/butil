@@ -181,6 +181,7 @@
     <string name="import_example">مثال:\n  تصور کریں کہ آپ کے پاس فائل %1$s ہے (جو %2$s پر ترمیم کی گئی)۔\n  اس ڈائریکٹری اور سانچے کے ساتھ فائل محفوظ کی جائے گی:\n  %3$s</string>
     <string name="trust_sftp_title">ٹیسٹ کے دوران SFTP سرور ٹرسٹ معلومات دریافت ہوئی۔</string>
     <string name="trust_sftp_instruction">اس فنگرپرنٹ کو آؤٹ-آف-بینڈ تصدیق کریں، پھر اسے ذخیرہ کرنے کے لیے دوبارہ محفوظ کریں پر کلک کریں۔</string>
+    <string name="trust_certificate_title">ٹیسٹ کے دوران سرور سرٹیفکیٹ دریافت ہوا۔</string>
     <string name="trust_ftps_title">ٹیسٹ کے دوران FTPS سرور سرٹیفکیٹ دریافت ہوا۔</string>
     <string name="trust_ftps_instruction">سرٹیفکیٹ کی شناخت آؤٹ-آف-بینڈ تصدیق کریں، پھر اسے ذخیرہ کرنے کے لیے دوبارہ محفوظ کریں پر کلک کریں۔</string>
     <string name="trust_ftps_self_signed">کنکشن کی جانچ کے دوران ایک خود دستخط شدہ سرٹیفکیٹ ملا۔</string>
