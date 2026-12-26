@@ -8,6 +8,7 @@ import com.hierynomus.msfscc.fileinformation.FileIdBothDirectoryInformation
 import com.hierynomus.mssmb2.SMB2CreateDisposition
 import com.hierynomus.mssmb2.SMB2ShareAccess
 import com.hierynomus.smbj.SMBClient
+import com.hierynomus.smbj.SmbConfig
 import com.hierynomus.smbj.auth.AuthenticationContext
 import com.hierynomus.smbj.share.DiskShare
 import java.io.InputStream
@@ -15,7 +16,7 @@ import java.util.EnumSet
 
 internal class SambaStorage(private val context: Context, private val settings: SambaSettings) : Storage {
     private val target = parse(context, settings.url)
-    private val client = SMBClient()
+    private val client = SMBClient(smbConfig())
     private val connection = client.connect(target.host)
     private val session = connection.authenticate(authentication())
     private val share: DiskShare = session.connectShare(target.share) as DiskShare
@@ -174,6 +175,13 @@ internal class SambaStorage(private val context: Context, private val settings: 
     private data class Target(val host: String, val share: String, val folder: String)
 
     companion object {
+        internal fun smbConfig(): SmbConfig =
+            SmbConfig.builder()
+                .withSigningEnabled(true)
+                .withSigningRequired(true)
+                .withEncryptData(true)
+                .build()
+
         private fun parse(context: Context, url: String): Target {
             val normalized = url.trim().replace('\\', '/').removePrefix("smb:").trim('/')
             val parts = normalized.split('/').filter { it.isNotEmpty() }
