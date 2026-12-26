@@ -1,5 +1,6 @@
 package com.siarheikuchuk.butil.core.storage
 
+import com.siarheikuchuk.butil.core.tls.TlsTrust
 import java.io.ByteArrayOutputStream
 import java.io.InputStream
 import java.net.HttpURLConnection
@@ -34,14 +35,7 @@ internal object HttpStreams {
         streamBody: (() -> InputStream)? = null,
         streamLength: Long = -1,
     ): HttpResult {
-        val connection = (URL(url).openConnection() as HttpURLConnection).apply {
-            requestMethod = method
-            instanceFollowRedirects = false
-            connectTimeout = 30_000
-            readTimeout = 0
-            doInput = true
-            headers.forEach { (name, value) -> setRequestProperty(name, value) }
-        }
+        val connection = openConnection(url, method, headers)
         if (body != null) {
             connection.doOutput = true
             connection.outputStream.use { it.write(body) }
@@ -65,14 +59,7 @@ internal object HttpStreams {
         headers: Map<String, String>,
         limit: Int = 8 * 1024 * 1024,
     ): HttpResult {
-        val connection = (URL(url).openConnection() as HttpURLConnection).apply {
-            requestMethod = method
-            instanceFollowRedirects = false
-            connectTimeout = 30_000
-            readTimeout = 0
-            doInput = true
-            headers.forEach { (name, value) -> setRequestProperty(name, value) }
-        }
+        val connection = openConnection(url, method, headers)
         val code = connection.responseCode
         val location = connection.getHeaderField("Location")
         val stream = if (code in 200..299) connection.inputStream else connection.errorStream
@@ -82,14 +69,7 @@ internal object HttpStreams {
     }
 
     fun openDownload(method: String, url: String, headers: Map<String, String>): InputStream {
-        val connection = (URL(url).openConnection() as HttpURLConnection).apply {
-            requestMethod = method
-            instanceFollowRedirects = false
-            connectTimeout = 30_000
-            readTimeout = 0
-            doInput = true
-            headers.forEach { (name, value) -> setRequestProperty(name, value) }
-        }
+        val connection = openConnection(url, method, headers)
         val code = connection.responseCode
         if (code !in 200..299) {
             val error = connection.errorStream?.use { it.readBytesLimited(4096) }?.toString(Charsets.UTF_8).orEmpty()
@@ -108,6 +88,19 @@ internal object HttpStreams {
                 }
             }
         }
+    }
+
+    private fun openConnection(url: String, method: String, headers: Map<String, String>): HttpURLConnection {
+        val connection = (URL(url).openConnection() as HttpURLConnection).apply {
+            requestMethod = method
+            instanceFollowRedirects = false
+            connectTimeout = 30_000
+            readTimeout = 0
+            doInput = true
+            headers.forEach { (name, value) -> setRequestProperty(name, value) }
+        }
+        TlsTrust.apply(connection)
+        return connection
     }
 
     private fun InputStream.readBytesLimited(limit: Int): ByteArray {

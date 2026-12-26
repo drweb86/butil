@@ -1,5 +1,7 @@
 using BUtil.Tls;
 using System.Net;
+using System.Net.Http;
+using System.Net.Security;
 using System.Security.Cryptography;
 using System.Security.Cryptography.X509Certificates;
 
@@ -69,6 +71,23 @@ public class ExtraRootTrustTests
         foreach (var root in ExtraRootCertificates.All)
             chain.ChainPolicy.CustomTrustStore.Add(root);
         Assert.AreEqual(ExtraRootCertificates.All.Count, chain.ChainPolicy.CustomTrustStore.Count);
+    }
+
+    [TestMethod]
+    public void ExtraRootHttp_AcceptsOperatingSystemTrust()
+    {
+        using var request = new HttpRequestMessage(HttpMethod.Get, "https://nas.example.com/");
+        Assert.IsTrue(ExtraRootHttp.Validate(request, certificate: null, chain: null, SslPolicyErrors.None));
+    }
+
+    [TestMethod]
+    public void ExtraRootHttp_RejectsUntrustedCertificate()
+    {
+        using var authority = CreateAuthority("BUtil Extra Root");
+        using var leaf = CreateLeaf(authority, "nas.example.com");
+        using var request = new HttpRequestMessage(HttpMethod.Get, "https://nas.example.com/");
+
+        Assert.IsFalse(ExtraRootHttp.Validate(request, leaf, chain: null, SslPolicyErrors.RemoteCertificateChainErrors));
     }
 
     [TestMethod]

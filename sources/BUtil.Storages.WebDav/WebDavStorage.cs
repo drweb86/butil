@@ -2,6 +2,7 @@ using BUtil.Core.FileSystem;
 using BUtil.Core.Misc;
 using BUtil.Interop.Logs;
 using BUtil.Core.Storages;
+using BUtil.Tls;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -38,7 +39,10 @@ class WebDavStorage : StorageBase<WebDavStorageSettingsV2>
 
         _basePath = "/" + Settings.BasePath.Trim('/');
 
-        var httpClient = new HttpClient { BaseAddress = new Uri($"https://{Settings.Host}{portPart}") };
+        var httpClient = new HttpClient(ExtraRootHttp.CreateHandler())
+        {
+            BaseAddress = new Uri($"https://{Settings.Host}{portPart}"),
+        };
         if (isOAuth)
             httpClient.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("OAuth", Settings.Password);
         else

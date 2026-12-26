@@ -2,6 +2,7 @@ package com.siarheikuchuk.butil.core.storage
 
 import android.content.Context
 import com.siarheikuchuk.butil.R
+import com.siarheikuchuk.butil.core.tls.TlsTrust
 import java.io.ByteArrayOutputStream
 import java.io.InputStream
 import java.net.InetSocketAddress
@@ -373,7 +374,7 @@ internal fun startWebDavTls(
     raw: Socket,
     host: String,
     port: Int,
-    factory: SSLSocketFactory = SSLSocketFactory.getDefault() as SSLSocketFactory,
+    factory: SSLSocketFactory = TlsTrust.sslSocketFactory(),
 ): SSLSocket {
     val ssl = factory.createSocket(raw, host, port, true) as SSLSocket
     ssl.sslParameters = ssl.sslParameters.apply {

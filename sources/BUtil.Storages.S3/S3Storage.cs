@@ -40,7 +40,11 @@ class S3Storage : StorageBase<S3StorageSettingsV2>
         if (Settings.Provider == "AWSS3" && string.IsNullOrWhiteSpace(Settings.ServiceUrl))
         {
             var region = string.IsNullOrWhiteSpace(Settings.Region) ? "us-east-1" : Settings.Region;
-            var config = new AmazonS3Config { RegionEndpoint = RegionEndpoint.GetBySystemName(region) };
+            var config = new AmazonS3Config
+            {
+                RegionEndpoint = RegionEndpoint.GetBySystemName(region),
+                HttpClientFactory = new ExtraRootS3HttpClientFactory(),
+            };
             return new AmazonS3Client(Settings.AccessKey, Settings.SecretKey, config);
         }
         else
@@ -52,6 +56,7 @@ class S3Storage : StorageBase<S3StorageSettingsV2>
             {
                 ServiceURL = Settings.ServiceUrl,
                 ForcePathStyle = forcePathStyle,
+                HttpClientFactory = new ExtraRootS3HttpClientFactory(),
             };
             if (!string.IsNullOrWhiteSpace(Settings.Region))
                 config.AuthenticationRegion = Settings.Region;

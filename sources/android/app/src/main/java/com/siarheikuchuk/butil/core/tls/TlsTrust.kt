@@ -1,7 +1,11 @@
 package com.siarheikuchuk.butil.core.tls
 
+import java.net.HttpURLConnection
 import java.security.KeyStore
 import java.security.cert.X509Certificate
+import javax.net.ssl.HttpsURLConnection
+import javax.net.ssl.SSLContext
+import javax.net.ssl.SSLSocketFactory
 import javax.net.ssl.TrustManagerFactory
 import javax.net.ssl.X509TrustManager
 
@@ -18,6 +22,18 @@ internal object TlsTrust {
 
     fun trustManager(): X509TrustManager? =
         trustManagerWithExtraRoots(ExtraRootCertificates.all()) ?: systemTrustManager()
+
+    fun sslSocketFactory(): SSLSocketFactory {
+        val trust = trustManager() ?: return SSLSocketFactory.getDefault() as SSLSocketFactory
+        return SSLContext.getInstance("TLS").apply {
+            init(null, arrayOf(trust), null)
+        }.socketFactory
+    }
+
+    fun apply(connection: HttpURLConnection) {
+        val https = connection as? HttpsURLConnection ?: return
+        https.sslSocketFactory = sslSocketFactory()
+    }
 
     fun trustManagerWithExtraRoots(extraRoots: List<X509Certificate>): X509TrustManager? {
         val system = systemTrustManager()

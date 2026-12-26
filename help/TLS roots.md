@@ -2,6 +2,8 @@
 
 BUtil ships a small set of TLS root certificates that many operating-system stores still omit. Desktop loads them from `BUtil.Tls`. Android loads the same files from `certs/tls-roots/`. `certs/tls-roots/index.txt` is the catalog: one `region/file.pem` path per line.
 
+FTPS, WebDAV, S3, and Azure Blob Storage use these roots. Operating-system trust stays in place.
+
 These roots are release data. The app does not download or refresh them at runtime. A root is a trust anchor; fetching it from the network on each launch would let a man-in-the-middle replace the list. Update the files in the repository, then ship a new app version.
 
 ## Current bundle
@@ -133,4 +135,4 @@ To add another region later, create `certs/tls-roots/<region>/`, add the PEM fil
 
 ## GOST and SM2
 
-The GOST and SM2 roots are included so a GOST or SM2 chain can be recognized when the platform can verify those signatures. Stock Windows, Linux, and Android TLS stacks usually cannot complete a GOST or SM2 handshake. RSA and ECDSA roots are the ones that make ordinary TLS and FTPS servers work.
+The GOST and SM2 roots are included so a GOST or SM2 chain can be recognized when the platform can verify those signatures. Stock Windows, Linux, and Android TLS stacks usually cannot complete a GOST or SM2 handshake. RSA and ECDSA roots are the ones that make ordinary TLS servers work for FTPS, WebDAV, S3, and Azure Blob Storage.

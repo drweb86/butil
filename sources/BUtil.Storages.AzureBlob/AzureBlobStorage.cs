@@ -1,3 +1,4 @@
+using Azure.Core.Pipeline;
 using Azure.Storage;
 using Azure.Storage.Blobs;
 using Azure.Storage.Blobs.Models;
@@ -5,6 +6,7 @@ using BUtil.Core.FileSystem;
 using BUtil.Core.Misc;
 using BUtil.Interop.Logs;
 using BUtil.Core.Storages;
+using BUtil.Tls;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -35,8 +37,10 @@ class AzureBlobStorage : StorageBase<AzureBlobStorageSettingsV2>
 
         var credential = new StorageSharedKeyCredential(Settings.AccountName, Settings.AccountKey);
         var serviceUri = new Uri($"https://{Settings.AccountName}.blob.core.windows.net");
-        _container = new BlobServiceClient(serviceUri, credential)
-            .GetBlobContainerClient(Settings.ContainerName);
+        _container = new BlobServiceClient(serviceUri, credential, new BlobClientOptions
+        {
+            Transport = new HttpClientTransport(ExtraRootHttp.CreateHandler()),
+        }).GetBlobContainerClient(Settings.ContainerName);
     }
 
     private string GetKey(string? relativePath)

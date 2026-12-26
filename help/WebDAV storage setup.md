@@ -85,5 +85,5 @@ Use whatever path the server exposes. A quick test: open `https://<host>/<base-p
 
 - **401 Unauthorized** — wrong username or password. Try an app password if the server supports 2FA.
 - **404 Not Found** — the Base Path is wrong. Check that the folder exists and the path matches exactly (case-sensitive on Linux servers).
-- **SSL / certificate errors** — if the server uses a self-signed certificate, the connection will fail. Use a trusted certificate or a reverse proxy with a valid certificate (e.g. Let's Encrypt).
+- **SSL / certificate errors** — if the server uses a self-signed certificate, the connection will fail. Use a trusted certificate or a reverse proxy with a valid certificate (e.g. Let's Encrypt). Russian and Chinese national roots bundled with BUtil are accepted.
 - **Slow uploads** — WebDAV upload speed is bounded by the server's bandwidth. No parallel uploads are used for correctness.

@@ -87,6 +87,23 @@ class ExtraRootTrustTest {
     }
 
     @Test
+    fun sslSocketFactory_UsesCombinedTrustManager() {
+        val factory = TlsTrust.sslSocketFactory()
+        assertTrue(factory.defaultCipherSuites.isNotEmpty())
+        val trust = TlsTrust.trustManager()
+            ?: throw AssertionError("Combined trust manager was not created.")
+        val accepted = trust.acceptedIssuers.map(::sha256).toSet()
+        ExtraRootCertificates.forRegion("russia")
+            .filter { certificate ->
+                val name = certificate.publicKey.algorithm
+                name.equals("RSA", ignoreCase = true) || name.equals("EC", ignoreCase = true)
+            }
+            .forEach { certificate ->
+                assertTrue(accepted.contains(sha256(certificate)))
+            }
+    }
+
+    @Test
     fun extraRoots_AcceptChainIssuedByBundledStyleRoot() {
         val authorityKeys = rsaKeys()
         val authority = certificate("CN=BUtil Extra Root", authorityKeys, authorityKeys, dnsName = null, ca = true)
