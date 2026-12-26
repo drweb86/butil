@@ -199,6 +199,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Տվյալների պահպանման պահպանում</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Պահոցն արդեն վերջին ձևաչափով է։</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Եթե ​​որոշ հրամաններ կատարելուց հետո թղթապանակը հասանելի է դառնում, նշեք {0} սկրիպտներ միացման և անջատման համար:</value>
   </data>
@@ -318,6 +321,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>«{0}»-ը տեղափոխվում է «{1}»</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>«{0}»-ը տեղափոխվում է</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>«{0}»-ը պահվում է</value>

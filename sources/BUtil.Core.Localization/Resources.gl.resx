@@ -199,6 +199,9 @@ Escenario de uso: copia os datos ao servidor remoto. Hai un problema: o ISP redu
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Mantemento do almacenamento de datos</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>O almacenamento xa está no formato máis recente.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Se o cartafol está dispoñible despois de executar algúns comandos, especifique {0} scripts para a conexión e a desconexión.</value>
   </data>
@@ -318,6 +321,9 @@ Escenario de uso: copia os datos ao servidor remoto. Hai un problema: o ISP redu
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Movendo "{0}" a "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migrando "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Gardando "{0}"</value>

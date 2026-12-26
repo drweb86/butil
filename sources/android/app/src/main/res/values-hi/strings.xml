@@ -91,6 +91,8 @@
     <string name="password_change_failed">पासवर्ड नहीं बदला जा सका। स्टोरेज अभी भी पिछला पासवर्ड उपयोग कर रहा है।</string>
     <string name="integrity_verification_script_ps1">इंटीग्रिटी वेरिफिकेशन स्क्रिप्ट.ps1</string>
     <string name="integrity_verification_script_sh">इंटीग्रिटी वेरिफिकेशन स्क्रिप्ट.sh</string>
+    <string name="data_storage_already_latest_format">स्टोरेज पहले से ही नवीनतम प्रारूप में है।</string>
+    <string name="file_migrating">\"%1$s\" को स्थानांतरित कर रहे हैं</string>
     <string name="field_exclude">फ़ाइल छूट पैटर्न:</string>
     <string name="exclude_help">हर पंक्ति में एक पैटर्न। bin जैसा नाम उस फ़ोल्डर को छोड़ता है। *.tmp मेल खाती फ़ाइलें छोड़ता है।</string>
     <string name="source_folders">जिन फ़ोल्डरों का बैकअप लेना है:</string>

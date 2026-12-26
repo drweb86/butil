@@ -166,9 +166,9 @@ public class TechnicalFileToolViewModel : ViewModelBase
         {
             TechnicalFileToolKind.DecryptAes256 =>
             [
-                new FilePickerFileType(string.Format(Resources.TechnicalTool_FileFilter_Aes256V1, SourceItemHelper.AES256V1Extension))
+                new FilePickerFileType(string.Format(Resources.TechnicalTool_FileFilter_Aes256V1, SourceItemHelper.AES256V1Extension + ", *." + SourceItemHelper.AES256V2Extension))
                 {
-                    Patterns = ["*." + SourceItemHelper.AES256V1Extension],
+                    Patterns = ["*." + SourceItemHelper.AES256V1Extension, "*." + SourceItemHelper.AES256V2Extension],
                 },
                 all,
             ],
@@ -188,9 +188,9 @@ public class TechnicalFileToolViewModel : ViewModelBase
         {
             TechnicalFileToolKind.EncryptAes256 =>
             [
-                new FilePickerFileType(string.Format(Resources.TechnicalTool_FileFilter_Aes256V1, SourceItemHelper.AES256V1Extension))
+                new FilePickerFileType(string.Format(Resources.TechnicalTool_FileFilter_Aes256V1, SourceItemHelper.AES256V2Extension))
                 {
-                    Patterns = ["*." + SourceItemHelper.AES256V1Extension],
+                    Patterns = ["*." + SourceItemHelper.AES256V2Extension],
                 },
                 all,
             ],
@@ -275,12 +275,20 @@ public class TechnicalFileToolViewModel : ViewModelBase
 
         return Kind switch
         {
-            TechnicalFileToolKind.DecryptAes256 => StripSuffixCaseInsensitive(input, "." + SourceItemHelper.AES256V1Extension),
-            TechnicalFileToolKind.EncryptAes256 => input + "." + SourceItemHelper.AES256V1Extension,
+            TechnicalFileToolKind.DecryptAes256 => StripEncryptedSuffix(input),
+            TechnicalFileToolKind.EncryptAes256 => input + "." + SourceItemHelper.AES256V2Extension,
             TechnicalFileToolKind.DecompressBrotli => StripSuffixCaseInsensitive(input, "." + BrotliExtensionNoDot),
             TechnicalFileToolKind.CompressBrotli => input + "." + BrotliExtensionNoDot,
             _ => string.Empty,
         };
+    }
+
+    private static string StripEncryptedSuffix(string path)
+    {
+        var v2 = StripSuffixCaseInsensitive(path, "." + SourceItemHelper.AES256V2Extension);
+        if (!string.IsNullOrEmpty(v2))
+            return v2;
+        return StripSuffixCaseInsensitive(path, "." + SourceItemHelper.AES256V1Extension);
     }
 
     private static string StripSuffixCaseInsensitive(string path, string suffixWithDot)

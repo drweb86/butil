@@ -4,9 +4,11 @@ import com.siarheikuchuk.butil.core.storage.Storage
 import java.io.File
 
 object StoragePasswordRotation {
+    fun stateExists(storage: Storage): Boolean = BackupStateCodec.stateExists(storage)
+
     fun storageAlreadyUsesPassword(storage: Storage, password: String, directory: File): Boolean {
         return try {
-            if (!storage.exists(BackupNames.STATE_FILE)) return false
+            if (!stateExists(storage)) return false
             BackupStateCodec.read(storage, password, directory)
             true
         } catch (_: Exception) {
@@ -24,7 +26,7 @@ object StoragePasswordRotation {
     ): String? {
         if (oldPassword == newPassword) return null
         return try {
-            if (!storage.exists(BackupNames.STATE_FILE)) return null
+            if (!stateExists(storage)) return null
             if (storageAlreadyUsesPassword(storage, newPassword, directory)) return null
             val state = BackupStateCodec.read(storage, oldPassword, directory)
             val stateFile = BackupStateCodec.write(storage, newPassword, state, directory)

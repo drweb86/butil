@@ -90,6 +90,8 @@
     <string name="password_change_failed">암호를 변경하지 못했습니다. 저장소는 여전히 이전 암호를 사용합니다.</string>
     <string name="integrity_verification_script_ps1">무결성 검증 스크립트.ps1</string>
     <string name="integrity_verification_script_sh">무결성 검증 스크립트.sh</string>
+    <string name="data_storage_already_latest_format">저장소가 이미 최신 형식입니다.</string>
+    <string name="file_migrating">\"%1$s\" 이전 중</string>
     <string name="field_exclude">파일 제외 패턴:</string>
     <string name="exclude_help">한 줄에 패턴 하나입니다. bin 같은 이름은 그 폴더를 건너뜁니다. *.tmp는 일치하는 파일을 건너뜁니다.</string>
     <string name="source_folders">백업할 폴더:</string>

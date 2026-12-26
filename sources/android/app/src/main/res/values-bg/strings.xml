@@ -93,6 +93,8 @@
     <string name="password_change_failed">Паролата не можа да бъде променена. Хранилището все още използва предишната парола.</string>
     <string name="integrity_verification_script_ps1">Скрипт за проверка на целостта.ps1</string>
     <string name="integrity_verification_script_sh">Скрипт за проверка на целостта.sh</string>
+    <string name="data_storage_already_latest_format">Хранилището вече е в най-новия формат.</string>
+    <string name="file_migrating">Мигриране на „%1$s\"</string>
     <string name="field_exclude">Шаблон за изключване на файлове:</string>
     <string name="exclude_help">По един шаблон на ред. Име като bin пропуска тази папка. *.tmp пропуска съвпадащите файлове.</string>
     <string name="source_folders">Папки за резервно копие:</string>

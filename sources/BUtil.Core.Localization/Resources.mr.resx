@@ -196,6 +196,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>डेटा संग्रहाचे देखभाल</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>संचयन आधीच नवीनतम स्वरूपात आहे.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>जर काही आदेशांचे कार्यान्वयन केल्यानंतर फोल्डर उपलब्ध झाला असेल, तर कनेक्शन आणि डिसकनेक्शनसाठी {0} स्क्रिप्ट निर्दिष्ट करा.</value>
   </data>
@@ -315,6 +318,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>"{0}" च्या ठिकाणी "{1}" मध्ये हलवित आहे</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>स्थलांतरित करणे "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>संग्रहित करणे "{0}"</value>

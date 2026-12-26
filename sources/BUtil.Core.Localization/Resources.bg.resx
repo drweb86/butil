@@ -199,6 +199,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Поддръжка на хранилището за данни</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Хранилището вече е в най-новия формат.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Ако папката стане достъпна след изпълнение на някои команди, задайте {0} скриптове за свързване и разкачване.</value>
   </data>
@@ -318,6 +321,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Преместване на „{0}" в „{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Мигриране на „{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Запазване на „{0}"</value>

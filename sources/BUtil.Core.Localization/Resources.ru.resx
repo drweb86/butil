@@ -199,6 +199,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Обслуживание хранилища данных</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Хранилище уже в последнем формате.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Если папка становится доступной после выполнения комманд, укажите {0} скрипты для подключения и отключения хранилища.</value>
   </data>
@@ -318,6 +321,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Перемещение "{0}" в "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Миграция "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Сохранение "{0}"</value>

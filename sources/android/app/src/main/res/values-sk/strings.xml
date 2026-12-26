@@ -92,6 +92,8 @@
     <string name="password_change_failed">Heslo sa nepodarilo zmeniť. Úložisko stále používa predchádzajúce heslo.</string>
     <string name="integrity_verification_script_ps1">Skript overenia integrity.ps1</string>
     <string name="integrity_verification_script_sh">Skript overenia integrity.sh</string>
+    <string name="data_storage_already_latest_format">Úložisko už je v najnovšom formáte.</string>
+    <string name="file_migrating">Migrácia „%1$s\"</string>
     <string name="field_exclude">Vzor vylúčenia súborov:</string>
     <string name="exclude_help">Jeden vzor na riadok. Názov ako bin tento priečinok preskočí. *.tmp preskočí zodpovedajúce súbory.</string>
     <string name="source_folders">Priečinky na zálohu:</string>

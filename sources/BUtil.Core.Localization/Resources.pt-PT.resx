@@ -199,6 +199,9 @@ Cenário de uso: você copia dados para um servidor remoto. Há um problema: o I
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Manutenção de armazenamento de dados</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>O armazenamento já está no formato mais recente.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Se a pasta ficar disponível após a execução de alguns comandos, especifique scripts {0} para conexão e desconexão.</value>
   </data>
@@ -318,6 +321,9 @@ Cenário de uso: você copia dados para um servidor remoto. Há um problema: o I
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Movendo "{0}" para "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>A migrar "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Salvando "{0}"</value>

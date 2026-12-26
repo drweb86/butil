@@ -199,6 +199,9 @@ Scenariusz użycia: Kopiujesz dane na zdalny serwer. Jest problem: dostawca inte
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Konserwacja magazynu danych</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Magazyn jest już w najnowszym formacie.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Jeśli folder staje się dostępny po wykonaniu pewnych poleceń, określ skrypty {0} do połączenia i rozłączenia.</value>
   </data>
@@ -318,6 +321,9 @@ Scenariusz użycia: Kopiujesz dane na zdalny serwer. Jest problem: dostawca inte
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Przenoszenie "{0}" do "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migrowanie "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Zapisywanie "{0}"</value>

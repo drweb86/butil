@@ -82,14 +82,14 @@ public class DeleteVersionUtil
                     {
                         if (moveDictionary.TryGetValue(file.StorageRelativeFileName, out var value))
                         {
-                            PatchStorageFile(value.Item1, value.Item2, versionFolder, newVersionFolder, file);
+                            PatchStorageFile(value.Item1, value.Item2, file);
                         }
                     }
                     foreach (var file in change.CreatedFiles)
                     {
                         if (moveDictionary.TryGetValue(file.StorageRelativeFileName, out var value))
                         {
-                            PatchStorageFile(value.Item1, value.Item2, versionFolder, newVersionFolder, file);
+                            PatchStorageFile(value.Item1, value.Item2, file);
                         }
                     }
                 }
@@ -100,8 +100,6 @@ public class DeleteVersionUtil
     private static void PatchStorageFile(
         StorageFile sourceStorageFile,
         string patchedStorageRelativeFileName,
-        string versionFolder,
-        string newVersionFolder,
         StorageFile destinationStorageFile)
     {
         destinationStorageFile.StorageMethod = sourceStorageFile.StorageMethod;
@@ -109,9 +107,6 @@ public class DeleteVersionUtil
         destinationStorageFile.StorageIntegrityMethodInfo = sourceStorageFile.StorageIntegrityMethodInfo;
         destinationStorageFile.StorageFileNameSize = sourceStorageFile.StorageFileNameSize;
         destinationStorageFile.StoragePassword = sourceStorageFile.StoragePassword;
-#pragma warning disable CS0618 // Type or member is obsolete
-        destinationStorageFile.StorageFileName = sourceStorageFile.StorageFileName.Replace(versionFolder, newVersionFolder);
-#pragma warning restore CS0618 // Type or member is obsolete
         destinationStorageFile.StorageRelativeFileName = patchedStorageRelativeFileName;
     }
 

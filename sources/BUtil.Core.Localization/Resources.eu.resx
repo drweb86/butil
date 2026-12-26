@@ -199,6 +199,9 @@ Erabilera eszenatokia: datuak urruneko zerbitzarian kopiatzen dituzu. Arazo bat 
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Datuak biltegiratzeko mantentzea</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Biltegia dagoeneko azken formatuan dago.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Komando batzuk exekutatu ondoren karpeta erabilgarri badago, zehaztu {0} scriptak konexiorako eta deskonexiorako.</value>
   </data>
@@ -318,6 +321,9 @@ Erabilera eszenatokia: datuak urruneko zerbitzarian kopiatzen dituzu. Arazo bat 
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>"{0}" "{1}"ra eramaten</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>"{0}" migratzen</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>"{0}" gordetzen</value>

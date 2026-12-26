@@ -91,6 +91,8 @@
     <string name="password_change_failed">پاس ورڈ تبدیل نہیں ہو سکا۔ اسٹوریج اب بھی پچھلا پاس ورڈ استعمال کر رہا ہے۔</string>
     <string name="integrity_verification_script_ps1">انضباط کی تصدیق کا اسکرپٹ.ps1</string>
     <string name="integrity_verification_script_sh">انضباط کی تصدیق کا اسکرپٹ.sh</string>
+    <string name="data_storage_already_latest_format">اسٹوریج پہلے ہی تازہ ترین فارمیٹ میں ہے۔</string>
+    <string name="file_migrating">منتقل کرنا \"%1$s\"</string>
     <string name="field_exclude">فائل خارج کرنے کا پیٹرن:</string>
     <string name="exclude_help">ہر سطر میں ایک نمونہ۔ bin جیسا نام اس فولڈر کو چھوڑتا ہے۔ *.tmp مماثل فائلیں چھوڑتا ہے۔</string>
     <string name="source_folders">جن فولڈروں کا بیک اپ لینا ہے:</string>

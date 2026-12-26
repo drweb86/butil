@@ -199,6 +199,9 @@ Escenario de uso: copia datos al servidor remoto. Hay un problema: el ISP reduce
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Mantenimiento del almacenamiento de datos.</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>El almacenamiento ya está en el formato más reciente.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Si la carpeta vuelve a estar disponible después de ejecutar algunos comandos, especifique {0} scripts para la conexión y desconexión.</value>
   </data>
@@ -318,6 +321,9 @@ Escenario de uso: copia datos al servidor remoto. Hay un problema: el ISP reduce
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Moviendo "{0}" a "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migrando "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Guardando "{0}"</value>

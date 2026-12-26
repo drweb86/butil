@@ -91,6 +91,8 @@
     <string name="password_change_failed">পাসওয়ার্ড পরিবর্তন করা যায়নি। স্টোরেজ এখনও আগের পাসওয়ার্ড ব্যবহার করছে।</string>
     <string name="integrity_verification_script_ps1">অখণ্ডতা যাচাইকরণ স্ক্রিপ্ট.ps1</string>
     <string name="integrity_verification_script_sh">অখণ্ডতা যাচাইকরণ স্ক্রিপ্ট.sh</string>
+    <string name="data_storage_already_latest_format">স্টোরেজ ইতিমধ্যে সর্বশেষ ফরম্যাটে রয়েছে।</string>
+    <string name="file_migrating">স্থানান্তর করা হচ্ছে \"%1$s\"</string>
     <string name="field_exclude">ফাইল বাদ দেওয়ার প্যাটার্ন:</string>
     <string name="exclude_help">প্রতি লাইনে একটি প্যাটার্ন। bin-এর মতো নাম সেই ফোল্ডার বাদ দেয়। *.tmp মিলে যাওয়া ফাইল বাদ দেয়।</string>
     <string name="source_folders">যে ফোল্ডারগুলোর ব্যাকআপ নেবেন:</string>

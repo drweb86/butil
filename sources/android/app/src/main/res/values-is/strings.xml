@@ -93,6 +93,8 @@
     <string name="password_change_failed">Ekki tókst að breyta lykilorðinu. Geymslan notar enn fyrra lykilorðið.</string>
     <string name="integrity_verification_script_ps1">Heilleikasannprófunarskrifta.ps1</string>
     <string name="integrity_verification_script_sh">Heilleikasannprófunarskrifta.sh</string>
+    <string name="data_storage_already_latest_format">Geymslan er þegar á nýjasta sniði.</string>
+    <string name="file_migrating">Flytja \"%1$s\"</string>
     <string name="field_exclude">Útilokunarmynstur skráa:</string>
     <string name="exclude_help">Eitt mynstur í línu. Nafn eins og bin sleppir þeirri möppu. *.tmp sleppir skrám sem passa.</string>
     <string name="source_folders">Möppur til að afrita:</string>

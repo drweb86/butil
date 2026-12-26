@@ -55,7 +55,7 @@ public partial class TechnicalFileToolView : UserControl, IViewLocatorAware<Tech
             FileTypeChoices = vm.GetSaveFileTypeFilters().ToList(),
             DefaultExtension = vm.Kind switch
             {
-                TechnicalFileToolKind.EncryptAes256 => SourceItemHelper.AES256V1Extension,
+                TechnicalFileToolKind.EncryptAes256 => SourceItemHelper.AES256V2Extension,
                 TechnicalFileToolKind.CompressBrotli => TechnicalFileToolViewModel.BrotliExtensionNoDot,
                 _ => null,
             },

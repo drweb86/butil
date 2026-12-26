@@ -199,6 +199,9 @@ Cás úsáide: Déanann tú sonraí a chóipeáil chuig an gcianfhreastalaí. T�
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Cothabháil stórála sonraí</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Tá an stóras cheana féin san fhormáid is déanaí.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Má thagann fillteán ar fáil tar éis roinnt orduithe a dhéanamh, sonraigh {0} scripteanna le haghaidh ceangail agus dínasctha.</value>
   </data>
@@ -318,6 +321,9 @@ Cás úsáide: Déanann tú sonraí a chóipeáil chuig an gcianfhreastalaí. T�
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Ag bogadh "{0}" go "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>"{0}" á aistriú</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>"{0}" á shábháil</value>

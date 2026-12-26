@@ -93,6 +93,8 @@
     <string name="password_change_failed">Parooli ei õnnestunud muuta. Salvestusruum kasutab endiselt eelmist parooli.</string>
     <string name="integrity_verification_script_ps1">Tervikluse kontrollimise skript.ps1</string>
     <string name="integrity_verification_script_sh">Tervikluse kontrollimise skript.sh</string>
+    <string name="data_storage_already_latest_format">Hoidla on juba uusimas vormingus.</string>
+    <string name="file_migrating">Migreerimine \"%1$s\"</string>
     <string name="field_exclude">Faili välistusmuster:</string>
     <string name="exclude_help">Üks muster rea kohta. Nimi nagu bin jätab selle kausta vahele. *.tmp jätab vastavad failid vahele.</string>
     <string name="source_folders">Varundatavad kaustad:</string>

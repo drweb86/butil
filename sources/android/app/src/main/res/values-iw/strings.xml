@@ -90,6 +90,8 @@
     <string name="password_change_failed">לא ניתן היה לשנות את הסיסמה. האחסון עדיין משתמש בסיסמה הקודמת.</string>
     <string name="integrity_verification_script_ps1">סקריפט אימות שלמות.ps1</string>
     <string name="integrity_verification_script_sh">סקריפט אימות שלמות.sh</string>
+    <string name="data_storage_already_latest_format">האחסון כבר בפורמט העדכני ביותר.</string>
+    <string name="file_migrating">מעביר \"%1$s\"</string>
     <string name="field_exclude">דפוס אי-הכללת קבצים:</string>
     <string name="exclude_help">תבנית אחת בשורה. שם כמו bin מדלג על התיקייה הזו. *.tmp מדלג על קבצים תואמים.</string>
     <string name="source_folders">תיקיות לגיבוי:</string>

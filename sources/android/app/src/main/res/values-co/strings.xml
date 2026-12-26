@@ -87,6 +87,8 @@
     <string name="password_change_failed">Ùn hè statu pussibule di cambià a password. L\'almacenamentu usa sempre a password precedente.</string>
     <string name="integrity_verification_script_ps1">Integrity verification script.ps1</string>
     <string name="integrity_verification_script_sh">Integrity verification script.sh</string>
+    <string name="data_storage_already_latest_format">L\'archiviazione hè digià in l\'ultimu furmatu.</string>
+    <string name="file_migrating">Migrazione \"%1$s\"</string>
     <string name="field_exclude">U mudellu d\'esclusione di u schedariu:</string>
     <string name="exclude_help">Un mudellu per riga. Un nome cum\'è bin salta quellu cartulare. *.tmp salta i schedarii currispundenti.</string>
     <string name="source_folders">Cartulari da salvà:</string>

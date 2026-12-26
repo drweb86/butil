@@ -205,4 +205,6 @@
     <string name="password_change_failed">Non è stato possibile cambiare la password. L\'archivio usa ancora la password precedente.</string>
     <string name="integrity_verification_script_ps1">Script verifica integrità.ps1</string>
     <string name="integrity_verification_script_sh">Script verifica integrità.sh</string>
+    <string name="data_storage_already_latest_format">L\'archiviazione è già nel formato più recente.</string>
+    <string name="file_migrating">Migrazione \"%1$s\"</string>
 </resources>

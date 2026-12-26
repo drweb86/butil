@@ -90,6 +90,8 @@
     <string name="password_change_failed">கடவுச்சொல்லை மாற்ற முடியவில்லை. சேமிப்பகம் இன்னும் முந்தைய கடவுச்சொல்லைப் பயன்படுத்துகிறது.</string>
     <string name="integrity_verification_script_ps1">அதிகார சரிபார்ப்பு ஸ்கிரிப்ட்.ps1</string>
     <string name="integrity_verification_script_sh">அதிகார சரிபார்ப்பு ஸ்கிரிப்ட்.sh</string>
+    <string name="data_storage_already_latest_format">சேமிப்பகம் ஏற்கனவே சமீபத்திய வடிவத்தில் உள்ளது.</string>
+    <string name="file_migrating">\"%1$s\"-ஐ இடம்பெயர்க்கிறேன்</string>
     <string name="field_exclude">கோப்பு விலக்கு மாதிரி:</string>
     <string name="exclude_help">ஒரு வரிக்கு ஒரு மாதிரி. bin போன்ற பெயர் அந்தக் கோப்புறையைத் தவிர்க்கும். *.tmp பொருந்தும் கோப்புகளைத் தவிர்க்கும்.</string>
     <string name="source_folders">காப்புப் பிரதி எடுக்கும் கோப்புறைகள்:</string>

@@ -199,6 +199,9 @@ Senario defnydd: Rydych chi'n copïo data i'r gweinydd pell. Mae yna broblem: ma
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Cynnal a chadw storio data</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Mae'r storfa eisoes yn y fformat diweddaraf.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Os daw ffolder ar gael ar ôl gweithredu rhai gorchmynion, nodwch {0} sgriptiau ar gyfer cysylltu a datgysylltu.</value>
   </data>
@@ -318,6 +321,9 @@ Senario defnydd: Rydych chi'n copïo data i'r gweinydd pell. Mae yna broblem: ma
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Wrthi'n symud "{0}" i "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Wrthi'n mudo "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Wrthi'n cadw "{0}"</value>

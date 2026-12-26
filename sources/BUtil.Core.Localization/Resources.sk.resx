@@ -199,6 +199,9 @@ Scenár použitia: Kopírujete dáta na vzdialený server. Problém: ISP znižuj
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Údržba dátového úložiska</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Úložisko už je v najnovšom formáte.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Ak sa priečinok sprístupní po vykonaní niektorých príkazov, zadajte {0} skripty pre pripojenie a odpojenie.</value>
   </data>
@@ -318,6 +321,9 @@ Scenár použitia: Kopírujete dáta na vzdialený server. Problém: ISP znižuj
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Presúvanie „{0}" do „{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migrácia „{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Ukladanie „{0}"</value>

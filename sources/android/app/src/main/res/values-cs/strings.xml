@@ -89,6 +89,8 @@
     <string name="password_change_failed">Heslo se nepodařilo změnit. Úložiště stále používá předchozí heslo.</string>
     <string name="integrity_verification_script_ps1">Skript overeni integrity.ps1</string>
     <string name="integrity_verification_script_sh">Skript overeni integrity.sh</string>
+    <string name="data_storage_already_latest_format">Úložiště už je v nejnovějším formátu.</string>
+    <string name="file_migrating">Migrace „%1$s\"</string>
     <string name="field_exclude">Vzor pro vyloučení souborů:</string>
     <string name="exclude_help">Jeden vzor na řádek. Jméno jako bin tuto složku přeskočí. *.tmp přeskočí odpovídající soubory.</string>
     <string name="source_folders">Složky k zálohování:</string>

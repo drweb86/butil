@@ -197,6 +197,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>தரவுத்துறையின் பராமரிப்பு</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>சேமிப்பகம் ஏற்கனவே சமீபத்திய வடிவத்தில் உள்ளது.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>ஒரு சில கட்டளைகளை செயல்படுத்திய பிறகு கோப்புறை கிடைக்குமானால், 
 இணக்கும் மற்றும் துணை துணை {0} செயல்களை குறிப்பிடவும்.</value>
@@ -317,6 +320,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>"{0}"-ஐ "{1}"க்கு நகர்த்துகிறேன்</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>"{0}"-ஐ இடம்பெயர்க்கிறேன்</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>"{0}"-ஐ சேமிக்கிறேன்</value>

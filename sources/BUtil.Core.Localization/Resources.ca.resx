@@ -199,6 +199,9 @@ Escenari d'ús: copieu dades al servidor remot. Hi ha un problema: l'ISP baixa l
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Manteniment de l'emmagatzematge de dades</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>L'emmagatzematge ja té el format més recent.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Si la carpeta està disponible després d'executar algunes ordres, especifiqueu {0} scripts per a la connexió i la desconnexió.</value>
   </data>
@@ -318,6 +321,9 @@ Escenari d'ús: copieu dades al servidor remot. Hi ha un problema: l'ISP baixa l
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>S'està movent "{0}" a "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>S'està migrant "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>S'està desant "{0}"</value>

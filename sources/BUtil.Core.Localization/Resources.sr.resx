@@ -199,6 +199,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Одржавање складишта података</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Складиште је већ у најновијем формату.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Ако фасцикла постане доступна након извршавања неких команди, наведите {0} скрипте за повезивање и одспајање.</value>
   </data>
@@ -318,6 +321,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Премештање „{0}" у „{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Миграција „{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Чување „{0}"</value>

@@ -199,6 +199,9 @@ Használati eset: Adatokat másol egy távoli kiszolgálóra. Probléma: az inte
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Adattároló karbantartás</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>A tárhely már a legújabb formátumban van.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Ha a mappa bizonyos parancsok végrehajtása után válik elérhetővé, adjon meg {0} szkripteket a csatlakozáshoz és lecsatlakozáshoz.</value>
   </data>
@@ -318,6 +321,9 @@ Használati eset: Adatokat másol egy távoli kiszolgálóra. Probléma: az inte
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>„{0}" áthelyezése ide: „{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>„{0}" migrálása</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>„{0}" mentése</value>

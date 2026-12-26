@@ -90,6 +90,8 @@
     <string name="password_change_failed">A jelszót nem sikerült módosítani. A tárhely továbbra is az előző jelszót használja.</string>
     <string name="integrity_verification_script_ps1">Integritasellenorzo szkript.ps1</string>
     <string name="integrity_verification_script_sh">Integritasellenorzo szkript.sh</string>
+    <string name="data_storage_already_latest_format">A tárhely már a legújabb formátumban van.</string>
+    <string name="file_migrating">„%1$s\" migrálása</string>
     <string name="field_exclude">Fájl kizárási minta:</string>
     <string name="exclude_help">Soronként egy minta. A bin-hez hasonló név kihagyja azt a mappát. A *.tmp kihagyja az illeszkedő fájlokat.</string>
     <string name="source_folders">Mentendő mappák:</string>

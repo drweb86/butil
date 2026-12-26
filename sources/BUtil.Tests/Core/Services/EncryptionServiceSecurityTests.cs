@@ -18,6 +18,8 @@ public class EncryptionServiceSecurityTests
         var decrypted = service.DecryptAes256(encrypted, password);
 
         CollectionAssert.AreEqual(plain, decrypted);
+        Assert.AreEqual(2, BitConverter.ToInt32(encrypted, 0));
+        Assert.AreEqual(210_000, BitConverter.ToInt32(encrypted, 8));
     }
 
     [TestMethod]

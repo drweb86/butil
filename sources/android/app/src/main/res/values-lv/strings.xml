@@ -93,6 +93,8 @@
     <string name="password_change_failed">Paroli neizdevās mainīt. Krātuve joprojām izmanto iepriekšējo paroli.</string>
     <string name="integrity_verification_script_ps1">Integritates parbaudes skripts.ps1</string>
     <string name="integrity_verification_script_sh">Integritates parbaudes skripts.sh</string>
+    <string name="data_storage_already_latest_format">Krātuve jau ir jaunākajā formātā.</string>
+    <string name="file_migrating">Migrē „%1$s\"</string>
     <string name="field_exclude">Failu izslēgšanas šablons:</string>
     <string name="exclude_help">Viens paraugs rindā. Nosaukums, piemēram bin, izlaiž šo mapi. *.tmp izlaiž atbilstošos failus.</string>
     <string name="source_folders">Mapes dublēšanai:</string>

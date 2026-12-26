@@ -88,6 +88,8 @@
     <string name="password_change_failed">Parola nu a putut fi schimbată. Spațiul de stocare folosește în continuare parola anterioară.</string>
     <string name="integrity_verification_script_ps1">Script verificare integritate.ps1</string>
     <string name="integrity_verification_script_sh">Script verificare integritate.sh</string>
+    <string name="data_storage_already_latest_format">Stocarea este deja în cel mai recent format.</string>
+    <string name="file_migrating">Se migrează „%1$s\"</string>
     <string name="field_exclude">Model de excludere fișiere:</string>
     <string name="exclude_help">Un tipar pe linie. Un nume ca bin omite dosarul acela. *.tmp omite fișierele potrivite.</string>
     <string name="source_folders">Dosare de copiat:</string>

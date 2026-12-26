@@ -16,7 +16,8 @@ public static class RestoreLaunchArguments
         var argument = args[0];
         if (string.IsNullOrWhiteSpace(argument))
             return false;
-        if (!argument.EndsWith(IncrementalBackupModelConstants.BrotliAes256V1StateFile, StringComparison.OrdinalIgnoreCase))
+        if (!argument.EndsWith(IncrementalBackupModelConstants.BrotliAes256V1StateFile, StringComparison.OrdinalIgnoreCase) &&
+            !argument.EndsWith(IncrementalBackupModelConstants.BrotliAes256V2StateFile, StringComparison.OrdinalIgnoreCase))
             return false;
 
         try

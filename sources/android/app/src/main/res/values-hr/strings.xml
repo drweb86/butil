@@ -93,6 +93,8 @@
     <string name="password_change_failed">Lozinku nije bilo moguće promijeniti. Pohrana i dalje koristi prethodnu lozinku.</string>
     <string name="integrity_verification_script_ps1">Skripta za provjeru integriteta.ps1</string>
     <string name="integrity_verification_script_sh">Skripta za provjeru integriteta.sh</string>
+    <string name="data_storage_already_latest_format">Pohrana je već u najnovijem formatu.</string>
+    <string name="file_migrating">Migracija „%1$s\"</string>
     <string name="field_exclude">Uzorak za isključivanje datoteka:</string>
     <string name="exclude_help">Jedan uzorak po retku. Ime poput bin preskače tu mapu. *.tmp preskače podudarne datoteke.</string>
     <string name="source_folders">Mape za sigurnosnu kopiju:</string>

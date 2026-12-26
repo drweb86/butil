@@ -194,6 +194,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>データストレージメンテナンス</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>ストレージはすでに最新の形式です。</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>フォルダーが特定のコマンドを実行した後に利用可能になる場合、接続および切断のためのスクリプト {0} を指定してください。</value>
   </data>
@@ -313,6 +316,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>「{0}」を「{1}」に移動中</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>「{0}」を移行中</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>「{0}」を保存中</value>

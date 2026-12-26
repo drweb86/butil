@@ -88,6 +88,8 @@
     <string name="password_change_failed">Het wachtwoord kon niet worden gewijzigd. De opslag gebruikt nog steeds het vorige wachtwoord.</string>
     <string name="integrity_verification_script_ps1">Integriteitsverificatiescript.ps1</string>
     <string name="integrity_verification_script_sh">Integriteitsverificatiescript.sh</string>
+    <string name="data_storage_already_latest_format">De opslag heeft al het nieuwste formaat.</string>
+    <string name="file_migrating">Migreren van \"%1$s\"</string>
     <string name="field_exclude">Bestandsuitsluitingspatroon:</string>
     <string name="exclude_help">Eén patroon per regel. Een naam als bin slaat die map over. *.tmp slaat overeenkomende bestanden over.</string>
     <string name="source_folders">Mappen om te back-uppen:</string>

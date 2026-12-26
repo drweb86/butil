@@ -199,6 +199,9 @@ Naudojimo scenarijus: Kopijuojate duomenis į nuotolinį serverį. Problema: int
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Duomenų saugyklos priežiūra</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Saugykla jau yra naujausio formato.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Jei aplankas tampa prieinamas po kai kurių komandų vykdymo, nurodykite {0} scenarijus prisijungimui ir atsijungimui.</value>
   </data>
@@ -318,6 +321,9 @@ Naudojimo scenarijus: Kopijuojate duomenis į nuotolinį serverį. Problema: int
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Perkeliamas „{0}" į „{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migruojamas „{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Išsaugomas „{0}"</value>

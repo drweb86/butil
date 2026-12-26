@@ -199,6 +199,9 @@ Scenaro de uzado: Vi kopias datumojn al fora servilo. Estas problemo: ISP malpli
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Datumstokado prizorgado</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>La konservejo jam estas en la plej nova formato.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Se dosierujo fariĝas disponebla post ekzekuto de iuj komandoj, specifu {0}-skriptojn por konekto kaj malkonekto.</value>
   </data>
@@ -318,6 +321,9 @@ Scenaro de uzado: Vi kopias datumojn al fora servilo. Estas problemo: ISP malpli
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Movante "{0}" al "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migrante "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Konservante "{0}"</value>

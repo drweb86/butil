@@ -93,6 +93,8 @@
     <string name="password_change_failed">Нууц үгийг өөрчилж чадсангүй. Хадгалалт өмнөх нууц үгийг ашигласаар байна.</string>
     <string name="integrity_verification_script_ps1">Бурэн бус байдлыг шалгах скрипт.ps1</string>
     <string name="integrity_verification_script_sh">Бурэн бус байдлыг шалгах скрипт.sh</string>
+    <string name="data_storage_already_latest_format">Хадгалах сан аль хэдийн хамгийн сүүлийн форматтай байна.</string>
+    <string name="file_migrating">\"%1$s\" шилжүүлж байна</string>
     <string name="field_exclude">Файл хасах загвар:</string>
     <string name="exclude_help">Мөр бүрд нэг загвар. bin гэх мэт нэр тэр хавтсыг алгасна. *.tmp таарсан файлыг алгасна.</string>
     <string name="source_folders">Нөөцлөх хавтас:</string>

@@ -199,6 +199,9 @@ Usage scenario: You copy data to remote server. There's a problem: ISP drops upl
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Data storage maintenance</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Storage is already on the latest format.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>If folder becomes available after executing some commands, specify {0} scripts for connection and disconnection.</value>
   </data>
@@ -318,6 +321,9 @@ Usage scenario: You copy data to remote server. There's a problem: ISP drops upl
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Moving "{0}" to "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migrating "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Saving "{0}"</value>

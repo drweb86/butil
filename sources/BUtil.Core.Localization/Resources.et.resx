@@ -199,6 +199,9 @@ Kasutusjuht: kopeerite andmeid kaugserverisse. Probleem on selles, et ISP vähen
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Andmehoidla hooldus</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Hoidla on juba uusimas vormingus.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Kui kaust muutub kättesaadavaks pärast mõne käsu täitmist, määrake {0} skriptid ühendamiseks ja lahtiühendamiseks.</value>
   </data>
@@ -318,6 +321,9 @@ Kasutusjuht: kopeerite andmeid kaugserverisse. Probleem on selles, et ISP vähen
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Teisaldamine "{0}" asukohta "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migreerimine "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Salvestamine "{0}"</value>

@@ -95,6 +95,8 @@
     <string name="password_change_failed">Níorbh fhéidir an pasfhocal a athrú. Úsáideann an stóras an pasfhocal roimhe seo fós.</string>
     <string name="integrity_verification_script_ps1">Integrity verification script.ps1</string>
     <string name="integrity_verification_script_sh">Integrity verification script.sh</string>
+    <string name="data_storage_already_latest_format">Tá an stóras cheana féin san fhormáid is déanaí.</string>
+    <string name="file_migrating">\"%1$s\" á aistriú</string>
     <string name="field_exclude">Patrún eisiatachta comhaid:</string>
     <string name="exclude_help">Patrún amháin in aghaidh na líne. Fágann ainm mar bin an fillteán sin. Fágann *.tmp comhaid a mheaitseálann.</string>
     <string name="source_folders">Fillteáin le cúltaca a dhéanamh díobh:</string>

@@ -199,6 +199,9 @@ Bruksscenario: Du kopierer data til ein ekstern tenar. Det er eit problem: ISP r
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Datalagring vedlikehald</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Lagringa er allereie i det nyaste formatet.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Om mappa vert tilgjengeleg etter å ha køyrt nokre kommandoar, oppgje {0} skript for tilkopling og fråkopling.</value>
   </data>
@@ -318,6 +321,9 @@ Bruksscenario: Du kopierer data til ein ekstern tenar. Det er eit problem: ISP r
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Flyttar "{0}" til "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migrerer "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Lagrar "{0}"</value>

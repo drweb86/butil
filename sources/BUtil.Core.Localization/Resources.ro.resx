@@ -199,6 +199,9 @@ Scenariu de utilizare: Copiați date pe un server la distanță. Există o probl
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Întreținerea stocării de date</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Stocarea este deja în cel mai recent format.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Dacă folderul devine disponibil după executarea unor comenzi, specificați scripturi {0} pentru conectare și deconectare.</value>
   </data>
@@ -318,6 +321,9 @@ Scenariu de utilizare: Copiați date pe un server la distanță. Există o probl
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Se mută „{0}" la „{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Se migrează „{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Se salvează „{0}"</value>

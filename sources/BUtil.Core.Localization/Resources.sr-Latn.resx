@@ -199,6 +199,9 @@ Scenario korišćenja: Kopirate podatke na udaljeni server. Problem: provajder s
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Održavanje skladišta podataka</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Skladište je već u najnovijem formatu.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Ako fascikla postane dostupna nakon izvršavanja nekih komandi, navedite {0} skripte za povezivanje i odspajanje.</value>
   </data>
@@ -318,6 +321,9 @@ Scenario korišćenja: Kopirate podatke na udaljeni server. Problem: provajder s
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Premeštanje „{0}" u „{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migracija „{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Čuvanje „{0}"</value>

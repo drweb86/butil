@@ -95,6 +95,8 @@
     <string name="password_change_failed">Серсүзне үзгәртеп булмады. Саклагыч элеккеге серсүзне куллануын дәвам итә.</string>
     <string name="integrity_verification_script_ps1">Integrity verification script.ps1</string>
     <string name="integrity_verification_script_sh">Integrity verification script.sh</string>
+    <string name="data_storage_already_latest_format">Саклагыч инде соңгы форматта.</string>
+    <string name="file_migrating">\"%1$s\" күчерү</string>
     <string name="field_exclude">Файл үрнәкне чыгармый:</string>
     <string name="exclude_help">Һәр юлда бер үрнәк. bin кебек исем шул папканы калдыра. *.tmp туры килгән файлларны калдыра.</string>
     <string name="source_folders">Сакланачак папкалар:</string>

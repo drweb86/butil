@@ -192,6 +192,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>ڈیٹا اسٹوریج کی دیکھ بھال</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>اسٹوریج پہلے ہی تازہ ترین فارمیٹ میں ہے۔</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>اگر کچھ کمانڈز چلانے کے بعد فولڈر دستیاب ہو جاتا ہے تو کنکشن اور ڈسکنکشن کے لئے {0} اسکرپٹس کی وضاحت کریں۔</value>
   </data>
@@ -311,6 +314,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>منتقل کرنا "{0}" سے "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>منتقل کرنا "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>محفوظ کرنا "{0}"</value>

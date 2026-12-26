@@ -90,6 +90,8 @@
     <string name="password_change_failed">Не вдалося змінити пароль. Сховище й надалі використовує попередній пароль.</string>
     <string name="integrity_verification_script_ps1">Скрипт перевірки цілісності.ps1</string>
     <string name="integrity_verification_script_sh">Скрипт перевірки цілісності.sh</string>
+    <string name="data_storage_already_latest_format">Сховище вже в останньому форматі.</string>
+    <string name="file_migrating">Міграція \"%1$s\"</string>
     <string name="field_exclude">Маска виключення файлів:</string>
     <string name="exclude_help">Один шаблон на рядок. Ім’я на кшталт bin пропускає цю папку. *.tmp пропускає відповідні файли.</string>
     <string name="source_folders">Папки для резервного копіювання:</string>

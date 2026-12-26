@@ -91,6 +91,8 @@
     <string name="password_change_failed">Şifre değiştirilemedi. Depolama hâlâ önceki şifreyi kullanıyor.</string>
     <string name="integrity_verification_script_ps1">Bütünlük doğrulama scripti.ps1</string>
     <string name="integrity_verification_script_sh">Bütünlük doğrulama scripti.sh</string>
+    <string name="data_storage_already_latest_format">Depolama zaten en son biçimde.</string>
+    <string name="file_migrating">\"%1$s\" taşınıyor</string>
     <string name="field_exclude">Dosya hariç tutma deseni:</string>
     <string name="exclude_help">Satır başına bir kalıp. bin gibi bir ad o klasörü atlar. *.tmp eşleşen dosyaları atlar.</string>
     <string name="source_folders">Yedeklenecek klasörler:</string>

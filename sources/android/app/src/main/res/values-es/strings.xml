@@ -90,6 +90,8 @@
     <string name="password_change_failed">No se pudo cambiar la contraseña. El almacenamiento sigue usando la contraseña anterior.</string>
     <string name="integrity_verification_script_ps1">Script de verificación de integridad.ps1</string>
     <string name="integrity_verification_script_sh">Script de verificación de integridad.sh</string>
+    <string name="data_storage_already_latest_format">El almacenamiento ya está en el formato más reciente.</string>
+    <string name="file_migrating">Migrando \"%1$s\"</string>
     <string name="field_exclude">Patrón de exclusión de archivos:</string>
     <string name="exclude_help">Un patrón por línea. Un nombre como bin omite esa carpeta. *.tmp omite los archivos que coinciden.</string>
     <string name="source_folders">Carpetas de las que hacer copia:</string>

@@ -199,6 +199,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>資料儲存維護</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>儲存空間已是最新格式。</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>如果資料夾在執行某些命令後才可用，請指定 {0} 連線和中斷連線指令碼。</value>
   </data>
@@ -318,6 +321,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>正在將「{0}」移動到「{1}」</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>正在移轉「{0}」</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>正在儲存「{0}」</value>

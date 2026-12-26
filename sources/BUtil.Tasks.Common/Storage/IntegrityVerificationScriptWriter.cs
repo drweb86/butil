@@ -1,9 +1,11 @@
+using BUtil.Core.Misc;
 using BUtil.Core.State;
 using BUtil.Core.Storages;
 using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using System.Security.Cryptography;
 using System.Text;
 
 namespace BUtil.Tasks.Common.Storage;
@@ -20,25 +22,26 @@ internal static class IntegrityVerificationScriptWriter
         StorageFile stateFile,
         Action<string> logDebug)
     {
+        var compatibilityStateFile = ReadCompatibilityStateFile(storage, tempFolder);
         WriteAndUpload(
             storage,
             tempFolder,
-            BuildPowershellScript(state, stateFile),
+            BuildPowershellScript(state, stateFile, compatibilityStateFile),
             BUtil.Core.Localization.Resources.File_IntegrityVerificationScript_Ps1,
             FallbackPowershellFileName,
             logDebug);
         WriteAndUpload(
             storage,
             tempFolder,
-            BuildShellScript(state, stateFile),
+            BuildShellScript(state, stateFile, compatibilityStateFile),
             BUtil.Core.Localization.Resources.File_IntegrityVerificationScript_Sh1,
             FallbackShellFileName,
             logDebug);
     }
 
-    public static string BuildPowershellScript(IncrementalBackupState state, StorageFile stateFile)
+    public static string BuildPowershellScript(IncrementalBackupState state, StorageFile stateFile, StorageFile? compatibilityStateFile = null)
     {
-        var files = CollectStorageFiles(state, stateFile);
+        var files = CollectStorageFiles(state, stateFile, compatibilityStateFile);
         var lines = files
             .Select(x => $@"[void]$fileInfos.Add([FileInfo]::new(""{EscapePowershell(x.StorageRelativeFileName)}"", {x.StorageFileNameSize}, ""{EscapePowershell(x.StorageIntegrityMethodInfo)}""))")
             .ToList();
@@ -137,9 +140,9 @@ pause
 """.Replace("\n", "\r\n");
     }
 
-    public static string BuildShellScript(IncrementalBackupState state, StorageFile stateFile)
+    public static string BuildShellScript(IncrementalBackupState state, StorageFile stateFile, StorageFile? compatibilityStateFile = null)
     {
-        var files = CollectStorageFiles(state, stateFile);
+        var files = CollectStorageFiles(state, stateFile, compatibilityStateFile);
         var builder = new StringBuilder();
         builder.Append("""
 #!/usr/bin/env bash
@@ -225,7 +228,23 @@ exit 1
         return builder.ToString().Replace("\r\n", "\n");
     }
 
-    private static List<StorageFile> CollectStorageFiles(IncrementalBackupState state, StorageFile stateFile)
+    private static StorageFile? ReadCompatibilityStateFile(IStorage storage, string tempFolder)
+    {
+        if (!storage.Exists(IncrementalBackupModelConstants.BrotliAes256V1StateFile))
+            return null;
+
+        var local = Path.Combine(tempFolder, "compatibility-state");
+        storage.Download(IncrementalBackupModelConstants.BrotliAes256V1StateFile, local);
+        using var stream = File.OpenRead(local);
+        return new StorageFile
+        {
+            StorageRelativeFileName = IncrementalBackupModelConstants.BrotliAes256V1StateFile,
+            StorageFileNameSize = new FileInfo(local).Length,
+            StorageIntegrityMethodInfo = Convert.ToHexString(SHA512.HashData(stream)).ToLowerInvariant(),
+        };
+    }
+
+    private static List<StorageFile> CollectStorageFiles(IncrementalBackupState state, StorageFile stateFile, StorageFile? compatibilityStateFile)
     {
         var storageFiles = state.VersionStates
             .SelectMany(x => x.SourceItemChanges)
@@ -238,6 +257,8 @@ exit 1
             })
             .ToList();
         storageFiles.Add(stateFile ?? throw new ArgumentNullException(nameof(stateFile)));
+        if (compatibilityStateFile != null)
+            storageFiles.Add(compatibilityStateFile);
 
         return storageFiles
             .GroupBy(x => x.StorageRelativeFileName)

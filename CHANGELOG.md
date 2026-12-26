@@ -1,18 +1,31 @@
 # 2026.12.22
 (not published)
 
+## Attention
+
+With this update storage format will be upgraded after first incremetal backup/synchronization for better protection. Previous versions of a tool will be unable to open it. This version of tool will be able to restore previous format up to 2027-12-25. After that backward compatibility will be dropped.
+
+Storage format migration to the latest format. With each launch before 2027-06-30 10% of files of storage will be migrated to updated version of encryption. After 2027-06-30 and before phasing out - all discovered unmigrated files will be migrated at any launch.
+
+Be mindful that Android application updates review process takes time from 3 days to 1 month. So previous version will complain as if password for storage is incorrect.
+
+Also be aware about possibility to update password for storage. Now its possible. So if you have short or human craftable password - which are vulnerable - its a good time to update it to truly random one.
+
 ## New Features
 - Desktop and Android: backup and synchronization task editing can change the encryption password. The app asks for confirmation, then re-encrypts the storage state with the new password.
 - Android: backup and synchronization password fields have a Generate password button, matching the desktop app.
 - Desktop and Android: backup and synchronization also write a Linux `.sh` integrity verification script next to the PowerShell script.
 
 ## Bug Fixes
+- Desktop and Android: changing the backup or synchronization password no longer asks for confirmation when the storage has no backup state yet.
 - Desktop: a rejected FTPS certificate shows the trust message instead of the raw certificate callback error.
 - Android: incremental backup and synchronization write and update the PowerShell integrity verification script, matching the desktop app.
 - Desktop and Android: integrity verification script comments describe the current way to run the PowerShell script, without changing the system execution policy.
 - Desktop and Android: task names accept the icon characters recommended on the Icons help page again. Existing tasks with those names show in the task list.
 
 ## Security Audit Fixes
+- Desktop and Android: new backup files and state use AES-256 version 2 (PBKDF2-HMAC-SHA512 with 210000 iterations and AES-GCM). Version 1 files can still be decrypted. Opening a version 1 state rewrites it as version 2 and leaves a temporary version 1 state file so older versions do not clear the storage folder.
+- Desktop and Android: incremental backup and synchronization migrate stored files to AES-256 version 2. Before 2027-06-30 each launch migrates 10% of the remaining version 1 files. From 2027-06-30 through 2027-12-25 each launch migrates every remaining version 1 file.
 - Desktop: FTPS certificate pins are compared as bytes without regard to hex case. Autodetect keeps the received certificate aside until the rejected connection ends, then fills the UI field.
 - Desktop: Azure Blob move uses a unique temporary file that other processes cannot open. The update check asks the operating system to consult the certificate revocation list.
 - Desktop and Android: S3, Azure, FTPS, and SFTP reject relative names that contain line breaks or other control characters. Desktop S3 and Azure also reject `..` the same way Android already does. Azure container names must follow Azure naming rules, and Android encodes the container name in the request URL.

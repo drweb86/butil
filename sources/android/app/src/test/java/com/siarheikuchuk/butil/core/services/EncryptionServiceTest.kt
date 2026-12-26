@@ -20,6 +20,16 @@ class EncryptionServiceTest {
         val encrypted = service.encryptAes256(plain, "strong-password")
         val decrypted = service.decryptAes256(encrypted, "strong-password")
         assertArrayEquals(plain, decrypted)
+        assertEquals(2, encrypted[0].toInt() and 0xFF)
+    }
+
+    @Test
+    fun decrypt_LegacyV1Payload_IsSupported() {
+        val plain = "legacy-content".toByteArray(StandardCharsets.UTF_8)
+        val encryptedOutput = ByteArrayOutputStream()
+        EncryptionServiceV1.encrypt(ByteArrayInputStream(plain), encryptedOutput, "legacy-password")
+        val decrypted = EncryptionService().decryptAes256(encryptedOutput.toByteArray(), "legacy-password")
+        assertArrayEquals(plain, decrypted)
     }
 
     @Test(timeout = 5000)

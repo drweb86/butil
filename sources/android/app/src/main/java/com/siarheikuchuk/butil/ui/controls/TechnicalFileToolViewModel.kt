@@ -49,7 +49,7 @@ class TechnicalFileToolViewModel(val kind: TechnicalFileToolKind) {
         computeSuggestedOutput(sourceName).takeIf { it.isNotBlank() }?.let { return it }
         sourceName.takeIf { it.isNotBlank() }?.let { return it }
         return when (kind) {
-            EncryptAes256 -> "output.$AesExtension"
+            EncryptAes256 -> "output.$AesExtensionV2"
             CompressBrotli -> "output.$BrotliExtensionNoDot"
             else -> "output"
         }
@@ -177,14 +177,19 @@ class TechnicalFileToolViewModel(val kind: TechnicalFileToolKind) {
         }
         return when (kind) {
             DecryptAes256 ->
-                stripSuffix(input, ".$AesExtension")
+                stripEncryptedSuffix(input)
             EncryptAes256 ->
-                input + ".$AesExtension"
+                input + ".$AesExtensionV2"
             DecompressBrotli ->
                 stripSuffix(input, ".$BrotliExtensionNoDot")
             CompressBrotli ->
                 input + ".$BrotliExtensionNoDot"
         }
+    }
+
+    private fun stripEncryptedSuffix(path: String): String {
+        stripSuffix(path, ".$AesExtensionV2").takeIf { it.isNotBlank() }?.let { return it }
+        return stripSuffix(path, ".$AesExtension")
     }
 
     private fun stripSuffix(path: String, suffixWithDot: String): String {
@@ -197,6 +202,7 @@ class TechnicalFileToolViewModel(val kind: TechnicalFileToolKind) {
     companion object {
         const val BrotliExtensionNoDot = "brotli"
         private val AesExtension = SourceItemHelper.AES256V1Extension
+        private val AesExtensionV2 = SourceItemHelper.AES256V2Extension
         private const val OCTET_STREAM = "application/octet-stream"
     }
 }

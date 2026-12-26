@@ -90,6 +90,8 @@
     <string name="password_change_failed">Lösenordet kunde inte ändras. Lagringen använder fortfarande det tidigare lösenordet.</string>
     <string name="integrity_verification_script_ps1">Integritetsverifieringsskript.ps1</string>
     <string name="integrity_verification_script_sh">Integritetsverifieringsskript.sh</string>
+    <string name="data_storage_already_latest_format">Lagringen är redan i det senaste formatet.</string>
+    <string name="file_migrating">Migrerar \"%1$s\"</string>
     <string name="field_exclude">Filexkluderingsmönster:</string>
     <string name="exclude_help">Ett mönster per rad. Ett namn som bin hoppar över den mappen. *.tmp hoppar över matchande filer.</string>
     <string name="source_folders">Mappar att säkerhetskopiera:</string>

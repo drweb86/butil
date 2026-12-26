@@ -93,6 +93,8 @@
     <string name="password_change_failed">Не ўдалося змяніць пароль. Сховішча па-ранейшаму выкарыстоўвае папярэдні пароль.</string>
     <string name="integrity_verification_script_ps1">Скрыпт праверкі цэласнасці.ps1</string>
     <string name="integrity_verification_script_sh">Скрыпт праверкі цэласнасці.sh</string>
+    <string name="data_storage_already_latest_format">Сховішча ўжо ў апошнім фармаце.</string>
+    <string name="file_migrating">Міграцыя \"%1$s\"</string>
     <string name="field_exclude">Шаблон выключэння файлаў:</string>
     <string name="exclude_help">Адзін шаблон на радок. Імя накшталт bin прапускае гэтую папку. *.tmp прапускае адпаведныя файлы.</string>
     <string name="source_folders">Папкі для рэзервовага капіявання:</string>

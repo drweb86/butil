@@ -199,6 +199,9 @@ Käyttöskenaario: Kopioit tietoja etäpalvelimelle. Ongelma: ISP laskee latausn
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Tallennustilan ylläpito</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Tallennustila on jo uusimmassa muodossa.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Jos kansio tulee saataville tiettyjen komentojen suorituksen jälkeen, määritä {0} komentosarjat yhdistämistä ja katkaisua varten.</value>
   </data>
@@ -318,6 +321,9 @@ Käyttöskenaario: Kopioit tietoja etäpalvelimelle. Ongelma: ISP laskee latausn
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Siirretään "{0}" kohteeseen "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Siirretään "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Tallennetaan "{0}"</value>

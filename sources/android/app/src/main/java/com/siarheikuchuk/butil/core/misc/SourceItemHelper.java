@@ -5,6 +5,7 @@ package com.siarheikuchuk.butil.core.misc;
  */
 public final class SourceItemHelper {
     public static final String AES256V1Extension = "aes256v1";
+    public static final String AES256V2Extension = "aes256v2";
 
     private SourceItemHelper() {
     }

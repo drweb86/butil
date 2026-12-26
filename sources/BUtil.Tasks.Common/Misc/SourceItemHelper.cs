@@ -51,6 +51,7 @@ public static class SourceItemHelper
     }
 
     public const string AES256V1Extension = "aes256v1";
+    public const string AES256V2Extension = "aes256v2";
 
     public static string GetCompressedStorageRelativeFileName(DateTime backupDateUtc)
     {
@@ -58,7 +59,7 @@ public static class SourceItemHelper
 
         return Path.Combine(
             readableDate,
-            $"{Guid.NewGuid()}.{AES256V1Extension}");
+            $"{Guid.NewGuid()}.{AES256V2Extension}");
     }
 
     public static List<StorageFile> BuildVersionFiles(IncrementalBackupState state, SourceItemV2 sourceItem, VersionState selectedVersion)

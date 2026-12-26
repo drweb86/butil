@@ -193,6 +193,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>ডেটা সঞ্চয়স্থল রক্ষণাবেক্ষণ</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>স্টোরেজ ইতিমধ্যে সর্বশেষ ফরম্যাটে রয়েছে।</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>যদি কিছু কমান্ড কার্যকর করার পর ফোল্ডার উপলব্ধ হয়, তাহলে সংযোগ ও বিচ্ছিন্নতার জন্য {0} স্ক্রিপ্ট নির্দিষ্ট করুন।</value>
   </data>
@@ -312,6 +315,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>মুভ করা হচ্ছে "{0}" থেকে "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>স্থানান্তর করা হচ্ছে "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>সংরক্ষণ করা হচ্ছে "{0}"</value>

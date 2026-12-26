@@ -201,6 +201,9 @@ Le modifiche alla versione eliminata diventeranno parte della versione "{1}".</v
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Manutenzione archiviazione dati</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>L'archiviazione è già nel formato più recente.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Se la cartella diventa disponibile dopo l'esecuzione di alcuni comandi, specifica gli script {0} per la connessione e la disconnessione.</value>
   </data>
@@ -320,6 +323,9 @@ Le modifiche alla versione eliminata diventeranno parte della versione "{1}".</v
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Spostamento di "{0}" in "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migrazione "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Salvataggio "{0}"</value>

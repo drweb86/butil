@@ -93,6 +93,8 @@
     <string name="password_change_failed">Fjalëkalimi nuk mund të ndryshohej. Hapësira e ruajtjes ende përdor fjalëkalimin e mëparshëm.</string>
     <string name="integrity_verification_script_ps1">Skripti i verifikimit te integritetit.ps1</string>
     <string name="integrity_verification_script_sh">Skripti i verifikimit te integritetit.sh</string>
+    <string name="data_storage_already_latest_format">Ruajtja është tashmë në formatin më të fundit.</string>
+    <string name="file_migrating">Migrimi i \"%1$s\"</string>
     <string name="field_exclude">Modeli i përjashtimit të skedarëve:</string>
     <string name="exclude_help">Një model për rresht. Një emër si bin e kapërcen atë dosje. *.tmp i kapërcen skedarët që përputhen.</string>
     <string name="source_folders">Dosjet për kopje rezervë:</string>

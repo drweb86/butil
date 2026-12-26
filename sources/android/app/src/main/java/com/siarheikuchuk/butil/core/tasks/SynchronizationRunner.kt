@@ -21,7 +21,20 @@ class SynchronizationRunner(private val context: Context) {
             return StorageFactory.open(context, task.storage, autodetect = false).use { storage ->
                 onProgress("Reading synchronization state.")
                 val remoteBackup = BackupStateCodec.read(storage, task.password, work)
-                if (task.synchronizationMode != SynchronizationTask.MODE_READ) removeUnknownVersions(storage, remoteBackup)
+                if (task.synchronizationMode != SynchronizationTask.MODE_READ) {
+                    removeUnknownVersions(storage, remoteBackup)
+                    StorageEncryptionMigration.migrate(
+                        storage,
+                        remoteBackup,
+                        task.password,
+                        work,
+                        context.getString(com.siarheikuchuk.butil.R.string.integrity_verification_script_ps1),
+                        context.getString(com.siarheikuchuk.butil.R.string.integrity_verification_script_sh),
+                        onProgress,
+                        context.getString(com.siarheikuchuk.butil.R.string.data_storage_already_latest_format),
+                        context.getString(com.siarheikuchuk.butil.R.string.file_migrating),
+                    )
+                }
                 val localState = if (remoteBackup.versions.isEmpty()) emptyList() else loadLocal(task)
                 val actual = scanLocal(task, work, cancelled) ?: return "Synchronization cancelled."
                 val remoteFiles = remoteFiles(remoteBackup)
@@ -111,7 +124,6 @@ class SynchronizationRunner(private val context: Context) {
             storageFile.storagePassword = password
             storageFile.storageMethod = BackupNames.AES
             storageFile.storageRelativeFileName = relative
-            storageFile.storageFileName = relative
             storageFile.storageFileNameSize = encrypted.length()
             storageFile.storageIntegrityMethod = BackupNames.SHA512
             storageFile.storageIntegrityMethodInfo = FileHash.sha512(encrypted)

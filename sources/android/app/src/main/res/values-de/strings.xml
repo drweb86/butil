@@ -89,6 +89,8 @@
     <string name="password_change_failed">Das Passwort konnte nicht geändert werden. Der Speicher verwendet weiterhin das vorherige Passwort.</string>
     <string name="integrity_verification_script_ps1">Integritätsüberprüfungsskript.ps1</string>
     <string name="integrity_verification_script_sh">Integritätsüberprüfungsskript.sh</string>
+    <string name="data_storage_already_latest_format">Der Speicher hat bereits das neueste Format.</string>
+    <string name="file_migrating">Migrieren von \"%1$s\"</string>
     <string name="field_exclude">Dateiausnahmemuster:</string>
     <string name="exclude_help">Ein Muster je Zeile. Ein Name wie bin überspringt diesen Ordner. *.tmp überspringt passende Dateien.</string>
     <string name="source_folders">Ordner für die Sicherung:</string>

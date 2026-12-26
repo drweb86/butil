@@ -87,6 +87,8 @@
     <string name="password_change_failed">Kata laluan tidak dapat ditukar. Storan masih menggunakan kata laluan sebelumnya.</string>
     <string name="integrity_verification_script_ps1">Skrip pengesahan integriti.ps1</string>
     <string name="integrity_verification_script_sh">Skrip pengesahan integriti.sh</string>
+    <string name="data_storage_already_latest_format">Storan sudah dalam format terkini.</string>
+    <string name="file_migrating">Memindahkan \"%1$s\"</string>
     <string name="field_exclude">Corak pengecualian fail:</string>
     <string name="exclude_help">Satu corak setiap baris. Nama seperti bin melangkau folder itu. *.tmp melangkau fail yang sepadan.</string>
     <string name="source_folders">Folder untuk disandarkan:</string>

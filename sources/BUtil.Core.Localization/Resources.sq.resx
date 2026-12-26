@@ -199,6 +199,9 @@ Skenari i përdorimit: Ju kopjoni të dhëna në një server të largët. Ka nj�
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Mirëmbajtja e ruajtjes së të dhënave</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Ruajtja është tashmë në formatin më të fundit.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Nëse dosja bëhet e disponueshme pas ekzekutimit të disa komandave, specifikoni skriptet {0} për lidhje dhe shkëputje.</value>
   </data>
@@ -318,6 +321,9 @@ Skenari i përdorimit: Ju kopjoni të dhëna në një server të largët. Ka nj�
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Zhvendosja e "{0}" tek "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migrimi i "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Ruajtja e "{0}"</value>

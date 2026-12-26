@@ -100,4 +100,6 @@
     <string name="password_change_failed">Dem no fit change di password. Di storage still dey use di previous password.</string>
     <string name="integrity_verification_script_ps1">Integrity verification script.ps1</string>
     <string name="integrity_verification_script_sh">Integrity verification script.sh</string>
+    <string name="data_storage_already_latest_format">Storage don already dey for di latest format.</string>
+    <string name="file_migrating">Migrating \"%1$s\"</string>
 </resources>

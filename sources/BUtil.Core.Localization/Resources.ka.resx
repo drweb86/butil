@@ -199,6 +199,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>მონაცემთა საცავის მოვლა</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>საცავი უკვე უახლეს ფორმატშია.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>თუ საქაღალდე ხელმისაწვდომი ხდება ზოგიერთი ბრძანების შესრულების შემდეგ, მიუთითეთ {0} სკრიპტები დაკავშირებისა და გათიშვისთვის.</value>
   </data>
@@ -318,6 +321,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>„{0}"-ის გადატანა „{1}"-ში</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>„{0}"-ის მიგრაცია</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>„{0}"-ის შენახვა</value>

@@ -92,6 +92,8 @@
     <string name="password_change_failed">Não foi possível alterar a senha. O armazenamento ainda usa a senha anterior.</string>
     <string name="integrity_verification_script_ps1">Script de verificação de integridade.ps1</string>
     <string name="integrity_verification_script_sh">Script de verificação de integridade.sh</string>
+    <string name="data_storage_already_latest_format">O armazenamento já está no formato mais recente.</string>
+    <string name="file_migrating">Migrando \"%1$s\"</string>
     <string name="field_exclude">Padrão de exclusão de arquivo:</string>
     <string name="exclude_help">Um padrão por linha. Um nome como bin ignora essa pasta. *.tmp ignora os arquivos correspondentes.</string>
     <string name="source_folders">Pastas para copiar:</string>

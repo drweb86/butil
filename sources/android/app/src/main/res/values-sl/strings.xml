@@ -93,6 +93,8 @@
     <string name="password_change_failed">Gesla ni bilo mogoče spremeniti. Shramba še vedno uporablja prejšnje geslo.</string>
     <string name="integrity_verification_script_ps1">Skripta za preverjanje celovitosti.ps1</string>
     <string name="integrity_verification_script_sh">Skripta za preverjanje celovitosti.sh</string>
+    <string name="data_storage_already_latest_format">Shramba je že v najnovejšem formatu.</string>
+    <string name="file_migrating">Selitev „%1$s\"</string>
     <string name="field_exclude">Vzorec za izključitev datotek:</string>
     <string name="exclude_help">En vzorec na vrstico. Ime, kot je bin, preskoči to mapo. *.tmp preskoči ujemajoče se datoteke.</string>
     <string name="source_folders">Mape za varnostno kopijo:</string>

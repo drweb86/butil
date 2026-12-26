@@ -196,6 +196,9 @@ Kullanım senaryosu: Verileri uzak sunucuya kopyalıyorsunuz. Bir sorun var: ISS
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Veri depolama bakımı</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Depolama zaten en son biçimde.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Bir takım komutlar yürütüldükten sonra klasör kullanılabilir hale geliyorsa, bağlantı ve bağlantı kesme için {0} betikleri belirtin.</value>
   </data>
@@ -315,6 +318,9 @@ Kullanım senaryosu: Verileri uzak sunucuya kopyalıyorsunuz. Bir sorun var: ISS
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>"{0}" "{1}"'ye taşınıyor</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>"{0}" taşınıyor</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>"{0}" kaydediliyor</value>

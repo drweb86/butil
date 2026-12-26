@@ -95,6 +95,8 @@
     <string name="password_change_failed">La pasvorto ne povis esti ŝanĝita. La konservejo ankoraŭ uzas la antaŭan pasvorton.</string>
     <string name="integrity_verification_script_ps1">Integrity verification script.ps1</string>
     <string name="integrity_verification_script_sh">Integrity verification script.sh</string>
+    <string name="data_storage_already_latest_format">La konservejo jam estas en la plej nova formato.</string>
+    <string name="file_migrating">Migrante \"%1$s\"</string>
     <string name="field_exclude">Dosiera ekskluda ŝablono:</string>
     <string name="exclude_help">Unu ŝablono en linio. Nomo kiel bin preterlasas tiun dosierujon. *.tmp preterlasas kongruajn dosierojn.</string>
     <string name="source_folders">Dosierujoj por sekurkopii:</string>

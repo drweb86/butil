@@ -199,6 +199,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Мәгълүмат саклау</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Саклагыч инде соңгы форматта.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Кайбер боерыкларны үтәгәннән соң папка мөмкин булса, тоташу һәм өзелү өчен {0} скриптларын күрсәтегез.</value>
   </data>
@@ -318,6 +321,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>"{0}" ны "{1}" ка күчерү</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>"{0}" күчерү</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>"{0}" саклау</value>

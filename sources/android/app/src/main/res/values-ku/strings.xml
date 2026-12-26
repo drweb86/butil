@@ -93,6 +93,8 @@
     <string name="password_change_failed">Şîfre nehat guhertin. Hilanîn hîn jî şîfreya berê bikar tîne.</string>
     <string name="integrity_verification_script_ps1">Skripta pirastina yekitiye.ps1</string>
     <string name="integrity_verification_script_sh">Skripta pirastina yekitiye.sh</string>
+    <string name="data_storage_already_latest_format">Hilanîn jixwe di forma herî nû de ye.</string>
+    <string name="file_migrating">Koçkirina \"%1$s\"</string>
     <string name="field_exclude">Şêweya derxistina pelê:</string>
     <string name="exclude_help">Di her rêzê de nimûneyek. Navek wekî bin wê peldankê derbas dike. *.tmp pelên lihevhatî derbas dike.</string>
     <string name="source_folders">Peldankên ji bo hilanînê:</string>

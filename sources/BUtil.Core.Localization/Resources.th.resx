@@ -199,6 +199,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>การบำรุงรักษาที่เก็บข้อมูล</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>ที่เก็บข้อมูลอยู่ในรูปแบบล่าสุดแล้ว</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>หากโฟลเดอร์พร้อมใช้งานหลังจากรันคำสั่งบางอย่าง ให้ระบุสคริปต์ {0} สำหรับเชื่อมต่อและตัดการเชื่อมต่อ</value>
   </data>
@@ -318,6 +321,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>กำลังย้าย "{0}" ไปยัง "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>กำลังย้าย "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>กำลังบันทึก "{0}"</value>

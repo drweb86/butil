@@ -177,14 +177,15 @@ class Controller
             Environment.Exit(-1);
         }
 
-        if (!inputFile.EndsWith("." + SourceItemHelper.AES256V1Extension))
+        var extension = EncryptedExtension(inputFile);
+        if (extension == null)
         {
-            log.WriteLine(LoggingEvent.Error, string.Format(Resources.TechnicalTool_FileFilter_Aes256V1, SourceItemHelper.AES256V1Extension));
+            log.WriteLine(LoggingEvent.Error, string.Format(Resources.TechnicalTool_FileFilter_Aes256V1, SourceItemHelper.AES256V1Extension + ", *." + SourceItemHelper.AES256V2Extension));
             log.Close(false);
             Environment.Exit(-1);
         }
 
-        var outputFile = inputFile[..^("." + SourceItemHelper.AES256V1Extension).Length]; ;
+        var outputFile = inputFile[..^("." + extension).Length];
 
         using var ioc = new CommonServicesIoc(log, (s) => { });
         try
@@ -212,12 +213,21 @@ class Controller
             Environment.Exit(-1);
         }
 
-        var outputFile = inputFile + "." + SourceItemHelper.AES256V1Extension;
+        var outputFile = inputFile + "." + SourceItemHelper.AES256V2Extension;
 
         using var ioc = new CommonServicesIoc(log, (s) => { });
         ioc.EncryptionService.EncryptAes256File(inputFile, outputFile, password);
         log.Close(true);
         Environment.Exit(0);
+    }
+
+    private static string? EncryptedExtension(string inputFile)
+    {
+        if (inputFile.EndsWith("." + SourceItemHelper.AES256V2Extension, StringComparison.OrdinalIgnoreCase))
+            return SourceItemHelper.AES256V2Extension;
+        if (inputFile.EndsWith("." + SourceItemHelper.AES256V1Extension, StringComparison.OrdinalIgnoreCase))
+            return SourceItemHelper.AES256V1Extension;
+        return null;
     }
 
     private static bool ArgumentIs(string enteredArg, string expectedArg)

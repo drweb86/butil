@@ -199,6 +199,9 @@ Notkunardæmi: Þú afritar gögn á fjarlægan þjón. Vandamál er: Netþjónu
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Viðhald gagnageymslu</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Geymslan er þegar á nýjasta sniði.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Ef mappa verður tiltæk eftir keyrslu skipana, tilgreindu {0} skriftur fyrir tengingu og aftengingu.</value>
   </data>
@@ -318,6 +321,9 @@ Notkunardæmi: Þú afritar gögn á fjarlægan þjón. Vandamál er: Netþjónu
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Færi "{0}" í "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Flytja "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Vista "{0}"</value>

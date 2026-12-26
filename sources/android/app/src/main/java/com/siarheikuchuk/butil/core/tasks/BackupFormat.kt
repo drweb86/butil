@@ -2,6 +2,7 @@ package com.siarheikuchuk.butil.core.tasks
 
 import com.siarheikuchuk.butil.core.services.CompressionService
 import com.siarheikuchuk.butil.core.services.EncryptionService
+import com.siarheikuchuk.butil.core.services.EncryptionServiceV1
 import com.siarheikuchuk.butil.core.storage.RemotePaths
 import com.siarheikuchuk.butil.core.storage.Storage
 import org.json.JSONArray
@@ -45,6 +46,9 @@ object BackupClock {
 
 object BackupNames {
     const val STATE_FILE = "State.brotli.aes256v1"
+    const val STATE_FILE_V2 = "State.brotli.aes256v2"
+    const val STATE_V1_COMPATIBILITY_EXPLANATION =
+        "This file is temporary. The backup state is stored in State.brotli.aes256v2. Older BUtil versions look for State.brotli.aes256v1 and, if that file is missing, may treat the storage as empty and remove the version folders. Keep this file while older versions may still use this storage."
     const val AES = "Encrypted AES256"
     const val BROTLI_AES = "Brotli Compressed, Encrypted AES256"
     const val SHA512 = "SHA512"
@@ -52,7 +56,7 @@ object BackupNames {
     const val SYNC_TARGET = "x:\\"
 
     fun storageFileName(versionMillis: Long): String {
-        return BackupClock.versionFolder(versionMillis) + "/" + UUID.randomUUID().toString() + ".aes256v1"
+        return BackupClock.versionFolder(versionMillis) + "/" + UUID.randomUUID().toString() + ".aes256v2"
     }
 
     fun join(folder: String, relative: String): String {
@@ -109,7 +113,6 @@ data class BackupFileState(
 data class BackupStorageFile(
     val file: BackupFileState,
     var storageRelativeFileName: String = "",
-    var storageFileName: String = "",
     var storageFileNameSize: Long = 0,
     var storageMethod: String = "",
     var storageIntegrityMethod: String = "",
@@ -118,7 +121,6 @@ data class BackupStorageFile(
 ) {
     fun copyStorageFrom(other: BackupStorageFile) {
         storageRelativeFileName = other.storageRelativeFileName
-        storageFileName = other.storageFileName
         storageFileNameSize = other.storageFileNameSize
         storageMethod = other.storageMethod
         storageIntegrityMethod = other.storageIntegrityMethod
@@ -126,7 +128,7 @@ data class BackupStorageFile(
         storagePassword = other.storagePassword
     }
 
-    fun locatedName(): String = storageRelativeFileName.ifBlank { storageFileName }
+    fun locatedName(): String = storageRelativeFileName
 }
 
 data class BackupSourceItem(val id: String, val target: String, val isFolder: Boolean) {
@@ -157,36 +159,71 @@ data class BackupState(
 
 object BackupStateCodec {
     const val AES_EXTENSION = "aes256v1"
+    const val AES_EXTENSION_V2 = "aes256v2"
+
+    fun stateExists(storage: Storage): Boolean {
+        return storage.exists(BackupNames.STATE_FILE_V2) || storage.exists(BackupNames.STATE_FILE)
+    }
 
     fun read(storage: Storage, password: String, directory: File): BackupState {
+        if (storage.exists(BackupNames.STATE_FILE_V2)) {
+            val state = readStateFile(storage, password, directory, BackupNames.STATE_FILE_V2)
+            if (!storage.exists(BackupNames.STATE_FILE)) {
+                try {
+                    writeCompatibilityState(storage, password, directory)
+                } catch (_: Exception) {
+                }
+            }
+            return state
+        }
         if (!storage.exists(BackupNames.STATE_FILE)) return BackupState()
-        val encrypted = File(directory, "state.aes")
-        val brotli = File(directory, "state.brotli")
-        val json = File(directory, "state.json")
-        storage.download(BackupNames.STATE_FILE).use { input -> encrypted.outputStream().use { output -> input.copyTo(output) } }
-        EncryptionService().decryptAes256File(encrypted.absolutePath, brotli.absolutePath, password)
-        CompressionService().decompressBrotliFile(brotli.absolutePath, json.absolutePath)
-        return parse(json.readText())
+        val state = readStateFile(storage, password, directory, BackupNames.STATE_FILE)
+        try {
+            write(storage, password, state, directory)
+        } catch (_: Exception) {
+        }
+        return state
     }
 
     fun write(storage: Storage, password: String, state: BackupState, directory: File): BackupStorageFile {
-        if (storage.exists(BackupNames.STATE_FILE)) storage.delete(BackupNames.STATE_FILE)
+        if (storage.exists(BackupNames.STATE_FILE_V2)) storage.delete(BackupNames.STATE_FILE_V2)
         val json = File(directory, "state.json")
         val brotli = File(directory, "state.brotli")
         val encrypted = File(directory, "state.aes")
         json.writeText(toJson(state))
         CompressionService().compressBrotliFile(json.absolutePath, brotli.absolutePath)
         EncryptionService().encryptAes256File(brotli.absolutePath, encrypted.absolutePath, password)
-        storage.upload(BackupNames.STATE_FILE, encrypted.length()) { encrypted.inputStream() }
+        storage.upload(BackupNames.STATE_FILE_V2, encrypted.length()) { encrypted.inputStream() }
+        writeCompatibilityState(storage, password, directory)
         return BackupStorageFile(
-            file = BackupFileState(BackupNames.STATE_FILE, 0, json.length(), ""),
-            storageRelativeFileName = BackupNames.STATE_FILE,
-            storageFileName = BackupNames.STATE_FILE,
+            file = BackupFileState(BackupNames.STATE_FILE_V2, 0, json.length(), ""),
+            storageRelativeFileName = BackupNames.STATE_FILE_V2,
             storageFileNameSize = encrypted.length(),
             storageMethod = BackupNames.BROTLI_AES,
             storageIntegrityMethod = BackupNames.SHA512,
             storageIntegrityMethodInfo = FileHash.sha512(encrypted),
         )
+    }
+
+    private fun readStateFile(storage: Storage, password: String, directory: File, stateFile: String): BackupState {
+        val encrypted = File(directory, "state.aes")
+        val brotli = File(directory, "state.brotli")
+        val json = File(directory, "state.json")
+        storage.download(stateFile).use { input -> encrypted.outputStream().use { output -> input.copyTo(output) } }
+        EncryptionService().decryptAes256File(encrypted.absolutePath, brotli.absolutePath, password)
+        CompressionService().decompressBrotliFile(brotli.absolutePath, json.absolutePath)
+        return parse(json.readText())
+    }
+
+    private fun writeCompatibilityState(storage: Storage, password: String, directory: File) {
+        val text = File(directory, "state-v1.txt")
+        val brotli = File(directory, "state-v1.brotli")
+        val encrypted = File(directory, "state-v1.aes")
+        text.writeText(BackupNames.STATE_V1_COMPATIBILITY_EXPLANATION)
+        CompressionService().compressBrotliFile(text.absolutePath, brotli.absolutePath)
+        EncryptionServiceV1.encryptFile(brotli.absolutePath, encrypted.absolutePath, password)
+        if (storage.exists(BackupNames.STATE_FILE)) storage.delete(BackupNames.STATE_FILE)
+        storage.upload(BackupNames.STATE_FILE, encrypted.length()) { encrypted.inputStream() }
     }
 
     fun toJson(state: BackupState): String {
@@ -291,7 +328,6 @@ object BackupStateCodec {
         return JSONObject()
             .put("FileState", fileJson(file.file))
             .put("StorageRelativeFileName", file.storageRelativeFileName)
-            .put("StorageFileName", file.storageFileName)
             .put("StorageFileNameSize", file.storageFileNameSize)
             .put("StorageMethod", file.storageMethod)
             .put("StorageIntegrityMethod", file.storageIntegrityMethod)
@@ -330,8 +366,7 @@ object BackupStateCodec {
     private fun storageFile(json: JSONObject): BackupStorageFile {
         return BackupStorageFile(
             file = fileState(json.getJSONObject("FileState")),
-            storageRelativeFileName = json.optString("StorageRelativeFileName"),
-            storageFileName = json.optString("StorageFileName"),
+            storageRelativeFileName = json.optString("StorageRelativeFileName").ifBlank { json.optString("StorageFileName") },
             storageFileNameSize = json.optLong("StorageFileNameSize"),
             storageMethod = json.optString("StorageMethod"),
             storageIntegrityMethod = json.optString("StorageIntegrityMethod"),

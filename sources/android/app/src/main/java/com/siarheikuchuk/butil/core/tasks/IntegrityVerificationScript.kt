@@ -15,45 +15,63 @@ object IntegrityVerificationScript {
         powershellFileName: String,
         shellFileName: String,
     ) {
+        val compatibilityStateFile = readCompatibilityStateFile(storage, directory)
         uploadWithFallback(
             storage,
             directory,
             powershellFileName.ifBlank { FALLBACK_POWERSHELL_FILE_NAME },
             FALLBACK_POWERSHELL_FILE_NAME,
-            buildPowershell(state, stateFile),
+            buildPowershell(state, stateFile, compatibilityStateFile),
         )
         uploadWithFallback(
             storage,
             directory,
             shellFileName.ifBlank { FALLBACK_SHELL_FILE_NAME },
             FALLBACK_SHELL_FILE_NAME,
-            buildShell(state, stateFile),
+            buildShell(state, stateFile, compatibilityStateFile),
         )
     }
 
-    fun buildPowershell(state: BackupState, stateFile: BackupStorageFile): String {
-        val lines = collectFiles(state, stateFile).joinToString("\n") { file ->
-            val relative = file.storageRelativeFileName.ifBlank { file.storageFileName }
+    fun buildPowershell(state: BackupState, stateFile: BackupStorageFile, compatibilityStateFile: BackupStorageFile? = null): String {
+        val lines = collectFiles(state, stateFile, compatibilityStateFile).joinToString("\n") { file ->
+            val relative = file.storageRelativeFileName
             "[void]\$fileInfos.Add([FileInfo]::new(\"${escapePowershell(relative)}\", ${file.storageFileNameSize}, \"${escapePowershell(file.storageIntegrityMethodInfo)}\"))"
         }
         return (SCRIPT_PREFIX + lines + SCRIPT_SUFFIX).replace("\n", "\r\n")
     }
 
-    fun buildShell(state: BackupState, stateFile: BackupStorageFile): String {
-        val checks = collectFiles(state, stateFile).joinToString("\n") { file ->
-            val relative = file.storageRelativeFileName.ifBlank { file.storageFileName }
+    fun buildShell(state: BackupState, stateFile: BackupStorageFile, compatibilityStateFile: BackupStorageFile? = null): String {
+        val checks = collectFiles(state, stateFile, compatibilityStateFile).joinToString("\n") { file ->
+            val relative = file.storageRelativeFileName
             "check_file ${quoteShell(relative)} ${file.storageFileNameSize} ${quoteShell(file.storageIntegrityMethodInfo)}"
         }
         return (SHELL_PREFIX + checks + SHELL_SUFFIX).replace("\r\n", "\n")
     }
 
-    private fun collectFiles(state: BackupState, stateFile: BackupStorageFile): List<BackupStorageFile> {
+    private fun collectFiles(
+        state: BackupState,
+        stateFile: BackupStorageFile,
+        compatibilityStateFile: BackupStorageFile?,
+    ): List<BackupStorageFile> {
         val storageFiles = state.versions
             .flatMap { version -> version.changes }
             .flatMap { change -> change.updatedFiles + change.createdFiles }
             .toMutableList()
         storageFiles += stateFile
-        return storageFiles.distinctBy { it.storageRelativeFileName.ifBlank { it.storageFileName } }
+        if (compatibilityStateFile != null) storageFiles += compatibilityStateFile
+        return storageFiles.distinctBy { it.storageRelativeFileName }
+    }
+
+    private fun readCompatibilityStateFile(storage: Storage, directory: File): BackupStorageFile? {
+        if (!storage.exists(BackupNames.STATE_FILE)) return null
+        val local = File(directory, "compatibility-state")
+        storage.download(BackupNames.STATE_FILE).use { input -> local.outputStream().use { output -> input.copyTo(output) } }
+        return BackupStorageFile(
+            file = BackupFileState(BackupNames.STATE_FILE, 0, local.length(), ""),
+            storageRelativeFileName = BackupNames.STATE_FILE,
+            storageFileNameSize = local.length(),
+            storageIntegrityMethodInfo = FileHash.sha512(local),
+        )
     }
 
     private fun uploadWithFallback(

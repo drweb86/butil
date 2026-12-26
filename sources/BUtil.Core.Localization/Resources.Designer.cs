@@ -466,6 +466,12 @@ namespace BUtil.Core.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Data storage maintenance.
         /// </summary>
+        public static string DataStorage_AlreadyLatestFormat {
+            get {
+                return ResourceManager.GetString("DataStorage_AlreadyLatestFormat", resourceCulture);
+            }
+        }
+        
         public static string DataStorage_Maintenance {
             get {
                 return ResourceManager.GetString("DataStorage_Maintenance", resourceCulture);
@@ -853,6 +859,12 @@ namespace BUtil.Core.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Saving &quot;{0}&quot;.
         /// </summary>
+        public static string File_Migrating {
+            get {
+                return ResourceManager.GetString("File_Migrating", resourceCulture);
+            }
+        }
+        
         public static string File_Saving {
             get {
                 return ResourceManager.GetString("File_Saving", resourceCulture);

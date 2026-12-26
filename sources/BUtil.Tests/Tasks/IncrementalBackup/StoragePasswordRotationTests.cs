@@ -43,15 +43,29 @@ public class StoragePasswordRotationTests
         Assert.AreEqual(1, shellScripts.Length);
         var script = File.ReadAllText(powershellScripts[0]);
         var shell = File.ReadAllText(shellScripts[0]);
-        var statePath = Path.Combine(dir.Path, IncrementalBackupModelConstants.BrotliAes256V1StateFile);
-        StringAssert.Contains(script, IncrementalBackupModelConstants.BrotliAes256V1StateFile);
+        var statePath = Path.Combine(dir.Path, IncrementalBackupModelConstants.BrotliAes256V2StateFile);
+        StringAssert.Contains(script, IncrementalBackupModelConstants.BrotliAes256V2StateFile);
         StringAssert.Contains(script, Sha512(statePath));
         StringAssert.Contains(script, new FileInfo(statePath).Length.ToString());
         StringAssert.Contains(script, "ExecutionPolicy Bypass");
-        StringAssert.Contains(shell, IncrementalBackupModelConstants.BrotliAes256V1StateFile);
+        StringAssert.Contains(shell, IncrementalBackupModelConstants.BrotliAes256V2StateFile);
         StringAssert.Contains(shell, Sha512(statePath));
         StringAssert.Contains(shell, new FileInfo(statePath).Length.ToString());
         StringAssert.Contains(shell, "sha512sum");
+    }
+
+    [TestMethod]
+    public void TryRead_UpgradesV1StateAndLeavesCompatibilityFile()
+    {
+        using var dir = new TempDir();
+        var settings = new FolderStorageSettingsV2 { DestinationFolder = dir.Path };
+        WriteLegacyV1State(dir.Path, "old-password-value");
+
+        Assert.IsTrue(TryRead(settings, "old-password-value"));
+        Assert.IsTrue(File.Exists(Path.Combine(dir.Path, IncrementalBackupModelConstants.BrotliAes256V2StateFile)));
+        Assert.IsTrue(File.Exists(Path.Combine(dir.Path, IncrementalBackupModelConstants.BrotliAes256V1StateFile)));
+        Assert.IsFalse(TryReadCompatibilityAsState(dir.Path, "old-password-value"));
+        Assert.IsTrue(TryRead(settings, "old-password-value"));
     }
 
     [TestMethod]
@@ -64,6 +78,8 @@ public class StoragePasswordRotationTests
 
         Assert.IsNull(error);
         Assert.IsFalse(File.Exists(Path.Combine(dir.Path, IncrementalBackupModelConstants.BrotliAes256V1StateFile)));
+        Assert.IsFalse(File.Exists(Path.Combine(dir.Path, IncrementalBackupModelConstants.BrotliAes256V2StateFile)));
+        Assert.IsFalse(StoragePasswordRotation.StateExists(settings));
         Assert.AreEqual(0, Directory.GetFiles(dir.Path, "*.ps1").Length);
         Assert.AreEqual(0, Directory.GetFiles(dir.Path, "*.sh").Length);
     }
@@ -74,7 +90,7 @@ public class StoragePasswordRotationTests
         using var dir = new TempDir();
         var settings = new FolderStorageSettingsV2 { DestinationFolder = dir.Path };
         WriteState(settings, "new-password-value");
-        var before = File.ReadAllBytes(Path.Combine(dir.Path, IncrementalBackupModelConstants.BrotliAes256V1StateFile));
+        var before = File.ReadAllBytes(Path.Combine(dir.Path, IncrementalBackupModelConstants.BrotliAes256V2StateFile));
 
         Assert.IsTrue(StoragePasswordRotation.StorageAlreadyUsesPassword(settings, "new-password-value"));
         Assert.IsFalse(StoragePasswordRotation.StorageAlreadyUsesPassword(settings, "old-password-value"));
@@ -82,7 +98,7 @@ public class StoragePasswordRotationTests
         var error = StoragePasswordRotation.TryChange(settings, "old-password-value", "new-password-value");
 
         Assert.IsNull(error);
-        CollectionAssert.AreEqual(before, File.ReadAllBytes(Path.Combine(dir.Path, IncrementalBackupModelConstants.BrotliAes256V1StateFile)));
+        CollectionAssert.AreEqual(before, File.ReadAllBytes(Path.Combine(dir.Path, IncrementalBackupModelConstants.BrotliAes256V2StateFile)));
         Assert.IsTrue(TryRead(settings, "new-password-value"));
     }
 
@@ -92,13 +108,44 @@ public class StoragePasswordRotationTests
         using var dir = new TempDir();
         var settings = new FolderStorageSettingsV2 { DestinationFolder = dir.Path };
         WriteState(settings, "old-password-value");
-        var before = File.ReadAllBytes(Path.Combine(dir.Path, IncrementalBackupModelConstants.BrotliAes256V1StateFile));
+        var before = File.ReadAllBytes(Path.Combine(dir.Path, IncrementalBackupModelConstants.BrotliAes256V2StateFile));
 
         var error = StoragePasswordRotation.TryChange(settings, "wrong-password", "new-password-value");
 
         Assert.IsFalse(string.IsNullOrWhiteSpace(error));
-        CollectionAssert.AreEqual(before, File.ReadAllBytes(Path.Combine(dir.Path, IncrementalBackupModelConstants.BrotliAes256V1StateFile)));
+        CollectionAssert.AreEqual(before, File.ReadAllBytes(Path.Combine(dir.Path, IncrementalBackupModelConstants.BrotliAes256V2StateFile)));
         Assert.IsTrue(TryRead(settings, "old-password-value"));
+    }
+
+    private static void WriteLegacyV1State(string storage, string password)
+    {
+        var json = Path.Combine(storage, "legacy.json");
+        var brotli = Path.Combine(storage, "legacy.brotli");
+        var encrypted = Path.Combine(storage, IncrementalBackupModelConstants.BrotliAes256V1StateFile);
+        File.WriteAllText(json, "{}");
+        using var common = new CommonServicesIoc(new MemoryLog(), _ => { });
+        common.CompressionService.CompressBrotliFile(json, brotli);
+        EncryptionServiceV1.EncryptFile(brotli, encrypted, password);
+        File.Delete(json);
+        File.Delete(brotli);
+    }
+
+    private static bool TryReadCompatibilityAsState(string storage, string password)
+    {
+        var encrypted = Path.Combine(storage, IncrementalBackupModelConstants.BrotliAes256V1StateFile);
+        var brotli = Path.Combine(storage, "compat.brotli");
+        var text = Path.Combine(storage, "compat.txt");
+        try
+        {
+            using var common = new CommonServicesIoc(new MemoryLog(), _ => { });
+            common.EncryptionService.DecryptAes256File(encrypted, brotli, password);
+            common.CompressionService.DecompressBrotliFile(brotli, text);
+            return File.ReadAllText(text).TrimStart().StartsWith('{');
+        }
+        catch
+        {
+            return false;
+        }
     }
 
     private static void WriteState(FolderStorageSettingsV2 settings, string password)

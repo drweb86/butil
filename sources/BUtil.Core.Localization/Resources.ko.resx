@@ -199,6 +199,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>데이터 저장소 유지 관리</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>저장소가 이미 최신 형식입니다.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>일부 명령을 실행한 후 폴더를 사용할 수 있게 되면 연결 및 연결 해제를 위한 {0} 스크립트를 지정하세요.</value>
   </data>
@@ -318,6 +321,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>"{0}"을(를) "{1}"(으)로 이동 중</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>"{0}" 이전 중</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>"{0}" 저장 중</value>

@@ -89,6 +89,8 @@
     <string name="password_change_failed">パスワードを変更できませんでした。ストレージは引き続き以前のパスワードを使用しています。</string>
     <string name="integrity_verification_script_ps1">整合性確認スクリプト.ps1</string>
     <string name="integrity_verification_script_sh">整合性確認スクリプト.sh</string>
+    <string name="data_storage_already_latest_format">ストレージはすでに最新の形式です。</string>
+    <string name="file_migrating">「%1$s」を移行中</string>
     <string name="field_exclude">ファイル除外パターン:</string>
     <string name="exclude_help">1 行に 1 つのパターンです。bin のような名前はそのフォルダーをスキップします。*.tmp は一致するファイルをスキップします。</string>
     <string name="source_folders">バックアップするフォルダー:</string>

@@ -9,13 +9,27 @@ namespace BUtil.Tasks.Common.Storage;
 
 public static class StoragePasswordRotation
 {
+    public static bool StateExists(IStorageSettingsV2 storageSettings)
+    {
+        try
+        {
+            using var common = new CommonServicesIoc(new MemoryLog(), _ => { });
+            using var services = new StorageSpecificServicesIoc(common, storageSettings);
+            return services.IncrementalBackupStateService.StateExists();
+        }
+        catch
+        {
+            return false;
+        }
+    }
+
     public static bool StorageAlreadyUsesPassword(IStorageSettingsV2 storageSettings, string password)
     {
         try
         {
             using var common = new CommonServicesIoc(new MemoryLog(), _ => { });
             using var services = new StorageSpecificServicesIoc(common, storageSettings);
-            if (!services.Storage.Exists(IncrementalBackupModelConstants.BrotliAes256V1StateFile))
+            if (!services.IncrementalBackupStateService.StateExists())
                 return false;
 
             return services.IncrementalBackupStateService.TryRead(password, out var state) && state != null;
@@ -35,7 +49,7 @@ public static class StoragePasswordRotation
         {
             using var common = new CommonServicesIoc(new MemoryLog(), _ => { });
             using var services = new StorageSpecificServicesIoc(common, storageSettings);
-            if (!services.Storage.Exists(IncrementalBackupModelConstants.BrotliAes256V1StateFile))
+            if (!services.IncrementalBackupStateService.StateExists())
                 return null;
 
             if (CanReadState(services, newPassword))

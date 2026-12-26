@@ -93,6 +93,8 @@
     <string name="password_change_failed">Die wagwoord kon nie verander word nie. Die stoor gebruik steeds die vorige wagwoord.</string>
     <string name="integrity_verification_script_ps1">Integrity verification script.ps1</string>
     <string name="integrity_verification_script_sh">Integrity verification script.sh</string>
+    <string name="data_storage_already_latest_format">Die berging is reeds in die nuutste formaat.</string>
+    <string name="file_migrating">Migreer tans \"%1$s\"</string>
     <string name="field_exclude">Lêer uitsluit patroon:</string>
     <string name="exclude_help">Een patroon per reël. ’n Naam soos bin slaan daardie vouer oor. *.tmp slaan passende lêers oor.</string>
     <string name="source_folders">Vouers om te rugsteun:</string>

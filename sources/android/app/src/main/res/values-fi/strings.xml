@@ -93,6 +93,8 @@
     <string name="password_change_failed">Salasanaa ei voitu vaihtaa. Tallennustila käyttää edelleen aiempaa salasanaa.</string>
     <string name="integrity_verification_script_ps1">Eheyden tarkistuskomentosarja.ps1</string>
     <string name="integrity_verification_script_sh">Eheyden tarkistuskomentosarja.sh</string>
+    <string name="data_storage_already_latest_format">Tallennustila on jo uusimmassa muodossa.</string>
+    <string name="file_migrating">Siirretään \"%1$s\"</string>
     <string name="field_exclude">Tiedoston poissulkumalli:</string>
     <string name="exclude_help">Yksi malli rivillä. Nimi kuten bin ohittaa sen kansion. *.tmp ohittaa täsmäävät tiedostot.</string>
     <string name="source_folders">Varmuuskopioitavat kansiot:</string>

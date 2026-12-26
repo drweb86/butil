@@ -91,6 +91,8 @@
     <string name="password_change_failed">无法更改密码。存储仍在使用之前的密码。</string>
     <string name="integrity_verification_script_ps1">完整性验证脚本.ps1</string>
     <string name="integrity_verification_script_sh">完整性验证脚本.sh</string>
+    <string name="data_storage_already_latest_format">存储已是最新格式。</string>
+    <string name="file_migrating">正在迁移“%1$s”</string>
     <string name="field_exclude">文件排除模式：</string>
     <string name="exclude_help">每行一个模式。bin 这样的名称会跳过该文件夹。*.tmp 会跳过匹配的文件。</string>
     <string name="source_folders">要备份的文件夹：</string>

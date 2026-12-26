@@ -90,6 +90,8 @@
     <string name="password_change_failed">Не удалось изменить пароль. Хранилище по-прежнему использует предыдущий пароль.</string>
     <string name="integrity_verification_script_ps1">Скрипт проверки целостности.ps1</string>
     <string name="integrity_verification_script_sh">Скрипт проверки целостности.sh</string>
+    <string name="data_storage_already_latest_format">Хранилище уже в последнем формате.</string>
+    <string name="file_migrating">Миграция \"%1$s\"</string>
     <string name="field_exclude">Маска исключения файлов:</string>
     <string name="exclude_help">Один шаблон на строку. Имя вроде bin пропускает эту папку. *.tmp пропускает подходящие файлы.</string>
     <string name="source_folders">Папки для резервного копирования:</string>

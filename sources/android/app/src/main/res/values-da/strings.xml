@@ -92,6 +92,8 @@
     <string name="password_change_failed">Adgangskoden kunne ikke ændres. Lageret bruger stadig den tidligere adgangskode.</string>
     <string name="integrity_verification_script_ps1">Integritetsverificeringsscript.ps1</string>
     <string name="integrity_verification_script_sh">Integritetsverificeringsscript.sh</string>
+    <string name="data_storage_already_latest_format">Lageret er allerede i det nyeste format.</string>
+    <string name="file_migrating">Migrerer \"%1$s\"</string>
     <string name="field_exclude">Filudelukkelsesmønster:</string>
     <string name="exclude_help">Et mønster pr. linje. Et navn som bin springer den mappe over. *.tmp springer matchende filer over.</string>
     <string name="source_folders">Mapper der skal sikkerhedskopieres:</string>

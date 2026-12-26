@@ -91,6 +91,8 @@
     <string name="password_change_failed">पारणांक बदलता आला नाही. स्टोरेज अजूनही मागील पारणांक वापरत आहे.</string>
     <string name="integrity_verification_script_ps1">अखंडता पडताळणी स्क्रिप्ट.ps1</string>
     <string name="integrity_verification_script_sh">अखंडता पडताळणी स्क्रिप्ट.sh</string>
+    <string name="data_storage_already_latest_format">संचयन आधीच नवीनतम स्वरूपात आहे.</string>
+    <string name="file_migrating">स्थलांतरित करणे \"%1$s\"</string>
     <string name="field_exclude">फाइल वगळण्याचे पॅटर्न:</string>
     <string name="exclude_help">प्रत्येक ओळीत एक नमुना. bin सारखे नाव तो फोल्डर वगळते. *.tmp जुळणाऱ्या फाइल वगळते.</string>
     <string name="source_folders">ज्या फोल्डरचा बॅकअप घ्यायचा:</string>

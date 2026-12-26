@@ -90,6 +90,8 @@
     <string name="password_change_failed">رمز عبور تغییر نکرد. فضای ذخیره‌سازی همچنان از رمز عبور قبلی استفاده می‌کند.</string>
     <string name="integrity_verification_script_ps1">اسکریپت تأیید یکپارچگی.ps1</string>
     <string name="integrity_verification_script_sh">اسکریپت تأیید یکپارچگی.sh</string>
+    <string name="data_storage_already_latest_format">فضای ذخیره‌سازی از قبل در جدیدترین قالب است.</string>
+    <string name="file_migrating">مهاجرت \"%1$s\"</string>
     <string name="field_exclude">الگوی استثنای فایل:</string>
     <string name="exclude_help">در هر خط یک الگو. نامی مانند bin آن پوشه را رد می‌کند. *.tmp فایل‌های مطابق را رد می‌کند.</string>
     <string name="source_folders">پوشه‌های پشتیبان:</string>

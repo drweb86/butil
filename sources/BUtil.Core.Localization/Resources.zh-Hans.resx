@@ -198,6 +198,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>数据存储维护</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>存储已是最新格式。</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>如果在执行某些命令后文件夹变得可用，请指定连接和断开连接的{0}脚本。</value>
   </data>
@@ -317,6 +320,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>正在移动“{0}”到“{1}”</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>正在迁移“{0}”</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>正在保存“{0}”</value>

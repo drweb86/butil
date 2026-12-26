@@ -199,6 +199,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>صيانة تخزين البيانات</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>التخزين موجود بالفعل بأحدث تنسيق.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>إذا أصبح المجلد متاحًا بعد تنفيذ بعض الأوامر، حدد {0} نصوص لاتصال وقطع الاتصال.</value>
   </data>
@@ -318,6 +321,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>نقل "{0}" إلى "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>ترحيل "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>حفظ "{0}"</value>

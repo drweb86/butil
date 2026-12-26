@@ -42,7 +42,7 @@ internal class SynchronizationAllStatesReadTask : SequentialBuTask
 
         if (model.TaskOptions.SynchronizationMode != SynchronizationTaskModelMode.Read)
         {
-            var deleteUnversionedFilesStorageTask = new DataStorageMaintananceTask(synchronizationServices.StorageSpecificServices, Events, _remoteStateLoadTask.GetSuccessResult);
+            var deleteUnversionedFilesStorageTask = new DataStorageMaintananceTask(synchronizationServices.StorageSpecificServices, Events, _remoteStateLoadTask.GetSuccessResult, model.TaskOptions.Password);
             tasks.Add(deleteUnversionedFilesStorageTask);
         }
 

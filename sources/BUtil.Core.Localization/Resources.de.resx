@@ -199,6 +199,9 @@ Anwendungsszenario: Sie kopieren Daten auf einen entfernten Server. Es gibt ein 
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Datenspeicherwartung</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Der Speicher hat bereits das neueste Format.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Falls der Ordner nach dem Ausführen einiger Befehle verfügbar wird, geben Sie {0} Skripte für Verbindung und Trennung an.</value>
   </data>
@@ -318,6 +321,9 @@ Anwendungsszenario: Sie kopieren Daten auf einen entfernten Server. Es gibt ein 
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Verschieben von "{0}" nach "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migrieren von "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Speichern von "{0}"</value>

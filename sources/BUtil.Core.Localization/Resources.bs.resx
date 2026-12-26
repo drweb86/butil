@@ -199,6 +199,9 @@ Scenarij korištenja: Kopirate podatke na udaljeni server. Postoji problem: ISP 
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Održavanje pohrane podataka</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Pohrana je već u najnovijem formatu.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Ako folder postane dostupan nakon izvršavanja nekih komandi, navedite {0} skripte za povezivanje i odspajanje.</value>
   </data>
@@ -318,6 +321,9 @@ Scenarij korištenja: Kopirate podatke na udaljeni server. Postoji problem: ISP 
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Premještanje "{0}" u "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migracija "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Čuvanje "{0}"</value>

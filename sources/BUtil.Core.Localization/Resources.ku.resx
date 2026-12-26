@@ -199,6 +199,9 @@ Senaryoya bikaranînê: Hûn daneyan li serverek dûr kopî dikin. Pirsgirêk he
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Lênihêrîna hilanîna daneyan</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Hilanîn jixwe di forma herî nû de ye.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Heke peldank piştî pêkanîna hin fermanan amade bibe, skrîptên {0} ji bo girêdan û qutkirinê diyar bikin.</value>
   </data>
@@ -318,6 +321,9 @@ Senaryoya bikaranînê: Hûn daneyan li serverek dûr kopî dikin. Pirsgirêk he
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Veguhastina "{0}" bo "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Koçkirina "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Tomarkirina "{0}"</value>

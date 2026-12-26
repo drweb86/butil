@@ -93,6 +93,8 @@
     <string name="password_change_failed">Лозинката не можеше да се промени. Складиштето сè уште ја користи претходната лозинка.</string>
     <string name="integrity_verification_script_ps1">Скрипта за верификација на интегритет.ps1</string>
     <string name="integrity_verification_script_sh">Скрипта за верификација на интегритет.sh</string>
+    <string name="data_storage_already_latest_format">Складиштето е веќе во најновиот формат.</string>
+    <string name="file_migrating">Мигрирање на „%1$s\"</string>
     <string name="field_exclude">Шаблон за исклучување датотеки:</string>
     <string name="exclude_help">Еден образец по ред. Име како bin ја прескокнува таа папка. *.tmp ги прескокнува соодветните датотеки.</string>
     <string name="source_folders">Папки за резервна копија:</string>

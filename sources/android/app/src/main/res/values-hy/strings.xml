@@ -93,6 +93,8 @@
     <string name="password_change_failed">Գաղտնաբառը չհաջողվեց փոխել։ Պահեստը դեռ օգտագործում է նախորդ գաղտնաբառը։</string>
     <string name="integrity_verification_script_ps1">Ամբողջականության ստուգման սցենար.ps1</string>
     <string name="integrity_verification_script_sh">Ամբողջականության ստուգման սցենար.sh</string>
+    <string name="data_storage_already_latest_format">Պահոցն արդեն վերջին ձևաչափով է։</string>
+    <string name="file_migrating">«%1$s»-ը տեղափոխվում է</string>
     <string name="field_exclude">Ֆայլի բացառման օրինակը.</string>
     <string name="exclude_help">Յուրաքանչյուր տողում մեկ ձևանմուշ։ bin-ի նման անունը բաց է թողնում այդ պանակը։ *.tmp-ն բաց է թողնում համընկնող ֆայլերը։</string>
     <string name="source_folders">Պահուստավորման պանակներ.</string>

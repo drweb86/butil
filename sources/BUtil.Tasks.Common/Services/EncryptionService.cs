@@ -1,8 +1,6 @@
 ﻿using BUtil.Core.Misc;
 using System;
 using System.IO;
-using System.Security.Cryptography;
-using System.Text;
 
 namespace BUtil.Core.Services;
 
@@ -20,15 +18,8 @@ public interface IEncryptionService
     byte[] DecryptAes256(byte[] data, string password);
 }
 
-class EncryptionService: IEncryptionService
+class EncryptionService : IEncryptionService
 {
-    private const int Version = 1;
-    private const int KeySizeBits = 256;
-    private const int BlockSizeBits = 128;
-    private const int MinCreateKeyIterations = 1;
-    private const int CreateKeyIterations = 1000;
-    private const string HashAlgorithm = "SHA512";
-    private const int MaxHashAlgorithmNameLength = 16;
     internal const string DecryptionFailedMessage = "Decryption failed.";
 
     public byte[] EncryptAes256(byte[] data, string password)
@@ -57,31 +48,8 @@ class EncryptionService: IEncryptionService
 
     public void EncryptAes256(Stream inputStream, Stream outputStream, string password)
     {
-        using var aes = Aes.Create();
-        aes.KeySize = KeySizeBits;
-        aes.BlockSize = BlockSizeBits;
-        var keySalt = CreateRandomBytes(aes.KeySize / 8);
-        var iv = CreateRandomBytes(aes.BlockSize / 8);
-
-        using (var binaryWriter = new BinaryWriter(outputStream, Encoding.ASCII, true))
-        {
-            aes.Key = CreateKey(password, keySalt, CreateKeyIterations, HashAlgorithm);
-            aes.IV = iv;
-
-            binaryWriter.Write(Version);
-            binaryWriter.Write(aes.KeySize);
-            binaryWriter.Write(aes.BlockSize);
-            binaryWriter.Write(CreateKeyIterations);
-            binaryWriter.Write(HashAlgorithm);
-        }
-
-        outputStream.Write(keySalt);
-        outputStream.Write(iv);
-        using var cryptoStream = new CryptoStream(outputStream, aes.CreateEncryptor(), CryptoStreamMode.Write, true);
-        inputStream.CopyTo(cryptoStream);
-        cryptoStream.Flush();
+        EncryptionServiceV2.Encrypt(inputStream, outputStream, password);
     }
-
 
     public string DecryptTextAes256Base64(string text, string password)
     {
@@ -140,39 +108,17 @@ class EncryptionService: IEncryptionService
 
     private static void DecryptAes256Core(Stream inputStream, Stream outputStream, string password)
     {
-        using var binaryReader = new BinaryReader(inputStream, Encoding.ASCII, true);
-        var version = binaryReader.ReadInt32();
+        Span<byte> versionBytes = stackalloc byte[4];
+        inputStream.ReadExactly(versionBytes);
+        var version = BitConverter.ToInt32(versionBytes);
+        var replay = new PrefixStream(versionBytes.ToArray(), inputStream);
 
-        if (version != Version)
+        if (version == EncryptionServiceV1.Version)
+            EncryptionServiceV1.Decrypt(replay, outputStream, password);
+        else if (version == EncryptionServiceV2.Version)
+            EncryptionServiceV2.Decrypt(replay, outputStream, password);
+        else
             throw new InvalidOperationException("Unsupported version");
-
-        var keySizeBits = binaryReader.ReadInt32();
-        var blockSizeBits = binaryReader.ReadInt32();
-        var iterations = binaryReader.ReadInt32();
-        var hashAlgorithm = ReadHashAlgorithmName(binaryReader);
-
-        if (keySizeBits != KeySizeBits || blockSizeBits != BlockSizeBits)
-            throw new InvalidOperationException("Unsupported encrypted file header");
-        if (iterations < MinCreateKeyIterations || iterations > CreateKeyIterations)
-            throw new InvalidOperationException("Unsupported encrypted file header");
-        if (hashAlgorithm != HashAlgorithm)
-            throw new InvalidOperationException("Unsupported encrypted file header");
-
-        using var aes = Aes.Create();
-        aes.KeySize = KeySizeBits;
-        aes.BlockSize = BlockSizeBits;
-
-        var keySalt = new byte[KeySizeBits / 8];
-        inputStream.ReadExactly(keySalt);
-        aes.Key = CreateKey(password, keySalt, iterations, hashAlgorithm);
-
-        var iv = new byte[BlockSizeBits / 8];
-        inputStream.ReadExactly(iv);
-        aes.IV = iv;
-
-        using var cryptoStream = new CryptoStream(outputStream, aes.CreateDecryptor(), CryptoStreamMode.Write, true);
-        inputStream.CopyTo(cryptoStream);
-        cryptoStream.Flush();
     }
 
     private static FileStream CreatePrivateTempFile(string path)
@@ -203,35 +149,52 @@ class EncryptionService: IEncryptionService
         }
     }
 
-    private static byte[] CreateRandomBytes(int bytesLength)
+    private sealed class PrefixStream(byte[] prefix, Stream inner) : Stream
     {
-        return RandomNumberGenerator.GetBytes(bytesLength);
-    }
+        private int _prefixOffset;
 
-    private static string ReadHashAlgorithmName(BinaryReader binaryReader)
-    {
-        var length = binaryReader.Read7BitEncodedInt();
-        if (length < 0 || length > MaxHashAlgorithmNameLength)
-            throw new InvalidOperationException("Unsupported encrypted file header");
-
-        var bytes = binaryReader.ReadBytes(length);
-        if (bytes.Length != length)
-            throw new EndOfStreamException();
-
-        return Encoding.ASCII.GetString(bytes);
-    }
-
-    private static byte[] CreateKey(string password, byte[] salt, int iterations, string hashAlgorithm)
-    {
-        if (iterations < MinCreateKeyIterations || iterations > CreateKeyIterations)
-            throw new ArgumentOutOfRangeException(nameof(iterations));
-
-        var algorithm = hashAlgorithm switch
+        public override bool CanRead => true;
+        public override bool CanSeek => false;
+        public override bool CanWrite => false;
+        public override long Length => throw new NotSupportedException();
+        public override long Position
         {
-            HashAlgorithm => HashAlgorithmName.SHA512,
-            // Compatibility: https://learn.microsoft.com/en-us/dotnet/standard/security/cross-platform-cryptography#sha-3
-            _ => throw new ArgumentOutOfRangeException(nameof(hashAlgorithm)),
-        };
-        return Rfc2898DeriveBytes.Pbkdf2(password, salt, iterations, algorithm, salt.Length);
+            get => throw new NotSupportedException();
+            set => throw new NotSupportedException();
+        }
+
+        public override int Read(byte[] buffer, int offset, int count) => Read(buffer.AsSpan(offset, count));
+
+        public override int Read(Span<byte> buffer)
+        {
+            if (buffer.Length == 0)
+                return 0;
+
+            var written = 0;
+            if (_prefixOffset < prefix.Length)
+            {
+                var take = Math.Min(buffer.Length, prefix.Length - _prefixOffset);
+                prefix.AsSpan(_prefixOffset, take).CopyTo(buffer);
+                _prefixOffset += take;
+                written += take;
+                if (written == buffer.Length)
+                    return written;
+                buffer = buffer[written..];
+            }
+
+            return written + inner.Read(buffer);
+        }
+
+        public override int ReadByte()
+        {
+            if (_prefixOffset < prefix.Length)
+                return prefix[_prefixOffset++];
+            return inner.ReadByte();
+        }
+
+        public override void Flush() { }
+        public override long Seek(long offset, SeekOrigin origin) => throw new NotSupportedException();
+        public override void SetLength(long value) => throw new NotSupportedException();
+        public override void Write(byte[] buffer, int offset, int count) => throw new NotSupportedException();
     }
 }

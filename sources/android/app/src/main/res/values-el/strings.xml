@@ -90,6 +90,8 @@
     <string name="password_change_failed">Δεν ήταν δυνατή η αλλαγή του κωδικού πρόσβασης. Ο χώρος αποθήκευσης εξακολουθεί να χρησιμοποιεί τον προηγούμενο κωδικό πρόσβασης.</string>
     <string name="integrity_verification_script_ps1">Σενάριο επαλήθευσης ακεραιότητας.ps1</string>
     <string name="integrity_verification_script_sh">Σενάριο επαλήθευσης ακεραιότητας.sh</string>
+    <string name="data_storage_already_latest_format">Ο χώρος αποθήκευσης είναι ήδη στην πιο πρόσφατη μορφή.</string>
+    <string name="file_migrating">Μετεγκατάσταση \"%1$s\"</string>
     <string name="field_exclude">Μοτίβο εξαίρεσης αρχείων:</string>
     <string name="exclude_help">Ένα μοτίβο ανά γραμμή. Ένα όνομα όπως bin παραλείπει αυτόν τον φάκελο. Το *.tmp παραλείπει τα αρχεία που ταιριάζουν.</string>
     <string name="source_folders">Φάκελοι για αντίγραφο ασφαλείας:</string>

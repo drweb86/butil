@@ -16,6 +16,7 @@ Structure of files in storage:
 - State file;
 - Verification scripts;
 - Folder with version;
-- Folder with version contains files with random guids instead of names in .aes256 format.
+- Folder with version contains files with random guids instead of names in .aes256v2 format. Older files may still use .aes256v1.
+- State.brotli.aes256v2 is the current state. State.brotli.aes256v1 is a temporary compatibility file.
 
 State file is compressed with Brotli and encrypted with specified password. Each stored file is encrypted with unique password stored in state file.

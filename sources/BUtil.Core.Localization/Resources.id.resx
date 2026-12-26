@@ -196,6 +196,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Pemeliharaan penyimpanan data</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Penyimpanan sudah dalam format terbaru.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Jika folder tersedia setelah mengeksekusi beberapa perintah, tentukan {0} script untuk koneksi dan pemutusan.</value>
   </data>
@@ -315,6 +318,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Pindah "{0}" ke "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Memigrasi "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Menyimpan "{0}"</value>

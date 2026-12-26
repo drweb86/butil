@@ -93,6 +93,8 @@
     <string name="password_change_failed">Slaptažodžio pakeisti nepavyko. Saugykla vis dar naudoja ankstesnį slaptažodį.</string>
     <string name="integrity_verification_script_ps1">Vientisumo patikros scenarijus.ps1</string>
     <string name="integrity_verification_script_sh">Vientisumo patikros scenarijus.sh</string>
+    <string name="data_storage_already_latest_format">Saugykla jau yra naujausio formato.</string>
+    <string name="file_migrating">Migruojamas „%1$s\"</string>
     <string name="field_exclude">Failų išskyrimo šablonas:</string>
     <string name="exclude_help">Viena šablonas eilutėje. Vardas, pavyzdžiui bin, praleidžia tą aplanką. *.tmp praleidžia atitinkančius failus.</string>
     <string name="source_folders">Aplankai atsarginei kopijai:</string>

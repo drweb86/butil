@@ -90,6 +90,8 @@
     <string name="password_change_failed">無法更改密碼。儲存空間仍然使用先前嘅密碼。</string>
     <string name="integrity_verification_script_ps1">完整性驗證腳本.ps1</string>
     <string name="integrity_verification_script_sh">完整性驗證腳本.sh</string>
+    <string name="data_storage_already_latest_format">儲存空間已經係最新格式。</string>
+    <string name="file_migrating">正在遷移「%1$s」</string>
     <string name="field_exclude">文件排除模式：</string>
     <string name="exclude_help">每一行一個模式。bin 呢類名稱會跳過嗰個資料夾。*.tmp 會跳過相符嘅檔案。</string>
     <string name="source_folders">要備份嘅資料夾：</string>

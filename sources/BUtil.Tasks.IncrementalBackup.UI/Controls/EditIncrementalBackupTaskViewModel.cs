@@ -144,6 +144,7 @@ public class EditIncrementalBackupTaskViewModel : BUtil.UI.Controls.ViewModelBas
         if (!IsNew &&
             !string.Equals(_originalPassword, EncryptionTaskViewModel.Password, StringComparison.Ordinal) &&
             !_passwordChangeConfirmed &&
+            BUtil.Tasks.Common.Storage.StoragePasswordRotation.StateExists(StorageViewModel.GetStorageSettings()) &&
             !BUtil.Tasks.Common.Storage.StoragePasswordRotation.StorageAlreadyUsesPassword(
                 StorageViewModel.GetStorageSettings(),
                 EncryptionTaskViewModel.Password))

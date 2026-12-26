@@ -91,6 +91,8 @@
     <string name="password_change_failed">ไม่สามารถเปลี่ยนรหัสผ่านได้ ที่เก็บข้อมูลยังคงใช้รหัสผ่านเดิม</string>
     <string name="integrity_verification_script_ps1">สคริปต์ตรวจสอบความสมบูรณ์.ps1</string>
     <string name="integrity_verification_script_sh">สคริปต์ตรวจสอบความสมบูรณ์.sh</string>
+    <string name="data_storage_already_latest_format">ที่เก็บข้อมูลอยู่ในรูปแบบล่าสุดแล้ว</string>
+    <string name="file_migrating">กำลังย้าย \"%1$s\"</string>
     <string name="field_exclude">รูปแบบการยกเว้นไฟล์:</string>
     <string name="exclude_help">หนึ่งรูปแบบต่อบรรทัด ชื่ออย่าง bin จะข้ามโฟลเดอร์นั้น *.tmp จะข้ามไฟล์ที่ตรงกัน</string>
     <string name="source_folders">โฟลเดอร์ที่จะสำรอง:</string>

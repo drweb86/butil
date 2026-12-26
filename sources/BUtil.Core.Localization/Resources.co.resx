@@ -199,6 +199,9 @@ Scenariu d'usu: Copiate i dati à u servitore remotu. Ci hè un prublema: l'ISP 
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Mantenimentu di almacenamiento di dati</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>L'archiviazione hè digià in l'ultimu furmatu.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Se u cartulare diventa dispunibule dopu avè eseguitu alcuni cumandamenti, specificate {0} scripts per a cunnessione è a disconnessione.</value>
   </data>
@@ -318,6 +321,9 @@ Scenariu d'usu: Copiate i dati à u servitore remotu. Ci hè un prublema: l'ISP 
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Sposta "{0}" à "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migrazione "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Salvà "{0}"</value>

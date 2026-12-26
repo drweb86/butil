@@ -87,6 +87,8 @@
     <string name="password_change_failed">Kata sandi tidak dapat diubah. Penyimpanan masih menggunakan kata sandi sebelumnya.</string>
     <string name="integrity_verification_script_ps1">Script verifikasi integritas.ps1</string>
     <string name="integrity_verification_script_sh">Script verifikasi integritas.sh</string>
+    <string name="data_storage_already_latest_format">Penyimpanan sudah dalam format terbaru.</string>
+    <string name="file_migrating">Memigrasi \"%1$s\"</string>
     <string name="field_exclude">Pola pengecualian file:</string>
     <string name="exclude_help">Satu pola tiap baris. Nama seperti bin melewati folder itu. *.tmp melewati berkas yang cocok.</string>
     <string name="source_folders">Folder yang akan dicadangkan:</string>

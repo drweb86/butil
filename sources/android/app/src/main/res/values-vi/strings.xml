@@ -89,6 +89,8 @@
     <string name="password_change_failed">Không thể thay đổi mật khẩu. Bộ nhớ vẫn dùng mật khẩu trước đó.</string>
     <string name="integrity_verification_script_ps1">Script kiểm tra tính toàn vẹn.ps1</string>
     <string name="integrity_verification_script_sh">Script kiểm tra tính toàn vẹn.sh</string>
+    <string name="data_storage_already_latest_format">Bộ nhớ đã ở định dạng mới nhất.</string>
+    <string name="file_migrating">Đang chuyển \"%1$s\"</string>
     <string name="field_exclude">Mẫu loại trừ tệp:</string>
     <string name="exclude_help">Mỗi dòng một mẫu. Tên như bin sẽ bỏ qua thư mục đó. *.tmp bỏ qua tệp khớp.</string>
     <string name="source_folders">Thư mục cần sao lưu:</string>

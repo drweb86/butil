@@ -196,6 +196,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Data storage maintenance</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Storage don already dey for di latest format.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>If folder dey available after you execute some commands, specify {0} scripts for connection and disconnection.</value>
   </data>
@@ -315,6 +318,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Moving "{0}" to "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migrating "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Saving "{0}"</value>

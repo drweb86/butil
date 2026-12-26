@@ -199,6 +199,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Өгөгдлийн сангийн засвар үйлчилгээ</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Хадгалах сан аль хэдийн хамгийн сүүлийн форматтай байна.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Хэрэв хавтас зарим тушаалуудыг ажиллуулсны дараа боломжтой болвол холболт болон салгахад зориулсан {0} скриптүүдийг заана уу.</value>
   </data>
@@ -318,6 +321,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>"{0}"-г "{1}" руу зөөж байна</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>"{0}" шилжүүлж байна</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>"{0}" хадгалж байна</value>

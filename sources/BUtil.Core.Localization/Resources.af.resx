@@ -199,6 +199,9 @@ Gebruik scenario: Jy kopieer data na afgeleë bediener. Daar is 'n probleem: ISP
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Instandhouding van databerging</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Die berging is reeds in die nuutste formaat.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>As vouer beskikbaar word nadat sommige opdragte uitgevoer is, spesifiseer {0} skrifte vir verbinding en ontkoppeling.</value>
   </data>
@@ -318,6 +321,9 @@ Gebruik scenario: Jy kopieer data na afgeleë bediener. Daar is 'n probleem: ISP
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Skuif tans "{0}" na "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migreer tans "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Stoor tans "{0}"</value>

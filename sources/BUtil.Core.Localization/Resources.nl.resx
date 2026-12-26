@@ -199,6 +199,9 @@ Gebruiksscenario: U kopieert gegevens naar een externe server. Er is een problee
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Onderhoud gegevensopslag</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>De opslag heeft al het nieuwste formaat.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Als de map beschikbaar wordt na het uitvoeren van bepaalde opdrachten, geef dan {0} scripts op voor verbinding en verbreking.</value>
   </data>
@@ -318,6 +321,9 @@ Gebruiksscenario: U kopieert gegevens naar een externe server. Er is een problee
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Verplaatsen van "{0}" naar "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migreren van "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Opslaan van "{0}"</value>

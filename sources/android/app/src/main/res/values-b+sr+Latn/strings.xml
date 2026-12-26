@@ -92,6 +92,8 @@
     <string name="password_change_failed">Lozinka nije mogla biti promenjena. Skladište i dalje koristi prethodnu lozinku.</string>
     <string name="integrity_verification_script_ps1">Skripta za proveru integriteta.ps1</string>
     <string name="integrity_verification_script_sh">Skripta za proveru integriteta.sh</string>
+    <string name="data_storage_already_latest_format">Skladište je već u najnovijem formatu.</string>
+    <string name="file_migrating">Migracija „%1$s\"</string>
     <string name="field_exclude">Obrazac za isključivanje datoteka:</string>
     <string name="exclude_help">Jedan obrazac po redu. Ime poput bin preskače tu fasciklu. *.tmp preskače podudarne datoteke.</string>
     <string name="source_folders">Fascikle za rezervnu kopiju:</string>

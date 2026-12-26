@@ -94,6 +94,8 @@
     <string name="password_change_failed">No s\'ha pogut canviar la contrasenya. L\'emmagatzematge encara utilitza la contrasenya anterior.</string>
     <string name="integrity_verification_script_ps1">Integrity verification script.ps1</string>
     <string name="integrity_verification_script_sh">Integrity verification script.sh</string>
+    <string name="data_storage_already_latest_format">L\'emmagatzematge ja té el format més recent.</string>
+    <string name="file_migrating">S\'està migrant \"%1$s\"</string>
     <string name="field_exclude">Patró d\'exclusió de fitxers:</string>
     <string name="exclude_help">Un patró per línia. Un nom com bin omet aquesta carpeta. *.tmp omet els fitxers coincidents.</string>
     <string name="source_folders">Carpetes per copiar:</string>

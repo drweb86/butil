@@ -196,6 +196,9 @@ Kịch bản sử dụng: Bạn sao chép dữ liệu đến máy chủ từ xa.
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Bảo trì bộ nhớ dữ liệu</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Bộ nhớ đã ở định dạng mới nhất.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Nếu thư mục trở nên khả dụng sau khi thực thi một số lệnh, hãy chỉ định {0} các script cho kết nối và ngắt kết nối.</value>
   </data>
@@ -315,6 +318,9 @@ Kịch bản sử dụng: Bạn sao chép dữ liệu đến máy chủ từ xa.
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Đang di chuyển "{0}" đến "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Đang chuyển "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Đang lưu "{0}"</value>

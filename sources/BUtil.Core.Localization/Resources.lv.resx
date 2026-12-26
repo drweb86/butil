@@ -199,6 +199,9 @@ Lietošanas scenārijs: Jūs kopējat datus uz attālo serveri. Problēma: inter
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Datu krātuves uzturēšana</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Krātuve jau ir jaunākajā formātā.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Ja mape kļūst pieejama pēc dažu komandu izpildes, norādiet {0} skriptus savienojumam un atvienošanai.</value>
   </data>
@@ -318,6 +321,9 @@ Lietošanas scenārijs: Jūs kopējat datus uz attālo serveri. Problēma: inter
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Pārvieto „{0}" uz „{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migrē „{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Saglabā „{0}"</value>

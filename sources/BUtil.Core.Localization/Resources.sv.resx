@@ -199,6 +199,9 @@ Användningsscenario: Du kopierar data till en fjärrserver. Det finns ett probl
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Underhåll av datalagring</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Lagringen är redan i det senaste formatet.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Om mappen blir tillgänglig efter att vissa kommandon körs, ange {0} skript för anslutning och frånkoppling.</value>
   </data>
@@ -318,6 +321,9 @@ Användningsscenario: Du kopierar data till en fjärrserver. Det finns ett probl
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Flyttar "{0}" till "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migrerar "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Sparar "{0}"</value>

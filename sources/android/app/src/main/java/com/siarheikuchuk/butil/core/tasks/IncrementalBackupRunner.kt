@@ -20,6 +20,17 @@ class IncrementalBackupRunner(private val context: Context) {
             return StorageFactory.open(context, task.storage, autodetect = false).use { storage ->
                 onProgress("Reading backup state.")
                 val state = BackupStateCodec.read(storage, task.password, work)
+                StorageEncryptionMigration.migrate(
+                    storage,
+                    state,
+                    task.password,
+                    work,
+                    context.getString(com.siarheikuchuk.butil.R.string.integrity_verification_script_ps1),
+                    context.getString(com.siarheikuchuk.butil.R.string.integrity_verification_script_sh),
+                    onProgress,
+                    context.getString(com.siarheikuchuk.butil.R.string.data_storage_already_latest_format),
+                    context.getString(com.siarheikuchuk.butil.R.string.file_migrating),
+                )
                 val scanned = scan(task, work, onProgress, cancelled) ?: return "Backup cancelled."
                 val versionMillis = System.currentTimeMillis()
                 val changes = diff(state, scanned)
@@ -231,7 +242,6 @@ class IncrementalBackupRunner(private val context: Context) {
         storageFile.storagePassword = password
         storageFile.storageMethod = BackupNames.AES
         storageFile.storageRelativeFileName = relative
-        storageFile.storageFileName = relative
         storageFile.storageFileNameSize = encrypted.length()
         storageFile.storageIntegrityMethod = BackupNames.SHA512
         storageFile.storageIntegrityMethodInfo = FileHash.sha512(encrypted)

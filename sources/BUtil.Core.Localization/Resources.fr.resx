@@ -200,6 +200,9 @@ Il y a un problème : le fournisseur d'accès réduit la vitesse d'upload après
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Entretien du stockage des données</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Le stockage est déjà au format le plus récent.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Si le dossier devient disponible après avoir exécuté certaines commandes, spécifiez {0} scripts pour la connexion et la déconnexion.</value>
   </data>
@@ -319,6 +322,9 @@ Il y a un problème : le fournisseur d'accès réduit la vitesse d'upload après
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Déplacement de "{0}" vers "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migration de "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Enregistrement de "{0}"</value>

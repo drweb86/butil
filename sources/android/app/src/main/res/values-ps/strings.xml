@@ -91,6 +91,8 @@
     <string name="password_change_failed">پاسورډ بدل نشو. ذخیره لا هم پخوانی پاسورډ کاروي.</string>
     <string name="integrity_verification_script_ps1">Integrity verification script.ps1</string>
     <string name="integrity_verification_script_sh">Integrity verification script.sh</string>
+    <string name="data_storage_already_latest_format">ذخیره لا دمخه په وروستي بڼه کې ده.</string>
+    <string name="file_migrating">لېږدول \"%1$s\"</string>
     <string name="field_exclude">د فایل د ایستلو نمونه:</string>
     <string name="exclude_help">په هر کرښه کې یو بېلګه. د bin په څېر نوم هغه پوښۍ پرېږدي. *.tmp سمون لرونکي فایلونه پرېږدي.</string>
     <string name="source_folders">د بیکاپ پوښۍ:</string>

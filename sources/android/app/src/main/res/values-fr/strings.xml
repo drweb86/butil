@@ -89,6 +89,8 @@
     <string name="password_change_failed">Le mot de passe n\'a pas pu être modifié. Le stockage utilise toujours le mot de passe précédent.</string>
     <string name="integrity_verification_script_ps1">Script de vérification d\'intégrité.ps1</string>
     <string name="integrity_verification_script_sh">Script de vérification d\'intégrité.sh</string>
+    <string name="data_storage_already_latest_format">Le stockage est déjà au format le plus récent.</string>
+    <string name="file_migrating">Migration de \"%1$s\"</string>
     <string name="field_exclude">Modèle d\'exclusion de fichier :</string>
     <string name="exclude_help">Un motif par ligne. Un nom comme bin ignore ce dossier. *.tmp ignore les fichiers correspondants.</string>
     <string name="source_folders">Dossiers à sauvegarder :</string>

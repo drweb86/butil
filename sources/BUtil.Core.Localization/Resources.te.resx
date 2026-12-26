@@ -194,6 +194,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>డేటా నిల్వ నిర్వహణ</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>నిల్వ ఇప్పటికే తాజా ఫార్మాట్‌లో ఉంది.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>ప్రాంప్ట్ చేసిన క్రమానికి కొన్ని ఆదేశాలు పూర్తి చేసిన తర్వాత ఫోల్డర్ ప్రచారంలో అయితే, పొందుకు ఒక్కొక్క స్క్రిప్ట్లు {0}తో ప్రచార మరియు డిస్కనెక్షన్ కోసం స్పెసిఫై చేయండి.</value>
   </data>
@@ -313,6 +316,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>"{0}" ను "{1}" కు కదుపుతుంది</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>మైగ్రేట్ చేస్తున్న "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>సేవ్ చేస్తున్న "{0}"</value>

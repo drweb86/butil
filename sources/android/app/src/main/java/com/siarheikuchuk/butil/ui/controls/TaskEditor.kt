@@ -186,8 +186,8 @@ fun TaskEditor(
                     message = tested.error
                     if (tested.error == null) {
                         if (form.passwordChanged()) {
-                            val alreadyMatches = withContext(Dispatchers.IO) { form.storageAlreadyUsesNewPassword(context) }
-                            if (!alreadyMatches) {
+                            val needsConfirm = withContext(Dispatchers.IO) { form.passwordChangeNeedsConfirmation(context) }
+                            if (needsConfirm) {
                                 confirmPasswordChange = true
                                 busy = false
                                 return@launch
@@ -642,12 +642,13 @@ private class TaskDraft(store: UploadFolderStore, private val kind: String, exis
             password != originalPassword
     }
 
-    fun storageAlreadyUsesNewPassword(context: android.content.Context): Boolean {
+    fun passwordChangeNeedsConfirmation(context: android.content.Context): Boolean {
         if (!passwordChanged()) return false
         val work = java.io.File(context.cacheDir, "password-check-" + System.nanoTime()).apply { mkdirs() }
         return try {
             StorageFactory.open(context, storageDraft().settings(), autodetect = false).use { storage ->
-                StoragePasswordRotation.storageAlreadyUsesPassword(storage, password, work)
+                StoragePasswordRotation.stateExists(storage) &&
+                    !StoragePasswordRotation.storageAlreadyUsesPassword(storage, password, work)
             }
         } catch (_: Exception) {
             false

@@ -199,6 +199,9 @@ Bruksscenario: Du kopierer data til en ekstern server. Det er et problem: ISP re
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Datalagring vedlikehold</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Lagringen er allerede i det nyeste formatet.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Hvis mappen blir tilgjengelig etter å ha kjørt noen kommandoer, angi {0} skript for tilkobling og frakobling.</value>
   </data>
@@ -318,6 +321,9 @@ Bruksscenario: Du kopierer data til en ekstern server. Det er et problem: ISP re
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Flytter "{0}" til "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migrerer "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Lagrer "{0}"</value>

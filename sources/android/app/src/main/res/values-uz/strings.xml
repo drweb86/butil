@@ -89,6 +89,8 @@
     <string name="password_change_failed">Parolni o‘zgartirib bo‘lmadi. Xotira hali ham oldingi paroldan foydalanmoqda.</string>
     <string name="integrity_verification_script_ps1">Yaxlitlikni tekshirish skripti.ps1</string>
     <string name="integrity_verification_script_sh">Yaxlitlikni tekshirish skripti.sh</string>
+    <string name="data_storage_already_latest_format">Xotira allaqachon eng so\'nggi formatda.</string>
+    <string name="file_migrating">\"%1$s\" ko\'chirilmoqda</string>
     <string name="field_exclude">Fayl istisno shabloni:</string>
     <string name="exclude_help">Har satrda bitta andoza. bin kabi nom oʻsha jildni tashlab ketadi. *.tmp mos fayllarni tashlab ketadi.</string>
     <string name="source_folders">Zaxiralanadigan jildlar:</string>

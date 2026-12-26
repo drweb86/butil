@@ -199,6 +199,9 @@ Foydalanish stsenariysi: Siz masofaviy serverga ma'lumotlarni nusxalaysiz. Muamm
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Ma'lumotlar xotirasi texnik xizmati</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Xotira allaqachon eng so'nggi formatda.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Agar papka ba'zi buyruqlarni bajarilgandan keyin mavjud bo'lsa, ulanish va uzilish uchun {0} skriptlarini ko'rsating.</value>
   </data>
@@ -318,6 +321,9 @@ Foydalanish stsenariysi: Siz masofaviy serverga ma'lumotlarni nusxalaysiz. Muamm
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>"{0}" ni "{1}" ga ko'chirish</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>"{0}" ko'chirilmoqda</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>"{0}" saqlanmoqda</value>

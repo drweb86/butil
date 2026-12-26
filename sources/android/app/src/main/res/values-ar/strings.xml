@@ -91,6 +91,8 @@
     <string name="password_change_failed">تعذر تغيير كلمة المرور. لا يزال التخزين يستخدم كلمة المرور السابقة.</string>
     <string name="integrity_verification_script_ps1">نص التحقق من التكامل.ps1</string>
     <string name="integrity_verification_script_sh">نص التحقق من التكامل.sh</string>
+    <string name="data_storage_already_latest_format">التخزين موجود بالفعل بأحدث تنسيق.</string>
+    <string name="file_migrating">ترحيل \"%1$s\"</string>
     <string name="field_exclude">نمط استثناء الملف:</string>
     <string name="exclude_help">نمط واحد في كل سطر. اسم مثل bin يتخطى ذلك المجلد. *.tmp يتخطى الملفات المطابقة.</string>
     <string name="source_folders">مجلدات النسخ الاحتياطي:</string>

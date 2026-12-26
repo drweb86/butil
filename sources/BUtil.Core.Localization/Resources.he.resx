@@ -199,6 +199,9 @@
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>תחזוקת אחסון נתונים</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>האחסון כבר בפורמט העדכני ביותר.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>אם התיקייה הופכת זמינה לאחר הרצת פקודות מסוימות, ציין סקריפטים {0} לחיבור וניתוק.</value>
   </data>
@@ -318,6 +321,9 @@
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>מעביר "{0}" אל "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>מעביר "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>שומר "{0}"</value>

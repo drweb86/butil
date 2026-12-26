@@ -199,6 +199,9 @@ Senario penggunaan: Anda menyalin data ke pelayan jauh. Terdapat masalah: ISP me
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Penyelenggaraan storan data</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Storan sudah dalam format terkini.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Jika folder menjadi tersedia selepas melaksanakan beberapa perintah, nyatakan skrip {0} untuk sambungan dan penyahsambungan.</value>
   </data>
@@ -318,6 +321,9 @@ Senario penggunaan: Anda menyalin data ke pelayan jauh. Terdapat masalah: ISP me
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Memindahkan "{0}" ke "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Memindahkan "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Menyimpan "{0}"</value>

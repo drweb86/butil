@@ -93,6 +93,8 @@
     <string name="password_change_failed">Cha b’ urrainn am facal-faire atharrachadh. Tha an stòras fhathast a’ cleachdadh an fhacail-faire a bh’ ann roimhe.</string>
     <string name="integrity_verification_script_ps1">Integrity verification script.ps1</string>
     <string name="integrity_verification_script_sh">Integrity verification script.sh</string>
+    <string name="data_storage_already_latest_format">Tha an stòradh mar-thà san fhormat as ùire.</string>
+    <string name="file_migrating">A\' gluasad \"%1$s\"</string>
     <string name="field_exclude">Pàtran às-dùnadh faidhle:</string>
     <string name="exclude_help">Aon phàtran gach loidhne. Leigidh ainm mar bin seachad air a\' phasgan sin. Leigidh *.tmp seachad air faidhlichean a tha a\' freagairt.</string>
     <string name="source_folders">Pasganan ri lethbhreac-glèidhidh:</string>

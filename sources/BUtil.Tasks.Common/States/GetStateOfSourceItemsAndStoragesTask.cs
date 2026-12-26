@@ -40,7 +40,7 @@ internal class GetStateOfSourceItemsAndStoragesTask : ParallelBuTask
         RemoteStateLoadTask = getStorageStateTask;
         childTasks.Add(getStorageStateTask);
 
-        var deleteUnversionedFilesStorageTask = new DataStorageMaintananceTask(servicesIoc, Events, getStorageStateTask.GetSuccessResult);
+        var deleteUnversionedFilesStorageTask = new DataStorageMaintananceTask(servicesIoc, Events, getStorageStateTask.GetSuccessResult, password);
         DeleteUnversionedFilesStorageTask = deleteUnversionedFilesStorageTask;
         childTasks.Add(deleteUnversionedFilesStorageTask);
 

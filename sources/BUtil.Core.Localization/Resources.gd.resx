@@ -199,6 +199,9 @@ Suidheachadh cleachdaidh: Bidh thu a’ dèanamh lethbhreac den dàta gu frithea
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Cumail suas stòradh dàta</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>Tha an stòradh mar-thà san fhormat as ùire.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Ma bhios pasgan ri fhaighinn às deidh dhut cuid de dh’ àitheantan a chur an gnìomh, sònraich {0} sgriobtaichean airson ceangal is dì-cheangal.</value>
   </data>
@@ -318,6 +321,9 @@ Suidheachadh cleachdaidh: Bidh thu a’ dèanamh lethbhreac den dàta gu frithea
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>A' gluasad "{0}" gu "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>A' gluasad "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>A' sàbhaladh "{0}"</value>

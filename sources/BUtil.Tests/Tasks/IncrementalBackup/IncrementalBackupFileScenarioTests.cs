@@ -349,10 +349,13 @@ public class IncrementalBackupFileScenarioTests
 
     private static void AssertPackageFormat(string storage, IncrementalBackupState state, string password, string step)
     {
-        var statePath = Path.Combine(storage, IncrementalBackupModelConstants.BrotliAes256V1StateFile);
+        var statePath = Path.Combine(storage, IncrementalBackupModelConstants.BrotliAes256V2StateFile);
         Assert.IsTrue(File.Exists(statePath), step);
-        AssertAes256V1Header(statePath, step);
-        Assert.AreEqual(1, Directory.GetFiles(storage, "State.*").Length, $"{step}: a single state file");
+        AssertAes256V2Header(statePath, step);
+        var compatibilityStatePath = Path.Combine(storage, IncrementalBackupModelConstants.BrotliAes256V1StateFile);
+        Assert.IsTrue(File.Exists(compatibilityStatePath), step);
+        AssertAes256V1Header(compatibilityStatePath, step);
+        Assert.AreEqual(2, Directory.GetFiles(storage, "State.*").Length, $"{step}: v2 state and temporary v1 state");
 
         var passwords = new Dictionary<string, string>(StringComparer.Ordinal);
         var knownBlobs = new Dictionary<string, HashSet<string>>(StringComparer.Ordinal);
@@ -428,7 +431,7 @@ public class IncrementalBackupFileScenarioTests
         Assert.AreEqual(255, file.StoragePassword.Length, file.FileState.FileName);
         Assert.AreNotEqual(taskPassword, file.StoragePassword, file.FileState.FileName);
         Assert.IsTrue(
-            Regex.IsMatch(Path.GetFileName(file.StorageRelativeFileName), @"^[0-9a-fA-F-]{36}\.aes256v1$"),
+            Regex.IsMatch(Path.GetFileName(file.StorageRelativeFileName), @"^[0-9a-fA-F-]{36}\.aes256v2$"),
             file.StorageRelativeFileName);
 
         var full = Path.Combine(storage, file.StorageRelativeFileName);
@@ -437,7 +440,7 @@ public class IncrementalBackupFileScenarioTests
         Assert.AreEqual(file.StorageFileNameSize, info.Length, file.StorageRelativeFileName);
         Assert.IsTrue(info.Length > 80, file.StorageRelativeFileName);
         Assert.AreEqual(ShaOfFile(full), file.StorageIntegrityMethodInfo, file.StorageRelativeFileName);
-        AssertAes256V1Header(full, step);
+        AssertAes256V2Header(full, step);
     }
 
     private static void AssertIntegrityScript(string storage, IncrementalBackupState state, string step)
@@ -458,6 +461,7 @@ public class IncrementalBackupFileScenarioTests
             .SelectMany(x => x.SourceItemChanges)
             .SelectMany(x => x.CreatedFiles.Concat(x.UpdatedFiles))
             .Select(x => x.StorageRelativeFileName)
+            .Append(IncrementalBackupModelConstants.BrotliAes256V2StateFile)
             .Append(IncrementalBackupModelConstants.BrotliAes256V1StateFile)
             .Select(Normalize)
             .ToHashSet(StringComparer.OrdinalIgnoreCase);
@@ -480,7 +484,8 @@ public class IncrementalBackupFileScenarioTests
         if (password != null)
             Assert.IsFalse(script.Contains(password, StringComparison.Ordinal), $"{step}: per-file password leaked into the script");
 
-        foreach (var file in Directory.EnumerateFiles(storage, "*.aes256v1", SearchOption.AllDirectories))
+        foreach (var file in Directory.EnumerateFiles(storage, "*.aes256v1", SearchOption.AllDirectories)
+            .Concat(Directory.EnumerateFiles(storage, "*.aes256v2", SearchOption.AllDirectories)))
         {
             var relative = Normalize(Path.GetRelativePath(storage, file));
             Assert.IsTrue(entries.ContainsKey(relative), $"{step}: blob missing from the script {relative}");
@@ -605,9 +610,9 @@ public class IncrementalBackupFileScenarioTests
 
     private static IncrementalBackupState UnpackState(string storage, string step)
     {
-        var statePath = Path.Combine(storage, IncrementalBackupModelConstants.BrotliAes256V1StateFile);
+        var statePath = Path.Combine(storage, IncrementalBackupModelConstants.BrotliAes256V2StateFile);
         Assert.IsTrue(File.Exists(statePath), step);
-        AssertAes256V1Header(statePath, step);
+        AssertAes256V2Header(statePath, step);
 
         var temp = Path.Combine(Path.GetTempPath(), "butil-state-" + Guid.NewGuid().ToString("N"));
         Directory.CreateDirectory(temp);
@@ -643,9 +648,22 @@ public class IncrementalBackupFileScenarioTests
         Assert.IsTrue(input.Length > input.Position + 32 + 16, $"{step}: header too short {path}");
     }
 
+    private static void AssertAes256V2Header(string path, string step)
+    {
+        using var input = File.OpenRead(path);
+        using var reader = new BinaryReader(input, Encoding.ASCII, leaveOpen: true);
+        Assert.AreEqual(2, reader.ReadInt32(), $"{step}: version {path}");
+        Assert.AreEqual(256, reader.ReadInt32(), $"{step}: key size {path}");
+        Assert.AreEqual(210_000, reader.ReadInt32(), $"{step}: iterations {path}");
+        Assert.AreEqual(1024 * 1024, reader.ReadInt32(), $"{step}: chunk size {path}");
+        Assert.AreEqual("SHA512", reader.ReadString(), $"{step}: kdf {path}");
+        Assert.IsTrue(input.Length > input.Position + 32 + 8, $"{step}: header too short {path}");
+    }
+
     private static void AssertNoBackupWritten(string storage)
     {
         Assert.IsFalse(File.Exists(Path.Combine(storage, IncrementalBackupModelConstants.BrotliAes256V1StateFile)));
+        Assert.IsFalse(File.Exists(Path.Combine(storage, IncrementalBackupModelConstants.BrotliAes256V2StateFile)));
         Assert.IsEmpty(Directory.GetFiles(storage, "*.ps1"));
         Assert.IsEmpty(Directory.GetDirectories(storage));
     }
@@ -934,7 +952,7 @@ public class IncrementalBackupFileScenarioTests
 
     private static PackageMark CapturePackage(string storage)
     {
-        var state = Path.Combine(storage, IncrementalBackupModelConstants.BrotliAes256V1StateFile);
+        var state = Path.Combine(storage, IncrementalBackupModelConstants.BrotliAes256V2StateFile);
         var script = Directory.GetFiles(storage, "*.ps1", SearchOption.TopDirectoryOnly).Single();
         return new PackageMark(Sha(File.ReadAllBytes(state)), File.GetLastWriteTimeUtc(state), File.GetLastWriteTimeUtc(script));
     }

@@ -199,6 +199,9 @@ Benotzungsszenario: Dir kopéiert Daten op Remote Server. Et gëtt e Problem: IS
   <data name="DataStorage_Maintenance" xml:space="preserve">
     <value>Donnéeën Stockage Ënnerhalt</value>
   </data>
+  <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
+    <value>De Späicher ass schonn am neiste Format.</value>
+  </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Wann den Ordner verfügbar ass nodeems Dir e puer Kommandoen ausféiert, gitt {0} Skripte fir d'Verbindung an d'Trennung un.</value>
   </data>
@@ -318,6 +321,9 @@ Benotzungsszenario: Dir kopéiert Daten op Remote Server. Et gëtt e Problem: IS
   </data>
   <data name="File_Moving" xml:space="preserve">
     <value>Plënnert "{0}" op "{1}"</value>
+  </data>
+  <data name="File_Migrating" xml:space="preserve">
+    <value>Migréiert "{0}"</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Späichert "{0}"</value>
