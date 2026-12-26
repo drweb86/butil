@@ -31,6 +31,7 @@ Also be aware about possibility to update password for storage. Now its possible
 - Desktop and Android: S3, Azure, FTPS, and SFTP reject relative names that contain line breaks or other control characters. Desktop S3 and Azure also reject `..` the same way Android already does. Azure container names must follow Azure naming rules, and Android encodes the container name in the request URL.
 - Desktop: log messages replace line breaks and control characters, script output redacts storage secrets, exception logs keep the type and message, crash reports go to the private application data folder, and Linux task, state, and log files are owner-only.
 - Android: WebDAV checks that the TLS certificate matches the configured host before sending credentials.
+- Android: WebDAV listing rejects a reply line longer than 8 KiB and a listing body larger than 8 MiB.
 - Android: FTPS accepts a system-trusted certificate only when it matches the configured host. A pinned certificate is still accepted for a self-signed server.
 - Desktop: backup-encryption and AES-tool passwords are masked. Incremental backup and synchronization keep a Copy button and a warning to save the password on another device. Android backup and synchronization show the same Copy button and warning.
 - Desktop and Android: restore rejects an encrypted file whose header asks for an unexpected key size, block size, iteration count, or hash name, so a tampered file cannot hang the process or exhaust memory.

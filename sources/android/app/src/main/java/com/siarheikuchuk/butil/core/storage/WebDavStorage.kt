@@ -174,7 +174,7 @@ internal class WebDavStorage(private val context: Context, settings: WebDavSetti
 
     private fun openText(method: String, url: String, body: ByteArray, extra: Map<String, String>): String {
         val response = exchange(method, url, body.size.toLong(), { body.inputStream() }, extra)
-        val text = response.stream.use { it.readBytes() }.toString(Charsets.UTF_8)
+        val text = response.stream.use { it.readBytesCapped(MAX_LISTING_BODY_BYTES) }.toString(Charsets.UTF_8)
         response.close()
         if (response.code !in listOf(200, 207)) throw IllegalStateException("WebDAV $method failed (HTTP ${response.code})")
         return text
@@ -388,12 +388,36 @@ internal fun startWebDavTls(
     return ssl
 }
 
-private fun readAsciiLine(input: InputStream): String {
+internal const val MAX_HEADER_LINE_BYTES = 8 * 1024
+internal const val MAX_LISTING_BODY_BYTES = 8 * 1024 * 1024
+
+internal fun readAsciiLine(input: InputStream, limit: Int = MAX_HEADER_LINE_BYTES): String {
     val out = ByteArrayOutputStream()
     while (true) {
         val value = input.read()
         if (value < 0 || value == '\n'.code) break
-        if (value != '\r'.code) out.write(value)
+        if (value != '\r'.code) {
+            if (out.size() >= limit) {
+                throw IllegalStateException("WebDAV reply line exceeded $limit bytes.")
+            }
+            out.write(value)
+        }
     }
     return out.toString(Charsets.US_ASCII.name())
+}
+
+internal fun InputStream.readBytesCapped(limit: Int): ByteArray {
+    val out = ByteArrayOutputStream()
+    val buffer = ByteArray(4096)
+    var total = 0
+    while (true) {
+        val read = read(buffer)
+        if (read < 0) break
+        total += read
+        if (total > limit) {
+            throw IllegalStateException("WebDAV listing exceeded $limit bytes.")
+        }
+        out.write(buffer, 0, read)
+    }
+    return out.toByteArray()
 }
