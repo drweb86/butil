@@ -28,6 +28,7 @@ If you were using globalsign, harica, actalis, litessl, trustasia, starfield, ss
 - Desktop and Android: starting the FTPS Server task shows connection details, including local addresses and certificate fingerprints, with copy and share actions.
 
 ## Bug Fixes
+- Linux: emoji icons render again. The UI uses the fontconfig build of SkiaSharp, so it can fall back to the system emoji font.
 - Windows: sharing or using a whole drive such as `C:\` no longer fails with a path security error. Folder storage, restore, synchronization, and the FTPS Server task accept files under the drive root again.
 - Desktop: the task progress bar shows a full track for the unfinished part again.
 - Desktop: collapsing the task Progress section no longer leaves an empty bordered panel.

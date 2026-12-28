@@ -167,6 +167,7 @@ DESKTOP
         --depends libstdc++6 \
         --depends libx11-6 \
         --depends libfontconfig1 \
+        --depends fonts-noto-color-emoji \
         --depends dbus-x11 \
         --depends cron \
         -p "$OUTPUT_DIR/butil_${version}_linux_${deb_arch}.deb" \
@@ -191,6 +192,7 @@ DESKTOP
         --depends gcc-libs \
         --depends libx11 \
         --depends fontconfig \
+        --depends noto-fonts-emoji \
         --depends cronie \
         -p "$OUTPUT_DIR/butil_${version}_linux_${pkg_arch}.pkg.tar.zst" \
         usr

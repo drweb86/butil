@@ -56,7 +56,7 @@ if ! command -v dotnet >/dev/null 2>&1; then
     echo "dotnet was not found after installing the .NET SDK." >&2
     exit 1
 fi
-sudo env DEBIAN_FRONTEND=noninteractive apt-get install -y dbus-x11 cron unzip </dev/null
+sudo env DEBIAN_FRONTEND=noninteractive apt-get install -y dbus-x11 cron unzip fonts-noto-color-emoji </dev/null
 echo
 
 echo
