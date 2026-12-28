@@ -31,7 +31,7 @@ trap cleanup EXIT
 download() {
     local url=$1
     local destination=$2
-    wget --https-only -O "${destination}" "${url}"
+    wget --https-only -O "${destination}" "${url}" </dev/null
 }
 
 echo
@@ -44,14 +44,16 @@ if ! grep -q "dotnet-install" "${dotnet_install_script}"; then
     exit 1
 fi
 chmod 700 "${dotnet_install_script}"
-"${dotnet_install_script}" --channel 11.0
+"${dotnet_install_script}" --channel 11.0 </dev/null
 export DOTNET_ROOT="${DOTNET_ROOT:-${HOME}/.dotnet}"
 export PATH="${DOTNET_ROOT}:${PATH}"
 if ! command -v dotnet >/dev/null 2>&1; then
     echo "dotnet was not found after installing the .NET SDK." >&2
     exit 1
 fi
-sudo apt install dbus-x11 cron unzip
+# README installs this script with wget | bash, so stdin is the script text.
+# apt must not prompt or read that stream, or it consumes the next line and aborts.
+sudo env DEBIAN_FRONTEND=noninteractive apt-get install -y dbus-x11 cron unzip </dev/null
 echo
 
 echo
@@ -63,7 +65,7 @@ sudo rm -rf "${binariesInstallationDirectory}"
 echo
 echo Get source code
 echo
-version=$(wget --https-only -qO- "https://api.github.com/repos/drweb86/butil/releases/latest" | grep '"tag_name"' | cut -d'"' -f4)
+version=$(wget --https-only -qO- "https://api.github.com/repos/drweb86/butil/releases/latest" </dev/null | grep '"tag_name"' | cut -d'"' -f4)
 if [[ ! "${version}" =~ ^[0-9]{4}\.[0-9]{2}\.[0-9]{2}$ ]]; then
     echo "Unexpected release version: ${version}" >&2
     exit 1
@@ -84,7 +86,7 @@ if unzip -Z -1 "${source_zip}" | grep -Eq '(^/|(^|/)\.\.(/|$))'; then
     echo "Source archive contains unsafe paths." >&2
     exit 1
 fi
-unzip -q "${source_zip}" -d "${extract_dir}"
+unzip -q -o "${source_zip}" -d "${extract_dir}" </dev/null
 
 shopt -s nullglob
 source_trees=("${extract_dir}"/butil-*)
