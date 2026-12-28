@@ -161,6 +161,104 @@ Bydd newidiadau fersiwn sydd wedi'u dileu yn dod yn rhan o fersiwn "{1}".</value
   <data name="Button_Stop" xml:space="preserve">
     <value>Stopio</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Copïo manylion cysylltu</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>darllen yn unig</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>darllen/ysgrifennu</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Defnyddiwr {1} — mynediad {2} i {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Dyma'r cyfrifon sy'n gallu cyrchu ffolderi a rennir.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Mae'r gweinydd hwn yn defnyddio tystysgrif hunansignedig. Bydd y cleient yn eich rhybuddio.
+Cymharwch yr ôl bys yn y cleient â'r gwerthoedd isod. Os ydynt yn cyfateb, derbyniwch y dystysgrif.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Os yw'r cleient yn dangos "Fingerprint" yn unig (heb enw algorithm), cymharwch â SHA-256 yn gyntaf, yna SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Gosodwch unrhyw gleient FTPS, er enghraifft:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • neu unrhyw gleient arall sy'n cefnogi FTPS penodol</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Wedi copïo!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>Mae FTPS Server yn amgryptio gorchmynion a data.
+Mae'n cefnogi TLS PENODOL yn unig (AUTH TLS / FTP dros TLS).
+
+Yn y cleient, dewiswch:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Peidiwch â dewis FTPS ymhlyg (yn aml dim ond "FTPS") — ni fydd yn cysylltu.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Llanwch feysydd y cleient fel a ganlyn.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(ffolder heb ei osod)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host yw cyfeiriad y ddyfais sy'n rhedeg FTPS Server.
+Mae'n well defnyddio cyfeiriad IP. Mae enw'r ddyfais yn gweithio dim ond os gall y rhwydwaith ei ddatrys.
+
+Defnyddiwch un o:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>I gysylltu, rhaid i'r ddyfais cleient fod ar yr un rhwydwaith â'r cyfrifiadur hwn (yr un Wi-Fi neu LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port yw porth y rhaglen ar y gwesteiwr hwnnw.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Manylion cysylltu</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Cyfarwyddiadau cysylltu</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Ewch i {0} i weld dadleuon llinell orchymyn.</value>
   </data>

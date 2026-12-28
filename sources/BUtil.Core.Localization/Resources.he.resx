@@ -161,6 +161,104 @@
   <data name="Button_Stop" xml:space="preserve">
     <value>עצור</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>העתק פרטי חיבור</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>קריאה בלבד</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>קריאה/כתיבה</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. משתמש {1} — גישת {2} אל {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>אלה החשבונות שיכולים לגשת לתיקיות המשותפות.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>שרת זה משתמש בתעודה בחתימה עצמית. הלקוח יציג אזהרה.
+השוו את טביעת האצבע בלקוח לערכים שלמטה. אם הם תואמים, אשרו את התעודה.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>אם הלקוח מציג רק "Fingerprint" (בלי אלגוריתם), השוו קודם ל-SHA-256 ואחר כך ל-SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>התקינו כל לקוח FTPS, למשל:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • או כל לקוח אחר עם FTPS מפורש</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>הועתק!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server מצפין פקודות ונתונים.
+הוא תומך רק ב-TLS מפורש (AUTH TLS / FTP over TLS).
+
+בלקוח בחרו:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+אל תבחרו FTPS משתמע (לעיתים רק "FTPS") — החיבור לא ייווצר.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>מלאו את שדות הלקוח כך.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(התיקייה לא הוגדרה)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host הוא כתובת המכשיר שעליו רץ FTPS Server.
+עדיף כתובת IP. שם המכשיר עובד רק אם הרשת יכולה לפענח אותו.
+
+השתמשו באחד מאלה:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>כדי להתחבר, מכשיר הלקוח חייב להיות באותה רשת כמו המחשב הזה (אותו Wi-Fi או LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port הוא פורט היישום במארח זה.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>פרטי חיבור</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>הוראות חיבור</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>בקר ב-{0} כדי לראות את ארגומנטי שורת הפקודה.</value>
   </data>

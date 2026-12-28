@@ -161,6 +161,104 @@ Perubahan versi yang dipadam akan menjadi sebahagian daripada versi "{1}".</valu
   <data name="Button_Stop" xml:space="preserve">
     <value>Hentikan</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Salin butiran sambungan</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>baca sahaja</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>baca/tulis</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Pengguna {1} — akses {2} ke {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Ini ialah akaun yang boleh mengakses folder dikongsi.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Pelayan ini menggunakan sijil tandatangan sendiri. Klien akan memberi amaran.
+Bandingkan cap jari dalam klien dengan nilai di bawah. Jika sepadan, terima sijil.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Jika klien hanya menunjukkan "Fingerprint" (tanpa algoritma), bandingkan dahulu dengan SHA-256, kemudian SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Pasang mana-mana klien FTPS, contohnya:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • atau mana-mana klien lain yang menyokong FTPS eksplisit</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Disalin!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server menyulitkan perintah dan data.
+Ia hanya menyokong TLS EKSPLISIT (AUTH TLS / FTP melalui TLS).
+
+Dalam klien, pilih:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Jangan pilih FTPS tersirat (sering hanya "FTPS") — sambungan tidak akan berjaya.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Isi medan klien seperti berikut.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(folder tidak ditetapkan)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host ialah alamat peranti yang menjalankan FTPS Server.
+Lebih baik gunakan alamat IP. Nama peranti hanya berfungsi jika rangkaian dapat menyelesaikannya.
+
+Gunakan salah satu:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Untuk menyambung, peranti klien mesti berada pada rangkaian yang sama dengan komputer ini (Wi-Fi atau LAN yang sama).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port ialah port aplikasi pada hos tersebut.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Butiran sambungan</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Arahan sambungan</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Layari {0} untuk melihat argumen baris perintah.</value>
   </data>

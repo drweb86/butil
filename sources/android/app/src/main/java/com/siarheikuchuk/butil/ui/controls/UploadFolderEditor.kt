@@ -1,5 +1,9 @@
 package com.siarheikuchuk.butil.ui.controls
 
+import android.content.ClipData
+import android.content.ClipboardManager
+import android.content.Context
+import android.content.Intent
 import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -13,6 +17,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.Checkbox
@@ -251,12 +256,59 @@ private fun UploadRunView(
             onSucceeded()
         }
     }
+    val shareableHeader = com.siarheikuchuk.butil.core.tasks.UploadRunLog.shareableHeader
+    val shareableText = com.siarheikuchuk.butil.core.tasks.UploadRunLog.shareableText
+    val context = LocalContext.current
     Column(modifier.padding(20.dp).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Text(name, style = MaterialTheme.typography.headlineSmall)
-        if (com.siarheikuchuk.butil.core.tasks.UploadRunLog.active) {
-            LinearProgressIndicator(Modifier.fillMaxWidth())
+        TaskSection("📋", stringResource(R.string.progress_title), initiallyExpanded = true) {
+            if (com.siarheikuchuk.butil.core.tasks.UploadRunLog.active) {
+                LinearProgressIndicator(Modifier.fillMaxWidth())
+            }
+            lines.forEach { line -> Text(line) }
         }
-        lines.forEach { line -> Text(line) }
+        if (shareableText.isNotEmpty()) {
+            TaskSection(
+                "📋",
+                shareableHeader.ifBlank { stringResource(R.string.connection_instruction_title) },
+                initiallyExpanded = true,
+                onExpandedChange = { expanded ->
+                    com.siarheikuchuk.butil.core.tasks.UploadRunLog.updateShareableExpanded(expanded)
+                },
+            ) {
+                var copied by remember { mutableStateOf(false) }
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
+                    OutlinedButton(
+                        onClick = {
+                            val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
+                            clipboard.setPrimaryClip(
+                                ClipData.newPlainText(context.getString(R.string.connection_details_share_subject), shareableText),
+                            )
+                            copied = true
+                        },
+                        modifier = Modifier.weight(1f),
+                    ) {
+                        Text(if (copied) stringResource(R.string.connection_details_copied) else stringResource(R.string.config_copy_connection_details))
+                    }
+                    OutlinedButton(
+                        onClick = {
+                            val send = Intent(Intent.ACTION_SEND).apply {
+                                type = "text/plain"
+                                putExtra(Intent.EXTRA_SUBJECT, context.getString(R.string.connection_details_share_subject))
+                                putExtra(Intent.EXTRA_TEXT, shareableText)
+                            }
+                            context.startActivity(Intent.createChooser(send, context.getString(R.string.config_share_connection_details)))
+                        },
+                        modifier = Modifier.weight(1f),
+                    ) {
+                        Text(stringResource(R.string.config_share_connection_details))
+                    }
+                }
+                SelectionContainer {
+                    Text(shareableText)
+                }
+            }
+        }
         OutlinedButton(onClick = onClose) { Text(stringResource(R.string.button_close)) }
     }
 }

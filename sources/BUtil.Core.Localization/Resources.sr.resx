@@ -161,6 +161,104 @@
   <data name="Button_Stop" xml:space="preserve">
     <value>Заустави</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Копирај податке о вези</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>само читање</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>читање/писање</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Корисник {1} — {2} приступ за {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Ово су налози који могу да приступе дељеним фасциклама.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Овај сервер користи самопотписани сертификат. Клијент ће приказати упозорење.
+Упоредите отисак у клијенту са вредностима испод. Ако се поклапају, прихватите сертификат.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Ако клијент прикаже само "Fingerprint" (без алгоритма), прво упоредите са SHA-256, затим са SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Инсталирајте било који FTPS клијент, на пример:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • или било који други клијент са експлицитним FTPS</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Копирано!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server шифрује и команде и податке.
+Подржава само ЕКСПЛИЦИТНИ TLS (AUTH TLS / FTP преко TLS).
+
+У клијенту изаберите:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Немојте бирати имплицитни FTPS (често само "FTPS") — веза неће успети.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Попуните поља клијента овако.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(фасцикла није подешена)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host је адреса уређаја на коме ради FTPS Server.
+Пожељно је користити IP адресу. Име уређаја ради само ако мрежа може да га разреши.
+
+Користите једну од:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Да бисте се повезали, клијентски уређај мора бити на истој мрежи као овај рачунар (исти Wi-Fi или LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port је порт апликације на том хосту.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Подаци о вези</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Упутство за повезивање</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Посетите {0} да бисте видели аргументе командне линије.</value>
   </data>

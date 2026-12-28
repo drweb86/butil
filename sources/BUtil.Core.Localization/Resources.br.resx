@@ -161,6 +161,104 @@ Deleted version changes will become part of version "{1}".</value>
   <data name="Button_Stop" xml:space="preserve">
     <value>Paouez</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Eilañ an titouroù kennaskañ</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>lenn hepken</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>lenn/skrivañ</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Implijer {1} — haeziñ {2} da {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Ar c'hontoù-mañ o deus lignez d'an teuliadoù rannet.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>An dafariad-mañ a implij ur sertifikad sinet gantañ e-unan. Ar c'hliant a ziskouezo ur c'hemenn diwall.
+Keñveriit ar bizskrivadur er c'hliant gant an talvoudoù a-is. Ma klotont, degemerit ar sertifikad.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Ma tiskouez ar c'hliant "Fingerprint" hepken (hep anv algoritm), keñveriit da gentañ gant SHA-256, goude gant SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Stailhit ur c'hliant FTPS, da skouer:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • pe ur c'hliant all gant FTPS displeg</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Eilet!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server a ciffr an urzhioù hag ar roadennoù.
+Skorañ a ra TLS DISPLEGET hepken (AUTH TLS / FTP dre TLS).
+
+Er c'hliant, dibabit:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Na zibabit ket FTPS empleg (alies "FTPS" hepken) — ne vo ket kennasket.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Leugnit maeziennoù ar c'hliant evel-hen.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(teuliad ket termenet)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host eo chomlec'h an ardivink ma labour FTPS Server.
+Gwelloc'h un IP. Anv an ardivink a ya en-dro hepken ma c'hall ar rouedad e ziskoulmañ.
+
+Implijit unan eus:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Evit kennaskañ e rank an ardivink kliant bezañ war an hevelep rouedad hag an urzhiataer-mañ (an hevelep Wi-Fi pe LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port eo porzh an arload war an ostiz-se.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Titouroù kennaskañ</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Kelennadurezh kennaskañ</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Visit {0} to see command line arguments.</value>
   </data>

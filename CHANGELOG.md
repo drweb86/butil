@@ -3,13 +3,21 @@
 
 ## Attention
 
+### Format Upgrade
+
 With this update storage format will be upgraded after first incremetal backup/synchronization for better protection. Previous versions of a tool will be unable to open it. This version of tool will be able to restore previous format up to 2027-12-25. After that backward compatibility will be dropped.
 
 Storage format migration to the latest format. With each launch before 2027-06-30 10% of files of storage will be migrated to updated version of encryption. After 2027-06-30 and before phasing out - all discovered unmigrated files will be migrated at any launch.
 
 Be mindful that Android application updates review process takes time from 3 days to 1 month. So previous version will complain as if password for storage is incorrect.
 
+### Possibility to change backup password
+
 Also be aware about possibility to update password for storage. Now its possible. So if you have short or human craftable password - which are vulnerable - its a good time to update it to truly random one.
+
+### Russian and Chinese Users
+
+If you were using globalsign, harica, actalis, litessl, trustasia, starfield, sslcom, naver, jprs,zerossl, certum certificates, now you have possibility to switch and use national certificates.
 
 ## New Features
 - FTPS, WebDAV, S3, and Azure Blob Storage fully support Russian and China certificates.
@@ -17,8 +25,12 @@ Also be aware about possibility to update password for storage. Now its possible
 - Desktop and Android: backup and synchronization task editing can change the encryption password. The app asks for confirmation, then re-encrypts the storage state with the new password.
 - Android: backup and synchronization password fields have a Generate password button, matching the desktop app.
 - Desktop and Android: backup and synchronization also write a Linux `.sh` integrity verification script next to the PowerShell script.
+- Desktop and Android: starting the FTPS Server task shows connection details, including local addresses and certificate fingerprints, with copy and share actions.
 
 ## Bug Fixes
+- Windows: sharing or using a whole drive such as `C:\` no longer fails with a path security error. Folder storage, restore, synchronization, and the FTPS Server task accept files under the drive root again.
+- Desktop: the task progress bar shows a full track for the unfinished part again.
+- Desktop: collapsing the task Progress section no longer leaves an empty bordered panel.
 - Desktop and Android: changing the backup or synchronization password no longer asks for confirmation when the storage has no backup state yet.
 - Desktop: a rejected FTPS certificate shows the trust message instead of the raw certificate callback error.
 - Android: incremental backup and synchronization write and update the PowerShell integrity verification script, matching the desktop app.

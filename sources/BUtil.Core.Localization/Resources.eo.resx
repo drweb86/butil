@@ -161,6 +161,104 @@ Forigitaj versioŝanĝoj fariĝos parto de versio "{1}".</value>
   <data name="Button_Stop" xml:space="preserve">
     <value>Haltigu</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Kopii konekto-detalojn</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>nur legado</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>legado/skribado</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Uzanto {1} — aliro {2} al {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Ĉi tiuj estas la kontoj, kiuj povas aliri kunhavatajn dosierujojn.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Ĉi tiu servilo uzas memsubskribitan atestilon. La kliento avertos vin.
+Komparu la fingropremsignon en la kliento kun la valoroj sube. Se ili kongruas, akceptu la atestilon.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Se la kliento montras nur "Fingerprint" (sen algoritmo), komparu unue kun SHA-256, poste kun SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Instalu iun ajn FTPS-klienton, ekzemple:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • aŭ iun ajn alian klienton kun eksplicita FTPS</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Kopiita!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server ĉifras kaj komandojn kaj datumojn.
+Ĝi subtenas nur EKSPLICITAN TLS (AUTH TLS / FTP super TLS).
+
+En la kliento, elektu:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Ne elektu implican FTPS (ofte nur "FTPS") — ĝi ne konektiĝos.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Plenigu la klientajn kampojn jene.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(dosierujo ne agordita)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host estas la adreso de la aparato, kiu rulas FTPS Server.
+Preferu IP-adreson. La aparatnomo funkcias nur se la reto povas solvi ĝin.
+
+Uzu unu el:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Por konektiĝi, la klienta aparato devas esti en la sama reto kiel ĉi tiu komputilo (sama Wi-Fi aŭ LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port estas la aplika pordo ĉe tiu gastiganto.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Konekto-detaloj</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Konekto-instrukcio</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Vizitu {0} por vidi komandliniajn argumentojn.</value>
   </data>

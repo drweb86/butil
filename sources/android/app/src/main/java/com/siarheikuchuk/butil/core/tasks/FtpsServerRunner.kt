@@ -1,17 +1,25 @@
 package com.siarheikuchuk.butil.core.tasks
 
 import android.content.Context
+import com.siarheikuchuk.butil.R
 import com.siarheikuchuk.butil.core.ftps.Certificates
+import com.siarheikuchuk.butil.core.ftps.ConnectionDetailsAccount
 import com.siarheikuchuk.butil.core.ftps.FtpsLog
 import com.siarheikuchuk.butil.core.ftps.FtpsServer
 import com.siarheikuchuk.butil.core.ftps.FtpsServerConfig
 import com.siarheikuchuk.butil.core.ftps.FtpsServerSettings
 import com.siarheikuchuk.butil.core.ftps.FtpsUserAccount
 import com.siarheikuchuk.butil.core.ftps.SharedFolderFileSystem
+import com.siarheikuchuk.butil.core.ftps.buildConnectionDetails
 import com.siarheikuchuk.butil.core.storage.LocalFolder
 
 class FtpsServerRunner(private val context: Context, private val location: String) {
-    fun run(task: FtpsServerTask, onProgress: (String) -> Unit, cancelled: () -> Boolean): String? {
+    fun run(
+        task: FtpsServerTask,
+        onProgress: (String) -> Unit,
+        cancelled: () -> Boolean,
+        onShareableInformation: (String, String) -> Unit = { _, _ -> },
+    ): String? {
         if (task.username.isBlank()) return "User is not specified."
         if (task.password.isBlank()) return "Password is not specified."
         if (task.port !in 1..65535) return "Port is invalid."
@@ -42,7 +50,22 @@ class FtpsServerRunner(private val context: Context, private val location: Strin
             onProgress(
                 "User: ${task.username}. Encryption: explicit TLS. Access: ${if (readOnly) "read only" else "read and write"}.",
             )
-            onProgress("Certificate SHA-256: ${certificate.fingerprintSha256}")
+            onShareableInformation(
+                context.getString(R.string.connection_instruction_title),
+                buildConnectionDetails(
+                    context,
+                    task.port,
+                    listOf(
+                        ConnectionDetailsAccount(
+                            login = task.username,
+                            password = task.password,
+                            folder = location,
+                            readOnly = readOnly,
+                        ),
+                    ),
+                    certificate,
+                ),
+            )
             val deadline = System.currentTimeMillis() + task.durationMinutes * 60_000L
             while (!cancelled() && System.currentTimeMillis() < deadline) {
                 try {

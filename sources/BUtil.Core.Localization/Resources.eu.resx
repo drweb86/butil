@@ -161,6 +161,104 @@ Ezabatutako bertsio-aldaketak "{1}" bertsioaren zati bihurtuko dira.</value>
   <data name="Button_Stop" xml:space="preserve">
     <value>Gelditu</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Kopiatu konexio-datuak</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>irakurketa soilik</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>irakurketa/idazketa</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Erabiltzailea {1} — {2} sarbidea {3}(e)ra</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Hauek dira partekatutako karpetetara sar daitezkeen kontuak.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Zerbitzari honek bere burua sinatutako ziurtagiria erabiltzen du. Bezeroak abisua erakutsiko du.
+Konparatu bezeroko hatz-marka beheko balioekin. Bat badatoz, onartu ziurtagiria.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Bezeroak "Fingerprint" soilik erakusten badu (algoritmorik gabe), konparatu lehenik SHA-256rekin eta gero SHA-1ekin.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Instalatu FTPS duen edozein bezero, adibidez:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • edo FTPS esplizitua duen beste edozein bezero</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Kopiatuta!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server-ek komandoak eta datuak zifratzen ditu.
+TLS ESPLIZITUA soilik onartzen du (AUTH TLS / FTP TLS gainean).
+
+Bezeroan, aukeratu:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Ez aukeratu FTPS inplizitua (askotan "FTPS" soilik) — ez da konektatuko.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Bete bezeroaren eremuak honela.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(karpeta ezarri gabe)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host FTPS Server exekutatzen duen gailuaren helbidea da.
+Hobetsi IP helbidea. Gailuaren izenak sareak ebatz badezake bakarrik funtzionatzen du.
+
+Erabili hauetako bat:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Konektatzeko, bezero-gailuak ordenagailu honen sare berean egon behar du (Wi-Fi edo LAN bera).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port ostalari horretako aplikazio-ataka da.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Konexio-datuak</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Konexio-argibideak</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Joan {0} komando-lerroko argumentuak ikusteko.</value>
   </data>

@@ -161,6 +161,104 @@ Dzēstās versijas izmaiņas kļūs par versijas „{1}" daļu.</value>
   <data name="Button_Stop" xml:space="preserve">
     <value>Apturēt</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Kopēt savienojuma datus</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>tikai lasīšana</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>lasīšana/rakstīšana</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Lietotājs {1} — {2} piekļuve {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Šie ir konti, kas var piekļūt koplietotajām mapēm.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Šis serveris izmanto pašparakstītu sertifikātu. Klients parādīs brīdinājumu.
+Salīdziniet klienta nospiedumu ar tālāk norādītajām vērtībām. Ja tās sakrīt, pieņemiet sertifikātu.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Ja klients rāda tikai "Fingerprint" (bez algoritma), vispirms salīdziniet ar SHA-256, pēc tam ar SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Instalējiet jebkuru FTPS klientu, piemēram:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • vai jebkuru citu klientu ar eksplicītu FTPS</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Nokopēts!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server šifrē gan komandas, gan datus.
+Tas atbalsta tikai EKSPLICĪTU TLS (AUTH TLS / FTP pār TLS).
+
+Klientā izvēlieties:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Neizvēlieties implicītu FTPS (bieži tikai "FTPS") — savienojums neizdosies.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Aizpildiet klienta laukus šādi.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(mape nav iestatīta)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host ir tās ierīces adrese, kurā darbojas FTPS Server.
+Ieteicams izmantot IP adresi. Ierīces nosaukums darbojas tikai tad, ja tīkls to var atrisināt.
+
+Izmantojiet vienu no:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Lai izveidotu savienojumu, klienta ierīcei jābūt tajā pašā tīklā kā šim datoram (tas pats Wi-Fi vai LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port ir lietojumprogrammas ports šajā resursdatorā.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Savienojuma dati</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Savienojuma norādījumi</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Apmeklējiet {0}, lai apskatītu komandrindas argumentus.</value>
   </data>

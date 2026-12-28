@@ -161,6 +161,104 @@ Geskrapde weergaweveranderinge sal deel word van weergawe "{1}".</value>
   <data name="Button_Stop" xml:space="preserve">
     <value>Stop</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Kopieer verbindingsbesonderhede</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>leesalleen</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>lees/skryf</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Gebruiker {1} — {2} toegang tot {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Dit is die rekeninge wat toegang tot gedeelde vouers het.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Hierdie bediener gebruik 'n selfondertekende sertifikaat. Die kliënt sal jou waarsku.
+Vergelyk die vingerafdruk in die kliënt met die waardes hieronder. As hulle ooreenstem, aanvaar die sertifikaat.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>As die kliënt slegs "Fingerprint" wys (geen algoritmenaam), vergelyk dit eers met SHA-256, dan SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Installeer enige FTPS-kliënt, byvoorbeeld:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • of enige ander kliënt wat eksplisiete FTPS ondersteun</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Gekopieer!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server enkripteer beide bevele en data.
+Dit ondersteun slegs EKSPLISIETE TLS (AUTH TLS / FTP oor TLS).
+
+Kies in die kliënt:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Moenie Implicit FTPS kies nie (dikwels net "FTPS") — dit sal nie koppel nie.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Vul die kliëntvelde soos volg in.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(vouer nie gestel nie)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host is die adres van die toestel waarop FTPS Server loop.
+Verkies 'n IP-adres. Die toestelnaam werk net as jou netwerk dit kan oplos.
+
+Gebruik een van:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Om te koppel, moet die kliënttoestel op dieselfde netwerk as hierdie rekenaar wees (dieselfde Wi-Fi of LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port is die toepassingspoort op daardie gasheer.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Verbindingsbesonderhede</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Verbindingsinstruksie</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Besoek {0} om opdragreëlargumente te sien.</value>
   </data>

@@ -161,6 +161,104 @@
   <data name="Button_Stop" xml:space="preserve">
     <value>Σταματήστε</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Αντιγραφή στοιχείων σύνδεσης</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>μόνο ανάγνωση</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>ανάγνωση/εγγραφή</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Χρήστης {1} — πρόσβαση {2} στο {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Αυτοί είναι οι λογαριασμοί που έχουν πρόσβαση στους κοινόχρηστους φακέλους.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Αυτός ο διακομιστής χρησιμοποιεί αυτοϋπογεγραμμένο πιστοποιητικό. Ο πελάτης θα εμφανίσει προειδοποίηση.
+Συγκρίνετε το αποτύπωμα στον πελάτη με τις τιμές παρακάτω. Αν ταιριάζουν, αποδεχτείτε το πιστοποιητικό.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Αν ο πελάτης εμφανίζει μόνο "Fingerprint" (χωρίς αλγόριθμο), συγκρίνετε πρώτα με SHA-256 και μετά με SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Εγκαταστήστε οποιονδήποτε πελάτη FTPS, για παράδειγμα:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • ή οποιονδήποτε άλλο πελάτη με ρητό FTPS</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Αντιγράφηκε!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>Το FTPS Server κρυπτογραφεί εντολές και δεδομένα.
+Υποστηρίζει μόνο ΡΗΤΟ TLS (AUTH TLS / FTP μέσω TLS).
+
+Στον πελάτη επιλέξτε:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Μην επιλέξετε έμμεσο FTPS (συχνά μόνο "FTPS") — δεν θα συνδεθεί.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Συμπληρώστε τα πεδία του πελάτη ως εξής.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(ο φάκελος δεν έχει οριστεί)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Το Host είναι η διεύθυνση της συσκευής όπου εκτελείται το FTPS Server.
+Προτιμήστε διεύθυνση IP. Το όνομα της συσκευής λειτουργεί μόνο αν το δίκτυο μπορεί να το επιλύσει.
+
+Χρησιμοποιήστε ένα από:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Για να συνδεθείτε, η συσκευή-πελάτης πρέπει να είναι στο ίδιο δίκτυο με αυτόν τον υπολογιστή (ίδιο Wi-Fi ή LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Το Port είναι η θύρα εφαρμογής σε αυτόν τον κεντρικό υπολογιστή.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Στοιχεία σύνδεσης</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Οδηγίες σύνδεσης</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Επισκεφτείτε {0} για να δείτε τα ορίσματα γραμμής εντολών.</value>
   </data>

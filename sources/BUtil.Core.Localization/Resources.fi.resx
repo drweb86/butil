@@ -161,6 +161,104 @@ Poistetun version muutokset tulevat osaksi versiota "{1}".</value>
   <data name="Button_Stop" xml:space="preserve">
     <value>Pysäytä</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Kopioi yhteystiedot</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>vain luku</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>luku/kirjoitus</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Käyttäjä {1} — {2} käyttöoikeus kohteeseen {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Nämä tilit voivat käyttää jaettuja kansioita.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Tämä palvelin käyttää itse allekirjoitettua varmennetta. Asiakas näyttää varoituksen.
+Vertaa asiakkaan sormenjälkeä alla oleviin arvoihin. Jos ne täsmäävät, hyväksy varmenne.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Jos asiakas näyttää vain "Fingerprint" (ilman algoritmia), vertaa ensin SHA-256:een ja sitten SHA-1:een.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Asenna mikä tahansa FTPS-asiakas, esimerkiksi:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • tai mikä tahansa muu asiakas, joka tukee eksplisiittistä FTPS:ää</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Kopioitu!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server salaa sekä komennot että tiedot.
+Se tukee vain EKSPLISIITTISTÄ TLS:ää (AUTH TLS / FTP over TLS).
+
+Valitse asiakkaassa:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Älä valitse implisiittistä FTPS:ää (usein vain "FTPS") — yhteys ei muodostu.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Täytä asiakkaan kentät näin.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(kansiota ei ole asetettu)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host on sen laitteen osoite, jolla FTPS Server on käynnissä.
+Käytä mieluiten IP-osoitetta. Laitteen nimi toimii vain, jos verkko osaa selvittää sen.
+
+Käytä jotakin näistä:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Yhteyden muodostamiseksi asiakaslaitteen on oltava samassa verkossa kuin tämä tietokone (sama Wi-Fi tai LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port on sovelluksen portti kyseisessä isännässä.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Yhteystiedot</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Yhteysohje</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Vieraile osoitteessa {0} nähdäksesi komentoriviparametrit.</value>
   </data>

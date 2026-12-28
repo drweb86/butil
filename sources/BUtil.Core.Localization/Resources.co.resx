@@ -161,6 +161,104 @@ I cambiamenti di versione eliminati diventeranu parte di a versione "{1}".</valu
   <data name="Button_Stop" xml:space="preserve">
     <value>Arrestate</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Cupià i dati di cunnessione</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>sola lettura</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>lettura/scrittura</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Utilizatore {1} — accessu {2} à {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Quessi sò i conti chì ponu accede à e cartulare sparte.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Stu servitore adopra un certificatu autofirmatu. U cliente vi avviserà.
+Paragunate l'impronta in u cliente cù i valori quì sottu. S'elli currispondenu, accettate u certificatu.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>S'è u cliente mostra solu "Fingerprint" (senza algoritmu), paragunate prima cù SHA-256, dopu cù SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Installate un cliente FTPS, per esempiu:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • o un altru cliente cù FTPS esplicitu</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Cupiatu!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server cifra i cumandi è i dati.
+Sustene solu TLS ESPLICITU (AUTH TLS / FTP sopra TLS).
+
+In u cliente, sceglite:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Ùn sceglite micca FTPS implicit (spessu solu "FTPS") — ùn si cunnetterà micca.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Riempite i campi di u cliente cusì.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(cartulare micca definita)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host hè l'indirizzu di l'apparechju induve funziona FTPS Server.
+Megliu un IP. U nome di l'apparechju funziona solu s'è a rete u pò risolve.
+
+Aduprate unu di:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Per cunnette si, l'apparechju cliente deve esse nant'à a stessa rete chè st'urdinatore (u listessu Wi-Fi o LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port hè u portu di l'applicazione nant'à quellu host.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Dati di cunnessione</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Istruzzioni di cunnessione</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Visita {0} per vede l'argumenti di a linea di cummanda.</value>
   </data>

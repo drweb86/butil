@@ -21,6 +21,7 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -40,12 +41,16 @@ internal fun TaskSection(
     title: String,
     modifier: Modifier = Modifier,
     initiallyExpanded: Boolean = true,
+    onExpandedChange: ((Boolean) -> Unit)? = null,
     content: @Composable ColumnScope.() -> Unit,
 ) {
     var expanded by rememberSaveable(title) { mutableStateOf(initiallyExpanded) }
     val colors = LocalTaskSectionColors.current
     val shape = RoundedCornerShape(8.dp)
     val chevron by animateFloatAsState(if (expanded) 0f else -90f, label = "chevron")
+    LaunchedEffect(expanded) {
+        onExpandedChange?.invoke(expanded)
+    }
     Column(
         modifier
             .fillMaxWidth()
@@ -57,7 +62,10 @@ internal fun TaskSection(
             Modifier
                 .fillMaxWidth()
                 .background(colors.header)
-                .clickable { expanded = !expanded }
+                .clickable {
+                    expanded = !expanded
+                    onExpandedChange?.invoke(expanded)
+                }
                 .padding(horizontal = 12.dp, vertical = 10.dp),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(8.dp),

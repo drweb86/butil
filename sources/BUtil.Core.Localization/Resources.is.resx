@@ -161,6 +161,104 @@ Breytingar á eyddri útgáfu verða hluti af útgáfu "{1}".</value>
   <data name="Button_Stop" xml:space="preserve">
     <value>Stöðva</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Afrita tengingarupplýsingar</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>aðeins lesa</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>lesa/skrifa</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Notandi {1} — {2} aðgangur að {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Þetta eru reikningarnir sem hafa aðgang að sameiginlegum möppum.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Þessi þjónn notar sjálfundirritað skilríki. Biðlarinn mun vara þig við.
+Berðu fingrafarið í biðlaranum saman við gildin hér að neðan. Ef þau passa skaltu samþykkja skilríkið.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Ef biðlarinn sýnir aðeins "Fingerprint" (án reiknirits) skaltu fyrst bera saman við SHA-256 og síðan SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Settu upp hvaða FTPS-biðlara sem er, til dæmis:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • eða hvaða annan biðlara sem styður skýrt FTPS</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Afritað!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server dulkóðar bæði skipanir og gögn.
+Hann styður aðeins SKÝRT TLS (AUTH TLS / FTP yfir TLS).
+
+Veldu í biðlaranum:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Ekki velja óbeint FTPS (oft bara "FTPS") — tengingin tekst ekki.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Fylltu út reiti biðlarans svona.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(mappa ekki stillt)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host er vistfang tækisins sem keyrir FTPS Server.
+Notaðu frekar IP-tölu. Nafn tækisins virkar aðeins ef netið getur leyst það.
+
+Notaðu eitt af:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Til að tengjast þarf biðlaratækið að vera á sama neti og þessi tölva (sama Wi-Fi eða LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port er forritagáttin á þeim hýsli.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Tengingarupplýsingar</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Tengileiðbeiningar</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Heimsæktu {0} til að sjá skipanalínuviðföng.</value>
   </data>

@@ -177,7 +177,9 @@ class UploadFolderService : Service() {
             is IncrementalBackupTask -> IncrementalBackupRunner(this).run(task, onProgress, cancelled)
             is ImportMediaTask -> ImportMediaRunner(this).run(task, onProgress, cancelled)
             is SynchronizationTask -> SynchronizationRunner(this).run(task, onProgress, cancelled)
-            is FtpsServerTask -> FtpsServerRunner(this, task.folder).run(task, onProgress, cancelled)
+            is FtpsServerTask -> FtpsServerRunner(this, task.folder).run(task, onProgress, cancelled) { header, text ->
+                UploadRunLog.setShareableInformation(header, text)
+            }
         }
     }
 
@@ -200,6 +202,9 @@ object UploadRunLog {
     var failed by mutableStateOf(false)
     var succeeded by mutableStateOf(false)
     var active by mutableStateOf(false)
+    var shareableHeader by mutableStateOf("")
+    var shareableText by mutableStateOf("")
+    var shareableExpanded by mutableStateOf(false)
     private val main = Handler(Looper.getMainLooper())
 
     fun begin() {
@@ -208,7 +213,22 @@ object UploadRunLog {
             failed = false
             succeeded = false
             active = true
+            shareableHeader = ""
+            shareableText = ""
+            shareableExpanded = false
         }
+    }
+
+    fun setShareableInformation(header: String, text: String) {
+        onMain {
+            shareableHeader = header
+            shareableText = text
+            shareableExpanded = text.isNotEmpty()
+        }
+    }
+
+    fun updateShareableExpanded(expanded: Boolean) {
+        onMain { shareableExpanded = expanded && shareableText.isNotEmpty() }
     }
 
     fun add(line: String) {
@@ -223,7 +243,10 @@ object UploadRunLog {
     }
 
     fun finish() {
-        onMain { active = false }
+        onMain {
+            active = false
+            shareableExpanded = false
+        }
     }
 
     private fun onMain(block: () -> Unit) {

@@ -4,13 +4,16 @@ import android.content.Context
 import android.content.Intent
 import android.os.Bundle
 import android.os.Process
+import android.view.WindowManager
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import com.siarheikuchuk.butil.core.tasks.UploadRunLog
 import com.siarheikuchuk.butil.core.legal.AppPrivateDataWiper
 import com.siarheikuchuk.butil.core.legal.LicenseStore
 import com.siarheikuchuk.butil.core.legal.PrivacyStore
@@ -32,6 +35,11 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         showStatusPreview.value = consumeStatusPreview(intent)
+        // Block capture until composition knows whether the connection card is open.
+        // The password is plain text only in that expanded section.
+        if (!BuildConfig.SCREENSHOTS) {
+            window.setFlags(WindowManager.LayoutParams.FLAG_SECURE, WindowManager.LayoutParams.FLAG_SECURE)
+        }
         enableEdgeToEdge()
         setContent {
             var consented by remember {
@@ -45,6 +53,11 @@ class MainActivity : ComponentActivity() {
             BUtilTheme {
                 val china = BuildConfig.CHINA_PIPL_POLICY
                 val viewMode = if (china) LegalScreenMode.InfoWithWithdraw else LegalScreenMode.Info
+                val connectionDetailsOpen = UploadRunLog.shareableExpanded && UploadRunLog.shareableText.isNotEmpty()
+                val showingMain = consented && licenseConsented && !privacyOpen && !licenseOpen
+                SideEffect {
+                    setScreenshotBlocked(!BuildConfig.SCREENSHOTS && showingMain && connectionDetailsOpen)
+                }
                 when {
                     china && !consented -> LegalDocumentScreen(
                         mode = LegalScreenMode.ConsentGate,
@@ -96,6 +109,14 @@ class MainActivity : ComponentActivity() {
         super.onNewIntent(intent)
         setIntent(intent)
         if (consumeStatusPreview(intent)) showStatusPreview.value = true
+    }
+
+    private fun setScreenshotBlocked(blocked: Boolean) {
+        if (blocked) {
+            window.setFlags(WindowManager.LayoutParams.FLAG_SECURE, WindowManager.LayoutParams.FLAG_SECURE)
+        } else {
+            window.clearFlags(WindowManager.LayoutParams.FLAG_SECURE)
+        }
     }
 
     private fun consumeStatusPreview(source: Intent?): Boolean {

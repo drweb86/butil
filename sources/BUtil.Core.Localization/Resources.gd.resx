@@ -161,6 +161,104 @@ Bidh atharraichean tionndaidh a chaidh a sguabadh às mar phàirt de dhreach "{1
   <data name="Button_Stop" xml:space="preserve">
     <value>Stad</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Dèan lethbhreac den fhiosrachadh ceangail</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>leughadh a-mhàin</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>leughadh/sgrìobhadh</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Cleachdaiche {1} — inntrigeadh {2} gu {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>’S iad seo na cunntasan as urrainn inntrigeadh gu pasganan co-roinnte.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Bidh am frithealaiche seo a’ cleachdadh teisteanas fèin-ainmichte. Seallaidh an teachdaiche rabhadh.
+Dèan coimeas eadar an lorgan-meòir anns an teachdaiche agus na luachan gu h-ìosal. Ma tha iad a’ freagairt, gabh ris an teisteanas.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Ma sheallas an teachdaiche "Fingerprint" a-mhàin (gun algairim), dèan coimeas an toiseach ri SHA-256, agus an uair sin ri SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Stàlaich teachdaiche FTPS sam bith, mar eisimpleir:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • no teachdaiche sam bith eile le FTPS soilleir</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Air a chopaigeadh!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>Bidh FTPS Server a’ crioptachadh àitheantan agus dàta.
+Chan eil e a’ toirt taic ach do TLS SOILLEIR (AUTH TLS / FTP thairis air TLS).
+
+Anns an teachdaiche, tagh:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Na tagh FTPS fillte (gu tric dìreach "FTPS") — cha cheangail e.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Lìon raointean an teachdaiche mar seo.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(pasgan gun suidheachadh)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>’S e Host seòladh an inneil air a bheil FTPS Server a’ ruith.
+’ S fheàrr seòladh IP. Chan obraich ainm an inneil ach ma thèid aig an lìonra air fhuasgladh.
+
+Cleachd aon de:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Gus ceangal, feumaidh an t-inneal teachdaiche a bhith air an aon lìonra ris a' choimpiutair seo (an aon Wi-Fi no LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>’S e Port port an aplacaid air an òstair sin.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Fiosrachadh ceangail</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Stiùireadh ceangail</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Tadhail air {0} gus argamaidean loidhne-àithne fhaicinn.</value>
   </data>

@@ -161,6 +161,104 @@ A törölt verzió változásai a(z) „{1}" verzió részévé válnak.</value>
   <data name="Button_Stop" xml:space="preserve">
     <value>Leállítás</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Kapcsolati adatok másolása</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>csak olvasás</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>olvasás/írás</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Felhasználó {1} — {2} hozzáférés ehhez: {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Ezek a fiókok férhetnek hozzá a megosztott mappákhoz.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Ez a kiszolgáló önaláírt tanúsítványt használ. A kliens figyelmeztetni fogja.
+Hasonlítsa össze a kliensben látható ujjlenyomatot az alábbi értékekkel. Ha egyeznek, fogadja el a tanúsítványt.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Ha a kliens csak a "Fingerprint" értéket mutatja (algoritmus nélkül), először a SHA-256, majd a SHA-1 értékkel hasonlítsa össze.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Telepítsen bármilyen FTPS-klienst, például:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • vagy bármely más, explicit FTPS-t támogató klienst</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Másolva!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>Az FTPS Server a parancsokat és az adatokat is titkosítja.
+Csak EXPLICIT TLS-t támogat (AUTH TLS / FTP over TLS).
+
+A kliensben válassza:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Ne válasszon implicit FTPS-t (gyakran csak "FTPS") — a kapcsolat nem jön létre.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Töltse ki a kliens mezőit így.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(a mappa nincs megadva)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>A Host annak az eszköznek a címe, amelyen az FTPS Server fut.
+Lehetőleg IP-címet használjon. Az eszköznév csak akkor működik, ha a hálózat fel tudja oldani.
+
+Használja ezek egyikét:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>A kapcsolódáshoz a klienseszköznek ugyanazon a hálózaton kell lennie, mint ennek a számítógépnek (ugyanaz a Wi-Fi vagy LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>A Port az alkalmazás portja azon a gazdagépen.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Kapcsolati adatok</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Kapcsolódási útmutató</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Látogasson el a {0} oldalra a parancssori argumentumok megtekintéséhez.</value>
   </data>

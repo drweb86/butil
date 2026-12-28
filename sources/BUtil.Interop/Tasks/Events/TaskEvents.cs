@@ -6,6 +6,7 @@ public class TaskEvents
 {
     public event EventHandler<TaskProgressEventArgs>? OnTaskProgress;
     public event EventHandler<DuringExecutionTasksAddedEventArgs>? OnDuringExecutionTasksAdded;
+    public event EventHandler<ShareableInformationEventArgs>? OnShareableInformation;
 
     public void TaskProgessUpdate(Guid taskId, ProcessingStatus? status, string? title)
     {
@@ -24,5 +25,13 @@ public class TaskEvents
         if (handler == null)
             return;
         handler(this, new DuringExecutionTasksAddedEventArgs(taskId, tasks));
+    }
+
+    public void ShareableInformation(string header, string text)
+    {
+        var handler = OnShareableInformation;
+        if (handler == null)
+            return;
+        handler(this, new ShareableInformationEventArgs(header, text));
     }
 }

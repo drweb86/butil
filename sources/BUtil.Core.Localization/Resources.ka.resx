@@ -161,6 +161,104 @@
   <data name="Button_Stop" xml:space="preserve">
     <value>გაჩერება</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>კავშირის მონაცემების კოპირება</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>მხოლოდ კითხვა</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>კითხვა/ჩაწერა</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. მომხმარებელი {1} — {2} წვდომა {3}-ზე</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>ეს არის ანგარიშები, რომლებსაც აქვთ წვდომა გაზიარებულ საქაღალდეებზე.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>ეს სერვერი იყენებს თვითხელმოწერილ სერტიფიკატს. კლიენტი აჩვენებს გაფრთხილებას.
+შეადარეთ კლიენტის ანაბეჭდი ქვემოთ მოცემულ მნიშვნელობებს. თუ ემთხვევა, მიიღეთ სერტიფიკატი.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>თუ კლიენტი აჩვენებს მხოლოდ "Fingerprint"-ს (ალგორითმის გარეშე), ჯერ შეადარეთ SHA-256-ს, შემდეგ SHA-1-ს.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>დააინსტალირეთ ნებისმიერი FTPS კლიენტი, მაგალითად:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • ან სხვა კლიენტი ცხადი FTPS-ით</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>დაკოპირდა!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server შიფრავს ბრძანებებსაც და მონაცემებსაც.
+მხარდაჭერილია მხოლოდ ცხადი TLS (AUTH TLS / FTP over TLS).
+
+კლიენტში აირჩიეთ:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+არ აირჩიოთ არაცხადი FTPS (ხშირად მხოლოდ "FTPS") — კავშირი არ დამყარდება.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>შეავსეთ კლიენტის ველები ასე.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(საქაღალდე არ არის მითითებული)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host არის იმ მოწყობილობის მისამართი, რომელზეც მუშაობს FTPS Server.
+უმჯობესია IP მისამართი. მოწყობილობის სახელი მუშაობს მხოლოდ მაშინ, თუ ქსელს შეუძლია მისი ამოხსნა.
+
+გამოიყენეთ ერთ-ერთი:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>დასაკავშირებლად კლიენტის მოწყობილობა უნდა იყოს იმავე ქსელში, რაც ეს კომპიუტერი (იგივე Wi-Fi ან LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port არის აპლიკაციის პორტი ამ ჰოსტზე.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>კავშირის მონაცემები</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>კავშირის ინსტრუქცია</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>ეწვიეთ {0} ბრძანების ხაზის არგუმენტების სანახავად.</value>
   </data>

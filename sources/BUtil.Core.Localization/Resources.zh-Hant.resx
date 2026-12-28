@@ -161,6 +161,104 @@
   <data name="Button_Stop" xml:space="preserve">
     <value>停止</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>複製連線資料</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>唯讀</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>讀寫</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. 使用者 {1} — 對 {3} 具有{2}權限</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>這些是可存取共用資料夾的帳戶。</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>此伺服器使用自我簽署憑證。用戶端會顯示警告。
+請將用戶端中的指紋與下方數值比較。若相符，請接受憑證。</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>若用戶端只顯示「Fingerprint」（沒有演算法名稱），請先與 SHA-256 比較，再與 SHA-1 比較。</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>請安裝任何支援 FTPS 的用戶端，例如：
+  • Windows: WinSCP、FileZilla
+  • Linux: FileZilla、lftp
+  • macOS: Cyberduck、FileZilla
+  • Android: Ghost Commander
+  • 或其他支援明確 FTPS 的用戶端</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server 會加密命令與資料。
+僅支援明確 TLS（AUTH TLS / FTP over TLS）。
+
+請在用戶端選擇：
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+請勿選擇隱含 FTPS（常只標示為「FTPS」），否則無法連線。</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>請依下列方式填寫用戶端欄位。</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>（未設定資料夾）</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host 是執行 FTPS Server 的裝置位址。
+請優先使用 IP 位址。只有網路能解析裝置名稱時，名稱才有效。
+
+請使用下列其中一項：</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>若要連線，用戶端裝置必須與這台電腦位於同一網路（同一個 Wi-Fi 或 LAN）。</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port 是該主機上的應用程式連接埠。</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>連線資料</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>連線說明</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>已複製！</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>請造訪 {0} 以查看命令列引數。</value>
   </data>

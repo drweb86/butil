@@ -161,6 +161,104 @@ Ištrintos versijos pakeitimai taps versijos „{1}" dalimi.</value>
   <data name="Button_Stop" xml:space="preserve">
     <value>Sustabdyti</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Kopijuoti ryšio duomenis</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>tik skaitymas</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>skaitymas/rašymas</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Naudotojas {1} — {2} prieiga prie {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Tai paskyros, galinčios pasiekti bendrinamus aplankus.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Šis serveris naudoja savarankiškai pasirašytą sertifikatą. Klientas parodys įspėjimą.
+Palyginkite kliento kontrolinį kodą su toliau pateiktomis reikšmėmis. Jei jos sutampa, priimkite sertifikatą.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Jei klientas rodo tik "Fingerprint" (be algoritmo), pirmiausia palyginkite su SHA-256, tada su SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Įdiekite bet kurią FTPS programą, pavyzdžiui:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • arba bet kurią kitą programą su išreikštiniu FTPS</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Nukopijuota!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server šifruoja ir komandas, ir duomenis.
+Palaikomas tik IŠREIKŠTINIS TLS (AUTH TLS / FTP per TLS).
+
+Kliente pasirinkite:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Nesirinkite numanomo FTPS (dažnai tik "FTPS") — ryšys nepavyks.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Užpildykite kliento laukus taip.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(aplankas nenurodytas)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host yra įrenginio, kuriame veikia FTPS Server, adresas.
+Geriau naudoti IP adresą. Įrenginio vardas veikia tik tada, jei tinklas gali jį išspręsti.
+
+Naudokite vieną iš:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Norint prisijungti, kliento įrenginys turi būti tame pačiame tinkle kaip šis kompiuteris (tas pats Wi-Fi arba LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port yra programos prievadas tame pagrindiniame kompiuteryje.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Ryšio duomenys</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Prisijungimo instrukcija</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Apsilankykite {0}, kad pamatytumėte komandinės eilutės argumentus.</value>
   </data>

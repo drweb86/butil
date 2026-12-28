@@ -5,6 +5,9 @@
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
   </PropertyGroup>
   <ItemGroup>
+    <InternalsVisibleTo Include="BUtil.Tests" />
+  </ItemGroup>
+  <ItemGroup>
     <PackageReference Include="Siarhei_Kuchuk.FtpsServerLibrary" Version="2026.11.13" />
   </ItemGroup>
   <ItemGroup>

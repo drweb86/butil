@@ -161,6 +161,104 @@
   <data name="Button_Stop" xml:space="preserve">
     <value>Зогсоох</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Холболтын мэдээллийг хуулах</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>зөвхөн унших</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>унших/бичих</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Хэрэглэгч {1} — {3} руу {2} хандалт</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Эдгээр нь хуваалцсан хавтаст хандах боломжтой бүртгэлүүд.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Энэ сервер өөрөө гарын үсэг зурсан гэрчилгээ ашигладаг. Клиент анхааруулга харуулна.
+Клиент дээрх хурууны хээг доорх утгуудтай харьцуулна уу. Таарвал гэрчилгээг хүлээн авна уу.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Хэрэв клиент зөвхөн "Fingerprint" харуулбал (алгоритмгүй) эхлээд SHA-256, дараа нь SHA-1-тэй харьцуулна уу.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>FTPS дэмждэг дурын клиент суулгана уу, жишээ нь:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • эсвэл ил FTPS дэмждэг өөр клиент</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Хуулсан!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server тушаал болон өгөгдлийг хоёуланг нь шифрлэнэ.
+Зөвхөн ИЛ TLS-ийг дэмжинэ (AUTH TLS / FTP over TLS).
+
+Клиентэд сонгоно уу:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Далд FTPS бүү сонго (ихэвчлэн зөвхөн "FTPS") — холболт үүсэхгүй.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Клиентийн талбаруудыг ингэж бөглөнө үү.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(хавтас тохируулаагүй)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host нь FTPS Server ажиллаж буй төхөөрөмжийн хаяг.
+IP хаягийг илүүд үзнэ үү. Төхөөрөмжийн нэр зөвхөн сүлжээ үүнийг шийдэж чадвал ажиллана.
+
+Дараахын аль нэгийг ашиглана уу:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Холбогдохын тулд үйлчлүүлэгчийн төхөөрөмж энэ компьютертэй ижил сүлжээнд байх ёстой (ижил Wi-Fi эсвэл LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port нь тухайн хостын програмын порт.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Холболтын мэдээлэл</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Холболтын заавар</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Тушаалын мөрийн аргументуудыг харахын тулд {0} руу зочилно уу.</value>
   </data>

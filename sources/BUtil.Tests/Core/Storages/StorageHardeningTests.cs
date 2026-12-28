@@ -51,6 +51,38 @@ public class StorageHardeningTests
     }
 
     [TestMethod]
+    public void StoragePathSecurity_AllowsRelativePathInsideDriveRoot()
+    {
+        var driveRoot = Path.GetPathRoot(Path.GetFullPath(Path.GetTempPath()));
+        Assert.IsFalse(string.IsNullOrEmpty(driveRoot));
+
+        var resolved = StoragePathSecurity.ResolveRelativePathInsideRoot(driveRoot, "Windows", allowEmpty: false, nameof(driveRoot));
+        Assert.AreEqual(Path.GetFullPath(Path.Combine(driveRoot, "Windows")), resolved);
+
+        var nested = StoragePathSecurity.ResolveRelativePathInsideRoot(driveRoot, Path.Combine("Windows", "notepad.exe"), allowEmpty: false, nameof(driveRoot));
+        Assert.AreEqual(Path.GetFullPath(Path.Combine(driveRoot, "Windows", "notepad.exe")), nested);
+
+        _ = ExpectThrows<SecurityException>(() =>
+            StoragePathSecurity.ResolveRelativePathInsideRoot(driveRoot, "..\\outside.txt", allowEmpty: false, nameof(driveRoot)));
+        _ = ExpectThrows<SecurityException>(() =>
+            StoragePathSecurity.ResolveRelativePathInsideRoot(driveRoot, Path.Combine(driveRoot, "outside.txt"), allowEmpty: false, nameof(driveRoot)));
+    }
+
+    [TestMethod]
+    public void FolderStorage_Exists_DoesNotRejectDriveRoot()
+    {
+        var driveRoot = Path.GetPathRoot(Path.GetFullPath(Path.GetTempPath()));
+        Assert.IsFalse(string.IsNullOrEmpty(driveRoot));
+
+        using var storage = new FolderStorage(new MemoryLog(), new FolderStorageSettingsV2
+        {
+            DestinationFolder = driveRoot,
+        });
+
+        Assert.IsFalse(storage.Exists("butil-drive-root-missing-" + Guid.NewGuid().ToString("N")));
+    }
+
+    [TestMethod]
     public void StoragePathSecurity_AllowsRootWhenEmptyIsAllowed()
     {
         var root = Path.Combine(Path.GetTempPath(), "butil-tests-root-" + Guid.NewGuid().ToString("N"));

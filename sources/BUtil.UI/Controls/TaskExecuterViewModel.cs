@@ -1,4 +1,5 @@
-﻿using Avalonia.Media;
+﻿using Avalonia.Input.Platform;
+using Avalonia.Media;
 using Avalonia.Threading;
 using BUtil.Core;
 using BUtil.Interop.Tasks.Events;
@@ -17,6 +18,7 @@ using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.Linq;
 using System.Threading;
+using System.Threading.Tasks;
 
 namespace BUtil.UI.Controls;
 
@@ -53,6 +55,7 @@ public class TaskExecuterViewModel : ObservableObject
 
         taskEvents.OnTaskProgress += OnTaskProgress;
         taskEvents.OnDuringExecutionTasksAdded += OnDuringExecutionTasksAdded;
+        taskEvents.OnShareableInformation += OnShareableInformation;
 
         _timer.Enabled = false;
         _timer.Elapsed += OnElapsedTimerTick;
@@ -95,6 +98,75 @@ public class TaskExecuterViewModel : ObservableObject
     {
         _lastMinuteMessage = message;
     }
+
+    #region ShareableInformation
+
+    private bool _hasShareableInformation;
+    public bool HasShareableInformation
+    {
+        get => _hasShareableInformation;
+        set
+        {
+            if (value == _hasShareableInformation)
+                return;
+            _hasShareableInformation = value;
+            OnPropertyChanged(nameof(HasShareableInformation));
+        }
+    }
+
+    private bool _isShareableInformationExpanded = true;
+    public bool IsShareableInformationExpanded
+    {
+        get => _isShareableInformationExpanded;
+        set
+        {
+            if (value == _isShareableInformationExpanded)
+                return;
+            _isShareableInformationExpanded = value;
+            OnPropertyChanged(nameof(IsShareableInformationExpanded));
+        }
+    }
+
+    private string _shareableInformationHeader = string.Empty;
+    public string ShareableInformationHeader
+    {
+        get => _shareableInformationHeader;
+        set
+        {
+            if (value == _shareableInformationHeader)
+                return;
+            _shareableInformationHeader = value;
+            OnPropertyChanged(nameof(ShareableInformationHeader));
+        }
+    }
+
+    private string _shareableInformationText = string.Empty;
+    public string ShareableInformationText
+    {
+        get => _shareableInformationText;
+        set
+        {
+            if (value == _shareableInformationText)
+                return;
+            _shareableInformationText = value;
+            OnPropertyChanged(nameof(ShareableInformationText));
+        }
+    }
+
+    private string _copyConnectionDetailsLabel = Resources.ConfigCopyConnectionDetails;
+    public string CopyConnectionDetailsLabel
+    {
+        get => _copyConnectionDetailsLabel;
+        set
+        {
+            if (value == _copyConnectionDetailsLabel)
+                return;
+            _copyConnectionDetailsLabel = value;
+            OnPropertyChanged(nameof(CopyConnectionDetailsLabel));
+        }
+    }
+
+    #endregion
 
     #region IsCollapsed
 
@@ -367,6 +439,24 @@ public class TaskExecuterViewModel : ObservableObject
         _onClose();
     }
 
+    public void CopyShareableInformationCommand()
+    {
+        if (string.IsNullOrEmpty(ShareableInformationText))
+            return;
+
+        if (Avalonia.Application.Current?.ApplicationLifetime is Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime desktop)
+            _ = desktop.MainWindow?.Clipboard?.SetTextAsync(ShareableInformationText);
+
+        CopyConnectionDetailsLabel = Resources.ConnectionDetailsCopied;
+        _ = RestoreCopyConnectionDetailsLabelAsync();
+    }
+
+    private async Task RestoreCopyConnectionDetailsLabelAsync()
+    {
+        await Task.Delay(TimeSpan.FromSeconds(2));
+        await Dispatcher.UIThread.InvokeAsync(() => CopyConnectionDetailsLabel = Resources.ConfigCopyConnectionDetails);
+    }
+
     #endregion
 
     private void UpdateListViewItem(Guid taskId, ProcessingStatus? status, string? title)
@@ -430,6 +520,22 @@ public class TaskExecuterViewModel : ObservableObject
     private void OnDuringExecutionTasksAdded(object? sender, DuringExecutionTasksAddedEventArgs e)
     {
         ScheduleUpdate(() => OnDuringExecutionTasksAddedInternal(sender, e));
+    }
+
+    private void OnShareableInformation(object? sender, ShareableInformationEventArgs e)
+    {
+        ScheduleUpdate(() =>
+        {
+            ShareableInformationHeader = e.Header;
+            ShareableInformationText = e.Text;
+            CopyConnectionDetailsLabel = Resources.ConfigCopyConnectionDetails;
+            // The expander is created collapsed while hidden. Showing it can write that
+            // collapsed state back, so force expanded after it becomes visible.
+            _isShareableInformationExpanded = false;
+            HasShareableInformation = true;
+            IsShareableInformationExpanded = true;
+            Dispatcher.UIThread.Post(() => IsShareableInformationExpanded = true);
+        });
     }
 
     private void ScheduleUpdate(Action update)

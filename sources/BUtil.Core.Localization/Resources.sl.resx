@@ -161,6 +161,104 @@ Spremembe izbrisane različice bodo postale del različice „{1}".</value>
   <data name="Button_Stop" xml:space="preserve">
     <value>Ustavi</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Kopiraj podatke o povezavi</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>samo branje</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>branje/pisanje</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Uporabnik {1} — dostop {2} do {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>To so računi, ki lahko dostopajo do map v skupni rabi.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Ta strežnik uporablja samopodpisano potrdilo. Odjemalec bo prikazal opozorilo.
+Primerjajte prstni odtis v odjemalcu s spodnjimi vrednostmi. Če se ujemajo, sprejmite potrdilo.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Če odjemalec prikaže samo "Fingerprint" (brez algoritma), najprej primerjajte s SHA-256, nato s SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Namestite kateri koli odjemalec FTPS, na primer:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • ali kateri koli drug odjemalec z izrecnim FTPS</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Kopirano!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server šifrira ukaze in podatke.
+Podpira samo IZRECEN TLS (AUTH TLS / FTP prek TLS).
+
+V odjemalcu izberite:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Ne izberite implicitnega FTPS (pogosto samo "FTPS") — povezava ne bo uspela.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Izpolnite polja odjemalca tako.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(mapa ni nastavljena)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host je naslov naprave, na kateri teče FTPS Server.
+Raje uporabite naslov IP. Ime naprave deluje le, če ga omrežje lahko razreši.
+
+Uporabite enega od:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Za povezavo mora biti odjemalska naprava v istem omrežju kot ta računalnik (isti Wi-Fi ali LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port so vrata aplikacije na tem gostitelju.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Podatki o povezavi</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Navodila za povezavo</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Obiščite {0}, da si ogledate argumente ukazne vrstice.</value>
   </data>

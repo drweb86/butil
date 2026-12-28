@@ -161,6 +161,104 @@
   <data name="Button_Stop" xml:space="preserve">
     <value>Туктату</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Тоташу мәгълүматларын күчерү</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>тик уку</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>уку/язу</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Кулланучы {1} — {3} өчен {2} керү</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Болар уртак папкаларга керә ала торган хисап язмалары.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Бу сервер үзе имзалаган сертификат куллана. Клиент кисәтү күрсәтәчәк.
+Клиенттагы эзне түбәндәге кыйммәтләр белән чагыштырыгыз. Туры килсә, сертификатны кабул итегез.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Клиент бары тик "Fingerprint" күрсәтсә (алгоритм исеме юк), башта SHA-256, аннары SHA-1 белән чагыштырыгыз.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>FTPS булган теләсә нинди клиентны урнаштырыгыз, мәсәлән:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • яки ачык FTPS булган башка клиент</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Күчерелде!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server командаларны да, мәгълүматны да шифрлый.
+Ул бары тик АЧЫК TLS (AUTH TLS / FTP over TLS) хуплый.
+
+Клиентта сайлагыз:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Яшерен FTPS сайламагыз (еш кына "FTPS") — тоташу булмас.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Клиент кырларын түбәндәгечә тутырыгыз.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(папка билгеләнмәгән)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host — FTPS Server эшләгән җайланма адресы.
+IP адресны кулланыгыз. Җайланма исеме челтәр аны чишә алса гына эшли.
+
+Берсен кулланыгыз:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Тоташу өчен клиент җайланмасы бу компьютер белән бер челтәрдә булырга тиеш (шул ук Wi-Fi яки LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port — шул хосттагы кушымта порты.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Тоташу мәгълүматлары</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Тоташу күрсәтмәсе</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Команда сызыгы аргументларын карау өчен {0} керегез.</value>
   </data>

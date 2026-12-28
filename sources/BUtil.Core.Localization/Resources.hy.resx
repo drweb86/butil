@@ -161,6 +161,104 @@
   <data name="Button_Stop" xml:space="preserve">
     <value>Դադարեցնել</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Պատճենել միացման տվյալները</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>միայն կարդալ</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>կարդալ/գրել</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Օգտվող {1} — {2} մուտք դեպի {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Սրանք այն հաշիվներն են, որոնք կարող են մուտք գործել ընդհանուր պանակներ:</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Այս սերվերն օգտագործում է ինքնաստորագրված վկայական: Հաճախորդը կցուցադրի նախազգուշացում:
+Համեմատեք հաճախորդի մատնահետքը ստորև նշված արժեքների հետ: Եթե համընկնում են, ընդունեք վկայականը:</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Եթե հաճախորդը ցույց է տալիս միայն «Fingerprint» (առանց ալգորիթմի), նախ համեմատեք SHA-256-ի, ապա SHA-1-ի հետ:</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Տեղադրեք ցանկացած FTPS հաճախորդ, օրինակ՝
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • կամ ցանկացած այլ հաճախորդ՝ բացահայտ FTPS-ով</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Պատճենվեց!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server-ը գաղտնագրում է և՛ հրամանները, և՛ տվյալները:
+Աջակցվում է միայն ԲԱՑԱՀԱՅՏ TLS (AUTH TLS / FTP over TLS):
+
+Հաճախորդում ընտրեք.
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Մի ընտրեք անուղղակի FTPS (հաճախ միայն «FTPS») — միացումը չի հաստատվի:</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Լրացրեք հաճախորդի դաշտերը այսպես.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(պանակը նշված չէ)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host-ը այն սարքի հասցեն է, որտեղ աշխատում է FTPS Server-ը:
+Նախընտրեք IP հասցե: Սարքի անունը աշխատում է միայն, եթե ցանցը կարող է լուծել այն:
+
+Օգտագործեք հետևյալներից մեկը.</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Միանալու համար հաճախորդի սարքը պետք է լինի նույն ցանցում, ինչ այս համակարգիչը (նույն Wi-Fi կամ LAN):</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port-ը հավելվածի պորտն է այդ հոսթում:</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Միացման տվյալներ</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Միացման հրահանգ</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Այցելեք {0}՝ հրամանի տողի արգումենտները տեսնելու համար:</value>
   </data>

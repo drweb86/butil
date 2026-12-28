@@ -161,6 +161,104 @@
   <data name="Button_Stop" xml:space="preserve">
     <value>Спыніць</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Скапіяваць звесткі падключэння</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>толькі чытанне</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>чытанне/запіс</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Карыстальнік {1} — доступ {2} да {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Гэта ўліковыя запісы з доступам да агульных папак.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Сервер выкарыстоўвае самападпісаны сертыфікат. Кліент пакажа папярэджанне.
+Параўнайце адбітак у кліенце са значэннямі ніжэй. Калі яны супадаюць, прыміце сертыфікат.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Калі кліент паказвае толькі «Fingerprint» (без алгарытму), спачатку параўнайце з SHA-256, потым з SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Усталюйце любы кліент з падтрымкай FTPS, напрыклад:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • або іншы кліент з яўным FTPS</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Скапіявана!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server шыфруе і каманды, і даныя.
+Падтрымліваецца толькі ЯЎНЫ TLS (AUTH TLS / FTP over TLS).
+
+У кліенце абярыце:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Не выбірайце няяўны FTPS (часта падпісаны проста «FTPS») — падключэнне не ўсталюецца.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Запоўніце палі кліента наступным чынам.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(папка не зададзена)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host — адрас прылады, на якой працуе FTPS Server.
+Лепш IP-адрас. Імя прылады спрацуе, толькі калі сетка можа яго вырашыць.
+
+Пазначце адно з:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Каб падключыцца, кліенцкая прылада павінна быць у той жа сетцы, што і гэты камп'ютар (той жа Wi-Fi або LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port — порт праграмы на гэтым вузле.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Звесткі падключэння</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Інструкцыя падключэння</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Наведайце {0}, каб убачыць аргументы каманднага радка.</value>
   </data>

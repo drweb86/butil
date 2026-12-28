@@ -161,6 +161,104 @@ Déanfar athruithe ar leagan scriosta mar chuid den leagan "{1}".</value>
   <data name="Button_Stop" xml:space="preserve">
     <value>Stad</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Cóipeáil sonraí ceangail</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>léamh amháin</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>léamh/scríobh</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Úsáideoir {1} — rochtain {2} ar {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Is iad seo na cuntais ar féidir leo fillteáin chomhroinnte a rochtain.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Úsáideann an freastalaí seo teastas féinsínithe. Tabharfaidh an cliant rabhadh duit.
+Cuir méarlorg an chliaint i gcomparáid leis na luachanna thíos. Má mheaitseálann siad, glac leis an teastas.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Má thaispeánann an cliant "Fingerprint" amháin (gan algartam), cuir i gcomparáid le SHA-256 ar dtús, ansin SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Suiteáil aon chliant FTPS, mar shampla:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • nó aon chliant eile a thacaíonn le FTPS follasach</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Cóipeáilte!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>Criptíonn FTPS Server orduithe agus sonraí.
+Ní thacaíonn sé ach le TLS Follasach (AUTH TLS / FTP thar TLS).
+
+Sa chliant, roghnaigh:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Ná roghnaigh FTPS intuigthe (go minic "FTPS" amháin) — ní cheanglóidh sé.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Líon isteach réimsí an chliaint mar seo.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(fillteán gan socrú)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Is é Host seoladh an ghléis a ritheann FTPS Server.
+Is fearr seoladh IP. Ní oibríonn ainm an ghléis ach má tá an líonra in ann é a réiteach.
+
+Úsáid ceann de:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Chun ceangal, ní mór don ghléas cliaint a bheith ar an líonra céanna leis an ríomhaire seo (an Wi-Fi nó LAN céanna).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Is é Port port an fheidhmchláir ar an óstach sin.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Sonraí ceangail</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Treoir cheangail</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Tabhair cuairt ar {0} chun argóintí na n-orduithe a fheiceáil.</value>
   </data>

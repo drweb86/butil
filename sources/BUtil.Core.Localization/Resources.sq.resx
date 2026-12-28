@@ -161,6 +161,104 @@ Ndryshimet e versionit të fshirë do të bëhen pjesë e versionit "{1}".</valu
   <data name="Button_Stop" xml:space="preserve">
     <value>Ndalo</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Kopjo të dhënat e lidhjes</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>vetëm lexim</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>lexim/shkrim</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Përdoruesi {1} — qasje {2} te {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Këto janë llogaritë që mund të hyjnë te dosjet e ndara.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Ky server përdor një certifikatë të vetëfirmosur. Klienti do të shfaqë një paralajmërim.
+Krahasoni gjurmën në klient me vlerat më poshtë. Nëse përputhen, pranoni certifikatën.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Nëse klienti shfaq vetëm "Fingerprint" (pa emër algoritmi), krahasojeni fillimisht me SHA-256, pastaj me SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Instaloni çdo klient me FTPS, për shembull:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • ose çdo klient tjetër me FTPS të qartë</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>U kopjua!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server enkripton si komandat ashtu edhe të dhënat.
+Mbështet vetëm TLS TË QARTË (AUTH TLS / FTP mbi TLS).
+
+Në klient, zgjidhni:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Mos zgjidhni FTPS të nënkuptuar (shpesh vetëm "FTPS") — lidhja nuk do të funksionojë.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Plotësoni fushat e klientit si më poshtë.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(dosja nuk është caktuar)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host është adresa e pajisjes ku punon FTPS Server.
+Preferoni një adresë IP. Emri i pajisjes funksionon vetëm nëse rrjeti mund ta zgjidhë.
+
+Përdorni një nga:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Për t'u lidhur, pajisja e klientit duhet të jetë në të njëjtin rrjet si ky kompjuter (i njëjti Wi-Fi ose LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port është porta e aplikacionit në atë host.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Të dhënat e lidhjes</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Udhëzimi i lidhjes</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Vizitoni {0} për të parë argumentet e linjës së komandës.</value>
   </data>

@@ -250,11 +250,25 @@ public static class StoragePathSecurity
 
     private static bool StartsWithRootPrefix(string candidate, string root, StringComparison comparison)
     {
+        // Drive roots such as C:\ and the Unix root / already end with a separator.
+        // Appending another separator would look for C:\\ or // and reject every child.
+        if (EndsWithDirectorySeparator(root))
+            return candidate.StartsWith(root, comparison);
+
         if (candidate.StartsWith(root + Path.DirectorySeparatorChar, comparison))
             return true;
 
         return Path.DirectorySeparatorChar != Path.AltDirectorySeparatorChar
             && candidate.StartsWith(root + Path.AltDirectorySeparatorChar, comparison);
+    }
+
+    private static bool EndsWithDirectorySeparator(string path)
+    {
+        if (path.Length == 0)
+            return false;
+
+        var last = path[^1];
+        return last == Path.DirectorySeparatorChar || last == Path.AltDirectorySeparatorChar;
     }
 
     private static StringComparison GetComparison()

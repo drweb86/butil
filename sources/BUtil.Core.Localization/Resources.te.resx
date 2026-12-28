@@ -156,6 +156,104 @@
   <data name="Button_Stop" xml:space="preserve">
     <value>ఆపు</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>కనెక్షన్ వివరాలను కాపీ చేయండి</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>చదవడం మాత్రమే</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>చదవడం/రాయడం</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. వినియోగదారు {1} — {3}కి {2} యాక్సెస్</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>షేర్ చేసిన ఫోల్డర్‌లను యాక్సెస్ చేయగల ఖాతాలు.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>ఈ సర్వర్ స్వీయ-సంతకం సర్టిఫికేట్ వాడుతుంది. క్లయింట్ హెచ్చరిస్తుంది.
+క్లయింట్‌లోని ఫింగర్‌ప్రింట్‌ను కింది విలువలతో పోల్చండి. సరిపోతే సర్టిఫికేట్‌ను అంగీకరించండి.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>క్లయింట్ కేవలం "Fingerprint" చూపిస్తే (అల్గారితం పేరు లేకుండా), ముందు SHA-256 తర్వాత SHA-1తో పోల్చండి.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>FTPS మద్దతు ఉన్న ఏ క్లయింట్‌నైనా ఇన్‌స్టాల్ చేయండి, ఉదా:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • లేదా explicit FTPS మద్దతు ఉన్న ఇతర క్లయింట్</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server కమాండ్‌లు మరియు డేటాను ఎన్‌క్రిప్ట్ చేస్తుంది.
+EXPLICIT TLS (AUTH TLS / FTP over TLS) మాత్రమే మద్దతు ఉంది.
+
+క్లయింట్‌లో ఎంచుకోండి:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Implicit FTPS ఎంచుకోకండి (తరచు కేవలం "FTPS" అని ఉంటుంది) — కనెక్ట్ కాదు.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>క్లయింట్ ఫీల్డ్‌లను ఇలా నింపండి.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(ఫోల్డర్ సెట్ కాలేదు)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host అంటే FTPS Server నడుస్తున్న పరికరం చిరునామా.
+IP చిరునామాను ఇవ్వండి. పరికరం పేరు నెట్‌వర్క్ resolve చేయగలిగితేనే పనిచేస్తుంది.
+
+వీటిలో ఒకటి వాడండి:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>కనెక్ట్ కావడానికి క్లయింట్ పరికరం ఈ కంప్యూటర్‌తో ఒకే నెట్‌వర్క్‌లో ఉండాలి (అదే Wi-Fi లేదా LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port అంటే ఆ హోస్ట్‌పై అప్లికేషన్ పోర్ట్.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>కనెక్షన్ వివరాలు</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>కనెక్షన్ సూచనలు</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>కాపీ అయింది!</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>కమాండ్‌లైన్ ఆర్గ్యుమెంట్స్ చూడడానికి {0}కి వెళ్తారు.</value>
   </data>

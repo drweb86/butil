@@ -161,6 +161,104 @@ Guheztinên guhertoya jêbirî dê bibin beşek ji guhertoya "{1}".</value>
   <data name="Button_Stop" xml:space="preserve">
     <value>Rawestîne</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Agahiyên girêdanê kopî bike</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>tenê xwendin</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>xwendin/nivîsandin</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Bikarhêner {1} — gihîştina {2} bo {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Ev hesab in ku dikarin bigihîjin peldankên parvekirî.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Ev pêşkêşker sertîfîkayeke xwe-îmzekirî bi kar tîne. Xerîdar dê hişyariyekê nîşan bide.
+Şopa tiliyê di xerîdar de bi nirxên jêrîn re bidin ber hev. Heke li hev bên, sertîfîkayê qebûl bike.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Heke xerîdar tenê "Fingerprint" nîşan bide (bê algorîtm), pêşî bi SHA-256, paşê bi SHA-1 bidin ber hev.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Her xerîdarekî FTPS saz bike, mînak:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • an xerîdarekî din ê bi FTPS-a eşkere</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Hat kopîkirin!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server hem fermanan hem jî daneyan şîfre dike.
+Tenê TLS-a EŞKERE piştgirî dike (AUTH TLS / FTP li ser TLS).
+
+Di xerîdar de hilbijêre:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+FTPS-a nepenî hilnebijêre (pir caran tenê "FTPS") — girêdan çênabe.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Qadên xerîdar wiha dagire.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(peldank nehatiye danîn)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host navnîşana cîhaza ku FTPS Server lê dixebite ye.
+Navnîşana IP tercîh bike. Navê cîhazê tenê dixebite heke tor karibe wê çareser bike.
+
+Yek ji van bi kar bîne:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Ji bo girêdanê, divê cîhaza xerîdar li heman torê be wekî vê komputerê (eynî Wi-Fi an LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port porta sepanê ye li ser wê mêvandarê.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Agahiyên girêdanê</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Rêberiya girêdanê</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Ji bo dîtina argumanên rêza fermanê serdana {0} bikin.</value>
   </data>

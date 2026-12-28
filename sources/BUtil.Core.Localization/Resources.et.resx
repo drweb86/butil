@@ -161,6 +161,104 @@ Kustutatud versiooni muudatused saavad osaks versioonist "{1}".</value>
   <data name="Button_Stop" xml:space="preserve">
     <value>Peata</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Kopeeri ühenduse andmed</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>ainult lugemine</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>lugemine/kirjutamine</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Kasutaja {1} — {2} juurdepääs kaustale {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Need on kontod, millel on juurdepääs jagatud kaustadele.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>See server kasutab iseallkirjastatud sertifikaati. Klient kuvab hoiatuse.
+Võrrelge kliendi sõrmejälge allolevate väärtustega. Kui need kattuvad, nõustuge sertifikaadiga.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Kui klient näitab ainult "Fingerprint" (ilma algoritmita), võrrelge esmalt SHA-256 ja seejärel SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Paigaldage mõni FTPS-klient, näiteks:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • või mõni muu klient, mis toetab selgesõnalist FTPS-i</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Kopeeritud!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server krüpteerib nii käsud kui ka andmed.
+See toetab ainult SELGESÕNALIST TLS-i (AUTH TLS / FTP üle TLS).
+
+Valige kliendis:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Ärge valige kaudset FTPS-i (sageli ainult "FTPS") — ühendust ei looda.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Täitke kliendi väljad järgmiselt.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(kaust pole määratud)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host on seadme aadress, kus töötab FTPS Server.
+Eelistage IP-aadressi. Seadme nimi töötab ainult siis, kui võrk suudab selle lahendada.
+
+Kasutage ühte järgmistest:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Ühenduse loomiseks peab klientseade olema samas võrgus kui see arvuti (sama Wi-Fi või LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port on rakenduse port selles hostis.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Ühenduse andmed</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Ühendamise juhis</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Käsurea argumentide vaatamiseks külastage {0}.</value>
   </data>

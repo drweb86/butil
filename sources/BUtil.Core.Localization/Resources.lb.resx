@@ -161,6 +161,104 @@ Geläschte Versiounsännerunge ginn Deel vun der Versioun "{1}".</value>
   <data name="Button_Stop" xml:space="preserve">
     <value>Stoppen</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Verbindungsdetailer kopéieren</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>nëmme liesen</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>liesen/schreiwen</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Benotzer {1} — {2} Zougang op {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Dëst sinn d'Konten, déi Zougang zu gedeelte Dossieren hunn.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Dëse Server benotzt en selbstsignéierten Zertifikat. De Client weist eng Warnung.
+Vergläicht den Ofdrock am Client mat de Wäerter hei ënnen. Wa se iwwereneestëmmen, acceptéiert den Zertifikat.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Wann de Client nëmmen "Fingerprint" weist (ouni Algorithmus), vergläicht als éischt mat SHA-256, duerno mat SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Installéiert e FTPS-Client, zum Beispill:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • oder en anere Client mat explizitem FTPS</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Kopéiert!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server verschlësselt Commanden an Daten.
+En ënnerstëtzt nëmmen EXPLIZITT TLS (AUTH TLS / FTP iwwer TLS).
+
+Am Client wielt:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Wielt keen implizitten FTPS (dacks nëmmen "FTPS") — d'Verbindung klappt net.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Fëllt d'Clientfelder esou aus.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(Dossier net gesat)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host ass d'Adress vum Apparat, op deem FTPS Server leeft.
+Preferéiert eng IP-Adress. Den Apparatnumm funktionéiert nëmmen, wann de Reseau en opléise kann.
+
+Benotzt eng vun:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Fir Iech ze verbannen, muss den Client um selwechte Reseau si wéi dëse Computer (dee selwechte Wi-Fi oder LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port ass den Applikatiounsport op deem Host.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Verbindungsdetailer</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Verbindungsinstruktioun</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Besicht {0} fir Kommandozeilargumenter ze gesinn.</value>
   </data>

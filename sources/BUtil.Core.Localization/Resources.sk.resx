@@ -161,6 +161,104 @@ Zmeny odstránenej verzie sa stanú súčasťou verzie „{1}".</value>
   <data name="Button_Stop" xml:space="preserve">
     <value>Zastaviť</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Kopírovať údaje o pripojení</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>iba čítanie</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>čítanie/zápis</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Používateľ {1} — prístup {2} k {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Toto sú účty, ktoré majú prístup k zdieľaným priečinkom.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Tento server používa certifikát podpísaný sám sebou. Klient zobrazí varovanie.
+Porovnajte odtlačok v klientovi s hodnotami nižšie. Ak sa zhodujú, certifikát prijmite.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Ak klient zobrazí len "Fingerprint" (bez algoritmu), porovnajte najprv SHA-256 a potom SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Nainštalujte ľubovoľného klienta s FTPS, napríklad:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • alebo iného klienta s explicitným FTPS</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Skopírované!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server šifruje príkazy aj údaje.
+Podporuje iba EXPLICITNÉ TLS (AUTH TLS / FTP cez TLS).
+
+V klientovi zvoľte:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Nevyberajte implicitné FTPS (často len "FTPS") — pripojenie zlyhá.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Vyplňte polia klienta takto.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(priečinok nie je nastavený)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host je adresa zariadenia, na ktorom beží FTPS Server.
+Preferujte IP adresu. Názov zariadenia funguje len vtedy, keď ho sieť dokáže preložiť.
+
+Použite jednu z:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Na pripojenie musí byť klientske zariadenie v rovnakej sieti ako tento počítač (rovnaká Wi-Fi alebo LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port je aplikačný port na tomto hostiteľovi.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Údaje o pripojení</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Pokyny na pripojenie</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Navštívte {0} pre zobrazenie argumentov príkazového riadku.</value>
   </data>

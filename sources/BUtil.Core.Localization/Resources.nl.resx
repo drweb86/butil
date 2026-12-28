@@ -161,6 +161,104 @@ Verwijderde versiewijzigingen worden onderdeel van versie "{1}".</value>
   <data name="Button_Stop" xml:space="preserve">
     <value>Stoppen</value>
   </data>
+  <data name="ConfigCopyConnectionDetails" xml:space="preserve">
+    <value>Verbindingsgegevens kopiëren</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadOnly" xml:space="preserve">
+    <value>alleen lezen</value>
+  </data>
+  <data name="ConnectionDetailsAccessReadWrite" xml:space="preserve">
+    <value>lezen/schrijven</value>
+  </data>
+  <data name="ConnectionDetailsAccountFormat" xml:space="preserve">
+    <value>{0}. Gebruiker {1} — {2} toegang tot {3}</value>
+  </data>
+  <data name="ConnectionDetailsAccountsBody" xml:space="preserve">
+    <value>Dit zijn de accounts die toegang hebben tot gedeelde mappen.</value>
+  </data>
+  <data name="ConnectionDetailsAccountsTitle" xml:space="preserve">
+    <value>D. LOGIN and PASSWORD</value>
+  </data>
+  <data name="ConnectionDetailsCertBody" xml:space="preserve">
+    <value>Deze server gebruikt een zelfondertekend certificaat. De client toont een waarschuwing.
+Vergelijk de vingerafdruk in de client met de waarden hieronder. Als ze overeenkomen, accepteer het certificaat.</value>
+  </data>
+  <data name="ConnectionDetailsCertFingerprintHint" xml:space="preserve">
+    <value>Als de client alleen "Fingerprint" toont (zonder algoritme), vergelijk dan eerst met SHA-256 en daarna met SHA-1.</value>
+  </data>
+  <data name="ConnectionDetailsCertSha1Format" xml:space="preserve">
+    <value>SHA-1:    {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertSha256Format" xml:space="preserve">
+    <value>SHA-256:  {0}</value>
+  </data>
+  <data name="ConnectionDetailsCertTitle" xml:space="preserve">
+    <value>E. CERTIFICATE WARNING</value>
+  </data>
+  <data name="ConnectionDetailsClients" xml:space="preserve">
+    <value>Installeer een FTPS-client, bijvoorbeeld:
+  • Windows: WinSCP, FileZilla
+  • Linux: FileZilla, lftp
+  • macOS: Cyberduck, FileZilla
+  • Android: Ghost Commander
+  • of een andere client met expliciete FTPS</value>
+  </data>
+  <data name="ConnectionDetailsCopied" xml:space="preserve">
+    <value>Gekopieerd!</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionBody" xml:space="preserve">
+    <value>FTPS Server versleutelt zowel opdrachten als gegevens.
+Alleen EXPLICIETE TLS wordt ondersteund (AUTH TLS / FTP over TLS).
+
+Kies in de client:
+
+  Protocol: FTP
+  Encryption: Explicit TLS
+    (FileZilla: "Require explicit FTP over TLS"
+     WinSCP: "TLS/SSL Explicit encryption"
+     Cyberduck: "FTP-SSL (Explicit AUTH TLS)")
+
+Kies geen impliciete FTPS (vaak alleen "FTPS") — de verbinding mislukt.</value>
+  </data>
+  <data name="ConnectionDetailsEncryptionTitle" xml:space="preserve">
+    <value>C. ENCRYPTION</value>
+  </data>
+  <data name="ConnectionDetailsFillFields" xml:space="preserve">
+    <value>Vul de clientvelden als volgt in.</value>
+  </data>
+  <data name="ConnectionDetailsFolderUnspecified" xml:space="preserve">
+    <value>(map niet ingesteld)</value>
+  </data>
+  <data name="ConnectionDetailsHostBody" xml:space="preserve">
+    <value>Host is het adres van het apparaat waarop FTPS Server draait.
+Gebruik bij voorkeur een IP-adres. De apparaatnaam werkt alleen als het netwerk die kan omzetten.
+
+Gebruik een van:</value>
+  </data>
+  <data name="ConnectionDetailsHostTitle" xml:space="preserve">
+    <value>A. HOST</value>
+  </data>
+  <data name="ConnectionDetailsIntroDesktop" xml:space="preserve">
+    <value>Om verbinding te maken moet het clientapparaat op hetzelfde netwerk zitten als deze computer (dezelfde Wi-Fi of LAN).</value>
+  </data>
+  <data name="ConnectionDetailsLoginLabel" xml:space="preserve">
+    <value>LOGIN:</value>
+  </data>
+  <data name="ConnectionDetailsPasswordLabel" xml:space="preserve">
+    <value>PASSWORD:</value>
+  </data>
+  <data name="ConnectionDetailsPortBody" xml:space="preserve">
+    <value>Port is de toepassingspoort op die host.</value>
+  </data>
+  <data name="ConnectionDetailsPortTitle" xml:space="preserve">
+    <value>B. PORT</value>
+  </data>
+  <data name="ConnectionDetailsTitle" xml:space="preserve">
+    <value>Verbindingsgegevens</value>
+  </data>
+  <data name="ConnectionInstructionTitle" xml:space="preserve">
+    <value>Verbindingsinstructie</value>
+  </data>
   <data name="CommandLineArguments_Help" xml:space="preserve">
     <value>Bezoek {0} om de opdrachtregelargumenten te bekijken.</value>
   </data>
