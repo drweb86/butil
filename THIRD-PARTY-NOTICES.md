@@ -6,13 +6,13 @@ The Windows builds include the .NET runtime. It is listed with the MIT component
 
 ## Apache-2.0
 
-- **AWSSDK.Core** 4.1.100. Authors: Amazon Web Services. [https://github.com/aws/aws-sdk-net/](https://github.com/aws/aws-sdk-net/)
+- **AWSSDK.Core** 4.1.100.2. Authors: Amazon Web Services. [https://github.com/aws/aws-sdk-net/](https://github.com/aws/aws-sdk-net/)
 - **AWSSDK.Extensions.Numerics** 4.1.100. Authors: Amazon Web Services. [https://github.com/aws/aws-sdk-net/](https://github.com/aws/aws-sdk-net/)
-- **AWSSDK.S3** 4.1.100. Authors: Amazon Web Services. [https://github.com/aws/aws-sdk-net/](https://github.com/aws/aws-sdk-net/)
+- **AWSSDK.S3** 4.1.100.2. Authors: Amazon Web Services. [https://github.com/aws/aws-sdk-net/](https://github.com/aws/aws-sdk-net/)
 
 ## CC0-1.0
 
-- **Siarhei_Kuchuk.FtpsServerLibrary** 2026.11.13. (c) 2025-2026 Siarhei Kuchuk. [https://github.com/drweb86/dotnet-ftps-server](https://github.com/drweb86/dotnet-ftps-server)
+- **Siarhei_Kuchuk.FtpsServerLibrary** 2026.12.28. (c) 2025-2026 Siarhei Kuchuk. [https://github.com/drweb86/dotnet-ftps-server](https://github.com/drweb86/dotnet-ftps-server)
 
 ## Bundled license
 

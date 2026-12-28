@@ -37,8 +37,8 @@ android {
         applicationId = "com.siarheikuchuk.butil"
         minSdk = 24
         targetSdk = 36
-        val defaultVersionCode = 20261218
-        val defaultVersionName = "2026.12.18"
+        val defaultVersionCode = 20261228
+        val defaultVersionName = "2026.12.28"
         versionCode = findProperty("appVersionCode")?.toString()?.toIntOrNull() ?: defaultVersionCode
         versionName = findProperty("appVersionName")?.toString()?.takeIf { it.isNotBlank() } ?: defaultVersionName
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
@@ -323,7 +323,7 @@ dependencies {
     implementation("androidx.compose.ui:ui-tooling-preview")
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.material:material-icons-core")
-    implementation("androidx.activity:activity-compose:1.13.0")
+    implementation("androidx.activity:activity-compose:1.13.1")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
     implementation("org.brotli:dec:0.1.2")
     implementation("org.bouncycastle:bcprov-jdk18on:1.87")

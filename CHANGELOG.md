@@ -1,5 +1,4 @@
-# 2026.12.22
-(not published)
+# 2026.12.28
 
 ## Attention
 
@@ -78,8 +77,8 @@ If you were using globalsign, harica, actalis, litessl, trustasia, starfield, ss
 - Desktop and Android: S3 Access Key is stored with the same secret protection as Secret Key. Existing task files with a plaintext Access Key still open, and the next save writes the protected value.
 
 ## Changes
-- Desktop uses Avalonia 12.2.2 and the Fluent2 theme. SkiaSharp stays on 3.119.4, which is the version Avalonia 12.2.2 is built against. The AWS S3 SDK is 4.1.100. Microsoft.Extensions.FileSystemGlobbing and System.Security.Cryptography.ProtectedData are 11.0.1. Tests use Microsoft.NET.Test.Sdk 18.13.0.
-- Android: Kotlin 2.5.0, Android Gradle Plugin 9.5.3, Gradle 9.9.4, Compose BOM 2026.12.00, AndroidX Core KTX 1.20.0, Conscrypt 2.10.0, and sshj 0.50.0. asn-one, pulled in by sshj, is 0.8.0.
+- Desktop uses Avalonia 12.2.2 and the Fluent2 theme. SkiaSharp stays on 3.119.4, which is the version Avalonia 12.2.2 is built against. The AWS S3 SDK is 4.1.100.2. The FTPS server library is 2026.12.28. Microsoft.Extensions.FileSystemGlobbing and System.Security.Cryptography.ProtectedData are 11.0.1. Tests use Microsoft.NET.Test.Sdk 18.13.0.
+- Android: Kotlin 2.5.0, Android Gradle Plugin 9.5.3, Gradle 9.9.4, Compose BOM 2026.12.00, AndroidX Core KTX 1.20.0, Activity Compose 1.13.1, Conscrypt 2.10.0, and sshj 0.50.0. asn-one, pulled in by sshj, is 0.8.0.
 - Android: Fix ASO findings.
 - Italian language was updated by https://github.com/bovirus .
 

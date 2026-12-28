@@ -1,0 +1,3 @@
+### Format Upgrade
+With this update storage format will be upgraded after first incremetal backup/synchronization for better protection. Previous versions of a tool will be unable to open it. This version of tool will be able to restore previous format up to 2027-12-25. After that backward compatibility will be dropped.
+Storage format migration to the latest format. With each launch before 2027-06-30 10% of files of storage will be migrated to updated version of encryption. After 2027-06-30...
