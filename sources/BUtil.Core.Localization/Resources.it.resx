@@ -300,7 +300,7 @@ Usare uno di:</value>
     <value>Manutenzione archiviazione dati</value>
   </data>
   <data name="DataStorage_AlreadyLatestFormat" xml:space="preserve">
-    <value>L'archiviazione è già nel formato più recente.</value>
+    <value>L'archivio è già nel formato più recente.</value>
   </data>
   <data name="DataStorage_Script_Help" xml:space="preserve">
     <value>Se la cartella diventa disponibile dopo l'esecuzione di alcuni comandi, specifica gli script {0} per la connessione e la disconnessione.</value>
@@ -423,7 +423,7 @@ Usare uno di:</value>
     <value>Spostamento di "{0}" in "{1}"</value>
   </data>
   <data name="File_Migrating" xml:space="preserve">
-    <value>Migrazione "{0}"</value>
+    <value>Migrazione '{0}'</value>
   </data>
   <data name="File_Saving" xml:space="preserve">
     <value>Salvataggio "{0}"</value>
@@ -754,10 +754,10 @@ Sceglie una delle seguenti opzioni:
     <value>La lunghezza minima consigliata della password è di 50 caratteri e oltre.</value>
   </data>
   <data name="Password_Change_Confirm" xml:space="preserve">
-    <value>Cambiare la password di crittografia? Il backup verrà crittografato di nuovo con la nuova password. Salva una copia della nuova password al di fuori di questo dispositivo, nel caso in cui questo dispositivo si guasti e tu debba accedere ai tuoi dati. Gli altri dispositivi che usano questo archivio devono usare la stessa password.</value>
+    <value>Vuoi modificare la password di crittografia? Il backup verrà crittografato di nuovo con la nuova password. Salva una copia della nuova password al di fuori di questo dispositivo, nel caso in cui questo dispositivo si guasti e tu debba accedere ai dati. Gli altri dispositivi che usano questo archivio devono usare la stessa password.</value>
   </data>
   <data name="Password_Change_Failed" xml:space="preserve">
-    <value>Non è stato possibile cambiare la password. L'archivio usa ancora la password precedente.</value>
+    <value>Non è stato possibile modificare la password. L'archivio usa ancora la password precedente.</value>
   </data>
   <data name="Password_SaveCopy_Help" xml:space="preserve">
     <value>Copia questa password e salvala altrove. Se questo dispositivo si guasta o viene smarrito, ti servirà quella copia per accedere ai dati o ripristinarli.</value>
@@ -1278,7 +1278,7 @@ Sceglie una delle seguenti opzioni:
     <value>Avviso analisi certificato: {0}</value>
   </data>
   <data name="TrustDetected_Certificate_Title" xml:space="preserve">
-    <value>Certificato del server rilevato durante il test.</value>
+    <value>Certificato server rilevato durante il test.</value>
   </data>
   <data name="TrustDetected_Ftps_Instruction" xml:space="preserve">
     <value>Verifica l'identità del certificato, quindi per memorizzarlo seleziona nuovamente "Salva".</value>
