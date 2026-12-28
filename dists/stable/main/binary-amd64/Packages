@@ -1,0 +1,18 @@
+Package: butil
+Version: 2026.12.28
+Architecture: amd64
+Maintainer: Siarhei Kuchuk <https://github.com/drweb86>
+Installed-Size: 180035
+Depends: libc6, libgcc-s1, libstdc++6, libx11-6, libfontconfig1, fonts-noto-color-emoji, dbus-x11, cron
+Filename: pool/main/butil_2026.12.28_linux_amd64.deb
+Size: 63580488
+MD5sum: 1b3a5d8c01d47775cfdcb4d280a5d85b
+SHA1: b2ccd402174aa28d087950780a91575699f085d8
+SHA256: a34007d8e6b9c506109b321e3cab87bd8e69d41f9115ad3f103fbc9aa67f5832
+Section: utils
+Priority: optional
+Homepage: https://github.com/drweb86/butil
+Description: Incremental backup, synchronization, and media import tool
+License: CC0-1.0
+Vendor: none
+
