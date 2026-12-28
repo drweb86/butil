@@ -55,13 +55,6 @@ public class IncrementalBackupStateService(StorageSpecificServicesIoc services, 
             return true;
         }
 
-#pragma warning disable CS0612 // Type or member is obsolete
-        if (_services.Storage.Exists(IncrementalBackupModelConstants.StorageIncrementalEncryptedCompressedStateFile))
-        {
-            throw new System.NotSupportedException($"Prevent data loss! Support for file {IncrementalBackupModelConstants.StorageIncrementalEncryptedCompressedStateFile} is dropped. Upgrade to the latest storage format using the version v.2024.12.16. Or recreate storage from scratch!");
-        }
-#pragma warning restore CS0612 // Type or member is obsolete
-
         state = new IncrementalBackupState();
         return true;
     }
@@ -123,15 +116,10 @@ public class IncrementalBackupStateService(StorageSpecificServicesIoc services, 
 
     private void WriteCompatibilityState(string password, string tempFolder)
     {
-        var textFile = Path.Combine(tempFolder, "state-v1.txt");
-        File.WriteAllText(textFile, IncrementalBackupModelConstants.Aes256V1CompatibilityStateExplanation);
-        var brotliFile = Path.Combine(tempFolder, "state-v1.brotli");
-        _services.CommonServices.CompressionService.CompressBrotliFile(textFile, brotliFile);
-        var aesFile = Path.Combine(tempFolder, "state-v1.aes");
-        EncryptionServiceV1.EncryptFile(brotliFile, aesFile, password);
-
+        var textFile = Path.Combine(tempFolder, "stub");
+        File.WriteAllText(textFile, "This file is temporary. The backup state is stored in State.brotli.aes256v2. Older BUtil versions look for State.brotli.aes256v1 and, if that file is missing, may treat the storage as empty and remove the version folders. Keep this file while older versions may still use this storage.");
         if (_services.Storage.Exists(IncrementalBackupModelConstants.BrotliAes256V1StateFile))
             _services.Storage.Delete(IncrementalBackupModelConstants.BrotliAes256V1StateFile);
-        _services.Storage.Upload(aesFile, IncrementalBackupModelConstants.BrotliAes256V1StateFile);
+        _services.Storage.Upload(textFile, IncrementalBackupModelConstants.BrotliAes256V1StateFile);
     }
 }

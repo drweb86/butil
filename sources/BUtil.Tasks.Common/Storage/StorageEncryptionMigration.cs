@@ -11,15 +11,15 @@ namespace BUtil.Tasks.Common.Storage;
 
 internal static class StorageEncryptionMigration
 {
-    internal static readonly DateTime PartialMigrationUntilUtc = new(2027, 6, 30, 0, 0, 0, DateTimeKind.Utc);
-    internal static readonly DateTime PhaseOutUtc = new(2027, 12, 25, 0, 0, 0, DateTimeKind.Utc);
+    internal static readonly DateTime _partialMigrationUntilUtc = new(2027, 6, 30, 0, 0, 0, DateTimeKind.Utc);
+    internal static readonly DateTime _phaseOutUtc = new(2027, 12, 25, 0, 0, 0, DateTimeKind.Utc);
 
     public static List<StorageFile> SelectFiles(IncrementalBackupState state, DateTime utcNow)
     {
         var allFiles = CollectStorageFiles(state);
         var pending = allFiles.Where(x => IsAES256V1(x.Key)).ToList();
         var limit = MigrationLimit(allFiles.Count, pending.Count, utcNow);
-        return pending.Take(limit).Select(x => x.Value).ToList();
+        return [.. pending.Take(limit).Select(x => x.Value)];
     }
 
     public static bool HasUnmigratedFiles(IncrementalBackupState state)
@@ -33,9 +33,9 @@ internal static class StorageEncryptionMigration
             return 0;
 
         var day = utcNow.ToUniversalTime().Date;
-        if (day < PartialMigrationUntilUtc.Date)
+        if (day < _partialMigrationUntilUtc.Date)
             return Math.Min(unmigratedCount, (int)Math.Ceiling(allFileCount * 0.10));
-        if (day <= PhaseOutUtc.Date)
+        if (day <= _phaseOutUtc.Date)
             return unmigratedCount;
         return 0;
     }

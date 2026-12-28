@@ -18,7 +18,12 @@ public class WindowsSupportManager : ISupportManager
         Path.Combine(Directories.BinariesDir, "butil-ui.Desktop.exe"));
     public static readonly string ConsoleBackupTool = WindowsStorePackage.ResolveLaunchTarget(
         WindowsStorePackage.ConsoleExecutionAlias,
-        Path.Combine(Directories.BinariesDir, "butilc.exe"));
+#if DEBUG
+        Path.Combine(Directories.BinariesDir, "butilc.exe").Replace("butil-ui.Desktop\\bin\\Debug", "butilc\\bin\\Debug")
+#else
+        Path.Combine(Directories.BinariesDir, "butilc.exe")
+#endif
+    );
 
     internal static string ExternalWorkingDirectory =>
         Path.GetDirectoryName(ConsoleBackupTool) ?? Directories.BinariesDir;
