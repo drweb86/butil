@@ -37,6 +37,7 @@ If you were using globalsign, harica, actalis, litessl, trustasia, starfield, ss
 - Desktop and Android: integrity verification script comments describe the current way to run the PowerShell script, without changing the system execution policy.
 - Desktop and Android: task names accept the icon characters recommended on the Icons help page again. Existing tasks with those names show in the task list.
 - Linux source installer: package installation no longer stops at the apt confirmation prompt when the script is run with `wget ... | bash`.
+- Linux source installer: build and publish files are written under the user cache directory, so Ubuntu 26.04 `/tmp` quota limits do not stop the install.
 
 ## Security Audit Fixes
 - Desktop and Android: new backup files and state use AES-256 version 2 (PBKDF2-HMAC-SHA512 with 210000 iterations and AES-GCM). Version 1 files can still be decrypted. Opening a version 1 state rewrites it as version 2 and leaves a temporary version 1 state file so older versions do not clear the storage folder.

@@ -1,9 +1,7 @@
 #!/bin/bash
 
-# Fail on first error, unset variables, and pipeline failures.
 set -euo pipefail
 
-# Default values
 LATEST_SOURCES=false
 for arg in "$@"; do
     if [[ "$arg" == "--latest" ]]; then
@@ -21,8 +19,15 @@ if [ "${EUID}" -eq 0 ]; then
 fi
 
 umask 077
-workdir=$(mktemp -d "${TMPDIR:-/tmp}/butil-install.XXXXXXXXXX")
+if [ -z "${HOME:-}" ] || [ ! -d "${HOME}" ] || [ ! -w "${HOME}" ]; then
+    echo "HOME must be a writable directory." >&2
+    exit 1
+fi
+cache_root="${XDG_CACHE_HOME:-${HOME}/.cache}"
+mkdir -p "${cache_root}"
+workdir=$(mktemp -d "${cache_root}/butil-install.XXXXXXXXXX")
 chmod 700 "${workdir}"
+export TMPDIR="${workdir}"
 cleanup() {
     rm -rf "${workdir}"
 }
@@ -51,8 +56,6 @@ if ! command -v dotnet >/dev/null 2>&1; then
     echo "dotnet was not found after installing the .NET SDK." >&2
     exit 1
 fi
-# README installs this script with wget | bash, so stdin is the script text.
-# apt must not prompt or read that stream, or it consumes the next line and aborts.
 sudo env DEBIAN_FRONTEND=noninteractive apt-get install -y dbus-x11 cron unzip </dev/null
 echo
 
